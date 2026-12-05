@@ -1,7 +1,7 @@
+// Mjera. Oblikovanje mrežnog izdanja.
+// Tokeni su u _tokens.scss, a pravila u _mjera.scss. Tamna tema dodaje
+// samo tamna.scss, koji mijenja vrijednosti, a ne pravila.
 /*-- scss:defaults --*/
 @import "tokens";
 /*-- scss:rules --*/
-@import "base";
-@import "widgets";
-@import "components";
-@import "callouts";
+@import "mjera";

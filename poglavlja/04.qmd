@@ -9,21 +9,7 @@ Kako je to moguće? Ako je knjiga vrijedila 20 eura, Petra nije ništa dobila. A
 ```{r}
 #| label: postavke-04
 #| include: false
-library(ggplot2)
-tinta <- "#2b2b2b"
-boja_ponude <- "#226657"
-boja_potraznje <- "#94521e"
-boja_proracuna <- "#3b6ea5"
-boja_isticanja <- "#b5442f"
-tema_knjige <- function() {
-  theme_minimal(base_size = 11) +
-    theme(legend.position = "none", panel.grid.minor = element_blank(),
-          plot.background = element_rect(fill = "transparent", colour = NA),
-          panel.background = element_rect(fill = "transparent", colour = NA),
-          strip.text = element_text(colour = tinta, face = "bold", hjust = 0),
-          plot.margin = margin(6, 16, 6, 6),
-          text = element_text(colour = tinta))
-}
+source("../dizajn/slike.R")
 ```
 
 ## Koliko vrijedi još jedan primjerak? {#tema-4-1}

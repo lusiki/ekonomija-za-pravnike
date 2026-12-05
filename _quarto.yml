@@ -3,7 +3,6 @@ project:
   output-dir: _book
   resources:
     - ucenje/*.md
-    - dizajn/ravnoteza.svg
     - dizajn/fontovi/*
 lang: hr
 language:
@@ -15,6 +14,7 @@ language:
   crossref-fig-title: Slika
   crossref-tbl-title: Tablica
   section-title-appendices: Dodaci
+  crossref-apx-prefix: Dodatak
 book:
   title: Osnove ekonomije za pravnike
   subtitle: Od najamnine do javnog duga
@@ -73,6 +73,7 @@ format:
     theme:
       light: [default, dizajn/tema.scss]
       dark: [default, dizajn/tema.scss, dizajn/tamna.scss]
+    include-in-header: dizajn/izdanje.html
     include-after-body: dizajn/otvaranje.html
     grid:
       sidebar-width: 280px
