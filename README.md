@@ -1,6 +1,6 @@
 # Osnove ekonomije za pravnike
 
-Knjigu čitajte u [mrežnom izdanju](https://lusiki.github.io/ekonomija-za-pravnike/). To je glavno izdanje i obnavlja se pri svakoj promjeni na grani main. Isti tekst možete preuzeti kao [PDF za tisak](https://lusiki.github.io/ekonomija-za-pravnike/ekonomija-za-pravnike.pdf), a gumb za preuzimanje nalazi se i uz naslov knjige na svakoj stranici mrežnog izdanja.
+Knjigu čitajte u [mrežnom izdanju](https://lusiki.github.io/ekonomija-za-pravnike/). To je glavno izdanje i obnavlja se pri svakoj promjeni na grani main. Isti tekst možete preuzeti kao [PDF za tisak](https://lusiki.github.io/ekonomija-za-pravnike/ekonomija-za-pravnike.pdf), a gumb za preuzimanje nalazi se i uz naslov knjige na svakoj stranici mrežnog izdanja. Najnoviji PDF priložen je i [radnom izdanju na GitHubu](https://github.com/lusiki/ekonomija-za-pravnike/releases/tag/radno-izdanje).
 
 Knjiga prati autorov nacrt u osam dijelova, 21 poglavlju i tri dodatka. Poglavlja 2 i 6 napisana su u cijelosti kao ogledna poglavlja iz predavanja. Ogledni nastavni materijal razvijen je i za mjerodavno tržište (3.2) i kamate (15.1 i 15.3). Svaki odsjek ima naslov za čitatelja i kratak uvod ili zadatak. Izvorni stručni naziv nastavne teme i dalje je u tablici pokrivenosti. Stupanj obrade prati se po odsjeku.
 
