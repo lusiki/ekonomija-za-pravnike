@@ -1,11 +1,289 @@
 # Pregovori o sljedećoj plaći
 
-Sindikat pregovara o novom ugovoru dok poslodavac planira sljedeće zapošljavanje. Koje su mogućnosti otvorene radniku ako pregovori propadnu, a koje poslodavcu?
+Početak je prosinca 2026. U gradu od dvanaest tisuća stanovnika pogon za preradu voća zapošljava 300 ljudi i najveći je poslodavac u mjestu. Kolektivni ugovor istječe 31. prosinca. Sindikat traži da se osnovna plaća poveća za 8 %, a uprava nudi 4 % i usput spominje da za iduću sezonu planira dovesti četrdeset radnika iz trećih zemalja. Pravnica sindikata mora do petka napisati bilješku za pregovarački odbor. Prvo pitanje u bilješci nije koliko radnici zaslužuju, nego što se događa ako se strane ne dogovore. Kamo mogu otići radnici? Koga može zaposliti poslodavac? I koliko svaku stranu stoji svaki dan bez dogovora?
+
+Na dio pitanja odgovara propis. Zakon o radu određuje kako se sklapa kolektivni ugovor, kada je štrajk dopušten i koliki je otkazni rok. Zakon o strancima određuje kada poslodavac smije zaposliti radnika iz treće zemlje. Ali koliko je jak pregovarački položaj svake strane, propis ne kaže. To ovisi o tome koliko je drugih poslova u gradu, koliko je ljudi bez posla, kolika je naknada za nezaposlene i koliko lako pogon može podići cijenu svojih sokova. Ovo poglavlje daje alat da te okolnosti složite u odgovor.
+
+**Što već znate.** U 5. poglavlju poduzeće je zapošljavalo dodatnog radnika dok god je on donosio više nego što stoji, a granični proizvod rada s vremenom je padao. Ondje ste vidjeli i da je plaća radnika na neodređeno vrijeme u kratkom roku gotovo fiksan trošak, jer je drži ugovor. U 6. poglavlju naučili ste da poduzeće s tržišnom moći cijenu postavlja iznad graničnog troška i da se takav kupac na tržištu s jednim kupcem zove monopsonist. U 2. poglavlju minimalna plaća pojavila se kao donja granica cijene. Ovdje te niti spajamo. Najprije gledamo jedan pogon i jedne pregovore, a zatim cijelo gospodarstvo i pitanje zašto u njemu uvijek netko traži posao.
+
+```{r}
+#| label: postavke-12
+#| include: false
+library(ggplot2)
+tinta <- "#2b2b2b"
+boja_rada <- "#226657"
+boja_troska <- "#94521e"
+boja_propisa <- "#b5442f"
+boja_eu <- "#3b6ea5"
+tema_knjige <- function() {
+  theme_minimal(base_size = 11) +
+    theme(legend.position = "bottom", panel.grid.minor = element_blank(),
+          plot.background = element_rect(fill = "transparent", colour = NA),
+          panel.background = element_rect(fill = "transparent", colour = NA),
+          strip.text = element_text(colour = tinta, face = "bold", hjust = 0),
+          plot.margin = margin(6, 16, 6, 6),
+          text = element_text(colour = tinta))
+}
+```
 
 ## Od pregovora o plaći do cijene proizvoda {#tema-12-1}
 
-Radnik koji lako može pronaći drugi posao ima drukčiju pregovaračku poziciju od radnika bez druge ponude. Povežite ulogu sindikata i kolektivno pregovaranje s načinom na koji poduzeća određuju cijene i marže. U modelu određivanja plaća i cijena objasnite pojam prirodne stope nezaposlenosti ($u_n$). Za tvrdnju o zaštiti zaposlenja odredite koje pravilo Zakona o radu analizirate.
+Krenimo od uprave pogona. Treba li joj još jedan radnik na liniji za punjenje? Odgovor već znate iz 5. poglavlja. Isplati se ako dodatni radnik donese više prihoda nego što stoji. Ono što donese zove se **granični prihod rada**. Kad pogon svoje sokove prodaje po cijeni koju ne može mijenjati, granični prihod rada jednak je graničnom proizvodu rada pomnoženom s cijenom proizvoda. Radnik koji dnevno napuni 400 dodatnih boca po 0,50 eura neto prihoda donosi 200 eura dnevno. Zbog opadajućih graničnih prinosa svaki sljedeći radnik na istoj liniji napuni manje boca. Zato krivulja potražnje za radom pada. Pri nižoj plaći isplati se zaposliti više ljudi.
+
+S druge strane su ljudi koji odlučuju hoće li uopće raditi i za koju plaću. Pri višoj plaći više ih je spremno putovati u pogon iz susjednog sela, raditi u smjenama ili odustati od rada na vlastitom imanju. To je **ponuda rada**. Da je tržište rada poput tržnice iz 2. poglavlja, plaća bi se ustalila tamo gdje se te dvije krivulje sijeku, i svatko tko želi raditi uz tu plaću našao bi posao.
+
+**Zašto plaću ne određuje dražba.** Tržište rada ne radi kao tržnica, i pravnik zna zašto bolje od ekonomista. Plaća nije cijena koja se mijenja svakog jutra. Određena je ugovorom o radu, a u mnogim poduzećima i kolektivnim ugovorom, koji se ne mijenja zato što je ovaj tjedan bilo manje narudžbi. Prema članku 9. Zakona o radu radnik iz ugovora o radu, pravilnika, kolektivnog ugovora i zakona dobiva ono pravo koje je za njega najpovoljnije, a kolektivnim ugovorom ne mogu se ugovoriti nepovoljniji uvjeti od zakonskih, osim kad to zakon izrijekom dopušta. [Zakon o radu, pročišćeni tekst](https://www.zakon.hr/z/307/Zakon-o-radu) Plaća se zato ne dogovara na dražbi, nego u pregovorima. A ishod pregovora ovisi o tome što svaka strana može učiniti ako se ne dogovore.
+
+**Što svaka strana ima kad dogovor propadne.** Ekonomisti to zovu **mogućnost izlaska** (*outside option*). Za radnika je to najbolja druga mogućnost. Može otići drugom poslodavcu, ako ga u blizini ima. Može ostati bez posla i primati naknadu dok traži novi. Za radnike zajedno to je i štrajk, koji Zakon o radu dopušta sindikatu radi zaštite gospodarskih i socijalnih interesa članova, uz uvjete o najavi i prethodnom mirenju. Za poslodavca mogućnost izlaska znači zaposliti nekog drugog ili linije zamijeniti strojem, kao u 5. poglavlju.
+
+Pregovarački položaj radnika jači je što je njegova mogućnost izlaska bolja, a mogućnost izlaska poslodavca slabija. Tri su okolnosti presudne, i svaka ima i ekonomsku i pravnu stranu.
+
+1. **Koliko je ljudi bez posla.** Kad u gradu mnogo ljudi traži posao, radnik koji dobije otkaz čekat će dugo na novi, a poslodavac lako nađe zamjenu. Kad je nezaposlenih malo, vrijedi obrnuto. Visoka nezaposlenost zato slabi pregovarački položaj radnika, a niska ga jača.
+2. **Što radnik ima dok ne nađe posao.** Što je viša naknada za nezaposlene i što dulje traje, to je radniku lakše odbiti lošu ponudu. Odredbe o naknadi iz Zakona o tržištu rada obrađujemo u 12.2.
+3. **Koliko stoji otkaz.** Otkazni rok iz članka 122. i otpremnina iz članka 126. Zakona o radu poskupljuju zamjenu radnika. Zaposlenom radniku to jača položaj u pregovorima. Ali poslodavac to zna i pri zapošljavanju, pa jednom kad zaposli, teže otpušta, a prije nego što zaposli, oklijeva. Zato zemlje sa slabijom zaštitom od otkaza, poput Sjedinjenih Američkih Država, obično imaju više otkaza i kraća razdoblja bez posla, a zemlje sa snažnijom zaštitom manje otkaza i dulja razdoblja bez posla. Koliko je ukupna nezaposlenost u jednima ili drugima viša, empirijsko je pitanje na koje istraživanja ne daju jedinstven odgovor.
+
+**Kad je poslodavac u mjestu samo jedan.** U 6. poglavlju najavili smo **monopson**, tržište s jednim kupcem, a u 2. poglavlju poslodavca koji je u svojem mjestu gotovo jedini kupac rada. Pogon za preradu voća upravo je takav. Za radnika koji ne želi svaki dan putovati sat vremena drugog kupca rada nema.
+
+Zašto to mijenja plaću? Pretpostavimo da pogon svima na liniji mora plaćati istu plaću. Prvih trideset ljudi spremno je raditi za 1.000 eura bruto mjesečno. Da bi privukao još deset, iz susjednih sela, pogon mora ponuditi 1.100 eura. Ali tih 1.100 eura tada mora plaćati i prvoj tridesetorici. Dodatni radnik zato pogon stoji više od svoje plaće. Stoji ga i povišica svima ostalima. To je isti račun kao kod monopolista iz 6.2, samo obrnut. Monopolist koji želi prodati jednu kutiju više mora sniziti cijenu svim kupcima. Monopsonist koji želi zaposliti jednog radnika više mora podići plaću svim radnicima.
+
+@tbl-monopson pokazuje račun. Plaća koju radnici traže raste za 10 eura sa svakim dodatnim radnikom, a granični prihod rada pada za 10 eura sa svakim dodatnim radnikom. Brojevi su zamišljeni.
+
+| Radnici | Plaća koju traže (€) | Ukupni trošak plaća (€) | Trošak dodatnog radnika (€) | Granični prihod rada (€) |
+|---:|---:|---:|---:|---:|
+| 30 | 1.000 | 30.000 | 1.300 | 1.600 |
+| 40 | 1.100 | 44.000 | 1.500 | 1.500 |
+| 50 | 1.200 | 60.000 | 1.700 | 1.400 |
+| 60 | 1.300 | 78.000 | 1.900 | 1.300 |
+| 70 | 1.400 | 98.000 | 2.100 | 1.200 |
+
+: Plaće i troškovi pogona koji je jedini poslodavac u mjestu, mjesečno po radniku {#tbl-monopson}
+
+Pogon zapošljava dok dodatni radnik donosi više nego što stoji. Pri 40 radnika trošak dodatnog radnika, 1.500 eura, upravo je jednak njegovu graničnom prihodu. Pogon zato zapošljava 40 ljudi i plaća im 1.100 eura, koliko je potrebno da ih privuče. Da u mjestu postoji mnogo poslodavaca koji se natječu za radnike, nijedan ne bi mogao držati plaću ispod graničnog prihoda rada. Plaća bi narasla do 1.300 eura, a zaposleno bi bilo 60 ljudi. Monopsonist dakle plaća manje i zapošljava manje (@fig-monopson). Dvadeset ljudi koji bi radili za plaću nižu od vrijednosti onoga što bi proizveli ostaje izvan pogona. To je mrtvi teret iz 6. poglavlja, samo na tržištu rada.
+
+```{r}
+#| label: fig-monopson
+#| echo: false
+#| fig-cap: "Monopsonist zapošljava dok je trošak dodatnog radnika jednak njegovu graničnom prihodu (40 radnika) i plaća onoliko koliko ti radnici traže (1.100 €). Uz konkurenciju za radnike plaća bi bila 1.300 €, a zaposleno 60 ljudi. Minimalna plaća od 1.130 € za 2027. podigla bi u ovom primjeru i plaću i broj zaposlenih."
+#| fig-width: 6
+#| fig-height: 4.4
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Graf s rastućom krivuljom ponude rada, strmijom krivuljom troška dodatnog radnika i padajućom krivuljom graničnog prihoda rada. Monopsonska točka je 40 radnika uz 1.100 eura, konkurentska 60 radnika uz 1.300 eura. Vodoravna crta minimalne plaće stoji na 1.130 eura."
+L <- seq(0, 90, by = 0.5)
+krivulje <- rbind(
+  data.frame(L = L, w = 700 + 10 * L, krivulja = "Plaća koju radnici traže"),
+  data.frame(L = L[L <= 70], w = 700 + 20 * L[L <= 70], krivulja = "Trošak dodatnog radnika"),
+  data.frame(L = L, w = 1900 - 10 * L, krivulja = "Granični prihod rada")
+)
+ggplot() +
+  geom_line(data = krivulje, aes(L, w, linetype = krivulja), linewidth = 0.8, colour = tinta) +
+  geom_hline(yintercept = 1130, colour = boja_propisa, linewidth = 0.7) +
+  geom_segment(aes(x = 40, xend = 40, y = 800, yend = 1500), linetype = "dotted", colour = tinta) +
+  geom_segment(aes(x = 0, xend = 40, y = 1100, yend = 1100), linetype = "dotted", colour = tinta) +
+  geom_segment(aes(x = 60, xend = 60, y = 800, yend = 1300), linetype = "dotted", colour = tinta) +
+  annotate("point", x = c(40, 60, 40, 43), y = c(1100, 1300, 1500, 1130), size = 2.2,
+           colour = c(tinta, tinta, tinta, boja_propisa)) +
+  annotate("text", x = 1, y = 1350, label = "monopson:\n40 radnika, 1.100 €", hjust = 0, size = 3.2, colour = tinta) +
+  annotate("text", x = 61, y = 900, label = "konkurencija:\n60 radnika, 1.300 €", hjust = 0, size = 3.2, colour = tinta) +
+  annotate("text", x = 1, y = 1165, label = "minimalna plaća", hjust = 0, size = 3.2, colour = boja_propisa) +
+  scale_x_continuous("Broj radnika", limits = c(0, 90), breaks = seq(0, 90, 10), expand = c(0, 0)) +
+  scale_y_continuous("Eura bruto mjesečno", limits = c(800, 2200), breaks = seq(800, 2200, 200),
+                     labels = function(x) format(x, big.mark = ".", decimal.mark = ","), expand = c(0, 0)) +
+  scale_linetype_manual(NULL, values = c("Plaća koju radnici traže" = "solid",
+                                         "Trošak dodatnog radnika" = "dashed",
+                                         "Granični prihod rada" = "longdash")) +
+  guides(linetype = guide_legend(nrow = 2)) +
+  tema_knjige()
+```
+
+**Minimalna plaća kod monopsonista.** Sada se vraća pitanje iz 2. poglavlja. Ondje je minimalna plaća iznad ravnotežne smanjivala zaposlenost, a istraživanje Carda i Kruegera nije našlo takav pad. Monopson nudi jedno objašnjenje. Minimalna plaća za 2027. iznosi 1.130 eura bruto. U našem pogonu ona je viša od 1.100 eura koje monopsonist sam nudi. Pogon sada ne može platiti manje od 1.130 eura, ali za toliko može zaposliti svakoga tko je spreman raditi za tu plaću. Za 1.130 eura raditi želi 43 ljudi. Dodatni radnik više ne podiže plaću ostalima, pa ga pogon stoji točno 1.130 eura, a donosi više. Pogon zato zapošljava 43 ljudi umjesto 40. Minimalna plaća podigla je i plaću i zaposlenost.
+
+To vrijedi samo dok minimalna plaća ne prijeđe konkurentsku razinu. Uz minimalnu plaću od 1.300 eura pogon bi zapošljavao 60 ljudi, kao na konkurentnom tržištu. Uz 1.500 eura vratio bi se na 40, a uz još višu zapošljavao bi manje nego bez propisa. Koliko je koji poslodavac blizu monopsona, i gdje je ta granica u stvarnom mjestu, model ne kaže. To je empirijsko pitanje.
+
+Prema članku 6. Zakona o minimalnoj plaći Vladi pri utvrđivanju iznosa nije zadan ni jedan od tih brojeva. Ministar nadležan za rad prije prijedloga savjetuje se sa socijalnim partnerima i uzima u obzir, među ostalim, inflaciju, kretanje plaća, zaposlenosti i nezaposlenosti te stanje gospodarstva, a iznos ne smije biti niži od onoga za prethodnu godinu. [Zakon o minimalnoj plaći, NN 118/18 i 120/21](https://www.zakon.hr/z/400/Zakon-o-minimalnoj-pla%C4%87i); [Uredba o visini minimalne plaće za 2027. godinu, NN 124/2026](https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_124_1481.html) Zakon dakle traži od Vlade da odvagne upravo ono o čemu govori ovo poglavlje, mogućnosti radnika i poslodavaca, a da ne zna točno koliko je koji poslodavac blizu monopsona.
+
+**Od jednog pogona do cijelog gospodarstva.** Ostavimo grad s jednim pogonom. U cijelom gospodarstvu poslodavaca je mnogo, a plaće se ipak ne određuju na dražbi. Tisuće pregovora, kolektivnih i pojedinačnih, odvijaju se istodobno. Makroekonomija iz toga izvlači dvije veze koje vrijede u prosjeku. Prvu pišu radnici i poslodavci kad pregovaraju o plaći. Drugu pišu poduzeća kad određuju cijene.
+
+**Kako se određuju plaće.** U pregovorima o plaći obje strane gledaju koliko će ta plaća kupiti, dakle plaću u odnosu na cijene. To je **realna plaća**. Iz prethodnih stranica znate o čemu ovisi koliku realnu plaću radnici mogu izboriti. Što je nezaposlenost viša, mogućnost izlaska radnika lošija je, pa je ugovorena realna plaća niža. Što su naknada za nezaposlene i zaštita od otkaza jači, to je ugovorena realna plaća viša pri svakoj stopi nezaposlenosti. Ta veza zove se **relacija određivanja plaća** (*wage setting*, WS). Na @fig-ws-ps ona pada slijeva nadesno. Pri niskoj nezaposlenosti radnici mogu tražiti mnogo, pri visokoj malo.
+
+**Kako se određuju cijene.** Pogon cijenu soka ne određuje prema plaći koju radnici žele, nego prema svojem trošku. Najveći dio troška je plaća, i na nju poduzeće dodaje **maržu** (*mark-up*). U 6. poglavlju vidjeli ste da je marža to veća što poduzeće ima više tržišne moći. Uz maržu od 25 % cijena je za četvrtinu viša od troška rada po jedinici proizvoda. Kad su cijene tako određene, realna plaća koju poduzeća u prosjeku mogu isplatiti zadana je maržom i ne ovisi o nezaposlenosti. Ako sindikat izbori višu nominalnu plaću, a poduzeća zadrže maržu, cijene porastu za isto toliko i realna plaća ostane ista. Ta veza zove se **relacija određivanja cijena** (*price setting*, PS). Na slici je vodoravna.
+
+```{r}
+#| label: fig-ws-ps
+#| echo: false
+#| fig-cap: "Plaće određene u pregovorima (WS) i cijene određene maržom (PS) slažu se samo pri jednoj stopi nezaposlenosti, prirodnoj stopi. Kad naknada za nezaposlene ili zaštita od otkaza porastu, WS se pomiče naviše i prirodna stopa raste sa 7,5 na 8,5 %. Brojevi su zamišljeni."
+#| fig-width: 6
+#| fig-height: 4.2
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Graf sa stopom nezaposlenosti na vodoravnoj osi i realnom plaćom na okomitoj. Padajuća crta WS siječe vodoravnu crtu PS pri 7,5 posto. Pomaknuta crta WS iznad nje siječe PS pri 8,5 posto."
+u <- seq(0, 15, by = 0.1)
+ws <- rbind(
+  data.frame(u = u, w = 1.10 - 0.04 * u, krivulja = "WS, polazno"),
+  data.frame(u = u, w = 1.14 - 0.04 * u, krivulja = "WS, viša naknada")
+)
+ggplot() +
+  geom_line(data = ws, aes(u, w, linetype = krivulja), linewidth = 0.8, colour = boja_rada) +
+  geom_hline(yintercept = 0.80, colour = boja_troska, linewidth = 0.8) +
+  geom_segment(aes(x = c(7.5, 8.5), xend = c(7.5, 8.5), y = 0.5, yend = 0.80), linetype = "dotted", colour = tinta) +
+  annotate("point", x = c(7.5, 8.5), y = 0.80, size = 2.2, colour = tinta) +
+  annotate("text", x = 14.8, y = 0.825, label = "PS: realna plaća uz maržu od 25 %", hjust = 1, size = 3.2, colour = boja_troska) +
+  annotate("text", x = 7.4, y = 0.53, label = "7,5 %", hjust = 1, size = 3.2, colour = tinta) +
+  annotate("text", x = 8.6, y = 0.53, label = "8,5 %", hjust = 0, size = 3.2, colour = tinta) +
+  scale_x_continuous("Stopa nezaposlenosti (%)", limits = c(0, 15), breaks = seq(0, 15, 2.5),
+                     labels = function(x) format(x, decimal.mark = ","), expand = c(0, 0)) +
+  scale_y_continuous("Realna plaća (indeks)", limits = c(0.5, 1.2), breaks = seq(0.5, 1.2, 0.1),
+                     labels = function(x) format(x, decimal.mark = ","), expand = c(0, 0)) +
+  scale_linetype_manual(NULL, values = c("WS, polazno" = "solid", "WS, viša naknada" = "dashed")) +
+  tema_knjige()
+```
+
+**Prirodna stopa nezaposlenosti.** Radnici i poduzeća ne mogu istodobno dobiti realnu plaću koju žele, osim pri jednoj stopi nezaposlenosti. Ako je nezaposlenost niža, radnici izbore plaće koje poduzeća ne žele platiti uz svoju maržu, pa podižu cijene, a radnici zatim traže više. Ako je viša, radnici pristaju na manje nego što bi poduzeća mogla platiti. Stopa nezaposlenosti pri kojoj se relacije sijeku zove se **prirodna stopa nezaposlenosti** ($u_n$). U primjeru na slici to je 7,5 %.
+
+Riječ prirodna može zavarati. Ta stopa nije zadana prirodom i nije poželjna. Ovisi o pravilima, i to je razlog zbog kojeg je zanimljiva pravniku. Promotrite dva pomaka.
+
+- **Viša naknada za nezaposlene ili jača zaštita od otkaza.** Radnici u pregovorima traže više pri svakoj stopi nezaposlenosti, pa se WS pomiče naviše. Marža se nije promijenila, pa realna plaća ostaje ista, ali do nje se dolazi pri višoj nezaposlenosti. Na slici prirodna stopa raste na 8,5 %. To ne znači da je naknadu pogrešno povećati. Naknada štiti ljude od siromaštva i pomaže im da ne prihvate prvi posao koji ne odgovara njihovim vještinama. Model samo kaže da ta zaštita ima cijenu koju treba odvagnuti.
+- **Jače tržišno natjecanje.** Kad pravo tržišnog natjecanja iz 6. poglavlja smanji tržišnu moć poduzeća, marža pada. Uz nižu maržu poduzeća mogu platiti višu realnu plaću, PS se pomiče naviše, a prirodna stopa nezaposlenosti pada. Pravilo protiv kartela tako nije samo pravilo o cijenama, nego i o zaposlenosti.
+
+::: {.callout-note collapse="true" title="Za one koji žele formulu"}
+Model slijedi Blanchard, Amighini i Giavazzi, poglavlje o tržištu rada. Nominalna plaća $W$ ovisi o očekivanoj razini cijena $P^e$, stopi nezaposlenosti $u$ i skupini institucionalnih čimbenika $z$, poput naknade za nezaposlene i zaštite od otkaza:
+
+$$W = P^e \, F(u, z)$$
+
+Funkcija $F$ pada s $u$ i raste sa $z$. Poduzeća određuju cijenu dodavanjem marže $m$ na trošak rada. Uz pretpostavku da jedan radnik proizvede jednu jedinicu proizvoda:
+
+$$P = (1 + m)\, W$$
+
+U srednjem roku očekivanja se ispune, $P^e = P$. Kad izjednačimo realnu plaću iz obiju relacija, dobivamo uvjet za prirodnu stopu nezaposlenosti:
+
+$$F(u_n, z) = \frac{1}{1 + m}$$
+
+Na slici je $F(u, z) = 1{,}10 - 0{,}04\,u$, gdje je $u$ u postocima, a $m = 0{,}25$, pa je $1/(1+m) = 0{,}80$ i $u_n = 7{,}5\,\%$. Povećanje $z$ za 0,04 daje $u_n = 8{,}5\,\%$. Smanjenje marže na 20 % daje $1/(1+m) \approx 0{,}833$ i $u_n \approx 6{,}7\,\%$. Ostavili smo po strani razliku između očekivanih i ostvarenih cijena. Ona postaje glavna tema 13. poglavlja.
+:::
+
+**Radnici iz trećih zemalja.** Vratimo se pogonu i njegovu planu da dovede četrdeset sezonskih radnika. Do kraja 2020. Hrvatska je zapošljavanje državljana trećih zemalja ograničavala godišnjim kvotama. Zakon o strancima, koji je na snazi od 1. siječnja 2021., kvote je ukinuo. Umjesto njih poslodavac traži od Hrvatskog zavoda za zapošljavanje **test tržišta rada**. Zavod provjerava ima li u evidenciji nezaposlenih osoba koje mogu raditi taj posao i pokušava ih posredovati, a tek ako ih nema, poslodavac može dobiti mišljenje potrebno za dozvolu za boravak i rad. [RRiF, Novi Zakon o strancima, 3. prosinca 2020.](https://www.rrif.hr/novi_zakon_o_strancima-1834-vijest/) Izmjenama iz 2025. uvjeti za poslodavce su postroženi, među ostalim uvjetom da poslodavac ima zaposlenog barem jednog domaćeg radnika na neodređeno vrijeme i ograničenjem omjera stranih i domaćih radnika. [Zakon o izmjenama i dopunama Zakona o strancima, NN 40/2025](https://narodne-novine.nn.hr/clanci/sluzbeni/2025_03_40_545.html); [Novi list o izmjenama iz veljače 2025.](https://www.novilist.hr/?p=1607919)
+
+Koliko je to važno? Prema podacima Ministarstva unutarnjih poslova u 2025. izdane su 170.723 dozvole za boravak i rad, oko 17 % manje nego 2024. Najviše ih je bilo u turizmu i ugostiteljstvu, 52.858, i u graditeljstvu, 52.776. [MUP, mjesečne statistike, prosinac 2025.](https://mup.gov.hr/UserDocsImages/statistika/2026/1/Mjesecne%20statistike%20prosinac%202025.pdf)
+
+**Što bi učinila kvota.** Zamislite da zakonodavac vrati kvote i za graditeljstvo odredi upola manje dozvola nego što ih je izdano 2025. Pogledajte to kroz mogućnosti izlaska. Poslodavcu se smanjuje mogućnost zamjene, pa domaći radnici u tim djelatnostima dobivaju jači pregovarački položaj i više plaće. Dio poslova ipak ostaje nepopunjen. Gradnja traje dulje i poskupljuje, kao i noćenje na moru. Tko dobiva, a tko gubi, ovisi o tome koliko su domaći i strani radnici zamjenjivi i koliko kupci reagiraju na višu cijenu, dakle o elastičnostima iz 3. poglavlja. Model ne kaže je li kvota dobra. Kaže koga treba pitati i koje podatke treba pribaviti prije nego što se odluči.
+
+Pazite i na objašnjenje zašto strani radnici uopće dolaze. Rečenica da domaći radnici te poslove ne žele raditi nije podatak. Podaci pokazuju drugo. Stopa aktivnosti stanovništva u dobi od 15 do 64 godine porasla je sa 63,7 % u 2013. na 72,4 % u 2025., dakle domaća ponuda rada je rasla. [Eurostat, lfsi_emp_a](https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table) Istodobno je broj stanovnika u radnoj dobi padao zbog starenja i iseljavanja, a potražnja za radom u turizmu i graditeljstvu rasla je brže od toga. Da biste tu tvrdnju potkrijepili za određenu djelatnost, trebate podatke o broju zaposlenih, plaćama i slobodnim radnim mjestima u toj djelatnosti.
+
+**Provjerite.** Vratite se pravnici sindikata. Za svaku stranu napišite dvije okolnosti koje određuju njezinu mogućnost izlaska ako pregovori propadnu. Za svaku okolnost navedite propis koji je oblikuje. Zatim objasnite kako bi plan uprave da zaposli četrdeset radnika iz trećih zemalja promijenio vašu procjenu i koji bi vam podatak o evidenciji nezaposlenih u gradu trebao da je potvrdite.
+
+Pregovarački položaj radnika ovisi o tome koliko je ljudi bez posla. Ali tko se uopće broji kao nezaposlen, i zašto netko ostaje bez posla čak i kad poslodavci traže radnike?
 
 ## Tri razloga za nezaposlenost {#tema-12-2}
 
-Jedna osoba traži posao nakon preseljenja, druga ima zanimanje koje poslodavci više ne traže, a treća čeka da se nakon pada potražnje ponovno otvori pogon. Koji slučaj upućuje na frikcijsku, koji na strukturnu, a koji na cikličku nezaposlenost?
+Jedna osoba traži posao nakon preseljenja, druga ima zanimanje koje poslodavci više ne traže, a treća čeka da se nakon pada potražnje ponovno otvori pogon. Sve tri u statistici su nezaposlene. Prije nego što ih razvrstamo, treba znati kako ih statistika uopće pronalazi.
+
+**Tko se broji kao nezaposlen.** Nezaposlen nije svatko tko ne radi. Državni zavod za statistiku u Anketi o radnoj snazi, prema mjerilima Međunarodne organizacije rada, nezaposlenom smatra osobu u dobi od 15 do 74 godine koja ispunjava tri uvjeta. U referentnom tjednu nije bila zaposlena, bila bi raspoloživa za posao u iduća dva tjedna i u protekla četiri tjedna aktivno je tražila posao ili je već pronašla posao na kojem počinje u iduća tri mjeseca. [DZS, Aktivno stanovništvo u Republici Hrvatskoj u 2025., prosjek godine, 14. travnja 2026.](https://podaci.dzs.hr/media/rbshutey/rad-2026-3-2-aktivno-stanovništvo-u-republici-hrvatskoj-u-2025-prosjek-godine.pdf)
+
+Zaposleni i nezaposleni zajedno čine **radnu snagu**, ili aktivno stanovništvo. Svi ostali su **neaktivni**. **Stopa nezaposlenosti** je udio nezaposlenih u radnoj snazi, a **stopa aktivnosti** udio radne snage u stanovništvu. Izračunajte ih na podacima za 2025.
+
+| Stanovništvo u dobi 15+, prosjek 2025. | Tisuće |
+|---|---:|
+| Zaposleni | 1.702 |
+| Nezaposleni | 87 |
+| Radna snaga | 1.789 |
+| Neaktivni | 1.520 |
+| Ukupno | 3.309 |
+
+: Aktivnost stanovništva Hrvatske prema Anketi o radnoj snazi, prosjek 2025. Izvor je DZS. {#tbl-ars}
+
+Stopa nezaposlenosti iznosi $87 / 1.789 = 4{,}9\,\%$, a stopa aktivnosti $1.789 / 3.309 = 54{,}1\,\%$. Druga stopa je niska zato što u nazivniku ima i umirovljenike i studente. Za dob od 15 do 64 godine Eurostat bilježi stopu aktivnosti od 72,4 %.
+
+**Pravni status i statistička kategorija.** Gdje će se osoba naći u tablici, često ovisi o propisu. Kućanica koja ne traži posao nije nezaposlena, nego neaktivna. Roditelj koji je ostao kod kuće s djecom, prima za to naknadu od grada i ne traži posao također je neaktivan. Umirovljenik koji radi broji se kao zaposlen. Prema novom Zakonu o mirovinskom osiguranju, od 1. siječnja 2026. korisnik starosne mirovine može uz punu mirovinu raditi do polovice punog radnog vremena, a nakon navršenih 65 godina može raditi i dulje, uz isplatu polovice mirovine. [Zakon o mirovinskom osiguranju, NN 96/2025](https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_96_1305.html); [RRiF, Nove mogućnosti rada umirovljenika, 1. srpnja 2025.](https://www.rrif.hr/nove_mogucnosti_rada_umirovljenika_bez_obustave_mi-2442-vijest/) Promjena tog pravila može pomaknuti tisuće ljudi iz neaktivnih u zaposlene, a da se ni jedan novi posao nije otvorio. Kad čitate da je zaposlenost porasla, pitajte je li se promijenilo gospodarstvo ili pravilo.
+
+**Dvije mjere iste pojave.** Uz anketu postoji i druga mjera. Hrvatski zavod za zapošljavanje vodi evidenciju nezaposlenih osoba, i u njoj je 2025. u prosjeku bila 81 tisuća ljudi. [Informator, 14. travnja 2026.](https://informator.hr/vijesti/u-hrvatskoj-milijun-i-702-tisuce-zaposlenih-prosjek-2025) Anketa je iste godine procijenila 87 tisuća nezaposlenih. Razlika nije pogreška. U evidenciji je onaj tko se prijavio Zavodu i ispunjava zakonske uvjete, a neki se prijavljuju radi zdravstvenog osiguranja ili prava na naknadu, iako posao aktivno ne traže. U anketi je onaj tko je ispunio tri uvjeta, bez obzira na to je li se ikada prijavio. U godinama krize registrirana stopa bila je viša od anketne, a danas je evidencija manja od ankete. Kad u spisu citirate stopu nezaposlenosti, uvijek napišite koju.
+
+```{r}
+#| label: fig-nezaposlenost
+#| echo: false
+#| fig-cap: "Anketna stopa nezaposlenosti u Hrvatskoj i Europskoj uniji (27 članica), dob 15 do 74 godine, postotak radne snage. Izvor je Eurostat, serija une_rt_a, preuzeto 5. prosinca 2026."
+#| fig-width: 6
+#| fig-height: 3.8
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Linijski graf od 2009. do 2025. Hrvatska stopa raste s 9,1 posto na 17,3 posto u 2013. i 2014., zatim pada na 4,9 posto u 2025. Stopa EU kreće se od 11,6 posto u 2013. do 6,0 posto u 2025."
+godine <- 2009:2025
+stope <- rbind(
+  data.frame(godina = godine, stopa = c(9.1, 11.7, 13.6, 16.1, 17.3, 17.3, 16.2, 13.0, 11.1,
+                                         8.3, 6.6, 7.4, 7.5, 6.8, 6.1, 5.0, 4.9), podrucje = "Hrvatska"),
+  data.frame(godina = godine, stopa = c(9.3, 10.1, 10.1, 11.1, 11.6, 11.0, 10.2, 9.3, 8.3,
+                                         7.4, 6.8, 7.2, 7.1, 6.2, 6.1, 6.0, 6.0), podrucje = "EU 27")
+)
+ggplot(stope, aes(godina, stopa, colour = podrucje)) +
+  geom_line(linewidth = 0.9) +
+  geom_point(size = 1.4) +
+  annotate("text", x = 2013.5, y = 18.2, label = "17,3 %", size = 3.2, colour = boja_rada) +
+  annotate("text", x = 2025, y = 3.9, label = "4,9 %", size = 3.2, colour = boja_rada) +
+  scale_colour_manual(NULL, values = c("Hrvatska" = boja_rada, "EU 27" = boja_eu)) +
+  scale_x_continuous(NULL, breaks = seq(2009, 2025, 2)) +
+  scale_y_continuous("Stopa nezaposlenosti (%)", limits = c(0, 19), breaks = seq(0, 18, 3)) +
+  tema_knjige()
+```
+
+@fig-nezaposlenost pokazuje put koji je Hrvatska prošla. Nakon krize 2008. anketna stopa narasla je na 17,3 % u 2013. i 2014., gotovo dvostruko više od prosjeka Unije. Od 2015. brzo pada, uz kratak porast 2020., i 2024. spušta se ispod prosjeka Unije. Dio tog pada nije posljedica novih poslova. Nakon ulaska u Europsku uniju 2013. mnogi su otišli raditi u druge države članice, a tko radi u Irskoj ili Njemačkoj, više nije dio hrvatske radne snage.
+
+**Frikcijska nezaposlenost.** Vratite se trima osobama s početka odsjeka. Prva se preselila u drugi grad i traži posao. Poslova ima, ali treba vremena da pronađe onaj koji joj odgovara i da poslodavac pronađe nju. Takva nezaposlenost zove se **frikcijska**. Postoji i u gospodarstvu koje dobro radi, jer se ljudi sele, završavaju školovanje i mijenjaju poslove. Nije nužno loša. Dobro uparen radnik bit će produktivniji od onoga koji je prihvatio prvu ponudu.
+
+**Strukturna nezaposlenost.** Druga osoba bila je slagarica u tiskari koja je prešla na digitalnu pripremu. U gradu postoje slobodna radna mjesta, ali traže programere i medicinske sestre. Kad se vještine nezaposlenih i potrebe poslodavaca ne poklapaju, govorimo o **strukturnoj nezaposlenosti**. Ona traje dulje i ne nestaje kad gospodarstvo raste, jer novi poslovi traže ono što ta osoba ne zna. Strukturnoj nezaposlenosti pridonose i pravila iz 12.1, ako plaću drže iznad razine pri kojoj bi poslodavci zaposlili sve koji traže posao. Frikcijska i strukturna nezaposlenost zajedno daju prirodnu stopu nezaposlenosti iz 12.1.
+
+**Ciklička nezaposlenost.** Treća osoba radila je u pogonu koji je zatvorio liniju kad je pala potražnja. Kad potražnja ponovno poraste, pogon će je vjerojatno zaposliti. Nezaposlenost iznad prirodne stope, koja nastaje zato što gospodarstvo u recesiji proizvodi manje nego što može, zove se **ciklička**. Najjasniji nedavni primjer je ožujak 2020., kad su zatvaranja zbog pandemije preko noći zaustavila turizam i ugostiteljstvo. Prvi su posao izgubili radnici s ugovorom na određeno vrijeme. Njihovi ugovori jednostavno su istekli, bez otkaza i otpremnine, a ugovor na određeno smije se prema članku 12. Zakona o radu sklopiti samo iznimno, što ste vidjeli u [5. poglavlju](05.qmd#tema-5-3). Isti propis koji poslodavcu daje fleksibilnost raspoređuje teret recesije na određenu skupinu radnika.
+
+Cikličku nezaposlenost ublažava politika ukupne potražnje. Fiskalnu politiku vodi Vlada, a monetarnu politiku za Hrvatsku od 2023. vodi Europska središnja banka, koja je neovisna o vladama država članica prema članku 130. UFEU-a. Kako to izgleda, vidjet ćete u 15. poglavlju.
+
+**Turistička zemlja i desezonirani podaci.** U Hrvatskoj postoji i četvrta pravilnost koja nije vrsta nezaposlenosti, ali zbunjuje svakoga tko čita mjesečne podatke. Svakog proljeća nezaposlenost pada, a svake jeseni raste, jer turizam zapošljava ljude za sezonu. Zato statistika objavljuje i **desezonirane** podatke, iz kojih je uklonjen uobičajeni učinak doba godine (@fig-sezona). Usporedbu ožujka i srpnja treba raditi na desezoniranim podacima. Inače ćete u svakom ljetu vidjeti uspjeh politike zapošljavanja, a u svakoj zimi njezin neuspjeh.
+
+```{r}
+#| label: fig-sezona
+#| echo: false
+#| fig-cap: "Mjesečna anketna stopa nezaposlenosti u Hrvatskoj, izvorni i desezonirani podaci, siječanj 2023. do listopada 2026. Izvor je Eurostat, serija une_rt_m, preuzeto 5. prosinca 2026."
+#| fig-width: 6
+#| fig-height: 3.8
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Linijski graf. Izvorna stopa svake godine pada od siječnja do lipnja i raste prema zimi, između 3,8 i 7,3 posto. Desezonirana stopa glatko pada sa 6,5 na 4,4 posto."
+mjeseci <- seq(as.Date("2023-01-01"), as.Date("2026-10-01"), by = "month")
+izvorna <- c(7.3, 7.0, 6.6, 6.0, 5.5, 5.5, 5.7, 5.8, 5.6, 5.9, 5.9, 6.0,
+             6.1, 6.0, 5.6, 5.1, 4.6, 4.4, 4.7, 4.7, 4.7, 5.0, 5.3, 5.4,
+             5.7, 5.6, 5.3, 4.8, 4.3, 4.1, 4.4, 4.6, 4.6, 5.0, 5.2, 5.3,
+             5.7, 5.5, 4.9, 4.3, 3.9, 3.8, 4.0, 4.0, 4.1, 4.4)
+desezonirana <- c(6.5, 6.3, 6.2, 6.1, 6.1, 6.2, 6.1, 6.1, 6.0, 5.8, 5.7, 5.6,
+                  5.4, 5.3, 5.3, 5.2, 5.2, 5.1, 5.1, 5.0, 5.0, 4.9, 4.9, 4.9,
+                  4.9, 5.0, 5.0, 4.9, 4.9, 4.8, 4.8, 4.9, 5.0, 4.9, 4.9, 4.9,
+                  4.9, 4.8, 4.6, 4.5, 4.5, 4.5, 4.5, 4.4, 4.4, 4.4)
+sezona <- rbind(
+  data.frame(mjesec = mjeseci, stopa = izvorna, niz = "Izvorni podaci"),
+  data.frame(mjesec = mjeseci, stopa = desezonirana, niz = "Desezonirani podaci")
+)
+ggplot(sezona, aes(mjesec, stopa, linetype = niz)) +
+  geom_line(linewidth = 0.8, colour = boja_rada) +
+  scale_linetype_manual(NULL, values = c("Izvorni podaci" = "solid", "Desezonirani podaci" = "dashed")) +
+  scale_x_date(NULL, date_breaks = "6 months", date_labels = "%m/%Y") +
+  scale_y_continuous("Stopa nezaposlenosti (%)", limits = c(3, 8), breaks = 3:8) +
+  tema_knjige()
+```
+
+**Nezaposleni i slobodna radna mjesta.** Ista slika s druge strane tržišta vidi se u slobodnim radnim mjestima. Prema Eurostatu stopa slobodnih radnih mjesta u Hrvatskoj, dakle udio nepopunjenih mjesta u svim radnim mjestima, iznosila je 0,8 % u 2013., a od 2016. kreće se između 1,5 i 1,7 %, osim pandemijske 2020., kad je pala na 1,1 %. [Eurostat, jvs_a_rate_r2](https://ec.europa.eu/eurostat/databrowser/view/jvs_a_rate_r2/default/table) Serija ima metodološki prekid 2016., pa razinu prije i poslije te godine treba usporediti oprezno. Kad nezaposlenost pada, a slobodnih mjesta je sve više, poslodavci teže pronalaze radnike. To je ono što smo u 12.1 opisali kao bolju mogućnost izlaska radnika i jači pregovarački položaj.
+
+**Naknada koja ne smije biti previsoka.** Država nezaposlenima pomaže na dva načina. **Pasivne mjere** nadoknađuju dio izgubljenog dohotka. **Aktivne mjere** pomažu da se posao brže pronađe, primjerice posredovanjem, potporama za zapošljavanje i obrazovanjem. Vaučeri Hrvatskog zavoda za zapošljavanje plaćaju tečajeve za stjecanje vještina koje poslodavci traže i tako ciljaju upravo na strukturnu nezaposlenost. [gov.hr, Vaučeri za obrazovanje](https://www.gov.hr/hr/vaucer/2587)
+
+Najvažnija pasivna mjera je novčana naknada iz Zakona o tržištu rada. Pravo na nju ima osoba koja je u posljednja 24 mjeseca radila najmanje devet mjeseci (članak 46.). Osnovica je prosječna bruto plaća u tri mjeseca prije prestanka radnog odnosa (članak 51.). Naknada iznosi 60 % osnovice za prvih 90 dana, 35 % od 91. do 180. dana i 30 % za preostalo vrijeme (članak 52.). Najviši iznos ograničen je postotkom prosječne neto plaće, a najniži ne smije biti manji od 50 % minimalne plaće umanjene za doprinose (članak 53.). Naknada traje od 90 do 450 dana, ovisno o tome koliko je osoba radila (članak 54.), a prestaje i ako osoba odbije ponuđeno odgovarajuće zaposlenje (članak 58.). [Zakon o tržištu rada, pročišćeni tekst](https://www.zakon.hr/z/1751/Zakon-o-tr%C5%BEi%C5%A1tu-rada)
+
+Izračunajte za radnicu pogona s bruto plaćom od 1.200 eura. Prvih 90 dana naknada iznosi $0{,}60 \cdot 1.200 = 720$ eura. Minimalna plaća za 2026. iznosi 1.050 eura bruto, odnosno 840 eura nakon doprinosa od 20 %. Svaki posao za minimalnu plaću donosi joj dakle 120 eura više od naknade. Nakon 90 dana naknada pada na $0{,}35 \cdot 1.200 = 420$ eura, što je upravo zakonski najniži iznos, $0{,}5 \cdot 840 = 420$ eura. Razlika prema poslu za minimalnu plaću tada raste na 420 eura.
+
+Zašto se naknada smanjuje s vremenom? Iz istog razloga zbog kojeg u relaciji određivanja plaća viša naknada podiže prirodnu stopu nezaposlenosti. Naknada poboljšava radnikovu mogućnost izlaska. To je njezina svrha, jer ne mora prihvatiti prvu ponudu koja ne odgovara njegovim vještinama. Ali ako bi naknada bila jednaka plaći i trajala neograničeno, rad se ne bi isplatio. Zakon to rješava stupnjevanjem, najnižim iznosom vezanim uz minimalnu plaću i obvezom aktivnog traženja posla. Gdje točno povući tu crtu, vrijednosni je izbor. Model može reći što se događa s nezaposlenošću kad se crta pomakne, ali ne i koliko zaštite društvo duguje onome tko je ostao bez posla.
+
+**Zašto je nezaposlenost važna.** Gubitak posla nije samo statistika. Nezaposlenost je jedan od glavnih putova u siromaštvo, a dulja razdoblja bez posla smanjuju i vještine i izglede za novo zaposlenje. Za gospodarstvo u cjelini svaki nezaposleni koji želi raditi znači proizvodnju koja je mogla postojati, a nije. Zato se nezaposlenost, uz inflaciju, smatra jednim od dvaju glavnih pokazatelja zdravlja gospodarstva.
+
+**Zadatak.** Razvrstajte sljedeće osobe na zaposlene, nezaposlene i neaktivne prema anketnim mjerilima, a nezaposlene još i na frikcijski, strukturno ili ciklički nezaposlene. Za svaku napišite kojim ste se mjerilom poslužili. Studentica prava koja ne traži posao. Konobar čiji je sezonski ugovor istekao u listopadu i koji čeka iduću sezonu, a u međuvremenu ne traži posao. Inženjer koji je dao otkaz i dva tjedna šalje prijave. Radnica tvornice obuće zatvorene zbog jeftinijeg uvoza, koja na Zavodu traži prekvalifikaciju. Umirovljenik od 66 godina koji radi puno radno vrijeme. Kod koje biste osobe rekli da bi registrirana i anketna mjera mogle dati različit odgovor?
+
+## Bilješka za spis {.unnumbered}
+
+Vratite se pravnici sindikata s početka poglavlja. Napišite joj bilješku od najviše jedne stranice. U prvom odlomku objasnite od čega ovisi pregovarački položaj radnika pogona i zašto je on drukčiji nego što bi bio u velikom gradu s mnogo poslodavaca. U drugom navedite propise koji oblikuju mogućnosti izlaska obiju strana, od naknade za nezaposlene do testa tržišta rada za strane radnike. U trećem odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju propisa i od onoga za što vam nedostaje podatak, primjerice broj nezaposlenih s odgovarajućim vještinama u evidenciji Zavoda za vaš grad.
+
+**Što još ne znamo.** U cijelom poglavlju pretpostavljali smo da obje strane znaju kakve će biti cijene dok traje kolektivni ugovor. Ali ugovor se potpisuje danas, a plaća se isplaćuje sljedeće godine. Što ako cijene porastu više nego što su pregovarači očekivali? Tim pitanjem počinje 13. poglavlje, uz isti kolektivni ugovor i skuplju košaricu.
+
+**Izvori za ovo poglavlje.** Odsjek 12.1 slijedi Blanchard, Amighini i Giavazzi, poglavlje o tržištu rada, te CORE Econ, *The Economy 2.0*, jedinice o tržištu rada i nezaposlenosti. Model monopsona slijedi Pindyck i Rubinfeld, poglavlje 10. Brojevi o pogonu, monopsonu i relacijama WS i PS zamišljeni su radi računa. Podaci o aktivnosti stanovništva preuzeti su iz priopćenja DZS-a od 14. travnja 2026., a serije une_rt_a, une_rt_m, lfsi_emp_a i jvs_a_rate_r2 s Eurostatove baze 5. prosinca 2026. Pravni navodi provjereni su 5. prosinca 2026. i čekaju pravnu recenziju. Članak 9. Zakona o radu prepričan je prema pročišćenom tekstu, a odredbe o kolektivnom ugovoru i štrajku, članke Zakona o strancima o testu tržišta rada i članke novog Zakona o mirovinskom osiguranju o radu uz mirovinu pravni recenzent treba odrediti i potvrditi prema službenom tekstu.
