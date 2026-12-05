@@ -1,11 +1,276 @@
 # Kad kruh poskupi u jednoj pekarnici
 
-Pekarnica povisi cijenu kruha. Marta prijeđe u pekarnicu preko puta. Filip i dalje dolazi u istu jer mu je usput do posla. Kad pravnica pokušava odrediti granice tržišta, zanima je upravo taj izbor.
+Utorak je, 1. prosinca 2026. U gradu od šezdesetak tisuća stanovnika dvije pekarnice, nazovimo ih A i B, stoje na istom trgu. Ujutro pekarnica A podigne cijenu kruha s 2,00 na 2,20 eura. Marta koja kruh kupuje svako jutro prijeđe trg i uđe u pekarnicu B. Filip i dalje dolazi u A jer mu je usput do posla i jer mu je deset centi manje važno od pet minuta. Treći kupac preskoči obje i kruh kupi navečer u supermarketu uz ostalu kupovinu.
+
+Mjesec dana poslije vlasnici objiju pekarnica najave da se spajaju u jedno društvo. Spis stiže na stol Agencije za zaštitu tržišnog natjecanja (AZTN). Istražiteljica mora odgovoriti na pitanje koje zvuči jednostavno. Koliki će dio tržišta novo društvo držati? Ako tržište čine samo pekarnice u gradu, A i B zajedno prodaju oko sedam od deset kruhova i spajanje zaslužuje pomnu ocjenu. Ako tržištu pripadaju i police s kruhom u supermarketima, njihov je udio oko četvrtine i spajanje teško da ikome šteti. Brojevi su zamišljeni, ali dvojba je stvarna. Odgovor ne piše ni u jednom zakonu. Ovisi o tome što čine Marta, Filip i kupac iz supermarketa kad kruh poskupi. Alat kojim se to mjeri zove se elastičnost.
+
+**Što već znate.** U 2. poglavlju naučili ste da tražena količina pada kad cijena raste, uz ostale uvjete nepromijenjene. Vidjeli ste da cijene drugih dobara pomiču potražnju i da se dobra po tome dijele na supstitute i komplemente. Na kraju ste vidjeli da su se porez i poticaj podijelili točno napola zato što su u zamišljenom gradu kućanstva i vlasnici jednako reagirali na najamninu. Ovo poglavlje pita koliko snažno ljudi reagiraju. Smjer reakcije već znate.
+
+```{r}
+#| label: postavke-03
+#| include: false
+library(ggplot2)
+tinta <- "#2b2b2b"
+boja_ponude <- "#226657"
+boja_potraznje <- "#94521e"
+boja_propisa <- "#b5442f"
+tema_knjige <- function() {
+  theme_minimal(base_size = 11) +
+    theme(legend.position = "none", panel.grid.minor = element_blank(),
+          plot.background = element_rect(fill = "transparent", colour = NA),
+          panel.background = element_rect(fill = "transparent", colour = NA),
+          strip.text = element_text(colour = tinta, face = "bold", hjust = 0),
+          plot.margin = margin(6, 16, 6, 6),
+          text = element_text(colour = tinta))
+}
+```
 
 ## Koliko kupci mijenjaju navike? {#tema-3-1}
 
-Ako cijena kruha u jednoj pekarnici poraste, njezinu vlasnicu zanima koliko će se promijeniti vlastita prodaja. Pravnici koja ispituje tržišno natjecanje važno je i kamo su kupci otišli. Vlastita cjenovna elastičnost povezuje promjenu tražene količine s promjenom cijene istog proizvoda. Unakrsna elastičnost povezuje tu količinu s cijenom drugog proizvoda. Kod dohodovne elastičnosti pitamo se kako kupnja reagira na promjenu dohotka kućanstva. U svakoj usporedbi ostale uvjete držimo jednakima. Ako u susjednoj pekarnici poraste prodaja, možemo izračunati koliki je taj porast. Za zaključak da su baš onamo prešli dotadašnji kupci prve pekarnice treba nam još jedan podatak o tome tko ondje kupuje.
+Vlasnicu pekarnice A ne zanima samo smjer promjene. Da će prodati manje kruha, znala je i prije nego što je promijenila cijenu. Zanima je koliko manje. Ako zbog deset posto više cijene izgubi jednog kupca od stotinu, poskupljenje joj se isplati. Ako izgubi svakog petog, prihod joj pada. Pravnici koja ocjenjuje spajanje važno je još nešto. Ona mora znati kamo su kupci otišli.
+
+**Vlastita cjenovna elastičnost.** Prije poskupljenja pekarnica A prodavala je 200 kruhova na dan. Nakon poskupljenja prodaje 160. Cijena je porasla za 0,20 eura, a prodaja je pala za 40 kruhova. Ti brojevi sami ne govore mnogo, jer ovise o jedinicama. Isti pad izgleda drukčije ako ga izrazimo u kilogramima, a isto poskupljenje drukčije u centima. Zato obje promjene izražavamo u postocima. Cijena je porasla za 10 %, jer je 0,20 deseti dio od 2,00. Prodaja je pala za 20 %, jer je 40 peti dio od 200. **Cjenovna elastičnost potražnje** omjer je tih dviju postotnih promjena.
+
+$$E_D = \frac{\text{postotna promjena tražene količine}}{\text{postotna promjena cijene}} = \frac{-20\,\%}{10\,\%} = -2$$
+
+Broj −2 čita se ovako. Svaki postotak poskupljenja pekarnica A plaća s dva postotka prodaje. Predznak je za potražnju gotovo uvijek negativan, jer cijena i tražena količina idu u suprotnim smjerovima. Zato ćemo u nastavku, kao i većina udžbenika, govoriti o apsolutnoj vrijednosti i reći da elastičnost iznosi 2. Pazite pritom na pogrešku koja se lako potkrade. Negativan predznak ne govori ništa o tome je li kruh normalno ili inferiorno dobro. To su pojmovi koji pripadaju dohotku, i do njih ćemo doći za nekoliko stranica. Iz broja 2 slijedi samo da kupci kruha u pekarnici A reagiraju snažno.
+
+**Kako računamo postotke.** U cijelom poglavlju postotnu promjenu računamo prema početnoj vrijednosti. Rast s 2,00 na 2,20 eura iznosi 10 %, jer dijelimo s 2,00. U udžbenicima i vještačenjima naići ćete i na **metodu srednje točke**, koja promjenu dijeli s prosjekom početne i završne vrijednosti. Prema njoj rast s 4 na 5 eura nije 25 %, nego 1 podijeljeno s 4,5, dakle oko 22 %. Obje su metode ispravne. Pri malim promjenama daju gotovo iste brojeve, a pri velikima se razlikuju. Prednost je metode srednje točke u tome što daje isti broj bez obzira na to računamo li poskupljenje ili pojeftinjenje. Prednost je početne vrijednosti u tome što se može izračunati napamet. Pravilo za spis je jednostavno. Kad čitate tuđi izračun elastičnosti, pronađite koju je metodu autor primijenio, i nikad ne uspoređujte dva broja izračunana na različite načine.
+
+**Od čega ovisi elastičnost.** Zašto bi kupci kruha u jednoj pekarnici reagirali snažno, a kupci struje slabo? Četiri su okolnosti koje to objašnjavaju.
+
+Prva su **bliske zamjene**. Pekarnica B stoji preko trga i peče sličan kruh. Što je zamjena bliža i dostupnija, to kupac lakše odlazi. Zato je potražnja za kruhom iz jedne pekarnice mnogo elastičnija od potražnje za kruhom općenito. Kad poskupe sve pekarnice u gradu, Marta nema kamo prijeći preko trga.
+
+Druga je **nužnost**. Bez nekih dobara ne možemo ili ne smijemo. Dijabetičar koji svakodnevno treba inzulin kupit će istu količinu i kad cijena poraste. Njegova je potražnja gotovo **savršeno neelastična**. Tom ćete se kupcu vratiti u [6. poglavlju](06.qmd#tema-6-2), gdje jedini proizvođač lijeka bira cijenu, i shvatit ćete zašto se cijene lijekova u pravilu ne prepuštaju tržištu.
+
+Treća je **udio u izdacima**. Ako sol poskupi za petinu, malo tko će to primijetiti u kućnom proračunu. Ako za petinu poskupi najamnina, kućanstvo će ozbiljno razmisliti o manjem stanu. Što dobro zauzima veći dio izdataka, to kupac pažljivije prati njegovu cijenu.
+
+Četvrta je **vrijeme**. Kad struja poskupi, sutra ćete kuhati i grijati gotovo kao i danas, jer peć i bojler već stoje u stanu. Za godinu dana možda ćete izolirati potkrovlje, zamijeniti žarulje ili prijeći na dizalicu topline. Vozač kojemu gorivo poskupi ne prodaje automobil sljedeći tjedan, ali pri sljedećoj kupnji može izabrati električni. Potražnja je zato u kratkom roku gotovo uvijek manje elastična nego u dugom. Za pravnika to znači da mjera koja prvih mjeseci ne mijenja ponašanje nije nužno bez učinka. Možda se učinak još nije stigao dogoditi.
+
+Na suprotnom kraju od inzulina stoji **savršeno elastična** potražnja. Sjetite se benzinskih postaja s početka [6. poglavlja](06.qmd). Postaja koja na raskrižju s mnogo drugih postaja podigne cijenu nekoliko centi iznad ostalih ostaje gotovo bez kupaca, jer vozači vide cijene s ceste i gorivo je isto. Krivulja potražnje s kojom se suočava pojedina postaja tada je vodoravna. Između tih dviju krajnosti nalazi se većina dobara (@fig-krajnosti).
+
+```{r}
+#| label: fig-krajnosti
+#| echo: false
+#| fig-cap: "Elastičnost i nagib potražnje. Lijevo je potražnja za inzulinom, kod koje se količina ne mijenja ni pri kakvoj cijeni. U sredini su kroz istu točku nacrtane strma, neelastična potražnja i položena, elastična potražnja. Desno je potražnja s kojom se suočava jedna benzinska postaja među mnogima."
+#| fig-width: 6.6
+#| fig-height: 3.2
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Tri mala grafa s cijenom na okomitoj i količinom na vodoravnoj osi. Na lijevom je okomita crta, u srednjem strma i položena crta koje se sijeku u istoj točki, a na desnom vodoravna crta."
+ploce <- c("Savršeno neelastična", "Neelastična i elastična", "Savršeno elastična")
+crte <- data.frame(
+  ploca = factor(c(ploce[1], ploce[2], ploce[2], ploce[3]), levels = ploce),
+  x = c(50, 42, 5, 0), xend = c(50, 58, 95, 100),
+  y = c(0.5, 9.5, 7.25, 5), yend = c(9.5, 0.5, 2.75, 5)
+)
+natpisi <- data.frame(
+  ploca = factor(c(ploce[1], ploce[2], ploce[2], ploce[3]), levels = ploce),
+  x = c(54, 60, 95, 50), y = c(8.6, 1.2, 4.4, 6),
+  tekst = c("inzulin", "neelastična", "elastična", "jedna postaja\nmeđu mnogima"),
+  hjust = c(0, 0, 1, 0.5)
+)
+ggplot() +
+  geom_segment(data = crte, aes(x = x, xend = xend, y = y, yend = yend), linewidth = 0.9, colour = boja_potraznje) +
+  geom_text(data = natpisi, aes(x, y, label = tekst, hjust = hjust), size = 3, lineheight = 0.95, colour = tinta) +
+  facet_wrap(~ploca) +
+  scale_x_continuous("Količina", limits = c(0, 100), breaks = NULL, expand = c(0, 0)) +
+  scale_y_continuous("Cijena", limits = c(0, 10), breaks = NULL, expand = c(0, 0)) +
+  tema_knjige() + theme(panel.spacing = unit(1.2, "lines"), panel.border = element_rect(fill = NA, colour = "grey80"))
+```
+
+Ekonomisti potražnju razvrstavaju prema tome je li elastičnost manja ili veća od 1. Granica nije slučajna. Ona dijeli slučajeve u kojima kupci reagiraju slabije od cijene od onih u kojima reagiraju jače, a to je, kao što ćete vidjeti za trenutak, upravo ono što odlučuje o prihodu prodavatelja.
+
+| Elastičnost (apsolutna vrijednost) | Naziv | Što kupci čine kad cijena poraste za 10 % | Primjer |
+|:---|:---|:---|:---|
+| 0 | savršeno neelastična | kupuju isto | inzulin |
+| između 0 i 1 | neelastična | kupuju manje, ali manje od 10 % | struja u kratkom roku |
+| 1 | jedinična | kupuju oko 10 % manje | granični slučaj |
+| veća od 1 | elastična | kupuju više od 10 % manje | kruh iz jedne pekarnice |
+| beskonačna | savršeno elastična | odlaze svi | jedna postaja među mnogima |
+
+: Pet stupnjeva cjenovne elastičnosti potražnje {#tbl-stupnjevi tbl-colwidths="[24,22,32,22]"}
+
+**Strmina nije elastičnost.** Na srednjem grafu prethodne slike strma krivulja doista je neelastična, a položena elastična, ali samo zato što prolaze kroz istu točku. Općenito iz nagiba krivulje ne možete pročitati elastičnost. Vratite se gradu iz 2. poglavlja, u kojem je tražena količina stanova $120 - P/10$. Krivulja je pravac i svakih 100 eura najamnine posvuda oduzima 10 stanova. Elastičnost je ipak posvuda drukčija. Ako najamnina poraste s 400 na 500 eura, to je 25 % više, a tražena količina pada s 80 na 70 stanova, dakle za 12,5 %. Elastičnost iznosi 0,5. Ako najamnina poraste s 800 na 900 eura, to je samo 12,5 % više, a količina pada s 40 na 30 stanova, za 25 %. Elastičnost iznosi 2. Isti pad od deset stanova pri niskoj je najamnini malen dio velike količine, a pri visokoj velik dio male. Na sredini pravca, pri 600 eura i 60 stanova, elastičnost iznosi točno 1 (@fig-pravac).
+
+```{r}
+#| label: fig-pravac
+#| echo: false
+#| fig-cap: "Ista krivulja potražnje za stanovima kao u 2. poglavlju. Nagib je posvuda isti, a elastičnost raste kako se penjemo uz krivulju. Iznad 600 eura potražnja je elastična, ispod neelastična. Pri 600 eura vlasnici zajedno ubiru najveći prihod, 36.000 eura mjesečno."
+#| fig-width: 6
+#| fig-height: 4.2
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Padajući pravac potražnje od 1.200 eura do 120 stanova. Označene su tri točke. Pri 800 eura i 40 stanova elastičnost je 2, pri 600 eura i 60 stanova 1, a pri 400 eura i 80 stanova 0,5."
+tocke <- data.frame(x = c(40, 60, 80), y = c(800, 600, 400),
+                    tekst = c("800 €, 40 stanova\nelastičnost 2", "600 €, 60 stanova\nelastičnost 1", "400 €, 80 stanova\nelastičnost 0,5"))
+ggplot() +
+  annotate("segment", x = 0, xend = 120, y = 1200, yend = 0, linewidth = 0.9, colour = boja_potraznje) +
+  geom_point(data = tocke, aes(x, y), size = 2.4, colour = tinta) +
+  geom_text(data = tocke, aes(x + 4, y + 20, label = tekst), hjust = 0, vjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 14, y = 1160, label = "elastični dio", hjust = 0, size = 3.3, fontface = "italic", colour = tinta) +
+  annotate("text", x = 55, y = 250, label = "neelastični dio", hjust = 0, size = 3.3, fontface = "italic", colour = tinta) +
+  annotate("text", x = 106, y = 50, label = "Potražnja", hjust = 1, size = 3.5, fontface = "bold", colour = boja_potraznje) +
+  scale_x_continuous("Stanovi (broj)", limits = c(0, 120), breaks = seq(0, 120, 20), expand = c(0, 0)) +
+  scale_y_continuous("Mjesečna najamnina (€)", limits = c(0, 1200), breaks = seq(0, 1200, 200), expand = c(0, 0)) +
+  tema_knjige()
+```
+
+Zato je pogrešno reći da je potražnja za nečim elastična, a ne reći pri kojoj cijeni. U spisu uvijek navedite i točku na krivulji ili barem raspon cijena za koji tvrdnja vrijedi.
+
+**Što se događa s prihodom.** Elastičnost bi bila akademska zanimljivost da ne odlučuje o novcu. Prihod prodavatelja jednak je cijeni pomnoženoj s prodanom količinom. Na grafu je to površina pravokutnika ispod točke na krivulji potražnje. Kad cijena poraste, pravokutnik postaje viši, ali i uži. Hoće li površina porasti ili pasti, ovisi o tome što se promijenilo više, visina ili širina.
+
+Gradsko vijeće odlučuje o cijeni parkiranja u središtu grada i podiže je s 2,00 na 2,50 eura po satu, za 25 %. Prije poskupljenja vozači su dnevno plaćali 1.000 sati parkiranja, pa je grad ubirao 2.000 eura na dan. Što će biti poslije, ovisi o vozačima. Ako većina nema drugog načina da stigne na posao, broj plaćenih sati pada samo na 900, dakle za 10 %. Elastičnost iznosi 0,4, a dnevni prihod raste na 2,50 puta 900, dakle 2.250 eura. Ako je pak u blizini besplatno parkiralište uz tramvajsku stanicu, broj sati može pasti na 500, za 50 %. Elastičnost iznosi 2, a prihod pada na 1.250 eura (@fig-prihod).
+
+```{r}
+#| label: fig-prihod
+#| echo: false
+#| fig-cap: "Poskupljenje parkiranja s 2,00 na 2,50 eura po satu. Zeleno je prihod koji grad dobiva jer preostali vozači plaćaju više, a crveno prihod koji gubi jer dio vozača odustaje. Lijevo prevladava dobitak i prihod raste na 2.250 eura. Desno prevladava gubitak i prihod pada na 1.250 eura."
+#| fig-width: 6.6
+#| fig-height: 3.6
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Dva grafa s pravokutnicima prihoda. Na lijevom broj sati pada s 1.000 na 900, pa je zeleni pravokutnik dobitka od 450 eura veći od crvenog gubitka od 200 eura. Na desnom broj sati pada na 500, pa je zeleni dobitak od 250 eura manji od crvenog gubitka od 1.000 eura."
+ploce <- c("Neelastična, elastičnost 0,4", "Elastična, elastičnost 2")
+novo <- c(900, 500)
+pravokutnici <- data.frame(
+  ploca = factor(rep(ploce, each = 3), levels = ploce),
+  xmin = c(0, 0, novo[1], 0, 0, novo[2]),
+  xmax = c(novo[1], novo[1], 1000, novo[2], novo[2], 1000),
+  ymin = c(0, 2, 0, 0, 2, 0), ymax = c(2, 2.5, 2, 2, 2.5, 2),
+  boja = rep(c("grey85", boja_ponude, boja_propisa), 2)
+)
+natpisi <- data.frame(
+  ploca = factor(rep(ploce, each = 3), levels = ploce),
+  x = c(450, 450, 1000, 250, 250, 750), y = c(1, 2.25, 2.72, 1, 2.25, 1),
+  tekst = c("ostaje\n1.800 €", "+450 €", "−200 €", "ostaje\n1.000 €", "+250 €", "−1.000 €"),
+  boja = c(tinta, "white", boja_propisa, tinta, "white", "white")
+)
+ggplot() +
+  geom_rect(data = pravokutnici, aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax, fill = boja), alpha = 0.85) +
+  geom_text(data = natpisi, aes(x, y, label = tekst, colour = boja), size = 3, lineheight = 0.95) +
+  facet_wrap(~ploca) +
+  scale_fill_identity() + scale_colour_identity() +
+  scale_x_continuous("Plaćeni sati parkiranja na dan", limits = c(0, 1100), breaks = c(0, 500, 1000), expand = c(0, 0)) +
+  scale_y_continuous("Cijena po satu (€)", limits = c(0, 3), breaks = c(0, 1, 2, 2.5, 3), labels = c("0", "1", "2", "2,5", "3"), expand = c(0, 0)) +
+  tema_knjige() + theme(panel.spacing = unit(1.4, "lines"))
+```
+
+Iz toga slijedi pravilo koje vrijedi zapamtiti. **Ako cijena i prihod idu u istom smjeru, potražnja je neelastična. Ako idu u suprotnim smjerovima, potražnja je elastična.** Pekarnica A nalazi se u drugom slučaju. Prije poskupljenja dnevno je prihodovala 200 puta 2,00, dakle 400 eura. Nakon poskupljenja prihoduje 160 puta 2,20, dakle 352 eura. Pravilo vrijedi i za grad sa stanovima. Vlasnici zajedno najviše prihoduju pri 600 eura, točno tamo gdje je elastičnost 1. Iznad te najamnine svako poskupljenje smanjuje njihov ukupni prihod, a ispod nje ga povećava.
+
+Na predavanjima se ovdje redovito ponavlja ista zabuna, pa je razjasnimo odmah. **Prihod nije dobit.** Prihod je ono što kupci plate. Dobit je ono što prodavatelju ostane kad od prihoda oduzme troškove. Pekarnica A nakon poskupljenja prihoduje manje, ali peče i 40 kruhova manje, pa joj se smanjio i trošak brašna, struje i rada. Je li joj dobit porasla ili pala, iz elastičnosti ne možemo reći. Treba nam podatak o trošku, a do njega dolazimo u [5. poglavlju](05.qmd). Pravniku ta razlika nije sitnica. Naknada štete zbog izgubljene prodaje računa se iz izgubljene dobiti, a ne iz izgubljenog prihoda, a koncesijska naknada koja se plaća u postotku prihoda, kao što ćete vidjeti nekoliko odlomaka niže, ne ovisi o tome posluje li koncesionar s dobiti.
+
+**Elastičnost ponude.** Isto pitanje možemo postaviti prodavateljima. Koliko će više ponuditi kad cijena poraste? **Cjenovna elastičnost ponude** omjer je postotne promjene ponuđene količine i postotne promjene cijene. Kod ponude cijena i količina idu u istom smjeru, pa je elastičnost pozitivna i apsolutna vrijednost nije potrebna.
+
+Nakladnik koji se priprema za zagrebački sajam knjiga Interliber pri cijeni od 20 eura tiska 10.000 primjeraka nove knjige. Kad bi mogao prodavati po 25 eura, otisnuo bi 25.000. Cijena raste za 25 %, a ponuđena količina za 150 %. Elastičnost ponude iznosi 150 podijeljeno s 25, dakle 6. Ponuda je vrlo elastična jer tiskara može za nekoliko tjedana otisnuti još jednu nakladu. Na suprotnom kraju stoji pekara koja svako jutro između četiri i šest sati ispeče 100 peciva. Ako u šest i deset netko ponudi dvostruku cijenu, peciva neće biti više. Te je minute ponuda savršeno neelastična. Za mjesec dana pekar može kupiti još jednu peć, i ponuda postaje elastičnija. Vrijeme ovdje djeluje kao i kod potražnje. Što proizvođač ima više vremena da prilagodi pogon, to snažnije reagira na cijenu.
+
+Savršeno elastična ponuda znači da se pri nekoj cijeni može nabaviti koliko god se želi. Tako izgleda ponuda srebra s gledišta hrvatskih kupaca. Svi zajedno kupuju premalo da bi pomaknuli cijenu na svjetskom tržištu, pa im se pri toj cijeni srebro nudi u bilo kojoj količini koju zatraže.
+
+**Zemlja uz more.** Postoji dobro čija se ponuda ne može povećati ni za mjesec, ni za deset godina. To je obala. Hotel koji stoji uz more može izgraditi novo krilo, ali ne može dobiti još sto metara plaže. Kad turista ima više, potražnja za kupanjem uz hotel pomiče se udesno, a ponuda ostaje okomita. Sav porast potražnje tada odlazi u cijenu (@fig-plaza). U jeziku ekonomije ta se razlika zove renta. To je prihod koji pripada onome tko drži oskudan resurs, a ne onome tko je nešto proizveo.
+
+```{r}
+#| label: fig-plaza
+#| echo: false
+#| fig-cap: "Ponuda plaže uz hotel je okomita. Kad potražnja poraste, količina se ne mijenja i cijela se promjena prelijeva u vrijednost korištenja, s 20 na 35 eura po četvornome metru godišnje. Brojevi su zamišljeni."
+#| fig-width: 6
+#| fig-height: 4
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Graf s okomitom krivuljom ponude na 10 tisuća četvornih metara i dvjema padajućim krivuljama potražnje. Starija siječe ponudu pri 20 eura, novija pri 35 eura."
+ggplot() +
+  annotate("segment", x = 10, xend = 10, y = 0, yend = 50, linewidth = 0.9, colour = boja_ponude) +
+  annotate("segment", x = 0, xend = 20, y = 40, yend = 0, linewidth = 0.9, colour = boja_potraznje, linetype = "dashed") +
+  annotate("segment", x = 2.5, xend = 20, y = 50, yend = 15, linewidth = 0.9, colour = boja_potraznje) +
+  annotate("segment", x = 0, xend = 10, y = c(20, 35), yend = c(20, 35), linetype = "dotted", colour = tinta) +
+  annotate("point", x = c(10, 10), y = c(20, 35), size = 2.4, colour = tinta) +
+  annotate("text", x = 0.4, y = c(22, 37), label = c("20 €", "35 €"), hjust = 0, size = 3.2, colour = tinta) +
+  annotate("text", x = 10.5, y = 48, label = "Ponuda plaže", hjust = 0, size = 3.4, fontface = "bold", colour = boja_ponude) +
+  annotate("text", x = 15.8, y = 11.5, label = "Potražnja prije", hjust = 0, size = 3.2, colour = boja_potraznje) +
+  annotate("text", x = 19.5, y = 30, label = "Potražnja poslije", hjust = 1, size = 3.2, fontface = "bold", colour = boja_potraznje) +
+  scale_x_continuous("Površina plaže (tisuće m²)", limits = c(0, 20), breaks = seq(0, 20, 5), expand = c(0, 0)) +
+  scale_y_continuous("Godišnja vrijednost korištenja (€ po m²)", limits = c(0, 50), breaks = seq(0, 50, 10), expand = c(0, 0)) +
+  tema_knjige()
+```
+
+Tko u Hrvatskoj ubire tu rentu? Odgovor daje pravo, i on je neobičan. Prema Zakonu o pomorskom dobru i morskim lukama (NN 83/2023) pomorsko dobro je opće dobro od interesa za Republiku Hrvatsku (članak 4. stavak 1.). Na njemu se ne može steći pravo vlasništva ni druga stvarna prava (članak 5. stavak 1.), a svatko ga ima pravo koristiti u skladu s njegovom prirodom i namjenom (članak 4. stavak 5.). Hotel dakle plažu ne može kupiti. Može dobiti **koncesiju**, vremenski ograničeno pravo gospodarskog korištenja, koja se u pravilu daje na temelju javnog prikupljanja ponuda (članak 48. stavci 2. i 3.). Koncesionar plaća godišnju naknadu sa stalnim dijelom, koji ovisi o površini, i promjenjivim dijelom, koji se određuje u postotku prihoda (članak 58.). [Zakon o pomorskom dobru i morskim lukama, NN 83/2023](https://www.zakon.hr/z/505/zakon-o-pomorskom-dobru-i-morskim-lukama)
+
+Pogledajte te odredbe kroz sliku. Ponudu obale nitko ne može povećati, pa onaj tko upravlja pomorskim dobrom zapravo bira koliko će rente zadržati država, a koliko prepustiti koncesionaru. Javno prikupljanje ponuda služi tome da ponuditelji sami otkriju koliko im je plaža vrijedna. Promjenjivi dio naknade prati prihod, pa se renta dijeli i kad potražnja poraste nakon dodjele koncesije. Pravni izbor tko ubire rentu ne mijenja koliko plaže ima. Kod okomite ponude porez ili naknada ne smanjuju ponuđenu količinu, pa je pristojbu na rentu teško prevaliti na kupce. Zbog istog razloga porez na zemljište u modelu u cijelosti snosi vlasnik, a ne korisnik.
+
+Zakon ide i korak dalje. Za uređenu plažu uz hotel, kamp ili turističko naselje s najmanje četiri zvjezdice koncesija se može dati i na zahtjev, najdulje na pet godina, ali se takva plaža ne smije ograditi, ne smije se naplaćivati ulaz i ne može se isključiti iz opće upotrebe (članak 63. stavci 1. i 3.). Cijena kupanja za goste koji nisu u hotelu tako je propisana na nuli. Iz 2. poglavlja znate što to znači za oskudno dobro. Kad cijena ne raspodjeljuje, raspodjeljuje nešto drugo, ovdje rani dolazak i ručnik na ležaljci u osam ujutro. Hoće li to biti problem, ovisi o tome koliko je plaža tražena, a to je opet pitanje elastičnosti.
+
+**Elastičnost i porez.** Na kraju 2. poglavlja ostalo je otvoreno pitanje. Porez od 100 eura po stanu u zamišljenom se gradu podijelio napola. Kako bi se podijelio da strane ne reagiraju jednako? Sada imamo jezik za odgovor. Izračunajte obje elastičnosti pri ravnotežnoj najamnini od 600 eura. Kad najamnina poraste na 700 eura, za 16,7 %, tražena količina pada sa 60 na 50 stanova, također za 16,7 %, a ponuđena raste sa 60 na 70, isto za 16,7 %. Obje elastičnosti iznose 1. Zato se porez podijelio napola. Općenito, za male promjene i približno, kupac snosi ovaj dio poreza.
+
+$$\text{udio kupca} = \frac{E_S}{E_S + |E_D|}$$
+
+Ostatak snosi prodavatelj. Kad je ponuda okomita, $E_S$ iznosi nula i kupac ne snosi ništa. To je slučaj plaže i zemljišta. Kad su kupci slabo osjetljivi na cijenu, primjerice uz elastičnost potražnje 0,4 i elastičnost ponude 1,6, kupci snose 1,6 podijeljeno s 2,0, dakle 80 % poreza. Teret pada na stranu koja teže izmiče. Zato porezi po jedinici proizvoda, poput trošarina, najviše prihoda donose na dobrima bez bliskih zamjena, i zato ih najvećim dijelom plaćaju kupci, ma koga zakon imenovao obveznikom.
+
+**Dohodovna elastičnost.** Do sada se mijenjala cijena. Što ako se promijeni dohodak kupca? **Dohodovna elastičnost potražnje** omjer je postotne promjene tražene količine i postotne promjene dohotka, uz nepromijenjene cijene. Ovdje je predznak važan i ne smijemo ga odbaciti.
+
+Zamislite kućanstvo kojemu dohodak poraste za 10 %. Izdaci za hranu porastu za 3 %. Dohodovna elastičnost iznosi 0,3, pozitivna je i manja od 1. Hrana je **normalno dobro** jer se s dohotkom kupuje više, i **nužno dobro** jer potrošnja raste sporije od dohotka. Kako kućanstvo postaje imućnije, hrana zauzima sve manji dio njegovih izdataka. Izdaci za putovanja porastu za 25 %. Elastičnost iznosi 2,5. Putovanja su **luksuzno dobro** jer potrošnja raste brže od dohotka. Kupnja najjeftinije trgovačke marke tjestenine pak padne za 20 %. Elastičnost iznosi −2. To je **inferiorno dobro**. Kućanstvo ga s višim dohotkom zamjenjuje skupljim proizvodom.
+
+Na predavanjima se nužna i luksuzna dobra lako pomiješaju s pričom o cjenovnoj elastičnosti, pa ih razdvojite. Kod cijene pitamo koliko lako kupac odustaje kad dobro poskupi. Kod dohotka pitamo raste li potrošnja brže ili sporije od dohotka. Kupac koji skupu torbu odgađa do sniženja krajem studenoga reagira na cijenu. Ta priča govori o cjenovnoj elastičnosti, a ne o tome je li torba luksuzno dobro.
+
+**Unakrsna elastičnost.** Ostaje odnos između dvaju dobara, onaj koji zanima istražiteljicu iz AZTN-a. **Unakrsna cjenovna elastičnost** omjer je postotne promjene tražene količine jednog dobra i postotne promjene cijene drugog dobra. Redoslijed je važan i u njemu se najčešće griješi. U brojnik ide količina dobra čija se cijena nije promijenila. U nazivnik ide cijena dobra koje je poskupjelo.
+
+Jabuke na veletržnici poskupe s 1,20 na 1,50 eura po kilogramu, dakle za 25 %. Cijena breskava ostane ista, a prodaja breskava poraste s 20 na 30 tona tjedno, za 50 %. Unakrsna elastičnost iznosi 50 podijeljeno s 25, dakle 2. Pozitivan predznak znači da su jabuke i breskve **supstituti**. Kad jedno poskupi, kupci prelaze na drugo. Promjena tražene količine jabuka u ovaj račun uopće ne ulazi. Ona pripada vlastitoj elastičnosti jabuka.
+
+Kod **komplemenata** predznak je negativan. Tinta za kućni pisač poskupi za 20 %, a prodaja pisača padne za 10 %. Unakrsna elastičnost iznosi −0,5. Pazite koje se dobro mijenja. Pisači nisu poskupjeli. Poskupjela je tinta bez koje pisač ne služi ničemu, pa se pri nepromijenjenoj cijeni pisača smanjuje potražnja za pisačima. Kad unakrsna elastičnost iznosi približno nula, dobra su nepovezana. Poskupljenje školskih bilježnica ne mijenja prodaju kožnih torbica.
+
+| Elastičnost | Formula u riječima | Predznak i tumačenje | Primjer iz poglavlja |
+|:---|:---|:---|:---|
+| Cjenovna potražnje | % promjene tražene količine / % promjene vlastite cijene | negativna, iskazujemo apsolutnu vrijednost | kruh u A, 2 |
+| Cjenovna ponude | % promjene ponuđene količine / % promjene vlastite cijene | pozitivna | knjiga pred sajam, 6 |
+| Dohodovna | % promjene tražene količine / % promjene dohotka | pozitivna za normalna, negativna za inferiorna dobra | hrana 0,3, putovanja 2,5 |
+| Unakrsna | % promjene tražene količine jednog dobra / % promjene cijene drugoga | pozitivna za supstitute, negativna za komplemente | jabuke i breskve, 2 |
+
+: Četiri elastičnosti na jednom mjestu {#tbl-elasticnosti tbl-colwidths="[18,32,28,22]"}
+
+**Riješeni primjer.** Vratite se na trg. Pekarnica A podigla je cijenu s 2,00 na 2,20 eura, a prodaja joj je pala s 200 na 160 kruhova. Vlastita elastičnost iznosi 2, potražnja je elastična i prihod je pao s 400 na 352 eura. Cijena u pekarnici B nije se promijenila, a njezina prodaja porasla je sa 100 na 105 kruhova, za 5 %. Unakrsna elastičnost prodaje u B s obzirom na cijenu u A iznosi 5 podijeljeno s 10, dakle 0,5. Predznak je pozitivan, pa se čini da su kruhovi iz A i B supstituti.
+
+Sada pogledajte brojeve koje formula skriva. Pekarnica A izgubila je 40 kupnji, a B je dobila 5. Gdje je ostalih 35? Možda u supermarketu, možda u pekarnici na drugom kraju grada, možda su ljudi jednostavno pojeli manje kruha. Odgovor odlučuje o spisu sa spajanjem. I drugo, je li tih pet kruhova u B uopće kupila Marta, ili netko tko bi ga kupio i da A nije poskupjela?
+
+**Provjerite.** Prvo, cijena ulaznice za bazen poraste s 4 na 5 eura, a broj posjeta padne s 50 na 20 na dan. Izračunajte elastičnost i prihod prije i poslije. Za provjeru, elastičnost iznosi 2,4. Drugo, cijena nekog dobra poraste s 1 na 3 eura, a tražena količina padne sa 100 na 80. Je li potražnja elastična i što se dogodilo s prihodom? Treće, istim brojevima izračunajte elastičnost metodom srednje točke i usporedite. Četvrto, točno ili netočno. Ako poskupe jabuke, smanjuje se potražnja za automobilima. Obrazložite jednom rečenicom. Peto, dohodak kućanstva poraste za 5 %, a kupnja nekog dobra padne za 10 %. Kakvo je to dobro? Šesto, općina uvede porez na zemljište uz more. Tko će ga snositi, vlasnik ili zakupnik, i zašto?
+
+Pekarnica A zna koliko je kupaca izgubila. Istražiteljica mora znati kamo su otišli.
 
 ## Gdje su granice tržišta? {#tema-3-2}
 
+U spisu o spajanju A i B AZTN mora najprije odrediti **mjerodavno tržište**. Zakon o zaštiti tržišnog natjecanja (ZZTN) u članku 7. kaže da se mjerodavno tržište određuje kao tržište određene robe ili usluga na određenom zemljopisnom području. U proizvodnom smislu ono obuhvaća svu robu i usluge koje potrošači smatraju međusobno zamjenjivima s obzirom na njihove bitne značajke, cijenu ili način uporabe. U zemljopisnom smislu obuhvaća područje na kojem poduzetnici sudjeluju u ponudi ili nabavi te robe. [ZZTN, NN 79/2009, čl. 7](https://www.zakon.hr/z/114/zakon-o-za%C5%A1titi-tr%C5%BEi%C5%A1nog-natjecanja) Europska komisija polazi od iste ideje i u točki 12. svoje Obavijesti o definiciji mjerodavnog tržišta iz 2024. kaže da proizvodno tržište obuhvaća sve proizvode koje kupci smatraju zamjenjivima. [Europska komisija, Obavijest C/2024/1645](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:52024XC01645)
+
+Pročitajte definiciju još jednom i obratite pozornost na riječ koja nosi cijelu odredbu. Zamjenjivi. To nije pravni pojam, nego tvrdnja o ponašanju kupaca, i mjeri se upravo unakrsnom elastičnošću. Zakon ne kaže je li kruh iz supermarketa zamjena za kruh iz pekarnice. Kaže da je to činjenično pitanje i da ga treba dokazati.
+
+Zašto je granica tako važna? Zato što se iz nje računaju udjeli, a iz udjela tržišna moć. Ako tržište čine samo pekarnice u gradu, spojeno društvo prodaje većinu kruha i moglo bi podići cijenu, jer kupci ne bi imali kamo otići. Ako tržištu pripadaju i supermarketi, isto bi poskupljenje kupce poslalo na police s kruhom, i spojeno društvo ne bi imalo moć o kojoj bi agencija trebala brinuti. Preuska granica tržišta precjenjuje moć, a preširoka je skriva. Toj ćete se dvojbi vratiti u [6. poglavlju](06.qmd#tema-6-5), kad budete ocjenjivali koncentraciju dvaju trgovačkih lanaca.
+
+**Test hipotetskog monopolista.** Kako granicu odrediti, a da ne pitamo svakoga kupca? Pravo je usvojilo misaoni pokus. Zamislite da sve pekarnice u gradu pripadaju jednom vlasniku. Bi li mu se isplatilo trajno podići cijenu kruha za malen, ali primjetan iznos? Ako bi se isplatilo, pekarnice su same za sebe tržište, jer kupce nema što zadržati osim njih. Ako se ne bi isplatilo, kupci imaju zamjenu izvan pekarnica i granicu treba proširiti, primjerice na supermarkete, i pokus ponoviti. Hrvatska Uredba o načinu i kriterijima utvrđivanja mjerodavnog tržišta (NN 9/2011) u članku 9. zamjenjivost potražnje određuje prema tome bi li kupci kao odgovor na hipotetski mali, ali trajni porast cijene od 5 do 10 % prešli na drugi proizvod. [Uredba o načinu i kriterijima utvrđivanja mjerodavnog tržišta, NN 9/2011](https://www.zakon.hr/c/podzakonski-propis/10459/nn-09-11-od-21.01.2011.-uredba-o-nacinu-i-kriterijima-utvrdivanja-mjerodavnog-trziste) Komisija isti pokus opisuje u točki 29. Obavijesti i u bilješci uz nju navodi da se obično ispituje povećanje od 5 do 10 %. U literaturi se zove test SSNIP, prema engleskom *small but significant and non-transitory increase in price*.
+
+**Koliko kupaca hipotetski monopolist smije izgubiti.** Test se može izračunati, i tu elastičnost prestaje biti školski pojam. Neka kruh u svim pekarnicama stoji 2,00 eura, a brašno, struja i rad potrebni za jedan dodatni kruh 1,20 eura. Na svakom kruhu ostaje 0,80 eura, dakle 40 % cijene. Ekonomisti taj udio zovu maržom. Pekarnice zajedno prodaju 1.000 kruhova na dan i na njima zarađuju 800 eura iznad tih troškova. Hipotetski monopolist podigne cijenu za 10 %, na 2,20 eura. Na svakom kruhu sada ostaje 1,00 euro. Da bi zaradio jednako kao prije, dovoljno mu je 800 kruhova. Smije dakle izgubiti 20 % prodaje i biti jednako dobro kao prije. Taj prag zove se **kritični gubitak**, a uz povećanje cijene $t$ i maržu $m$, oboje u postocima, računa se ovako.
+
+$$\text{kritični gubitak} = \frac{t}{t + m} = \frac{10}{10 + 40} = 20\,\%$$
+
+Usporedite ga sa stvarnim gubitkom, koji daje elastičnost. Ako je elastičnost potražnje za kruhom iz svih pekarnica zajedno 1,5, poskupljenje od 10 % odnosi 15 % prodaje. To je manje od kritičnih 20 %, poskupljenje se isplati i pekarnice su same za sebe mjerodavno tržište. Ako je elastičnost 3, odlazi 30 % prodaje, poskupljenje se ne isplati i granicu treba proširiti. Komisija u točki 59. Obavijesti spominje upravo takvu analizu kritičnoga gubitka prodaje.
+
+Uočite jednu stvar koju riješeni primjer iz prethodnog odsjeka lako prikrije. Elastičnost od 2 koju smo izračunali za pekarnicu A nije elastičnost koja ulazi u test. Kad poskupi samo A, mnogi kupci prelaze u B, i zbog toga je potražnja za kruhom iz A elastična. Hipotetski monopolist drži i A i B, pa ga kupci koji prelaze preko trga ne mogu napustiti. Elastičnost cijele skupine pekarnica zato je uvijek manja od elastičnosti jedne pekarnice. Pravnik koji u spisu vidi broj 2 mora pitati čiji je to broj.
+
+**Kamo su otišli kupci.** Iz istog primjera možemo izračunati još jedan pokazatelj. Pekarnica A izgubila je 40 kupnji, a B je dobila 5. Od izgubljenih kupnji u B je otišlo 5 od 40, dakle 12,5 %. Taj omjer Komisija u točki 53. Obavijesti naziva pokazateljem gubitka prodaje, a u literaturi se zove omjer preusmjeravanja. On izravno odgovara na pitanje iz spisa o spajanju. Ako samo osmina kupaca koji napuštaju A odlazi u B, A i B nisu jedna drugoj najbliža zamjena, i spajanje im ne uklanja glavnog suparnika. Ako bi taj omjer iznosio pola, slika bi bila sasvim drukčija. Ista točka navodi da se iz podataka o prijašnjoj zamjeni mogu procijeniti i cjenovna i unakrsna elastičnost.
+
+Ali omjer vrijedi koliko i podatak iz kojeg je izračunan. Pet dodatnih kruhova u B moglo je doći od Marte, a moglo je doći i od nekoga tko s pekarnicom A nema nikakve veze. Upravo to ispituje sljedeća vježba.
+
 {{< include ../ucenje/trziste.md >}}
+
+**Kad je postojeća cijena već previsoka.** Test hipotetskog monopolista polazi od cijene koja se danas naplaćuje. U spisu o spajanju to je razumno, jer pitamo hoće li spajanje omogućiti novo poskupljenje. U spisu o zlouporabi vladajućeg položaja ista polazna točka može zavesti. Poduzeće koje već ima tržišnu moć cijenu je već podiglo do razine na kojoj bi svako daljnje poskupljenje otjeralo kupce. Na toj cijeni potražnja je elastična upravo zato što je cijena visoka, a ne zato što kupci imaju dobru zamjenu. Sjetite se pravca na kojem elastičnost raste s cijenom (@fig-pravac). Što više na krivulji stojite, to je potražnja elastičnija.
+
+Pogreška nosi ime po celofanu. U predmetu *United States protiv du Ponta* iz 1956. američki Vrhovni sud zaključio je da celofan pripada širem tržištu fleksibilnih materijala za pakiranje, jer su kupci pri postojećoj cijeni lako prelazili na druge materijale. Kritičari su poslije upozorili da je du Pont tu cijenu već bio podigao toliko visoko da su drugi materijali postali privlačni. [United States v. E. I. du Pont de Nemours & Co., 351 U.S. 377 (1956)](https://supreme.justia.com/cases/federal/us/351/377/) Komisija u točki 30. Obavijesti i bilješci uz nju upozorava da u takvim predmetima postojeća cijena može već biti iznad konkurentske razine, pa test treba provesti od cijene koja bi vrijedila uz djelotvorno tržišno natjecanje ili se osloniti na druge dokaze.
+
+**Zamjenjivost na strani ponude.** Granicu tržišta ne određuju samo kupci. Zamislite da pekarnica peče samo bijeli kruh i da poskupi integralni. Ako svaka pekara u gradu istim pećima i istim ljudima može za nekoliko dana početi peći integralni kruh, poskupljenje se neće održati, iako kupac bijeli kruh ne smatra zamjenom za integralni. Uredba o načinu i kriterijima utvrđivanja mjerodavnog tržišta u članku 10. takvu zamjenjivost ponude veže uz sposobnost proizvođača da brzo i uz male troškove počnu proizvoditi zamjenski proizvod. Komisija u točki 33. Obavijesti traži da se većina dobavljača može prebaciti uz tek neznatne dodatne nepovratne troškove i da novi proizvod može djelotvorno staviti na tržište u kratkom roku. Slastičarnica koja bi za kruh trebala novu peć, novo osoblje i dozvole ne ispunjava taj uvjet. Elastičnost ponude iz prethodnog odsjeka ovdje dobiva pravno značenje. Visoka elastičnost ponude u kratkom roku širi tržište, a niska ga ostavlja uskim.
+
+**Zemljopisna granica.** Isto pitanje postavlja se za prostor. Hoće li kupac iz našeg grada otići po kruh u susjedni grad udaljen dvadeset kilometara? Za kruh gotovo sigurno ne, jer put stoji više od uštede. Za perilicu rublja možda hoće. Komisija u točki 39. Obavijesti među dokazima za zemljopisno tržište navodi čimbenike povezane s udaljenošću koji utječu na troškove. Zato su tržišta svakodnevne robe najčešće lokalna, a tržišta skupe i lako prenosive robe šira. Vježba o predmetu Studenac/Pemo pokazala je kako AZTN istodobno ispituje županiju i jedan grad.
+
+**Što pravnik traži od ekonomista.** Pravo ne propisuje koji broj elastičnosti tržište čini užim ili širim. Propisuje pitanje, a odgovor treba dokazati. U spisu ćete vidjeti ankete kupaca, podatke o prodaji nakon ranijih promjena cijena, procijenjene elastičnosti i omjere preusmjeravanja. Za svaki dokaz pitajte isto što ste pitali u ovom poglavlju. Čija je to elastičnost, jedne trgovine ili cijele skupine? Pri kojoj cijeni je izmjerena? Kojom su metodom izračunani postoci? I je li porast prodaje kod suparnika stvarno došao od kupaca koji su otišli, ili od nečega što se u isto vrijeme dogodilo u susjedstvu?
+
+## Bilješka za spis {.unnumbered}
+
+Vratite se istražiteljici iz AZTN-a. Napišite joj bilješku od najviše jedne stranice o spajanju pekarnica A i B. U prvom odlomku izračunajte kritični gubitak uz poskupljenje od 10 % i maržu od 40 %, i objasnite koju biste elastičnost morali poznavati da test hipotetskog monopolista provedete za sve pekarnice u gradu. U drugom odlomku iz brojeva s trga izračunajte omjer preusmjeravanja između A i B i recite što on govori o tome jesu li jedna drugoj najbliža zamjena. U trećem navedite dvije vrste dokaza iz Obavijesti Komisije koje biste zatražili i objasnite kako bi svaka mogla razlikovati Martin prelazak u B od porasta prodaje iz nekog drugog razloga. U cijeloj bilješci odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju ZZTN-a, Uredbe i Obavijesti i onoga za što vam još nedostaje podatak.
+
+**Što još ne znamo.** Elastičnost zbraja odluke mnogih kupaca u jedan broj. Ne objašnjava zašto Marta prelazi trg, a Filip ne. Oboje plaćaju istu cijenu i znaju za istu pekarnicu preko puta. Razlika je u tome što svaki od njih vrednuje, u pet minuta, u okusu kruha i u deset centi. Kako jedan kupac bira između mogućnosti koje su mu dostupne, pita 4. poglavlje.
+
+**Izvori za ovo poglavlje.** Ekonomski dio slijedi Samuelson i Nordhaus, poglavlje 4, i Pindyck i Rubinfeld, poglavlje 2. Brojevi o pekarnicama, parkiranju, nakladniku, plaži i voću zamišljeni su radi računa. Postoci se u cijelom poglavlju računaju od početne vrijednosti. Pravni navodi provjereni su 5. prosinca 2026. i čekaju pravnu recenziju. Članak 7. ZZTN-a prepričan je prema tekstu iz NN 79/2009 i treba ga usporediti s važećim pročišćenim tekstom. Točke 12., 29., 30., 33., 39., 53. i 59. Obavijesti C/2024/1645 i članci 4., 5., 48., 58. i 63. Zakona o pomorskom dobru i morskim lukama prepričani su i treba ih provjeriti prema službenom tekstu.
