@@ -25,6 +25,7 @@ book:
     collapse-level: 1
   chapters:
     - index.qmd
+    - pravo-i-ekonomija.qmd
     - part: "Kako biramo"
       chapters:
         - poglavlja/01.qmd
@@ -66,6 +67,7 @@ book:
     - dodaci/A.qmd
     - dodaci/B.qmd
     - dodaci/C.qmd
+    - dodaci/D.qmd
 format:
   html:
     theme:

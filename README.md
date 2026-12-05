@@ -4,7 +4,7 @@ Knjigu čitajte u [mrežnom izdanju](https://lusiki.github.io/ekonomija-za-pravn
 
 Knjiga prati autorov nacrt u osam dijelova, 21 poglavlju i tri dodatka. Poglavlja 2 i 6 napisana su u cijelosti kao ogledna poglavlja iz predavanja. Ogledni nastavni materijal razvijen je i za mjerodavno tržište (3.2) i kamate (15.1 i 15.3). Svaki odsjek ima naslov za čitatelja i kratak uvod ili zadatak. Izvorni stručni naziv nastavne teme i dalje je u tablici pokrivenosti. Stupanj obrade prati se po odsjeku.
 
-Za prvo ili sljedeće predavanje otvorite [postupak obrade s primjerom za 2.2](urednistvo/obrada-predavanja.md), [tablicu pokrivenosti](urednistvo/pokrivenost.tsv) i [registar izvora uz izvornu literaturu](urednistvo/izvori.md).
+Za prvo ili sljedeće predavanje otvorite [postupak obrade s primjerom za 2.2](urednistvo/obrada-predavanja.md), [tablicu pokrivenosti](urednistvo/pokrivenost.tsv), [registar izvora uz izvornu literaturu](urednistvo/izvori.md), [popis pravnih izvora](urednistvo/pravni-izvori.tsv) i [uputu za pisanje poglavlja](urednistvo/stil.md).
 
 ## Rad nakon predavanja
 

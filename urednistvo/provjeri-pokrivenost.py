@@ -28,4 +28,23 @@ for row in rows:
     for field in ("Stanje", "Čitatelj već zna", "Zadatak za studenta", "Što još treba razjasniti", "Sljedeći korak"):
         if not (row.get(field) or "").strip():
             raise SystemExit(f"Odsjek {row['Odsjek']}: popunite rubriku „{field}”.")
-print(f"Provjereno: {len(rows)} odsjeka i {len(source_keys)} izvora.")
+chapters = {str(int(chapter.stem)) for chapter in (root / "poglavlja").glob("*.qmd")}
+with (editorial / "pravni-izvori.tsv").open(encoding="utf-8", newline="") as table:
+    legal = list(csv.DictReader(table, delimiter="\t"))
+review_states = {"Čeka", "Provjereno", "Treba ispraviti"}
+for number, row in enumerate(legal, start=2):
+    where = f"Popis pravnih izvora, redak {number}"
+    if row["Oznaka"] not in source_keys:
+        raise SystemExit(f"{where}: oznaka {row['Oznaka']} nije u registru izvora.")
+    for field in ("Vrsta", "Izvor", "Odredba", "Odsjeci", "Što tekst tvrdi"):
+        if not (row.get(field) or "").strip():
+            raise SystemExit(f"{where}: popunite rubriku „{field}”.")
+    unknown = [s for s in row["Odsjeci"].split() if s not in sections and s not in chapters]
+    if unknown:
+        raise SystemExit(f"{where}: nepoznat odsjek {', '.join(unknown)}.")
+    state = row["Pravna recenzija"]
+    if state not in review_states:
+        raise SystemExit(f"{where}: stanje recenzije mora biti {', '.join(sorted(review_states))}.")
+    if (state == "Čeka") == bool(row["Datum pravne recenzije"].strip()):
+        raise SystemExit(f"{where}: datum pravne recenzije upišite tek kad je recenzija obavljena.")
+print(f"Provjereno: {len(rows)} odsjeka, {len(source_keys)} izvora i {len(legal)} pravnih navoda.")
