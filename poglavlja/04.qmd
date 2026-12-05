@@ -1,19 +1,417 @@
 # Knjiga za koju bismo platili više
 
-Kupac je za knjigu spreman dati 30 eura, a knjižara je prodaje za 20. Što je kupac dobio tom razmjenom i koje bismo podatke trebali da utvrdimo koliko je dobila knjižara?
+Ponedjeljak je, 7. prosinca 2026. Petra je studentica prve godine prava i na oglasnoj ploči fakulteta pronalazi rabljeni primjerak udžbenika iz rimskog prava. Prodavač traži 20 eura. Petra bi, da mora, dala i 30, jer joj je ispit za dva mjeseca, a primjerak u knjižnici stalno je posuđen. Plaća 20 eura i odlazi zadovoljna. Prodavač odlazi jednako zadovoljan, jer mu knjiga više ne treba. Nitko nikoga nije prevario, a obje strane misle da su dobro prošle.
+
+Kako je to moguće? Ako je knjiga vrijedila 20 eura, Petra nije ništa dobila. Ako je vrijedila 30, prodavač je izgubio. Odgovor je da knjiga nema jednu vrijednost. Za Petru vrijedi 30 eura, za prodavača manje od 20, a cijena od 20 eura samo je iznos na kojem su se dogovorili. Razliku od 10 eura Petra je odnijela kući iako je nitko ne vidi na računu. Ovo poglavlje pokazuje odakle ta razlika dolazi, kako je izmjeriti i zašto pravo za nju mari. Mari za nju kad štiti potrošača kojeg je trgovac doveo u zabludu, kad odlučuje koliko dio plaće dužnika smije zaplijeniti ovrhovoditelj i kad određuje naknadu kupcima kojima je kartel prodavao preskupo.
+
+**Što već znate.** U 2. poglavlju pratili ste potražnju cijelog tržišta. Pri nižoj najamnini više kućanstava želi stan. U 3. poglavlju mjerili ste koliko snažno kupci reagiraju na promjenu cijene i vidjeli da neki kupci lako prijeđu u drugu pekarnicu, a drugi ne. Oba su poglavlja potražnju uzimala kao zadanu. Sada ulazimo u glavu jednog kupca i pitamo zašto kupuje upravo toliko koliko kupuje. Na kraju ćemo se vratiti na tržište i vidjeti da je krivulja potražnje iz 2. poglavlja zbroj upravo takvih odluka.
+
+```{r}
+#| label: postavke-04
+#| include: false
+library(ggplot2)
+tinta <- "#2b2b2b"
+boja_ponude <- "#226657"
+boja_potraznje <- "#94521e"
+boja_proracuna <- "#3b6ea5"
+boja_isticanja <- "#b5442f"
+tema_knjige <- function() {
+  theme_minimal(base_size = 11) +
+    theme(legend.position = "none", panel.grid.minor = element_blank(),
+          plot.background = element_rect(fill = "transparent", colour = NA),
+          panel.background = element_rect(fill = "transparent", colour = NA),
+          strip.text = element_text(colour = tinta, face = "bold", hjust = 0),
+          plot.margin = margin(6, 16, 6, 6),
+          text = element_text(colour = tinta))
+}
+```
 
 ## Koliko vrijedi još jedan primjerak? {#tema-4-1}
 
-Čitatelj koji još nema primjerak knjige i čitatelj koji ga već ima mogu različito vrednovati sljedeći primjerak. Dodatnu korist od još jedne jedinice nazivamo **graničnom korisnošću** ($MU$). Prvi Gossenov zakon opisuje njezino opadanje. Krivulja ravnodušnosti spaja košarice koje kupac jednako vrednuje. Njezin nagib pokazuje koliko je jednog dobra spreman zamijeniti drugim (granična stopa supstitucije, $MRS$).
+Zamislite planinara koji se nakon pet sati hoda spušta do izvora. Prva čaša vode za njega je spas. Druga je i dalje dobrodošla. Treću pije polako, četvrtu iz pristojnosti, a petu odbija. Kad bi ga netko natjerao na šestu, bilo bi mu zlo. Voda je pritom cijelo vrijeme ista. Promijenilo se samo to koliko je već popio.
+
+Ekonomisti zadovoljstvo koje osoba dobiva od potrošnje nazivaju **korisnošću** (*utility*). Ukupna korisnost govori koliko zadovoljstva daje sve što je planinar popio. **Granična korisnost** ($MU$) govori koliko je zadovoljstva dodala posljednja čaša. Brojevi u tablici zamišljeni su. Nitko ne mjeri zadovoljstvo u jedinicama, ali brojevi pomažu vidjeti obrazac.
+
+| Čaša vode | Ukupna korisnost | Granična korisnost |
+|---:|---:|---:|
+| 1. | 4 | 4 |
+| 2. | 7 | 3 |
+| 3. | 9 | 2 |
+| 4. | 10 | 1 |
+| 5. | 10 | 0 |
+| 6. | 9 | −1 |
+
+: Korisnost čaša vode za žednog planinara {#tbl-voda}
+
+Ukupna korisnost raste sve sporije, a granična korisnost pada sa svakom čašom (@fig-voda). To je **zakon opadajuće granične korisnosti**, koji se u starijim udžbenicima zove i prvi Gossenov zakon, prema pruskom državnom činovniku Hermannu Heinrichu Gossenu, koji ga je opisao 1854.. Što više nekog dobra već imate, to vam još jedna jedinica znači manje. Zato Petri drugi primjerak istog udžbenika ne bi vrijedio 30 eura. Vjerojatno ne bi vrijedio ništa.
+
+```{r}
+#| label: fig-voda
+#| echo: false
+#| fig-cap: "Ukupna korisnost raste sve sporije i nakon pete čaše pada. Granična korisnost pada sa svakom čašom, a šesta je čaša negativna. Ukupna korisnost na lijevoj slici zbroj je stupaca na desnoj."
+#| fig-width: 6.6
+#| fig-height: 3.5
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Dva grafa. Lijevo ukupna korisnost po čašama vode raste od 4 do 10 i pri šestoj čaši pada na 9. Desno stupci granične korisnosti od 4 do minus 1."
+ploce_vode <- c("Ukupna korisnost", "Granična korisnost")
+voda <- data.frame(casa = 1:6, ukupna = c(4, 7, 9, 10, 10, 9), granicna = c(4, 3, 2, 1, 0, -1))
+uk <- data.frame(ploca = factor(ploce_vode[1], levels = ploce_vode), casa = c(0, voda$casa), y = c(0, voda$ukupna))
+gr <- data.frame(ploca = factor(ploce_vode[2], levels = ploce_vode), casa = voda$casa, y = voda$granicna)
+ggplot() +
+  geom_hline(yintercept = 0, colour = "grey60", linewidth = 0.3) +
+  geom_line(data = uk, aes(casa, y), linewidth = 0.9, colour = boja_potraznje) +
+  geom_point(data = uk[-1, ], aes(casa, y), size = 2.2, colour = boja_potraznje) +
+  geom_col(data = gr, aes(casa, y, fill = y < 0), width = 0.6) +
+  geom_text(data = gr, aes(casa, y + ifelse(y < 0, -0.45, 0.45), label = sub("-", "−", y)), size = 3.1, colour = tinta) +
+  facet_wrap(~ploca, scales = "free_y") +
+  scale_fill_manual(values = c(`FALSE` = boja_ponude, `TRUE` = boja_isticanja)) +
+  scale_x_continuous("Čaše vode", breaks = 0:6) +
+  scale_y_continuous("Korisnost", labels = function(x) sub("-", "−", x)) +
+  tema_knjige() + theme(panel.spacing = unit(1.4, "lines"))
+```
+
+**Paradoks vode i dijamanta.** Adam Smith je 1776. postavio pitanje koje je ekonomiste mučilo cijelo stoljeće. Voda je nužna za život, a gotovo ništa ne stoji. Dijamant za život nije potreban, a stoji golemo. Smith je razlikovao uporabnu vrijednost od razmjenske, ali nije objasnio zašto se one toliko razilaze. Odgovor je stigao tek u drugoj polovici 19. stoljeća, s pojmom granične korisnosti. Vode imamo toliko da je posljednja čaša gotovo bezvrijedna, iako je ukupna korisnost sve vode koju popijemo ogromna. Dijamanata je malo, pa je i posljednji vrlo vrijedan. Cijenu određuje granična korisnost, a ne ukupna. Planinar na izvoru i planinar u pustinji za istu čašu platili bi vrlo različito.
+
+**Šesta čaša.** Model pretpostavlja da racionalan potrošač nikad ne ide do negativne granične korisnosti. Zašto bi popio šestu čašu ako mu od nje bude gore? Kod vode je to uvjerljivo. Kod duhana, alkohola, kockanja ili lijekova koji stvaraju ovisnost nije. Tu ljudi često troše i preko točke u kojoj im dodatna jedinica šteti, a sutra bi to i sami priznali. Pretpostavka da svatko zna što mu koristi tu prestaje vrijediti, i upravo je to jedan od razloga zašto pravo takve proizvode uređuje posebno, ograničenjem prodaje maloljetnicima, upozorenjima na pakiranju i višim porezima. Ekonomist i pravnik ovdje ne pitaju isto. Ekonomist pita koliko će se potrošnja smanjiti. Pravnik pita smije li država nekome braniti ono što mu, po njegovu vlastitom sudu, donosi zadovoljstvo.
+
+**Korisnost dolazi iz prava.** Pojam korisnosti u ekonomiju nije došao od trgovaca, nego od pravnika. Jeremy Bentham školovao se za odvjetnika u Londonu, ali se umjesto sudnici posvetio pitanju kako treba pisati zakone. U knjizi *Uvod u načela morala i zakonodavstva*, tiskanoj 1789., predložio je mjerilo za svaki zakon. Dobar je onaj zakon koji povećava ukupnu sreću onih na koje se odnosi. Kaznu je, primjerice, opravdavao samo onoliko koliko sprječava veće zlo od onoga koje sama nanosi. [Bentham (1789), An Introduction to the Principles of Morals and Legislation](https://www.econlib.org/library/Bentham/bnthPML.html) Taj pravac mišljenja zove se **utilitarizam**, a nastavio ga je John Stuart Mill u 19. stoljeću. Ekonomija je od Benthama preuzela ideju da ljudi biraju ono što im donosi više korisnosti. Pravnik iz te priče treba zapamtiti dvoje. Prvo, kad se pita koliko zakon koristi, a koliko stoji, postavlja Benthamovo pitanje. Drugo, utilitarizam zbraja korisnost svih, pa veliki dobitak većine može opravdati gubitak manjine. Upravo protiv toga ustavi štite temeljna prava, i o toj ćete napetosti slušati na kolegijima iz teorije prava.
+
+**Od mjerenja do poretka.** Bentham je vjerovao da se sreća može mjeriti i zbrajati. Suvremena ekonomija od toga je odustala. Ne treba znati koliko korisnosti Petri daje udžbenik. Dovoljno je znati što joj je draže. To je mnogo skromnija tvrdnja, i lakše ju je braniti. Pogledajmo kako se iz samog poretka želja može izvesti cijela teorija izbora.
+
+**Košarice.** Potrošač ne bira jedno dobro, nego kombinaciju više njih. Zamislite da Petra tjedni novac dijeli na hranu i odjeću. Svaku kombinaciju, primjerice 20 obroka i 3 komada odjeće, ekonomisti zovu **košaricom dobara** ili tržišnom košaricom. O Petrinim željama pretpostavljamo četiri stvari.
+
+1. **Potpunost.** Za svake dvije košarice Petra zna reći koja joj je draža ili da su joj jednako drage. Ne može reći da ne zna.
+2. **Tranzitivnost.** Ako joj je košarica A draža od B, a B od C, onda joj je i A draža od C. Bez toga njezini izbori ne bi imali smisla, jer bi je se moglo vrtjeti u krug.
+3. **Više je bolje nego manje.** Ako dvije košarice imaju jednako hrane, a jedna više odjeće, draža joj je ona s više odjeće. Ekonomisti to zovu nezasićenošću.
+4. **Opadajuća granična stopa supstitucije.** Što ima manje jednog dobra, to će teže odustati od još jedne njegove jedinice. Ovu ćemo pretpostavku objasniti za trenutak.
+
+Pretpostavke ne kažu što Petra voli. Jedna studentica više voli odjeću, druga hranu. Kaže se samo da su im želje dosljedne. Korisnost je subjektivna, ali to je opis, a ne peta pretpostavka.
+
+**Krivulja indiferencije.** Petri je svejedno ima li 1 obrok i 16 komada odjeće ili 2 obroka i 10 komada odjeće. Brojevi su namjerno pretjerani da bi se račun vidio. Sve košarice koje su Petri jednako drage leže na jednoj krivulji, koju zovemo **krivuljom indiferencije** ili krivuljom ravnodušnosti. Košarica iznad i desno od krivulje sigurno je bolja, jer ima više obaju dobara. Košarica ispod i lijevo sigurno je lošija. Za košaricu koja ima više jednog, a manje drugog dobra, odgovor ovisi o ukusu, i krivulja indiferencije upravo taj ukus crta.
+
+| Košarica | Hrana (obroka) | Odjeća (komada) | Petra daje odjeće za još jedan obrok |
+|:---|---:|---:|---:|
+| A | 1 | 16 | |
+| B | 2 | 10 | 6 |
+| C | 3 | 6 | 4 |
+| D | 4 | 4 | 2 |
+| E | 5 | 3 | 1 |
+
+: Košarice na istoj krivulji indiferencije {#tbl-kosarice}
+
+Pročitajte zadnji stupac. Kad Petra ima samo jedan obrok, za drugi je spremna dati 6 komada odjeće. Kad već ima četiri obroka, za peti daje samo jedan. Koliko je jednog dobra potrošač spreman dati za još jednu jedinicu drugoga, a da mu bude jednako dobro, zove se **granična stopa supstitucije** ($MRS$). Na slici je to nagib krivulje indiferencije (@fig-indiferencija). Krivulja je strma tamo gdje Petra ima malo hrane, a položena tamo gdje hrane ima mnogo. Zato je izbočena prema ishodištu. Pazite na naziv. U 5. poglavlju susrest ćete graničnu stopu tehničke supstitucije, koja opisuje kako poduzeće zamjenjuje rad strojevima. Ovdje je riječ o željama potrošača, pa *tehničke* nema.
+
+```{r}
+#| label: fig-indiferencija
+#| echo: false
+#| fig-cap: "Krivulja indiferencije spaja košarice koje su Petri jednako drage. Između A i B za jedan obrok daje 6 komada odjeće, između D i E samo jedan. Košarica F leži iznad krivulje i bolja je od svih košarica na njoj."
+#| fig-width: 6
+#| fig-height: 4.2
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Izbočena krivulja indiferencije kroz točke A (1, 16), B (2, 10), C (3, 6), D (4, 4) i E (5, 3). Stepenice ispod krivulje pokazuju koliko odjeće Petra daje za svaki dodatni obrok, 6, 4, 2 i 1. Točka F (4, 10) leži iznad krivulje."
+kos <- data.frame(H = 1:5, O = c(16, 10, 6, 4, 3), ime = LETTERS[1:5])
+glatko <- as.data.frame(spline(kos$H, kos$O, n = 200, method = "hyman"))
+stepenice <- data.frame(x = kos$H[-5], xend = kos$H[-1], y = kos$O[-5], yend = kos$O[-5])
+pad <- data.frame(x = kos$H[-1], y = kos$O[-5], yend = kos$O[-1], oznaka = paste0("−", c(6, 4, 2, 1)))
+ggplot() +
+  geom_line(data = glatko, aes(x, y), linewidth = 0.9, colour = boja_potraznje) +
+  geom_segment(data = stepenice, aes(x = x, xend = xend, y = y, yend = yend), linetype = "dotted", colour = tinta) +
+  geom_segment(data = pad, aes(x = x, xend = x, y = y, yend = yend), colour = boja_isticanja, linewidth = 0.7) +
+  geom_text(data = pad, aes(x + 0.12, (y + yend) / 2, label = oznaka), hjust = 0, size = 3.1, colour = boja_isticanja) +
+  geom_point(data = kos, aes(H, O), size = 2.3, colour = tinta) +
+  geom_text(data = kos, aes(H - 0.12, O + 0.6, label = ime), hjust = 1, size = 3.3, fontface = "bold", colour = tinta) +
+  annotate("point", x = 4, y = 10, size = 2.3, shape = 21, fill = "white", colour = tinta) +
+  annotate("text", x = 4.15, y = 10.4, label = "F, bolja od svih na krivulji", hjust = 0, size = 3.1, colour = tinta) +
+  scale_x_continuous("Hrana (obroka tjedno)", limits = c(0, 7), breaks = 0:7, expand = c(0, 0)) +
+  scale_y_continuous("Odjeća (komada)", limits = c(0, 18), breaks = seq(0, 18, 2), expand = c(0, 0)) +
+  tema_knjige()
+```
+
+**Dva krajnja slučaja.** Nekome je svejedno pije li sok od naranče ili sok od jabuke, samo da je čaša puna. Za jednu čašu jednoga uvijek će dati jednu čašu drugoga, koliko god kojega već imao. Takva su dobra **savršeni supstituti**, a krivulje indiferencije su im pravci. Na drugom su kraju lijeva i desna cipela. Treća lijeva cipela bez desne ne vrijedi ništa. Takva su dobra **savršeni komplementi**, a krivulje indiferencije imaju oblik slova L. Većina stvarnih dobara leži između tih krajnosti. Proizvođač automobila to zna kad odlučuje koliko novca uložiti u izgled, a koliko u snagu motora. Neki kupci gotovo sve žrtvuju za izgled, drugi za performanse, a većina želi pomalo od obojega.
+
+**Funkcija korisnosti.** Ako želje zapišemo formulom, račun postaje lakši. Neka je Petrina korisnost $U = H \cdot O$, gdje je $H$ broj obroka, a $O$ broj komada odjeće. Košarice (5, 5), (2,5, 10) i (10, 2,5) daju istu korisnost, 25, pa leže na istoj krivulji indiferencije. Košarice (5, 10) i (10, 5) daju 50 i leže na višoj krivulji. Košarice (10, 10), (20, 5) i (15; 6,67) daju 100. Skup takvih krivulja zove se **mapa indiferencije**. Broj uz krivulju govori samo koja je viša. Ne kaže da je Petra na krivulji 100 dvostruko sretnija nego na krivulji 50.
+
+**Kad korist ovisi o drugima.** Model dosad pretpostavlja da Petra bira sama, bez obzira na to što kupuju drugi. To nije uvijek tako. Neki proizvodi vrijede kupcu više što ih više ljudi već ima. Određeni model čizama postane moderan i odjednom ga svi žele, pred trgovinom se čeka u redu za novi telefon, a proizvod koji preporuče popularni autori na društvenim mrežama prodaje se u tjedan dana. To je **učinak pomodnosti** (*bandwagon effect*). Neki proizvodi rade obrnuto. Torbica za koju se čeka na listi, sat iz ograničene serije ili slika s dražbe vrijede kupcu to više što ih manje ljudi ima. To je **učinak snobizma** (*snob effect*). Kod pomodnosti potražnja raste brže nego što bi rasla samo zbog pada cijene, a kod snobizma sporije. Pomodnost treba razlikovati od mrežnih učinaka iz [6. poglavlja](06.qmd#tema-6-7). Telefon ili platna kartica vrijede više što ih više ljudi koristi zato što s njima možete komunicirati ili plaćati. Čizme ne vrijede više zato što ih nosi susjed, nego zato što ih kupac želi nositi kad ih nose svi. Treba ih razlikovati i od trenutka u kojem građani u velikom broju upisuju državne obveznice. Tu nitko ne kupuje zato što drugi kupuju, nego zato što svi vide istu kamatu.
+
+**Racionalan potrošač i prosječni potrošač.** Potrošač iz ovog odsjeka zna što želi, dosljedno bira i ne griješi. Pravo Europske unije ima svoju inačicu takve osobe. Sud Europske unije u predmetu *Gut Springenheide* (C-210/96, presuda od 16. srpnja 1998., točka 31.) zavaravajuću oznaku na jajima ocjenjivao je prema očekivanjima **prosječnog potrošača** koji je razumno obaviješten te razumno pažljiv i oprezan. [Sud EU, C-210/96](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:61996CJ0210) Isto mjerilo danas stoji u Zakonu o zaštiti potrošača. Prema članku 34. stavku 1. poslovna je praksa nepoštena ako je protivna zahtjevima profesionalne pažnje i bitno narušava ili je vjerojatno da će bitno narušiti ekonomsko ponašanje prosječnog potrošača kojemu je namijenjena. Stavak 2. istog članka mijenja mjerilo kad je praksa usmjerena na skupinu koja je zbog dobi, invaliditeta ili lakovjernosti posebno osjetljiva. Tada se gleda prosječni pripadnik te skupine. [Zakon o zaštiti potrošača, NN 19/22, 59/23](https://informator.hr/zakoni/496887-zakon-o-zastiti-potrosaca)
+
+Usporedite dvije osobe. Ekonomistov potrošač ima potpune i dosljedne želje. Pravnikov prosječni potrošač nije savršen. On je razumno pažljiv, što znači da ne čita sitna slova svakog ugovora, ali ni ne vjeruje svemu što mu se kaže. Između njih leži pitanje kojim se bavi 4.3. Što ako trgovac iskoristi upravo ono u čemu stvarni ljudi odstupaju od modela?
+
+**Provjerite.** Neka je korisnost $U = H + 2 \cdot O$. Izračunajte korisnost košarica (8, 3), (6, 4) i (4, 4). Koje dvije leže na istoj krivulji indiferencije i kakvog je ta krivulja oblika? Koliko je obroka ovaj potrošač spreman dati za jedan komad odjeće i mijenja li se to ovisno o tome koliko odjeće već ima? Zatim za korisnost $U = H \cdot O$ pronađite još jednu košaricu na krivulji 100 i provjerite je li granična stopa supstitucije veća u košarici (5, 20) ili u (20, 5).
+
+Petra sada zna koje joj košarice više odgovaraju. Krivulja indiferencije, međutim, ne zna ništa o novčaniku. Petri bi najviše odgovarala košarica s beskonačno mnogo svega, a takvu ne može platiti.
 
 ## Što stane u kućni proračun? {#tema-4-2}
 
-Ako su knjige skuplje, isti dohodak omogućuje manje kupnji. Nacrtajte proračunski pravac za knjige i drugo dobro. Usporedite kako ga mijenja viša cijena knjige, a kako porast dohotka. Kad kupac bira oba dobra i može prilagoditi njihove količine, u unutarnjem optimumu zadnji euro daje jednaku graničnu korisnost u obje uporabe. Taj uvjet zapisujemo kao $\frac{MU_A}{P_A} = \frac{MU_B}{P_B}$.
+Dva kupca ulaze u isti salon automobila, svaki s 10.000 eura. Prvi je spreman 7.000 eura potrošiti na izgled i opremu, a 3.000 na motor. Drugi obrnuto. Obojica imaju isti novac i suočavaju se s istim cijenama, a izlaze s različitim automobilima. Razlika je u njihovim krivuljama indiferencije. Ono što im je zajedničko jest granica onoga što si mogu priuštiti. Tu granicu sada crtamo.
+
+**Proračunski pravac.** Petra tjedno ima 80 eura za hranu i odjeću. Obrok stoji 1 euro, a komad odjeće 2 eura. Ako sav novac potroši na hranu, kupit će 80 obroka. Ako ga potroši na odjeću, kupit će 40 komada. Između toga može birati bilo koju kombinaciju za koju vrijedi
+
+$$P_H \cdot H + P_O \cdot O = I, \qquad 1 \cdot H + 2 \cdot O = 80,$$
+
+gdje je $I$ dohodak, a $P_H$ i $P_O$ cijene. To je **proračunsko ograničenje**, u nekim udžbenicima budžetsko, a na slici ga crtamo kao **proračunski pravac**. Pazite da ga ne zamijenite s funkcijom korisnosti. Funkcija korisnosti govori što Petra želi, a proračunski pravac što si može priuštiti. Nagib pravca je omjer cijena, $P_H / P_O = 1/2$. Za svaki obrok više Petra se mora odreći pola komada odjeće, i to joj ne određuje ukus, nego tržište.
+
+**Cijena i dohodak pomiču pravac na različite načine.** Ako obrok poskupi na 2 eura, Petra za 80 eura može kupiti najviše 40 obroka. Ako pojeftini na 0,5 eura, može kupiti 160. Odjeća pritom stoji isto, pa pravac i dalje siječe okomitu os u točki od 40 komada. Promjena cijene jednog dobra zakreće pravac oko točke na osi drugog dobra. Promjena dohotka radi nešto drugo. Ako Petra umjesto 80 ima 120 eura, može kupiti i više hrane i više odjeće, a omjer cijena ostaje isti. Pravac se pomiče usporedno prema van. Ako ima manje, pomiče se usporedno prema unutra.
+
+**Kad zakon određuje dohodak.** Za većinu ljudi proračunski pravac određuju plaća i cijene. Za neke ga određuje i sud. Kad vjerovnik provodi ovrhu na plaći dužnika, Ovršni zakon u članku 173. određuje koliki dio plaće ostaje dužniku. Taj dio ovisi o vrsti tražbine i o odnosu dužnikove plaće prema prosječnoj neto plaći u Hrvatskoj, a za tražbine uzdržavanja djeteta zaštićeni je dio manji nego za ostale. [Ovršni zakon, pročišćeni tekst](https://www.zakon.hr/z/174/Ovr%C5%A1ni-zakon) U jeziku ovog odsjeka zakonodavac time određuje koliko se dužnikov proračunski pravac smije pomaknuti prema unutra. Ovrha ne mijenja ni cijene ni dužnikove želje, nego samo dohodak. Što će dužnik prestati kupovati, ovisi o njegovim krivuljama indiferencije. Zakonodavac pritom bira između dvaju interesa, vjerovnikova da naplati tražbinu i dužnikova da mu ostane dovoljno za život. Model ne kaže gdje je ta granica pravedna. Kaže samo da se svaka promjena zaštićenog iznosa izravno pretvara u položaj pravca.
+
+**Optimum potrošača.** Sada spojite dvije slike. Mapa indiferencije pokazuje što Petra želi, a proračunski pravac što može. Petra traži košaricu na pravcu koja leži na najvišoj krivulji indiferencije koju pravac još može dosegnuti. To je točka u kojoj pravac dodiruje krivulju, a ne siječe je. Ako pravac krivulju siječe, Petra se može pomaknuti po pravcu i doći na višu krivulju. Kad ga samo dodiruje, više krivulje ne može doseći. Tu je nagib krivulje indiferencije jednak nagibu pravca.
+
+$$MRS = \frac{P_H}{P_O}$$
+
+Za korisnost $U = H \cdot O$, dohodak od 80 eura i cijene od 1 i 2 eura Petra bira 40 obroka i 20 komada odjeće. Provjerite na pravcu da je $40 + 2 \cdot 20 = 80$. U toj točki ona je za još jedan obrok spremna dati pola komada odjeće, a tržište od nje traži upravo pola komada. Kad bi bila spremna dati više nego što traži tržište, kupila bi više hrane. Kad bi bila spremna dati manje, kupila bi manje.
+
+**Isti uvjet, ispričan graničnom korisnošću.** Uvjet optimuma može se reći i jezikom iz prethodnog odsjeka. Posljednji euro potrošen na hranu mora donijeti jednaku graničnu korisnost kao posljednji euro potrošen na odjeću.
+
+$$\frac{MU_H}{P_H} = \frac{MU_O}{P_O}$$
+
+Zašto? Zamislite da posljednji euro za hranu donosi 30 jedinica korisnosti, a posljednji euro za odjeću 20. Petra bi mogla jedan euro premjestiti s odjeće na hranu, izgubiti 20, dobiti 30 i biti na boljem. To čini dok se dva omjera ne izjednače. To je **načelo jednake granične korisnosti po euru**.
+
+::: {.callout-warning}
+## Optimum potrošača nije tržišna ravnoteža
+
+Točku u kojoj proračunski pravac dodiruje krivulju indiferencije neki udžbenici i predavači zovu ravnotežom potrošača. U ovoj knjizi zovemo je **optimumom potrošača**, jer studenti je lako zamijene s tržišnom ravnotežom iz 2. poglavlja. Riječ je o dvije različite stvari (@fig-optimum-ravnoteza). Optimum je izbor *jedne osobe* uz zadane cijene. Petra ne može promijeniti cijenu obroka. Ravnoteža je stanje *cijelog tržišta* u kojem se cijena prilagodila tako da je ponuđena količina jednaka traženoj. U optimumu se dodiruju dvije Petrine crte, krivulja njezinih želja i pravac njezinih mogućnosti. U ravnoteži se sijeku dvije tržišne krivulje, ponuda svih prodavatelja i potražnja svih kupaca. Optimum odgovara na pitanje što ću kupiti po ovoj cijeni. Ravnoteža odgovara na pitanje koja će cijena vrijediti.
+:::
+
+```{r}
+#| label: fig-optimum-ravnoteza
+#| echo: false
+#| fig-cap: "Lijevo optimum jedne potrošačice. Proračunski pravac dodiruje najvišu dostižnu krivulju indiferencije u košarici od 40 obroka i 20 komada odjeće, a cijene su zadane. Desno ravnoteža tržišta iz 2. poglavlja. Ponuda i potražnja sijeku se pri 60 stanova i 600 eura, a cijena je ishod."
+#| fig-width: 6.6
+#| fig-height: 3.7
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Dva grafa jedan uz drugi. Na lijevom padajući proračunski pravac dodiruje izbočenu krivulju indiferencije u točki 40 obroka i 20 komada odjeće, a ispod i iznad su još dvije krivulje. Na desnom se krivulje ponude i potražnje sijeku pri 60 stanova i 600 eura."
+ploce_opt <- c("Optimum potrošača", "Tržišna ravnoteža")
+h <- seq(2, 80, by = 0.25)
+indif <- do.call(rbind, lapply(c(450, 800, 1250), function(u) {
+  d <- data.frame(x = h, y = u / h, razina = u)
+  d[d$y <= 50, ]
+}))
+indif$ploca <- factor(ploce_opt[1], levels = ploce_opt)
+indif$boja <- ifelse(indif$razina == 800, boja_potraznje, "grey60")
+proracun <- data.frame(ploca = factor(ploce_opt[1], levels = ploce_opt), x = 0, xend = 80, y = 40, yend = 0)
+trziste <- data.frame(ploca = factor(ploce_opt[2], levels = ploce_opt),
+                      x = c(0, 0), xend = c(120, 120), y = c(1200, 0) / 24, yend = c(0, 1200) / 24,
+                      boja = c(boja_potraznje, boja_ponude))
+tocke_opt <- data.frame(ploca = factor(ploce_opt, levels = ploce_opt), x = c(40, 60), y = c(20, 25))
+natpisi_opt <- data.frame(ploca = factor(rep(ploce_opt, c(3, 3)), levels = ploce_opt),
+                          x = c(38, 3, 52, 57, 108, 108), y = c(14, 41.5, 27.5, 30, 47, 4),
+                          tekst = c("optimum\n40 obroka, 20 odjeće", "proračunski pravac", "U = 1250",
+                                    "ravnoteža\n60 stanova po 600 €", "Ponuda", "Potražnja"),
+                          hjust = c(1, 0, 0, 1, 1, 1),
+                          boja = c(tinta, boja_proracuna, "grey45", tinta, boja_ponude, boja_potraznje))
+ggplot() +
+  geom_line(data = indif, aes(x, y, group = razina, colour = boja), linewidth = 0.8) +
+  geom_segment(data = proracun, aes(x = x, xend = xend, y = y, yend = yend), colour = boja_proracuna, linewidth = 0.9) +
+  geom_segment(data = trziste, aes(x = x, xend = xend, y = y, yend = yend, colour = boja), linewidth = 0.9) +
+  geom_point(data = tocke_opt, aes(x, y), size = 2.4, colour = tinta) +
+  geom_text(data = natpisi_opt, aes(x, y, label = tekst, hjust = hjust, colour = boja), size = 3, lineheight = 0.95) +
+  facet_wrap(~ploca, scales = "free_x") +
+  scale_colour_identity() +
+  scale_x_continuous(NULL, limits = c(0, NA), expand = c(0, 0)) +
+  scale_y_continuous(NULL, limits = c(0, 50), expand = c(0, 0), breaks = NULL) +
+  tema_knjige() + theme(panel.spacing = unit(1.6, "lines"), axis.text = element_blank())
+```
+
+**Od optimuma do krivulje potražnje.** Sada promijenite jednu okolnost. Neka obrok poskupi s 1 na 2 eura, a dohodak i cijena odjeće ostanu isti. Proračunski pravac zakreće se prema unutra, a Petra nalazi novi optimum. Uz $U = H \cdot O$ to je 20 obroka. Neka zatim obrok pojeftini na 0,5 eura. Pravac se zakreće prema van i Petra kupuje 80 obroka. Uz svaku cijenu ona kupuje drugu količinu hrane. Ako te parove prenesete na novi graf, s cijenom na okomitoj osi i količinom na vodoravnoj, dobit ćete Petrinu krivulju potražnje za hranom (@fig-potraznja). Ovdje vrijedi ponoviti ono što se i na predavanju lako pobrka. Cijena je na okomitoj osi, količina na vodoravnoj. Tako je to od Marshalla naovamo, iako bi matematičar očekivao obrnuto.
+
+```{r}
+#| label: fig-potraznja
+#| echo: false
+#| fig-cap: "Lijevo tri proračunska pravca uz cijenu obroka od 2, 1 i 0,5 eura i tri optimuma s 20, 40 i 80 obroka. Desno isti parovi cijene i količine čine Petrinu krivulju potražnje za hranom."
+#| fig-width: 6.6
+#| fig-height: 3.7
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Lijevo tri proračunska pravca koja polaze iz iste točke od 40 komada odjeće i završavaju na 40, 80 i 160 obroka, s optimumima na visini od 20 komada odjeće. Desno padajuća krivulja potražnje kroz točke 20 obroka po 2 eura, 40 po 1 euro i 80 po 0,5 eura."
+ploce_pot <- c("Tri cijene, tri optimuma", "Petrina potražnja za hranom")
+cijene <- c(2, 1, 0.5)
+pravci <- data.frame(ploca = factor(ploce_pot[1], levels = ploce_pot), x = 0, xend = 80 / cijene, y = 40, yend = 0)
+opt <- data.frame(ploca = factor(ploce_pot[1], levels = ploce_pot), x = 40 / cijene, y = 20,
+                  tekst = c("20", "40", "80"))
+q <- seq(16, 100, by = 0.5)
+pot <- data.frame(ploca = factor(ploce_pot[2], levels = ploce_pot), x = q, y = 40 / q)
+pot_tocke <- data.frame(ploca = factor(ploce_pot[2], levels = ploce_pot), x = 40 / cijene, y = cijene,
+                        tekst = c("2 €, 20 obroka", "1 €, 40 obroka", "0,5 €, 80 obroka"))
+ggplot() +
+  geom_segment(data = pravci, aes(x = x, xend = xend, y = y, yend = yend), colour = boja_proracuna, linewidth = 0.8) +
+  geom_point(data = opt, aes(x, y), size = 2.3, colour = tinta) +
+  geom_text(data = opt, aes(x, y + 2.4, label = tekst), size = 3, colour = tinta) +
+  geom_line(data = pot, aes(x, y), colour = boja_potraznje, linewidth = 0.9) +
+  geom_point(data = pot_tocke, aes(x, y), size = 2.3, colour = tinta) +
+  geom_text(data = pot_tocke, aes(x + c(3, 3, 2), y + c(0.15, 0.15, 0.3), label = tekst), hjust = c(0, 0, 0.5), size = 3, colour = tinta) +
+  geom_text(data = data.frame(ploca = factor(ploce_pot, levels = ploce_pot), x = c(4, 4), y = c(44, 2.75),
+                              tekst = c("odjeća (komada)", "cijena obroka (€)")),
+            aes(x, y, label = tekst), hjust = 0, size = 3, colour = "grey35") +
+  facet_wrap(~ploca, scales = "free") +
+  scale_x_continuous("Hrana (obroka tjedno)", limits = c(0, NA), expand = c(0, 0)) +
+  scale_y_continuous(NULL, limits = c(0, NA), expand = expansion(mult = c(0, 0.08)), labels = function(x) format(x, decimal.mark = ",")) +
+  tema_knjige() + theme(panel.spacing = unit(1.6, "lines"))
+```
+
+Krivulja potražnje iz 2. poglavlja tako dobiva podrijetlo. Svaka njezina točka optimum je potrošača uz jednu cijenu. Tržišna potražnja zbroj je takvih krivulja svih kupaca.
+
+**Dva razloga zašto se kupuje više.** Kad obrok pojeftini, Petra kupuje više hrane iz dva razloga. Prvo, hrana je sada jeftinija u usporedbi s odjećom, pa se isplati jedno zamijeniti drugim. To je **učinak supstitucije**. Drugo, s istih 80 eura Petra sada može kupiti više svega, kao da joj je dohodak porastao. To je **učinak dohotka**. Kod većine dobara oba učinka guraju u istom smjeru, pa kupnja raste. Postoje i dobra kod kojih učinak dohotka gura u suprotnom smjeru. Ekonomisti su, zbog jedne tvrdnje o krumpiru u Irskoj 19. stoljeća, raspravljali i o dobru kojem bi tražena količina rasla s cijenom. Zove se Giffenovo dobro, a uvjerljiv primjer iz stvarnosti gotovo da i nema.
+
+**Kad raste dohodak.** Ako Petra dobije stipendiju i ima 120 umjesto 80 eura, pravac se pomiče usporedno prema van i ona kupuje više i hrane i odjeće. Krivulja koja povezuje dohodak s kupljenom količinom jednog dobra zove se **Engelova krivulja**, prema njemačkom statističaru Ernstu Engelu. Kod normalnih dobara ona raste. Kod inferiornih dobara iz 2. poglavlja, primjerice najjeftinije tjestenine, ona nakon nekog dohotka pada, jer ljudi s većim dohotkom prelaze na bolje. Pazite gdje je obrat. Pada Engelova krivulja, a ne krivulja potražnje. I za inferiorno dobro krivulja potražnje i dalje pada s cijenom.
+
+**Provjerite.** Studentica ima 16 eura za vikend i troši ih na kino i kavu. Ulaznica stoji 4 eura, a kava 2 eura. Granična korisnost prve, druge, treće i četvrte ulaznice iznosi 60, 48, 40 i 24, a prve, druge, treće i četvrte kave 30, 20, 16 i 10. Za svaku jedinicu izračunajte graničnu korisnost po euru. Koliko će kina i koliko kava izabrati ako želi najveću ukupnu korisnost? Provjerite da je potrošila svih 16 eura i da je posljednji euro u obje uporabe donio jednako. Zatim neka kava poskupi na 4 eura. Što će se promijeniti i koji ste od dvaju učinaka upravo vidjeli?
+
+Petra je za udžbenik platila 20 eura. Iz ovog odsjeka znamo da ga je kupila jer joj je posljednji euro potrošen na nj donio barem toliko koliko bi donio drugdje. Ali na samom početku rekla je i nešto više. Bila je spremna platiti 30.
 
 ## Koliko je kupac na dobitku? {#tema-4-3}
 
-Čitatelj je bio spreman platiti 30 eura, a platio je 20. Razlika od 10 eura njegov je **potrošačev probitak**. Što ako je pri kupnji dobio pogrešnu informaciju o izdanju? Pronađite kako hrvatski Zakon o zaštiti potrošača i relevantne direktive EU-a uređuju zavaravajuće oglašavanje, nepoštene odredbe i raskid ugovora sklopljenog na daljinu.
+Na sajmu antikviteta kupac ugleda vazu i odluči da bi za nju dao najviše 100 eura. Prodavač traži 70. Kupac plaća 70 i odlazi s vazom i s osjećajem da je dobio 30 eura. Drugi kupac iste je vaze spreman platiti 40 eura, a prodavač mu nudi drugi primjerak za 80. On ne kupuje. Najviši iznos koji je kupac spreman platiti za neko dobro zove se **spremnost na plaćanje**. Razlika između spremnosti na plaćanje i cijene koju stvarno plati zove se **potrošačev probitak**. U dijelu hrvatskih udžbenika zove se i **potrošačevim viškom** (*consumer surplus*). Petrin probitak iznosi 10 eura, a probitak prvog kupca vaze 30 eura. Drugi kupac nema probitka, jer nije kupio.
+
+**Probitak cijelog tržišta.** Rijetka gramofonska ploča ima četiri moguća kupca. Prvi bi za nju dao 100 eura, drugi 80, treći 70, a četvrti 50. Poredajte ih od najspremnijeg i dobit ćete stepenastu krivulju potražnje. Pri cijeni od 80 eura kupuju dvojica, pri 70 trojica, a pri 50 sva četvorica. Probitak tržišta zbroj je probitaka svih kupaca koji kupuju.
+
+| Cijena (€) | Kupuju | Probitak po kupcima (€) | Ukupni probitak (€) |
+|---:|---:|:---|---:|
+| 80 | 2 | 20 + 0 | 20 |
+| 70 | 3 | 30 + 10 + 0 | 40 |
+| 50 | 4 | 50 + 30 + 20 + 0 | 100 |
+
+: Potrošačev probitak četiriju kupaca ploče {#tbl-ploca}
+
+Kod stepenaste krivulje probitak se računa upravo tako, zbrajanjem po kupcima. Ne računa se formulom za površinu trokuta. Pri cijeni od 50 eura trokut s osnovicom 4 i visinom 50 slučajno daje isti broj, 100, ali pri cijeni od 70 eura dao bi 45 umjesto 40. Na slici probitak je površina između stepenica i cijene (@fig-ploca).
+
+```{r}
+#| label: fig-ploca
+#| echo: false
+#| fig-cap: "Stepenasta krivulja potražnje četiriju kupaca ploče. Pri cijeni od 50 eura probitak svakog kupca je stupac iznad cijene, 50, 30, 20 i 0 eura, ukupno 100 eura."
+#| fig-width: 6
+#| fig-height: 3.9
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Stepenasta krivulja potražnje sa stepenicama na 100, 80, 70 i 50 eura. Vodoravna crta cijene na 50 eura. Iznad nje osjenčani pravokutnici visine 50, 30 i 20 eura."
+spremnost <- c(100, 80, 70, 50)
+step <- data.frame(xmin = 0:3, xmax = 1:4, y = spremnost)
+ggplot() +
+  geom_rect(data = step, aes(xmin = xmin, xmax = xmax, ymin = 50, ymax = y), fill = boja_potraznje, alpha = 0.3) +
+  geom_segment(data = step, aes(x = xmin, xend = xmax, y = y, yend = y), colour = boja_potraznje, linewidth = 0.9) +
+  annotate("segment", x = 1:3, xend = 1:3, y = spremnost[-1], yend = spremnost[-4], colour = boja_potraznje, linewidth = 0.9) +
+  annotate("segment", x = 0, xend = 5, y = 50, yend = 50, colour = tinta, linewidth = 0.7) +
+  annotate("text", x = 0.5 + 0:2, y = (50 + spremnost[1:3]) / 2, label = c("50 €", "30 €", "20 €"), size = 3.2, colour = tinta) +
+  annotate("text", x = 4.95, y = 54, label = "cijena 50 €", hjust = 1, size = 3.2, colour = tinta) +
+  annotate("text", x = 0.5 + 0:3, y = spremnost + 4, label = paste0(c("prvi", "drugi", "treći", "četvrti"), " ", spremnost, " €"), size = 2.9, colour = boja_potraznje) +
+  scale_x_continuous("Kupljene ploče", limits = c(0, 5), breaks = 0:5, expand = c(0, 0)) +
+  scale_y_continuous("Spremnost na plaćanje i cijena (€)", limits = c(0, 115), breaks = seq(0, 100, 20), expand = c(0, 0)) +
+  tema_knjige()
+```
+
+**Kad je kupaca mnogo.** Udžbenik iz rimskog prava ne traži četvero, nego stotine studenata. Neka spremnost na plaćanje, poredana od najvišeg prema najnižem, prati pravac $P = 40 - Q/10$, gdje je $Q$ broj primjeraka koji se prodaju u semestru. Stepenica ima toliko da se stopi u pravac, i probitak postaje trokut. Pri cijeni od 20 eura kupuje se 200 primjeraka, a probitak svih kupaca iznosi
+
+$$\tfrac{1}{2} \cdot 200 \cdot (40 - 20) = 2.000 \text{ eura.}$$
+
+Sada neka cijena padne na 15 eura. Kupuje se 250 primjeraka. Probitak raste iz dva izvora (@fig-pad-cijene). Dvjesto studenata koji bi kupili i po 20 eura sada plaća 5 eura manje, što im donosi 1.000 eura. Pedeset novih kupaca, koji po 20 eura ne bi kupili, sada kupuje i dobiva trokut od $\tfrac{1}{2} \cdot 50 \cdot 5 = 125$ eura. Ukupni je probitak 3.125 eura.
+
+```{r}
+#| label: fig-pad-cijene
+#| echo: false
+#| fig-cap: "Kad cijena udžbenika padne s 20 na 15 eura, potrošačev probitak raste s 2.000 na 3.125 eura. Pravokutnik od 1.000 eura pripada kupcima koji bi kupili i po staroj cijeni, a mali trokut od 125 eura novim kupcima."
+#| fig-width: 6
+#| fig-height: 4.2
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Padajući pravac potražnje od 40 eura do 400 primjeraka. Trokut probitka iznad cijene od 20 eura do 200 primjeraka. Ispod njega pravokutnik između 15 i 20 eura do 200 primjeraka i mali trokut od 200 do 250 primjeraka."
+ggplot() +
+  annotate("polygon", x = c(0, 200, 0), y = c(40, 20, 20), fill = boja_potraznje, alpha = 0.25) +
+  annotate("rect", xmin = 0, xmax = 200, ymin = 15, ymax = 20, fill = boja_ponude, alpha = 0.35) +
+  annotate("polygon", x = c(200, 250, 200), y = c(20, 15, 15), fill = boja_isticanja, alpha = 0.45) +
+  annotate("segment", x = 0, xend = 400, y = 40, yend = 0, colour = boja_potraznje, linewidth = 0.9) +
+  annotate("segment", x = 0, xend = 400, y = 20, yend = 20, colour = tinta, linetype = "dashed") +
+  annotate("segment", x = 0, xend = 400, y = 15, yend = 15, colour = tinta) +
+  annotate("segment", x = c(200, 250), xend = c(200, 250), y = 0, yend = c(20, 15), linetype = "dotted", colour = tinta) +
+  annotate("text", x = 55, y = 25, label = "probitak pri 20 €\n2.000 €", size = 3.1, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 100, y = 17.5, label = "stari kupci, 1.000 €", size = 3.1, colour = tinta) +
+  annotate("segment", x = 222, xend = 260, y = 17.6, yend = 25, colour = tinta, linewidth = 0.3) +
+  annotate("text", x = 262, y = 25.5, label = "novi kupci, 125 €", hjust = 0, size = 3.1, colour = tinta) +
+  annotate("text", x = 395, y = 21.2, label = "cijena 20 €", hjust = 1, size = 3.1, colour = tinta) +
+  annotate("text", x = 395, y = 13.8, label = "cijena 15 €", hjust = 1, size = 3.1, colour = tinta) +
+  annotate("text", x = 330, y = 9.5, label = "Potražnja", hjust = 0, size = 3.4, fontface = "bold", colour = boja_potraznje) +
+  scale_x_continuous("Prodani primjerci u semestru", limits = c(0, 400), breaks = seq(0, 400, 50), expand = c(0, 0)) +
+  scale_y_continuous("Cijena (€)", limits = c(0, 42), breaks = seq(0, 40, 5), expand = c(0, 0)) +
+  tema_knjige()
+```
+
+Probitak je mjera koju ne vidite ni na jednom računu. Blagajna bilježi 20 eura, a ne 30 koje je Petra bila spremna platiti. Zato ga ekonomisti procjenjuju posredno, iz krivulje potražnje. A krivulja potražnje, kako smo vidjeli u 4.2, nastaje iz kupčevih želja i iz onoga što kupac zna o proizvodu.
+
+**Probitak počiva na onome što kupac zna.** Pretpostavite da je prodavač Petri prešutio da u udžbeniku nedostaje pedeset stranica ili da je riječ o izdanju koje ne prati važeće gradivo. Petra je bila spremna dati 30 eura za knjigu kakvu je zamišljala. Za knjigu kakva jest možda ne bi dala ni 10. Njezin probitak od 10 eura pretvara se u gubitak, a da cijena nije porasla ni za cent. Model iz 4.1 pretpostavlja da potrošač zna što kupuje. Pravo zaštite potrošača veliki dio svojih pravila posvećuje upravo situacijama u kojima to nije točno.
+
+Zakon o zaštiti potrošača zabranjuje nepoštenu poslovnu praksu, a članak 35. stavak 1. smatra zavaravajućom praksu koja sadrži netočne informacije ili na drugi način dovodi ili je vjerojatno da će dovesti prosječnog potrošača u zabludu, tako da donese odluku o kupnji koju inače ne bi donio. Mjerilo je dakle upravo odluka o kupnji, točka na krivulji potražnje. Članak 53. smatra nepoštenom ugovornu odredbu o kojoj se nije pojedinačno pregovaralo ako protivno načelu savjesnosti i poštenja uzrokuje znatnu neravnotežu u pravima i obvezama stranaka na štetu potrošača, a prema članku 59. takva je odredba ništetna. Kod ugovora sklopljenih na daljinu i izvan poslovnih prostorija potrošač prema članku 79. i sljedećima ima pravo jednostrano raskinuti ugovor u roku od 14 dana bez navođenja razloga. [Zakon o zaštiti potrošača, NN 19/22, 59/23](https://informator.hr/zakoni/496887-zakon-o-zastiti-potrosaca); [gov.hr, Prava potrošača pri kupovini na daljinu](https://gov.hr/hr/prava-potrosaca-pri-kupovini-na-daljinu-ili-izvan-poslovnih-prostorija/566)
+
+Posljednje pravilo ima jasnu ekonomsku logiku. Tko kupuje putem interneta, ne može knjigu prelistati prije plaćanja. Njegova spremnost na plaćanje oblikuje se na temelju opisa i slike, pa je vjerojatnost da se prevari veća nego u knjižari. Rok od 14 dana omogućuje mu da spremnost na plaćanje provjeri nakon što proizvod vidi. Pravo mu time vraća informaciju koju je kupac u trgovini imao prije kupnje. Trošak toga snosi trgovac, koji mora primiti vraćenu robu, i dio tog troška vjerojatno će se vratiti kupcima kroz cijenu. Koliki dio, ovisi o elastičnostima iz 3. poglavlja.
+
+**Probitak koji je netko uzeo.** Zamislite sada da su se svi izdavači udžbenika dogovorili da cijenu podignu s 20 na 25 eura. Kartel je zabranjen, kao što ćete vidjeti u [6. poglavlju](06.qmd#tema-6-4). Ali što ostaje kupcima? Uz potražnju $P = 40 - Q/10$ pri 25 eura kupuje se 150 primjeraka. Kupci gube dva dijela probitka. Prvih 150 kupaca plaća po 5 eura više, ukupno 750 eura. Taj iznos nije nestao, nego je prešao izdavačima. Pedeset kupaca koji bi knjigu kupili po 20 eura, a po 25 je ne kupuju, gubi trokut od $\tfrac{1}{2} \cdot 50 \cdot 5 = 125$ eura. Taj iznos nije prešao nikome. To je trokut koji će se u 6. poglavlju zvati mrtvim teretom.
+
+Zakon o postupcima naknade štete zbog povreda prava tržišnog natjecanja (NN 69/17) daje oštećeniku pravo na potpunu naknadu štete (članak 5. stavak 1.). Razliku između cijene koja je stvarno plaćena i cijene koja bi bila plaćena da povrede nije bilo zove **prekomjernom cijenom** (članak 3. točka 21.). Za kartel zakon u članku 5. stavku 3. predmnijeva da je šteta nastala, a štetnik može dokazivati suprotno. [Zakon o postupcima naknade štete zbog povreda prava tržišnog natjecanja](https://www.zakon.hr/z/929/zakon-o-postupcima-naknade-%C5%A1tete-zbog-povreda-prava-tr%C5%BEi%C5%A1nog-natjecanja) Pravokutnik od 750 eura gotovo je izravno prekomjerna cijena koju su platili kupci. Trokut od 125 eura teže je naplatiti. Pedeset studenata koji knjigu nisu kupili nemaju račun kojim bi dokazali da su je htjeli kupiti, a model kaže da su ipak nešto izgubili. Taj se jaz između ekonomske štete i štete koju je moguće dokazati na sudu vraća u svakom predmetu naknade.
+
+**Provjerite.** Pri cijeni od 70 eura za ploču iz tablice izračunajte probitak svakog kupca. Zatim neka cijena padne na 30 eura. Koliko probitka dobivaju stari kupci, a koliko novi? Za udžbenik izračunajte probitak pri cijeni od 10 eura i rastavite porast u odnosu na 20 eura na pravokutnik i trokut. Na kraju napišite dvije rečenice za tužbu kupaca protiv kartela iz primjera. U prvoj navedite koliki iznos tražite i za koju skupinu kupaca. U drugoj recite koji biste podatak trebali da biste zahtijevali i trokut od 125 eura.
+
+Petra je dobila 10 eura. Što je dobio prodavač? Da bismo to znali, nije dovoljno znati cijenu. Treba nam i ono što ga je knjiga stajala.
 
 ## Što od prodaje ostaje knjižari? {#tema-4-4}
 
-Za probitak knjižare treba nam i trošak prodaje dodatnog primjerka. U modelu je **proizvođačev probitak** za tu jedinicu razlika između cijene i graničnog troška. Na grafu zbroj takvih razlika odgovara površini između krivulje ponude i cijene. Dodajte probitak kupaca da biste dobili ukupni probitak. Kod spora zbog povrede ugovora posebno obrazložite koje biste troškove i prihode uzeli u obzir pri procjeni izmakle koristi (*lucrum cessans*).
+Četiri krojačice šivaju istu svečanu haljinu po narudžbi. Zbog različite opreme i iskustva trošak izrade jedne haljine nije im jednak. Prvoj iznosi 500 eura, drugoj 600, trećoj 800, a četvrtoj 900. Najmanji iznos za koji je prodavatelj spreman prodati jedinicu zove se **spremnost na prodaju**, i ona je jednaka trošku te jedinice. Poredajte krojačice od najjeftinije i dobit ćete stepenastu krivulju ponude, zrcalnu sliku stepenica kupaca ploče.
+
+Ako se haljina prodaje za 800 eura, šivaju prve tri. Prva zarađuje 300 eura iznad svog troška, druga 200, a treća ništa, jer joj je svejedno šiva li ili ne. Razlika između cijene i troška jedinice zove se **proizvođačev probitak** ili proizvođačev višak (*producer surplus*). Pri cijeni od 800 eura ukupno iznosi 500 eura. Pri cijeni od 900 eura šivaju sve četiri, a probitak iznosi $400 + 300 + 100 + 0 = 800$ eura. Pri cijeni od 500 eura nitko nema probitka, jer prva krojačica tek pokriva trošak.
+
+| Cijena (€) | Šivaju | Probitak po krojačicama (€) | Ukupni probitak (€) |
+|---:|---:|:---|---:|
+| 500 | 1 | 0 | 0 |
+| 600 | 2 | 100 + 0 | 100 |
+| 800 | 3 | 300 + 200 + 0 | 500 |
+| 900 | 4 | 400 + 300 + 100 + 0 | 800 |
+
+: Proizvođačev probitak četiriju krojačica {#tbl-haljina}
+
+**Probitak nije prihod ni dobit.** Proizvođačev probitak lako je zamijeniti s dvjema drugim veličinama. Prihod prve krojačice pri cijeni od 800 eura iznosi 800 eura, a probitak 300. Razlika je trošak izrade, tkanina i sati rada. Probitak nije ni dobit. Krojačica plaća najam radionice i otplatu šivaćeg stroja i kad ne šiva. Ti se troškovi ne mijenjaju s brojem haljina, pa ne ulaze u trošak dodatne haljine. Ulaze u dobit. U 5. poglavlju razlikovat ćete takve fiksne troškove od graničnog troška dodatne jedinice, i tek tada će biti jasno zašto probitak može biti pozitivan dok poduzeće posluje s gubitkom.
+
+**Probitak knjižare.** Vratimo se udžbeniku. Na tržištu rabljenih i novih primjeraka prodavatelja je mnogo, a spremnost na prodaju raste s količinom, jer se uz višu cijenu isplati prodati i primjerke koji bi inače ostali na polici. Neka ponuda prati pravac $P = 10 + Q/20$. Izjednačite je s potražnjom $P = 40 - Q/10$ i dobit ćete ravnotežu od 200 primjeraka po 20 eura, upravo cijenu koju je platila Petra. Na slici je potrošačev probitak trokut iznad cijene, a proizvođačev trokut ispod nje (@fig-ukupni).
+
+$$\text{potrošačev probitak} = \tfrac{1}{2} \cdot 200 \cdot (40 - 20) = 2.000 \text{ €}, \qquad \text{proizvođačev probitak} = \tfrac{1}{2} \cdot 200 \cdot (20 - 10) = 1.000 \text{ €}$$
+
+```{r}
+#| label: fig-ukupni
+#| echo: false
+#| fig-cap: "Tržište udžbenika u ravnoteži, 200 primjeraka po 20 eura. Potrošačev probitak od 2.000 eura je trokut iznad cijene, a proizvođačev od 1.000 eura trokut ispod nje. Zajedno čine ukupni probitak od 3.000 eura."
+#| fig-width: 6
+#| fig-height: 4.2
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Padajuća potražnja od 40 eura i rastuća ponuda od 10 eura sijeku se pri 200 primjeraka i 20 eura. Iznad cijene osjenčan trokut potrošačeva probitka, ispod cijene trokut proizvođačeva probitka."
+ggplot() +
+  annotate("polygon", x = c(0, 200, 0), y = c(40, 20, 20), fill = boja_potraznje, alpha = 0.3) +
+  annotate("polygon", x = c(0, 200, 0), y = c(10, 20, 20), fill = boja_ponude, alpha = 0.3) +
+  annotate("segment", x = 0, xend = 400, y = 40, yend = 0, colour = boja_potraznje, linewidth = 0.9) +
+  annotate("segment", x = 0, xend = 400, y = 10, yend = 30, colour = boja_ponude, linewidth = 0.9) +
+  annotate("segment", x = 200, xend = 200, y = 0, yend = 20, linetype = "dotted", colour = tinta) +
+  annotate("point", x = 200, y = 20, size = 2.4, colour = tinta) +
+  annotate("text", x = 60, y = 26, label = "potrošačev\nprobitak 2.000 €", size = 3.1, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 60, y = 16.6, label = "proizvođačev\nprobitak 1.000 €", size = 3.1, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 210, y = 21.5, label = "ravnoteža, 200 po 20 €", hjust = 0, size = 3.1, colour = tinta) +
+  annotate("text", x = 390, y = 31.5, label = "Ponuda", hjust = 1, size = 3.4, fontface = "bold", colour = boja_ponude) +
+  annotate("text", x = 330, y = 9.5, label = "Potražnja", hjust = 0, size = 3.4, fontface = "bold", colour = boja_potraznje) +
+  scale_x_continuous("Prodani primjerci u semestru", limits = c(0, 400), breaks = seq(0, 400, 50), expand = c(0, 0)) +
+  scale_y_continuous("Cijena (€)", limits = c(0, 42), breaks = seq(0, 40, 5), expand = c(0, 0)) +
+  tema_knjige()
+```
+
+**Ukupni probitak.** Zbroj potrošačeva i proizvođačeva probitka zove se **ukupni probitak** i mjeri koliko svi sudionici zajedno dobivaju od razmjene. Ovdje iznosi 3.000 eura. Pokušajte ga povećati. Ako bi se prodalo samo 150 primjeraka, izostale bi razmjene u kojima je kupac knjigu vrednovao više nego što je prodavatelja stajala, pa bi ukupni probitak bio manji. Ako bi se nekako prodalo 250 primjeraka, posljednjih pedeset prodalo bi se kupcima koji ih vrednuju manje nego što stoji njihova prodaja, i ukupni bi probitak opet pao. Najveći je upravo pri ravnotežnoj količini. To je ono što je 2. poglavlje zvalo učinkovitošću u uskom smislu.
+
+Ta tvrdnja ima dvije ograde koje pravnik mora znati izgovoriti, i uz njih jedan podsjetnik. Prvo, vrijedi samo na konkurentnom tržištu, gdje nijedan prodavatelj ne može sam odrediti cijenu. U 6. poglavlju vidjet ćete što se događa kad može. Drugo, vrijedi samo ako cijeli trošak i cijelu korist razmjene snose kupac i prodavatelj. Kad dio troška snosi netko treći, susjed tvornice ili grad koji čisti ulicu, ravnoteža više nije najbolja, i time se bavi 7. poglavlje. Podsjetnik je ovaj. Ukupni probitak zbraja eure, a ne pita čiji su. Tisuću eura kod bogatog izdavača i tisuću eura kod siromašnog studenta u njemu vrijede jednako. Benthamovo je pitanje bilo koliko zakon povećava ukupnu sreću. Pravnik će dodati pitanje kome.
+
+**Izmakla korist i proizvođačev probitak.** Distributer je knjižari ugovorom obećao isporučiti 100 primjeraka udžbenika do početka semestra i nije ih isporučio. Knjižara ih je mogla prodati po 20 eura. Koliku naknadu može tražiti? Zakon o obveznim odnosima razlikuje običnu štetu, kojom se umanjuje imovina, od izmakle koristi, kojom se sprječava njezino povećanje (članak 1046.), a oštećenik ima pravo na naknadu i jedne i druge (članak 1089. stavak 1.). [ZOO, pročišćeni tekst](https://www.zakon.hr/z/75/Zakon-o-obveznim-odnosima) Izmakla korist nije prihod od 2.000 eura koji knjižara nije ostvarila. Knjižara bi za te primjerke platila nabavnu cijenu i snosila trošak prodaje, a te je troškove zbog neisporuke uštedjela. Ako je trošak svakog primjerka 12 eura, izmakla korist iznosi $100 \cdot (20 - 12) = 800$ eura. To je upravo proizvođačev probitak na tih sto primjeraka. Najam prostora knjižara bi platila i da je knjige dobila, pa ga u izmaklu korist ne uračunavamo. Pitanje koje troškove sud smije odbiti i kako se utvrđuje što bi se dogodilo da je ugovor ispunjen pravno je pitanje. Ekonomija pomaže ne pomiješati prihod s probitkom.
+
+**Provjerite.** Pri cijeni haljine od 600 eura izračunajte probitak svake krojačice. Zatim neka druga krojačica kupi novi stroj i trošak joj padne na 550 eura. Za koliko raste ukupni proizvođačev probitak pri cijeni od 800 eura? Za tržište udžbenika izračunajte ukupni probitak kad se prodaje samo 150 primjeraka po 25 eura, kao u primjeru kartela. Koliko pripada kupcima, koliko prodavateljima i koliko je nestalo? Na kraju za knjižaru iz primjera s distributerom recite kako bi se izmakla korist promijenila da je knjižara dio primjeraka mogla nabaviti od drugog dobavljača po 15 eura.
+
+## Bilješka za spis {.unnumbered}
+
+Odvjetnica zastupa udrugu studenata koja razmatra tužbu protiv izdavača udžbenika nakon što je AZTN utvrdio da su se dogovorili o cijeni. Napišite joj bilješku od najviše jedne stranice. U prvom odlomku objasnite razliku između prekomjerne cijene koju su studenti platili i probitka studenata koji udžbenik zbog više cijene nisu kupili te izračunajte oba iznosa na brojevima iz 4.3. U drugom odlomku navedite odredbe Zakona o postupcima naknade štete zbog povreda prava tržišnog natjecanja na koje biste se pozvali i što vam predmnjeva iz članka 5. stavka 3. olakšava, a što ne rješava. U trećem recite koji vam podatak o stvarnom tržištu nedostaje da biste procijenili cijenu koja bi se plaćala bez kartela. U cijeloj bilješci odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju propisa.
+
+**Što još ne znamo.** U ovom poglavlju trošak knjižare i krojačica bio je zadan, 12 eura po primjerku i od 500 do 900 eura po haljini. Odakle ti brojevi? Zašto bi četvrtoj krojačici haljina stajala više nego prvoj i zašto bi trošak dodatnog primjerka rastao s količinom? Odgovor leži u tome kako se kombiniraju rad, oprema i vrijeme. S njim počinje 5. poglavlje.
+
+**Izvori za ovo poglavlje.** Ekonomski dio slijedi Pindyck i Rubinfeld, poglavlja 3, 4 i 9, i Samuelson i Nordhaus, poglavlje 5. Nazivi slijede raniju praksu ove knjige, uz probitak kao glavni i višak kao usporedni naziv, i prije objave ih treba usporediti s hrvatskim izdanjima tih udžbenika. Brojevi o Petri, čašama vode, ploči, krojačicama i udžbeniku zamišljeni su radi računa. Pravni navodi provjereni su 5. prosinca 2026. prema pročišćenim tekstovima na mrežnim stranicama zakon.hr i informator.hr i čekaju pravnu recenziju. Članci 1046. i 1089. ZOO-a te članak 173. Ovršnog zakona prepričani su bez navoda iznosa i treba ih usporediti s važećim tekstom u Narodnim novinama.
