@@ -1,17 +1,242 @@
 # Sudnica ili škola?
 
-Grad ima dovoljno novca za novu sudnicu ili za obnovu škole. U proračunu piše koliko sudnica stoji. Kako procijeniti ono čega se grad odrekao?
+Četvrtak je, 3. prosinca 2026. Gradsko vijeće sutra raspravlja nacrt proračuna za 2027. godinu, a vi ste pravnica u gradskoj upravi kojoj je pročelnica na stol stavila jedan spis. Grad je prije nekoliko godina od države dobio staru vojarnu s pet paviljona. Zgrade stoje prazne. Osnovna škola u susjedstvu radi u dvije smjene, pa djeca naizmjence dolaze ujutro i poslijepodne. Općinski sud u istom gradu ima premalo raspravnih dvorana, i stranke na prvo ročište čekaju više od godinu dana. Ministarstvo pravosuđa pita bi li grad dio vojarne prepustio za nove sudnice.
+
+U nacrtu proračuna obnova paviljona za školu stoji 3,2 milijuna eura. Uz stavku o zgradama netko je olovkom dopisao da one grad ne stoje ništa jer su već njegove. Pročelnica vas pita dvije stvari. Je li ta bilješka točna? I kako vijeću objasniti što grad dobiva, a čega se odriče, ako paviljone dade školi, sudu ili obama?
+
+Ni na jedno od tih pitanja ne odgovara samo pravo. Pravo kaže tko o vojarni smije odlučiti i po kojem postupku. Ono ne kaže koliko učionica grad gubi za svaku sudnicu ni je li zgrada doista besplatna. Za to vam treba nekoliko ekonomskih pojmova i jedan crtež. Ovo poglavlje ih uvodi redom kojim ćete ih trebati. Prvo pojam izbora i njegove cijene, zatim način na koji pravila mijenjaju odluke ljudi, i na kraju metodu kojom ekonomisti razlikuju ono što znaju od onoga što žele.
+
+**Kako čitati ovu knjigu.** Svako poglavlje počinje spisom, dakle odlukom koju netko mora donijeti i za koju mu propis nije dovoljan. Pojmove uvodimo tek kad zatrebaju za odgovor. Brojevi u primjerima su mali i najčešće zamišljeni, da biste ih mogli izračunati napamet. Kad je broj stvaran, uz njega stoji izvor i godina. Uz svaki propis navodimo članak i poveznicu, a na kraju poglavlja piše kada je navod provjeren. Propisi se mijenjaju. Prije nego što se na neki od njih pozovete u stvarnom predmetu, otvorite važeći tekst.
+
+```{r}
+#| label: postavke-01
+#| include: false
+library(ggplot2)
+tinta <- "#2b2b2b"
+boja_granice <- "#226657"
+boja_naglaska <- "#94521e"
+boja_propisa <- "#b5442f"
+tema_knjige <- function() {
+  theme_minimal(base_size = 11) +
+    theme(legend.position = "none", panel.grid.minor = element_blank(),
+          plot.background = element_rect(fill = "transparent", colour = NA),
+          panel.background = element_rect(fill = "transparent", colour = NA),
+          strip.text = element_text(colour = tinta, face = "bold", hjust = 0),
+          plot.margin = margin(6, 16, 6, 6),
+          text = element_text(colour = tinta))
+}
+```
 
 ## Čega se grad odriče kad bira? {#tema-1-1}
 
-Oskudnost se u gradskom proračunu vidi i bez formule. I sudnica i škola traže radnike, zemljište i novac. Ako grad izabere sudnicu, korist od najbolje propuštene mogućnosti, ovdje obnove škole, njezin je **oportunitetni trošak**. Granica proizvodnih mogućnosti (PPF) pokazuje koje su kombinacije dvaju dobara dostižne uz raspoložive resurse. I poduzeće i grad moraju odlučiti što proizvesti, kako i za koga.
+Zrak u predavaonici nitko ne dijeli i nitko za njega ne plaća. Ima ga dovoljno za sve, i kad jedan student udahne više, drugome ne ostaje manje. Takva dobra zovemo **slobodnim dobrima**. Paviljoni u vojarni nisu takvi. Svaka prostorija koju dobije sud više nije na raspolaganju školi. Kad dobra nema dovoljno da svi dobiju koliko žele, ono je **ekonomsko dobro**, a stanje u kojem ga nema dovoljno zove se **oskudnost**. Gotovo sve što pravnik susreće u spisima ekonomsko je dobro. Zemljište, novac u proračunu, sati rada sudaca, pa i vrijeme samih stranaka.
+
+Zrak je dobar primjer i zato što pokazuje da granica nije zauvijek povučena. U predavaonici ga ima dovoljno. U gradu s gustim prometom čistog zraka nema dovoljno za sve, i tko ga onečišćuje, uzima ga drugima. Čim se to dogodi, i zrak postaje ekonomsko dobro, a pravo počinje pisati pravila o tome tko ga smije trošiti. Tim ćete se spisom baviti u 7. poglavlju.
+
+Iz oskudnosti slijedi definicija koju je britanski ekonomist Lionel Robbins zapisao 1932. i koja se i danas citira. **Ekonomija** je znanost o tome kako ljudi biraju kad sredstva kojima raspolažu imaju više mogućih uporaba, a nisu dovoljna za sve. Primijetite da u definiciji nema novca, tržišta ni poduzeća. Ekonomija počinje svugdje gdje netko mora birati jer ne može imati sve. Gradsko vijeće koje dijeli paviljone suočava se s istim problemom kao student koji dijeli večer između učenja i izlaska.
+
+**Izbor ima cijenu.** Svaki izbor znači odricanje. Ako grad paviljone dade školi, odrekao se sudnica. Ako ih dade sudu, odrekao se učionica. Vrijednost najbolje mogućnosti koje se odričete kad birate zove se **oportunitetni trošak**. Riječ najbolje je važna. Grad s vojarnom može učiniti mnogo toga. Može je prodati, srušiti, dati udrugama ili ostaviti praznom. Oportunitetni trošak škole nije zbroj svih tih mogućnosti, nego vrijednost one jedne koja bi bila najbolja da škole nema.
+
+Sada se vratite bilješci na margini proračuna. Zgrade grad doista ne stoje ni eura na računu, jer ih je već dobio. Ali grad ih je mogao prodati. Pretpostavite da je sudski vještak tržišnu vrijednost vojarne procijenio na 4 milijuna eura. Grad koji paviljone obnovi za školu ne plaća samo 3,2 milijuna za radove. Odriče se i 4 milijuna koje bi dobio prodajom. Ekonomist zato kaže da škola grad stoji 7,2 milijuna eura, a ne 3,2. Prvi iznos vidi se u proračunu. Drugi se ne vidi nigdje, a jednako je stvaran. Bilješka na margini zamijenila je trošak koji se plaća s troškom koji se propušta, i to je pogreška koju ćete u spisima sretati često. Zemljište u vlasništvu općine, poslovni prostor u kojem radi vlastita tvrtka, vrijeme koje vlasnik obrta ulaže u svoj posao. Ništa od toga nije besplatno samo zato što nitko ne ispostavlja račun.
+
+Zakon je ovu pogrešku djelomično već ispravio. Prema članku 391. stavku 1. Zakona o vlasništvu i drugim stvarnim pravima nekretnine u vlasništvu jedinice lokalne samouprave mogu se otuđiti samo na osnovi javnog natječaja i uz naknadu utvrđenu prema tržišnoj cijeni, ako zakonom nije drukčije određeno. [Zakon o vlasništvu i drugim stvarnim pravima](https://www.zakon.hr/z/241/Zakon-o-vlasnistvu-i-drugim-stvarnim-pravima) Zakonodavac je time gradu zabranio da se pravi kako vojarna nema cijenu. Stavak 2. istog članka dopušta iznimku kad nekretninu stječe Republika Hrvatska ili druga jedinica samouprave, ako je to u interesu i cilju općega gospodarskog i socijalnog napretka građana. Grad bi, dakle, ministarstvu možda smio prepustiti paviljone i bez natječaja i ispod tržišne cijene. Oportunitetni trošak time ne nestaje. Samo ga više ne pokazuje cijena u ugovoru, pa ga vijeće mora izračunati samo.
+
+**Granica proizvodnih mogućnosti.** Pogledajmo sada pet paviljona izbliza. Nisu jednaki. Prvi ima velike dvorane s visokim stropom, a malo prozora. U njemu stanu četiri sudnice, ali samo dvije učionice po propisanim mjerilima. Posljednji je podijeljen na mnogo svijetlih soba srednje veličine, idealnih za razrede, a nijedna nije dovoljno velika za raspravu s više stranaka. U svakom paviljonu možete urediti ili sudnice ili učionice.
+
+| Paviljon | Sudnica ako ide sudu | Učionica ako ide školi | Učionica izgubljenih po sudnici |
+|:---|---:|---:|---:|
+| 1. velike dvorane | 4 | 2 | 0,5 |
+| 2. | 4 | 4 | 1 |
+| 3. | 4 | 6 | 1,5 |
+| 4. | 4 | 8 | 2 |
+| 5. svijetle sobe | 4 | 10 | 2,5 |
+| Ukupno | 20 | 30 | |
+
+: Što se može urediti u pet paviljona vojarne {#tbl-paviljoni tbl-colwidths="[30,22,24,24]"}
+
+Ako sve paviljone dobije škola, grad ima 30 učionica i nijednu sudnicu. Ako sud zatraži četiri sudnice, razuman će grad dati prvi paviljon, jer se u njemu gubi najmanje učionica. Sud ima 4 sudnice, škola 28 učionica. Za sljedeće četiri sudnice grad daje drugi paviljon i ostaje s 24 učionice. Svaki idući korak skuplji je od prethodnog, jer za sud preostaju paviljoni koji su sve bolji za školu. Kad dođete do petog, četiri sudnice stoje deset učionica.
+
+Nanesite te kombinacije na sliku i spojite ih. Dobit ćete crtu koju ekonomisti zovu **granica proizvodnih mogućnosti** (PPF, od engleskog *production possibility frontier*). Ona pokazuje najveći broj učionica koji grad može imati uz svaki zadani broj sudnica, ako sve raspoložive prostorije iskoristi najbolje što zna (@fig-granica-mogucnosti).
+
+```{r}
+#| label: fig-granica-mogucnosti
+#| echo: false
+#| fig-cap: "Granica proizvodnih mogućnosti vojarne. Točka A (8 sudnica i 24 učionice) leži na granici. Točka B iz nacrta proračuna daje isti broj sudnica, ali samo 12 učionica, jer sudu dodjeljuje paviljone najprikladnije za školu. Točka C nije dostižna s pet paviljona."
+#| fig-width: 6
+#| fig-height: 4.2
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Izlomljena crta koja pada od 30 učionica i nula sudnica do nula učionica i 20 sudnica, sve strmije kako broj sudnica raste. Točka A na crti kod 8 sudnica i 24 učionice, točka B ispod crte kod 8 sudnica i 12 učionica, točka C iznad crte kod 12 sudnica i 24 učionice."
+granica <- data.frame(sudnice = c(0, 4, 8, 12, 16, 20), ucionice = c(30, 28, 24, 18, 10, 0))
+ggplot(granica, aes(sudnice, ucionice)) +
+  geom_area(fill = boja_granice, alpha = 0.10) +
+  geom_line(linewidth = 0.9, colour = boja_granice) +
+  geom_point(size = 1.8, colour = boja_granice) +
+  annotate("segment", x = c(12, 16), xend = c(16, 16), y = c(18, 18), yend = c(18, 10),
+           linetype = "dotted", colour = tinta) +
+  annotate("text", x = 16.4, y = 14.5, label = "4 sudnice više\nstoje 8 učionica", hjust = 0,
+           size = 3, lineheight = 0.95, colour = tinta) +
+  annotate("point", x = 8, y = 24, size = 2.6, colour = tinta) +
+  annotate("text", x = 7.4, y = 25.6, label = "A", fontface = "bold", size = 3.6, colour = tinta) +
+  annotate("point", x = 8, y = 12, size = 2.6, shape = 21, fill = "white", colour = boja_propisa, stroke = 1) +
+  annotate("text", x = 8.7, y = 12, label = "B  nacrt proračuna", hjust = 0, size = 3.2, colour = boja_propisa) +
+  annotate("segment", x = 8, xend = 8, y = 13.2, yend = 22.8, arrow = arrow(length = unit(0.07, "inches")),
+           colour = tinta) +
+  annotate("point", x = 12, y = 24, size = 2.6, shape = 4, stroke = 1.1, colour = tinta) +
+  annotate("text", x = 12.7, y = 24.8, label = "C  nedostižno", hjust = 0, size = 3.2, colour = tinta) +
+  annotate("text", x = 3, y = 6, label = "dostižne\nkombinacije", size = 3.2, lineheight = 0.95,
+           colour = boja_granice, fontface = "bold") +
+  scale_x_continuous("Sudnice (broj)", limits = c(0, 22), breaks = seq(0, 20, 4), expand = c(0, 0)) +
+  scale_y_continuous("Učionice (broj)", limits = c(0, 32), breaks = seq(0, 30, 6), expand = c(0, 0)) +
+  tema_knjige()
+```
+
+Sa slike se mogu pročitati četiri stvari, i svaka je pravniku korisna.
+
+Prvo, **točke na granici dostižne su, a točke izvan nje nisu.** Točka C, 12 sudnica i 24 učionice, ne može se ostvariti s pet paviljona, ma kako ih rasporedili. Prijedlog koji obećava i jedno i drugo u tom opsegu obećava nešto što zgrade ne mogu dati.
+
+Drugo, **granica je nagnuta jer svaki izbor ima oportunitetni trošak.** Pomak duž granice udesno znači više sudnica i manje učionica. Koliko učionica stoji jedna sudnica, čitate iz nagiba.
+
+Treće, **granica je sve strmija.** Prve četiri sudnice stoje dvije učionice, posljednje četiri deset. To je **zakon rastućeg oportunitetnog troška**. Raste zato što resursi nisu jednako prikladni za sve namjene. Paviljon s velikim dvoranama prirodna je sudnica, a svijetle sobe prirodne su učionice. Što više tražite od jedne namjene, to više morate posezati za resursima koji su za nju lošiji.
+
+Četvrto, i za spis najvažnije, **točka ispod granice znači rasipanje.** Pogledajte nacrt proračuna. On sudu daje četvrti i peti paviljon, jer gledaju na ulicu i imaju zaseban ulaz. Sud dobiva 8 sudnica. Školi ostaju prvi, drugi i treći paviljon, u kojima stane 2 + 4 + 6 = 12 učionica. To je točka B. Da je sud dobio prvi i drugi paviljon, imao bi istih 8 sudnica, a škola 8 + 10 + 6 = 24 učionice. To je točka A. Nacrt se odriče dvanaest učionica, a ne dobiva ništa zauzvrat.
+
+**Kad nitko ne gubi.** Prijelaz iz B u A ima posebno svojstvo. Sud ne dobiva manje nego prije, a škola dobiva više. Promjena koja barem jednome popravlja položaj, a nikome ga ne pogoršava, zove se **Paretovo poboljšanje**, prema talijanskom ekonomistu Vilfredu Paretu. Stanje u kojem više nije moguće nikome pomoći, a da se drugome ne odmogne, zove se **Paretova učinkovitost**. Sve točke na granici proizvodnih mogućnosti učinkovite su u tom smislu. Točka B nije.
+
+Ovdje zastanite, jer slijedi rečenica koju predavanja često prešute, a pravniku je možda najvažnija u cijelom poglavlju. **Paretova učinkovitost ne govori ništa o pravednosti.** Točka s 20 sudnica i nijednom učionicom također je na granici, dakle učinkovita. Ako jedan nasljednik dobije cijelu ostavštinu, a drugi ništa, i ta je raspodjela učinkovita, jer se drugome ne može dati ni euro a da se prvome ne uzme. Ekonomist može pokazati da je B lošija od A za sve. Ne može pokazati je li A bolja od točke s 12 sudnica i 18 učionica. Za taj izbor treba odlučiti koliko vrijedi godina čekanja na suđenje, a koliko jutro koje dijete provodi u školi umjesto u produženom boravku. To je vrijednosni sud, i o njemu ćemo više reći u odsjeku 1.3.
+
+**Riješeni primjer.** Vijeće odluči da sud dobije 12 sudnica. Koliko je najviše učionica moguće i koje paviljone sud treba dobiti? Sud mora dobiti tri paviljona. Najmanje učionica gubi se ako dobije prvi, drugi i treći, pa školi ostaju četvrti i peti s 8 + 10 = 18 učionica. To je točka (12, 18) na granici. Oportunitetni trošak četiriju dodatnih sudnica, s 8 na 12, iznosi 24 − 18 = 6 učionica, odnosno 1,5 učionica po sudnici.
+
+**Provjerite.** Grad nađe novac za nadogradnju i u svaki paviljon može smjestiti dvije učionice više nego prije, dok broj sudnica ostaje isti. Nacrtajte novu granicu. Je li točka C sada dostižna? Zatim objasnite zašto se granica nije pomaknula jednako na obje osi i što bi se moralo promijeniti da se pomakne udesno.
+
+**Tko odlučuje što, kako i za koga.** Svako društvo, a ne samo grad s vojarnom, mora odgovoriti na tri pitanja. Što proizvoditi i u kojoj količini? Kako, dakle kojim resursima i kojom tehnologijom? I za koga, dakle tko će dobiti ono što je proizvedeno? Načini na koje društva na to odgovaraju zovu se **ekonomski sustavi**.
+
+U **tržišnom gospodarstvu** odgovore daju milijuni pojedinačnih odluka kupaca i prodavatelja, a usklađuju ih cijene. Vojarnu bi kupio onaj tko je za nju spreman platiti najviše, i on bi odlučio čemu će služiti. U **planskom gospodarstvu** odgovore daje središnje tijelo, koje propisuje što će se, gdje i koliko proizvesti. Hrvatska je do 1990. bila dio gospodarstva u kojem su o velikim ulaganjima odlučivali društveni planovi. U **mješovitom gospodarstvu** veći dio odluka prepušten je tržištu, a država neke donosi sama i za druge postavlja pravila. Sva današnja europska gospodarstva su mješovita. Razlikuju se samo po tome koliko je čega u mješavini.
+
+Ustav Republike Hrvatske taj izbor čini temeljnom normom. Prema članku 49. stavku 1. poduzetnička i tržišna sloboda temelj su gospodarskog ustroja Republike Hrvatske. Stavak 3. istoga članka nalaže državi da potiče gospodarski napredak i socijalno blagostanje građana i brine se za gospodarski razvitak svih svojih krajeva. [Ustav Republike Hrvatske](https://www.zakon.hr/z/94/Ustav-Republike-Hrvatske) Prvi stavak upućuje na tržište, a treći na državu. Mješovito gospodarstvo zapisano je u jednom članku.
+
+Vojarna pokazuje kako ta mješavina izgleda u jednom spisu. Paviljone ne dijeli tržište, nego gradsko vijeće. O stjecanju i otuđenju nekretnina gradonačelnik prema članku 48. Zakona o lokalnoj i područnoj (regionalnoj) samoupravi smije odlučivati samo do vrijednosti koju zakon veže uz prihode grada iz prethodne godine, a iznad nje odlučuje predstavničko tijelo. [Zakon o lokalnoj i područnoj (regionalnoj) samoupravi](https://www.zakon.hr/z/132/Zakon-o-lokalnoj-i-podru%C4%8Dnoj-%28regionalnoj%29-samoupravi) Vojarna od 4 milijuna eura u svakom je većem gradu iznad tog praga. Ali kad vijeće prodaje, članak 391. Zakona o vlasništvu tjera ga da traži tržišnu cijenu. Odluka je javna, a mjerilo za nju posuđeno je od tržišta.
+
+**Dvije razine pogleda.** Sve što smo do sada promatrali tiče se jedne odluke jednoga grada o pet zgrada. Ekonomija koja proučava odluke pojedinih kućanstava, poduzeća i tijela, i tržišta na kojima se te odluke susreću, zove se **mikroekonomija**. Tu su cijena najma, ponuda kruha, odluka poduzeća koliko radnika zaposliti. Ekonomija koja proučava gospodarstvo kao cjelinu zove se **makroekonomija**. Ona pita zašto ukupna proizvodnja jedne godine raste, a druge pada, zašto sve cijene rastu odjednom, zašto je nezaposlenih više ili manje i koliko se država smije zadužiti. Ova knjiga ide tim redom. Poglavlja 2 do 8 su mikroekonomija, a od 9. poglavlja nadalje gledamo cijelo gospodarstvo.
+
+::: {.callout-note collapse="true" title="Dvije knjige koje su odredile podjelu"}
+
+Škotski filozof Adam Smith (1723. – 1790.) objavio je 1776. *Istraživanje o prirodi i uzrocima bogatstva naroda*. U njoj je opisao kako tisuće ljudi koji se brinu svaki za vlastiti probitak mogu, posredovanjem tržišta, proizvesti ishod koji nitko od njih nije namjeravao, a koristi svima. Za to je jednom, gotovo usput, upotrijebio sliku **nevidljive ruke**. Smith nije tvrdio da tržište uvijek uspijeva. U istoj knjizi upozorava na trgovce koji se okupljaju da bi dogovorili cijene, i taj ćete prigovor sresti u 6. poglavlju.
+
+Četiri desetljeća poslije David Ricardo (1772. – 1823.) pokazao je 1817. zašto se dvjema zemljama isplati trgovati čak i kad jedna sve proizvodi bolje. Ideja je ista kao kod paviljona. Svatko se treba okrenuti onome u čemu je relativno najmanje lošiji, i na tome počiva 19. poglavlje.
+
+Britanski ekonomist John Maynard Keynes objavio je 1936., usred velike svjetske krize, *Opću teoriju zaposlenosti, kamate i novca*. Tvrdio je da gospodarstvo može godinama ostati s mnogo nezaposlenih i da se iz toga neće izvući samo. To je bio početak makroekonomije kao zasebne grane. Keynesovu ćete knjigu sresti u 10. poglavlju.
+:::
+
+Granica proizvodnih mogućnosti pokazuje što vojarna može dati. Ne pokazuje kako će na raspodjelu reagirati ljudi kojih se ona tiče. Ministarstvo, sud i škola nisu figure koje vijeće razmješta po ploči. Oni čitaju uvjete ugovora i prema njima odlučuju.
 
 ## Kako pravilo mijenja ponašanje {#tema-1-2}
 
-Vlasnik će lakše iznajmiti stan ako može provjeriti tko smije sklopiti ugovor i kako naplatiti dug. Utvrđivanje prava vlasništva, pregovaranje i provedba ugovora traže vrijeme i novac. **Ekonomska analiza prava** pita kako pravila utječu na te transakcijske troškove i na odluke ugovornih strana.
+Vratite se točki A. Vijeće je spremno sudu dati prvi i drugi paviljon. Ali da bi u njima doista radile sudnice, netko mora uložiti u opremu. Sudnica traži sustav za snimanje rasprava, zaštitu, zaseban ulaz za pritvorenike i prostorije za svjedoke. Ministarstvo procjenjuje da to stoji 1,6 milijuna eura. Danas za iznajmljene prostore u kojima sud dijelom radi plaća 200.000 eura godišnje, a tog bi se troška oslobodilo.
+
+Grad nudi ugovor o zakupu na pet godina. Ministarstvo odbija. Zašto? Pomnožite. U pet godina ministarstvo bi uštedjelo 5 × 200.000 = 1 milijun eura, a uložilo 1,6 milijuna. Kad zakup istekne, oprema ostaje u zgradi koja nije njegova. Ulaganje se vraća tek nakon osam godina, jer je 1,6 milijuna podijeljeno s 200.000 jednako 8. Ponudite li zakup na petnaest godina, ušteda iznosi 3 milijuna i ministarstvo ulaže. Ponudite li prijenos vlasništva, ulaže sigurno.
+
+Zgrade su iste, ljudi su isti, novac je isti. Promijenilo se samo pravilo o tome koliko dugo ministarstvo smije koristiti paviljone. Ta promjena odlučila je hoće li se uložiti 1,6 milijuna eura i hoće li stranke i dalje godinu dana čekati na ročište. Isto pitanje postavlja si poljoprivrednik u zakupu koji ne sadi maslinik što rodi tek za sedam godina ako mu zakup ističe za tri, ili stanar koji ne mijenja dotrajale prozore u stanu iz kojega ga vlasnik može iseliti za mjesec dana. Tko ne zna hoće li ubirati plodove, ne sije.
+
+**Pravilo kao cijena.** Pristup koji pravila promatra na taj način zove se **ekonomska analiza prava** (engleski *law and economics*). Polazi od jednostavne pretpostavke. Ljudi na pravilo reagiraju kao na cijenu. Kazna za parkiranje na mjestu za osobe s invaliditetom cijena je toga parkiranja. Rok zastare cijena je čekanja s tužbom. Pravilo o tome tko snosi štetu ako se roba ošteti u prijevozu cijena je nemara. Kad se cijena promijeni, mijenja se i ponašanje, i to se ponašanje može predvidjeti istim alatima kojima se predviđa kupnja kruha.
+
+Pristup se razvio u šezdesetima i sedamdesetima prošlog stoljeća na američkim pravnim fakultetima. Ronald Coase 1960. objavio je članak o tome kako pravila o odgovornosti za štetu utječu na dogovor susjeda, i za taj je rad, uz druge, 1991. dobio Nobelovu nagradu za ekonomiju. Richard Posner, sudac i profesor, 1973. objavio je *Economic Analysis of Law*, prvi udžbenik tog područja. Danas se ekonomska analiza prava predaje na većini pravnih fakulteta u Europi, a njezine metode rabe tijela za zaštitu tržišnog natjecanja, regulatori i sudovi kad procjenjuju štetu. [Cooter i Ulen, Law and Economics, 6. izd., pogl. 1](https://lawcat.berkeley.edu/record/1127400?v=pdf)
+
+Ekonomska analiza prava postavlja dva različita pitanja. Prvo glasi kako će se ljudi ponašati pod određenim pravilom. Na to smo pitanje maloprije odgovorili za ministarstvo. Drugo glasi koje bi pravilo trebalo izabrati. Na to pitanje ekonomija sama ne odgovara, jer ono ovisi o tome čije koristi i troškove koliko vrednujemo. Razliku između tih dvaju pitanja razvit ćemo u sljedećem odsjeku.
+
+**Trošak dogovora.** Grad i ministarstvo dogovorit će se tek nakon mnogo posla. Treba naručiti procjenu vještaka, pregovarati o trajanju zakupa, napisati ugovor, pribaviti odluku vijeća i suglasnosti, a poslije provjeravati poštuje li druga strana ono što je obećala. Sve to stoji vrijeme i novac. Troškove pronalaženja druge strane, pregovaranja te praćenja i provedbe dogovora zovemo **transakcijskim troškovima**. Velik dio prava postoji upravo zato da ih smanji. Zemljišna knjiga štedi kupcu istraživanje tko je vlasnik. Dispozitivna pravila Zakona o obveznim odnosima štede strankama pisanje odredbi za svaki mogući slučaj. Kad su transakcijski troškovi visoki, dogovor koji bi koristio objema stranama možda se neće ni sklopiti. Zašto je to tako i što pravo tada može učiniti, pokazat ćemo u 7. poglavlju, na susjedima tvornice koja dimi.
+
+**Tri posla države.** U spisu s vojarnom država nastupa kao vlasnik i kao kupac. To je samo jedna od njezinih uloga. Američki ekonomist Richard Musgrave 1959. razvrstao je ono što država radi u gospodarstvu u tri posla, i ta je podjela i danas najkorisnija karta za pravnika koji čita proračun.
+
+Prvi posao je **alokacija**. Država utječe na to što se proizvodi. Sama osigurava dobra koja tržište ne bi proizvelo u dovoljnoj količini, poput sudova, cesta i obrane, i postavlja pravila tržištima koja sama ne rade dobro. Odluka o sudnicama u vojarni alokacijska je odluka. Kada i zašto tržište ne uspijeva samo, tema je 7. poglavlja.
+
+Drugi posao je **preraspodjela**. Država mijenja to tko što dobiva, porezima i davanjima. Porezi se pritom dijele na dvije skupine. **Izravni porezi** terete dohodak ili imovinu onoga tko ih plaća. Takvi su porez na dohodak i porez na dobit. **Neizravni porezi** ugrađeni su u cijenu dobara i plaća ih kupac pri kupnji, iako ih državi uplaćuje prodavatelj. Takvi su porez na dodanu vrijednost, čija opća stopa u Hrvatskoj iznosi 25 %, i trošarine na gorivo, alkohol i duhan. Ustav u članku 51. traži da svatko sudjeluje u podmirenju javnih troškova u skladu sa svojim gospodarskim mogućnostima i da se porezni sustav temelji na načelima jednakosti i pravednosti. Koliko je koji porez pravedan, normativno je pitanje. Tko ga stvarno snosi, ekonomsko je pitanje, i na njega ćete u 2. poglavlju dobiti neočekivan odgovor.
+
+Treći posao je **stabilizacija**. Država pokušava ublažiti krize i pregrijavanja gospodarstva. Kad gospodarstvo zapadne u recesiju, ona troši više nego što ubire i razliku posuđuje. Tako je bilo 2020., kad su vlade diljem Europe isplaćivale potpore za očuvanje radnih mjesta. Ti ciljevi mogu se sukobiti. Viša stopa PDV-a donosi proračunu više prihoda, ali smanjuje potrošnju upravo kad je gospodarstvu potrebna. O tome kako se stabilizacija vodi i koja je granica zaduživanja govore 16. i 17. poglavlje.
+
+**Analiza troškova i koristi.** Kad država odlučuje o većem projektu ili propisu, ekonomist predlaže uredan postupak. Popišite sve na koje će odluka utjecati. Za svakoga procijenite koristi i troškove, i one koji se plaćaju i one koji se propuštaju. Izrazite ih u istoj jedinici, najčešće u eurima, i usporedite zbroj koristi sa zbrojem troškova. Taj se postupak zove **analiza troškova i koristi**. Za vojarnu biste na strani troškova školskog rješenja upisali 3,2 milijuna za radove i 4 milijuna propuštene prodaje. Na strani koristi trebali biste procijeniti vrijednost jednosmjenske nastave za djecu i roditelje. Za sudnice biste trebali procijeniti vrijednost kraćeg čekanja na suđenje. Ovdje postupak doseže svoju granicu. Za radove postoji račun, a za godinu čekanja nema tržišne cijene. Svaki broj koji upišete sadržava procjenu, a dio njih i vrijednosni sud. Dobra analiza troškova i koristi to ne skriva, nego pokazuje kako bi se rezultat promijenio uz drukčiju procjenu.
+
+**Provjerite.** Ministarstvo pristane na zakup od deset godina, ali grad u ugovor želi upisati da ga smije otkazati u svakom trenutku uz šest mjeseci otkaznog roka. Hoće li ministarstvo uložiti 1,6 milijuna eura? Koju bi odredbu ugovora predložili kao pravnica ministarstva, a koju kao pravnica grada, da ulaganje ipak bude razumno za obje strane?
 
 ## Što očekujemo od propisa, a što želimo postići? {#tema-1-3}
 
-Pri procjeni učinaka propisa jedno pitanje glasi koliko bi ljudi promijenilo ponašanje kad bi pravilo stupilo na snagu. To je pitanje pozitivne ekonomije. Drugo glasi koliku važnost pridajemo koristi jedne skupine i trošku druge. To je normativni sud.
+Na sjednici vijeća dvije su vijećnice o istom prijedlogu izgovorile dvije rečenice.
 
-Za prijedlog izgradnje sudnice napišite dvije rečenice. U prvoj predvidite kako bi dodatna sudnica utjecala na čekanje na raspravu i navedite podatak potreban za provjeru. U drugoj obrazložite zašto biste prednost dali sudnici ili školi. Za prvu rečenicu trebate znati gdje danas nastaju zastoji. Za drugu morate kazati koliko vam je važno ono čega se grad odriče. O odlukama ljudi pod različitim pravilima vidi [Cooter i Ulen, Law and Economics, 6. izd., pogl. 1](https://lawcat.berkeley.edu/record/1127400?v=pdf).
+> Ako sud dobije osam sudnica, prosječno čekanje na prvo ročište skratit će se za najmanje tri mjeseca.
+
+> Grad bi prednost trebao dati djeci, a ne sudu.
+
+Obje zvuče jednako uvjereno, ali su različite vrste. Prva rečenica govori o tome što će se dogoditi. Može biti točna ili netočna, i to se može provjeriti. Pričekajte dvije godine i izmjerite čekanje. Takvu tvrdnju zovemo **pozitivnom**, a dio ekonomije koji se njima bavi **pozitivnom ekonomijom**. Druga rečenica govori o tome što bi trebalo biti. Nikakvo mjerenje ne može pokazati da je netočna, jer ona izražava procjenu koliko vrijede djeca, a koliko stranke. Takvu tvrdnju zovemo **normativnom**, a dio ekonomije koji se njima bavi **normativnom ekonomijom**.
+
+Razlika nije u tome da je jedna tvrdnja ozbiljna, a druga nije. Obje su legitimne, ali se o njima raspravlja na različite načine. O pozitivnoj se tvrdnji raspravlja podacima. Tko joj se protivi, mora pokazati zašto bi čekanje palo manje ili zašto podaci govore drugo. O normativnoj se raspravlja razlozima. Tko joj se protivi, mora reći zašto bi stranke koje čekaju suđenje trebale imati prednost. Velik dio besplodnih rasprava u vijećima, saborima i na sudovima nastaje kad jedna strana iznosi podatke, a druga vrijednosti, i obje misle da odgovaraju na isto pitanje.
+
+**Propis je normativan, njegov učinak nije.** Za pravnika je ta razlika posebno važna jer je sam propis po svojoj naravi normativan. On kaže kako bi trebalo biti. Uzmite primjer koji ćete u ovoj knjizi sretati često. Prema Protokolu br. 12 o postupku u slučaju prekomjernog deficita, priloženom Ugovorima Europske unije, manjak opće države ne bi smio prelaziti 3 % bruto domaćeg proizvoda (BDP), a dug opće države 60 % BDP-a. [UFEU, članak 126. i Protokol br. 12](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/hrv) To su normativna pravila. Netko je odlučio da su baš te granice primjerene. Rečenica da je dug opće države Hrvatske na kraju 2025. iznosio 56,3 % BDP-a, a manjak 3,0 % BDP-a, pozitivna je tvrdnja. Državni zavod za statistiku izračunao ju je iz podataka i objavio u travnju 2026. [DZS, izvješće o proceduri prekomjernoga proračunskog manjka, travanj 2026.](https://podaci.dzs.hr/2026/en/121264) Hoće li Hrvatska ostati ispod granice ako uvede novu poreznu olakšicu, opet je pozitivno pitanje, a odgovor na njega daje model.
+
+Primijetite i koji se dug ovdje mjeri. Granica od 60 % odnosi se na **javni dug**, dakle na dug države, lokalnih jedinica i fondova koje one financiraju. Ne odnosi se na **vanjski dug**, koji zbraja sve što domaći sektori, i država i banke i poduzeća, duguju inozemstvu. Te se dvije veličine često miješaju, i u novinama i na predavanjima. Država može imati malen javni dug i velik vanjski, ako se u inozemstvu zadužuju poduzeća, i obrnuto, ako državne obveznice kupuju domaće banke. Kad u spisu naiđete na postotak duga, prvo provjerite čiji je.
+
+Hrvatsko pravo razliku između tih dvaju pitanja ugrađuje i u postupak donošenja propisa. Zakon o instrumentima politike boljih propisa (NN 155/2023), koji se primjenjuje od 1. siječnja 2024., u članku 14. određuje procjenu učinaka propisa kao metodu kojom se u postupku izrade propisa razmatraju utvrđeni problem i posebni cilj propisa, radi odabira odgovarajućeg rješenja. Prema članku 15. analiziraju se učinci na gospodarstvo, održivi razvoj, socijalnu skrb i zaštitu ljudskih prava, i to posebno za građane, poduzetnike i tijela javne vlasti. Nacrt se prema članku 27. u pravilu trideset dana objavljuje na savjetovanju s javnošću, a članak 20. uvodi vrednovanje propisa koji je već na snazi. [Zakon o instrumentima politike boljih propisa](https://www.zakon.hr/z/3646/Zakon-o-instrumentima-politike-boljih-propisa) Čitajte te odredbe s pitanjem iz ovog odsjeka. Procjena učinaka uglavnom je pozitivna analiza. Pita što će se dogoditi s cijenama, zaposlenošću ili troškovima ako propis stupi na snagu. Izbor odgovarajućeg rješenja na kraju je normativna odluka Vlade i Sabora. Dobra procjena odvaja jedno od drugoga, tako da onaj tko odlučuje vidi što podaci pokazuju, a što je ostavljeno njemu.
+
+**Model kao školski slučaj.** Kako ekonomist dolazi do pozitivne tvrdnje poput one o tri mjeseca? Gradi **model**. Model je pojednostavljen opis stvarnosti koji zadržava samo ono što je važno za pitanje. Granica proizvodnih mogućnosti s pet paviljona je model. U njemu nema hodnika, grijanja ni prometa oko vojarne, i to nije mana. Karta grada koja bi prikazivala svaku krošnju bila bi jednako velika kao grad i jednako beskorisna.
+
+Pravnici modele rabe od prvoga dana studija, samo ih drukčije zovu. Školski slučaj u kojem A prodaje B automobil, a automobil se pokvari prije predaje, također je model. U njemu nema boje automobila, imena kupca ni vremena tog dana. Zadržano je ono što je važno za pitanje tko snosi rizik. Ekonomski model radi isto, samo češće govori brojevima i slikama.
+
+Svaki model počiva na pretpostavkama, i prva koju ćete sresti glasi da se u njemu mijenja samo ono što promatramo, a sve ostalo ostaje isto. Za taj uvjet ekonomisti rabe latinski izraz ***ceteris paribus***, uz ostale uvjete nepromijenjene. Kad kažemo da će osam sudnica skratiti čekanje za tri mjeseca, mislimo uz isti broj sudaca, isti priljev predmeta i iste procesne propise. Ako se u međuvremenu promijeni nešto od toga, tvrdnja nije nužno pogrešna, ali ju više ne možete provjeriti samo usporedbom prije i poslije.
+
+Kad model daje predviđanje, provjerava se podacima. Grana ekonomije koja statističkim metodama mjeri odnose iz modela, primjerice koliko čekanje doista pada s jednom sudnicom više, zove se **ekonometrija**. U ovoj knjizi nećemo računati ekonometrijske modele, ali ćete čitati njihove rezultate, a uz svaki ćemo reći koga se s kim uspoređivalo.
+
+**Tri zamke zaključivanja.** Između modela i podataka stoje tri pogreške koje rade i ekonomisti i pravnici, a svaka ima svoje ime.
+
+Prva je **pogreška post hoc**, prema latinskoj izreci *post hoc, ergo propter hoc*, poslije toga, dakle zbog toga. Zamislite susjedni grad koji je u siječnju 2023. otvorio četiri nove sudnice. Prosječno čekanje na prvo ročište u njemu je u dvije godine prije toga iznosilo 14,5 mjeseci, a u dvije godine poslije 10 mjeseci. Gradonačelnik izjavljuje da su nove sudnice skratile čekanje za četiri i pol mjeseca. Je li u pravu? Pogledajte još jedan grad, sličan prvome, koji nije otvorio nijednu sudnicu (@fig-post-hoc).
+
+```{r}
+#| label: fig-post-hoc
+#| echo: false
+#| fig-cap: "Prosječno čekanje na prvo ročište u dva zamišljena grada, po polugodištima. Oba grada bilježe pad nakon siječnja 2023., i onaj koji je otvorio nove sudnice i onaj koji nije. Sudnicama se može pripisati samo razlika između dvaju padova."
+#| fig-width: 6.4
+#| fig-height: 4
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Dvije crte kroz osam polugodišta od 2021. do 2024. Grad s novim sudnicama pada s oko 15 na 9 mjeseci, grad bez novih sudnica s 15 na 11 mjeseci. Okomita crta označava siječanj 2023."
+razdoblja <- c("I. 2021.", "II. 2021.", "I. 2022.", "II. 2022.", "I. 2023.", "II. 2023.", "I. 2024.", "II. 2024.")
+cekanje <- data.frame(
+  t = rep(1:8, 2),
+  mjeseci = c(15, 15, 14, 14, 11, 10, 10, 9, 15, 15, 15, 15, 13, 12, 12, 11),
+  grad = rep(c("s novim sudnicama", "bez novih sudnica"), each = 8)
+)
+ggplot(cekanje, aes(t, mjeseci, colour = grad)) +
+  annotate("segment", x = 4.5, xend = 4.5, y = 6, yend = 16.4, linetype = "dashed", colour = "grey45") +
+  annotate("text", x = 4.6, y = 16.4, label = "nove sudnice, siječanj 2023.", hjust = 0, vjust = 1,
+           size = 3, colour = "grey30") +
+  geom_line(linewidth = 0.9) +
+  geom_point(size = 1.8) +
+  annotate("text", x = 8.15, y = 9, label = "s novim\nsudnicama", hjust = 0, size = 3.1, lineheight = 0.95,
+           fontface = "bold", colour = boja_granice) +
+  annotate("text", x = 8.15, y = 11, label = "bez novih\nsudnica", hjust = 0, size = 3.1, lineheight = 0.95,
+           fontface = "bold", colour = boja_naglaska) +
+  scale_colour_manual(values = c("s novim sudnicama" = boja_granice, "bez novih sudnica" = boja_naglaska)) +
+  scale_x_continuous(NULL, breaks = 1:8, labels = razdoblja, limits = c(0.8, 9.4), expand = c(0, 0)) +
+  scale_y_continuous("Čekanje na prvo ročište (mjeseci)", limits = c(6, 16.6), breaks = seq(6, 16, 2),
+                     expand = c(0, 0)) +
+  tema_knjige() +
+  theme(axis.text.x = element_text(size = 8))
+```
+
+U drugom gradu čekanje je palo s 15 na 12 mjeseci, za tri mjeseca, iako ondje nije otvorena nijedna sudnica. Nešto se, dakle, u istom razdoblju promijenilo u oba grada. Možda je u cijeloj zemlji palo podnošenje novih tužbi, možda je izmijenjen procesni zakon. Ako bi se to dogodilo i bez sudnica, onda su sudnice prvom gradu skratile čekanje za 4,5 − 3 = 1,5 mjeseci, a ne za 4,5. Taj račun počiva na pretpostavci da bi prvi grad bez novih sudnica slijedio drugi, i ta se pretpostavka mora braniti. Ali bez usporedbe gradonačelnikova se tvrdnja ne može braniti uopće. Isti način zaključivanja upotrijebili su David Card i Alan Krueger kad su usporedili dvije susjedne savezne države, od kojih je samo jedna podigla minimalnu plaću. S njihovim ćete se istraživanjem sresti u 2. poglavlju.
+
+Pogreška post hoc pravniku je bliža nego što se čini. Propis stupi na snagu u siječnju, a do lipnja padne broj prometnih nesreća, prijavljenih kaznenih djela ili cijena najma. Je li ih spustio propis? Možda. Možda bi pali i bez njega. Redoslijed događaja nije dokaz uzroka, ni u ekonomiji ni u parnici o naknadi štete, gdje se uzročna veza također mora dokazati, a ne pretpostaviti iz redoslijeda.
+
+Druga je **pogreška kompozicije**. Ona nastaje kad se ono što vrijedi za jednoga pripiše svima. Na koncertu gledatelj koji ustane bolje vidi pozornicu. Ako ustanu svi, nitko ne vidi bolje, a svi stoje. Stranka koja angažira skupljeg i boljeg odvjetnika povećava izglede da dobije spor. Ako obje stranke angažiraju skuplje odvjetnike, izgledi se mogu vratiti tamo gdje su bili, a troškovi postupka porasli su objema. Ista pogreška ima i obrnuti oblik. Ono što je dobro za cijelo gospodarstvo ne mora biti dobro za svakoga u njemu. Kad u recesiji svako kućanstvo za sebe razumno počne više štedjeti, ukupna potrošnja pada, poduzeća prodaju manje i otpuštaju radnike, pa na kraju kućanstva mogu ostati s manje uštede nego prije. Tom paradoksu štednje vratit ćemo se u 10. poglavlju.
+
+Treća je **zaboravljeni ceteris paribus**. Model kaže da kupci pri višoj cijeni kupuju manje. Netko pogleda podatke i vidi da se u godinama visokih cijena najma sklapalo više ugovora nego u godinama niskih. Zaključuje da model ne vrijedi. Ali u tim godinama nije se promijenila samo cijena. Doselilo se više ljudi i porasle su plaće. Model ne tvrdi da se ništa drugo ne mijenja. Tvrdi što bi se dogodilo kad se ništa drugo ne bi mijenjalo. Tko ga želi provjeriti, mora odvojiti promjenu cijene od svega ostalog što se istodobno promijenilo. Kako to izgleda na tržištu stanova, vidjet ćete u sljedećem poglavlju.
+
+**Riješeni primjer.** Razvrstajte tvrdnje iz rasprave o vojarni. *Prodajom vojarne grad bi dobio oko 4 milijuna eura.* Pozitivna tvrdnja, provjerava se procjenom vještaka i ponudama na natječaju. *Prodaja javne imovine uvijek je loša politika.* Normativna tvrdnja, o njoj se raspravlja razlozima. *Nakon što je susjedni grad otvorio sudnice, čekanje mu je palo za četiri i pol mjeseca, dakle sudnice skraćuju čekanje za četiri i pol mjeseca.* Prva polovica rečenice je pozitivna i točna. Druga je pozitivna, ali zaključena pogreškom post hoc.
+
+**Provjerite.** Za prijedlog da sud dobije prvi i drugi paviljon napišite dvije rečenice. U prvoj predvidite kako bi osam sudnica utjecalo na čekanje na ročište i navedite podatak koji bi vam trebao za provjeru, ali i grad s kojim biste usporedili ishod. U drugoj obrazložite zašto biste prednost dali sudnicama ili učionicama. Zatim u prvoj rečenici označite pretpostavku ceteris paribus koju ste prešutno uveli.
+
+## Bilješka za spis {.unnumbered}
+
+Vratite se pročelnici s početka poglavlja i napišite joj bilješku od najviše jedne stranice za sjednicu vijeća. U prvom odlomku objasnite zašto bilješka na margini proračuna nije točna i koliki je oportunitetni trošak školskog rješenja kad se uračuna vrijednost vojarne. U drugom pokažite da nacrt proračuna leži ispod granice proizvodnih mogućnosti i predložite raspodjelu paviljona koja sudu daje isto, a školi više. Navedite koji paviljoni idu kome. U trećem odlomku navedite tko o vojarni odlučuje i prema kojim odredbama te kako bi trajanje zakupa utjecalo na odluku ministarstva da uloži u opremu. U cijeloj bilješci odvojite pozitivne tvrdnje, za koje imate račun ili podatak, od izbora između suda i škole, koji ostavljate vijeću.
+
+**Što još ne znamo.** Vojarna je imala vlasnika koji je odlučivao, i cijena u spisu nije igrala glavnu ulogu. Na većini tržišta nitko ne odlučuje sam. Tisuće kupaca i prodavatelja bira svaki za sebe, a cijena se oblikuje iz njihovih izbora. Kako se to događa i što se dogodi kad propis pokuša cijenu odrediti umjesto njih, pokazuje 2. poglavlje. Počinje istog tjedna, s mladom pravnicom koja za 400 eura traži stan u Zagrebu.
+
+**Izvori za ovo poglavlje.** Ekonomski dio slijedi Samuelson i Nordhaus, poglavlja 1 i 2, i Pindyck i Rubinfeld, poglavlje 1. Od trojice autora udžbenika iz popisa literature Nobelovu nagradu za ekonomiju dobio je Paul Samuelson, 1970. Definicija ekonomije potječe iz knjige Lionela Robbinsa *An Essay on the Nature and Significance of Economic Science* iz 1932., a podjela poslova države iz knjige Richarda Musgravea *The Theory of Public Finance* iz 1959. Vojarna, paviljoni, iznosi i čekanje u dvama gradovima izmišljeni su radi računa. Podaci o dugu i manjku opće države preuzeti su iz izvješća DZS-a od 22. travnja 2026. Pravni navodi provjereni su 5. prosinca 2026. i čekaju pravnu recenziju. Pragove iz članka 48. Zakona o lokalnoj i područnoj (regionalnoj) samoupravi i doseg iznimke iz članka 391. stavka 2. Zakona o vlasništvu i drugim stvarnim pravima treba usporediti s važećim pročišćenim tekstom.
