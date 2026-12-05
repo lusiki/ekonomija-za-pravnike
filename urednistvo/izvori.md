@@ -95,11 +95,11 @@ Oznake u tablici [pokrivenosti nastave](pokrivenost.tsv) vode do sljedećih izvo
 
 ### Dopune za 4. poglavlje
 
-51. **BENTHAM** · [Bentham (1789), An Introduction to the Principles of Morals and Legislation](https://www.econlib.org/library/Bentham/bnthPML.html). U 4.1 načelo korisnosti kao mjerilo zakonodavstva. Uz navod o Benthamovu pravnom obrazovanju dodajte biografski izvor.
-52. **PROSJECNI** · [Sud EU, Gut Springenheide, C-210/96, 16. srpnja 1998.](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:61996CJ0210), t. 31. U 4.1 mjerilo prosječnog potrošača.
-53. **ZZP** · [Zakon o zaštiti potrošača, NN 19/22, 59/23 i kasnije izmjene](https://informator.hr/zakoni/496887-zakon-o-zastiti-potrosaca) i [gov.hr o kupnji na daljinu](https://gov.hr/hr/prava-potrosaca-pri-kupovini-na-daljinu-ili-izvan-poslovnih-prostorija/566). U 4.1 čl. 34., u 4.3 čl. 35., 53., 59. i 79. Rok od 14 dana i članak koji ga propisuje potvrđuje pravni recenzent prema tekstu u Narodnim novinama.
-54. **OVRHA** · [Ovršni zakon, pročišćeni tekst](https://www.zakon.hr/z/174/Ovr%C5%A1ni-zakon), čl. 173. U 4.2 zaštićeni dio plaće kao granica pomaka proračunskog pravca. Iznose i omjere prema važećoj redakciji dodaje pravni recenzent.
-55. **NAKNADA** · [Zakon o postupcima naknade štete zbog povreda prava tržišnog natjecanja, NN 69/17](https://www.zakon.hr/z/929/zakon-o-postupcima-naknade-%C5%A1tete-zbog-povreda-prava-tr%C5%BEi%C5%A1nog-natjecanja). U 4.3 čl. 3. t. 21. (prekomjerna cijena), čl. 5. st. 1. i 3. (potpuna naknada i predmnjeva štete kod kartela) i čl. 15. (prenošenje prekomjerne cijene).
+49. **BENTHAM** · [Bentham (1789), An Introduction to the Principles of Morals and Legislation](https://www.econlib.org/library/Bentham/bnthPML.html). U 4.1 načelo korisnosti kao mjerilo zakonodavstva. Uz navod o Benthamovu pravnom obrazovanju dodajte biografski izvor.
+50. **PROSJECNI** · [Sud EU, Gut Springenheide, C-210/96, 16. srpnja 1998.](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:61996CJ0210), t. 31. U 4.1 mjerilo prosječnog potrošača.
+51. **ZZP** · [Zakon o zaštiti potrošača, NN 19/22, 59/23 i kasnije izmjene](https://informator.hr/zakoni/496887-zakon-o-zastiti-potrosaca) i [gov.hr o kupnji na daljinu](https://gov.hr/hr/prava-potrosaca-pri-kupovini-na-daljinu-ili-izvan-poslovnih-prostorija/566). U 4.1 čl. 34., u 4.3 čl. 35., 53., 59. i 79. Rok od 14 dana i članak koji ga propisuje potvrđuje pravni recenzent prema tekstu u Narodnim novinama.
+52. **OVRHA** · [Ovršni zakon, pročišćeni tekst](https://www.zakon.hr/z/174/Ovr%C5%A1ni-zakon), čl. 173. U 4.2 zaštićeni dio plaće kao granica pomaka proračunskog pravca. Iznose i omjere prema važećoj redakciji dodaje pravni recenzent.
+53. **NAKNADA** · [Zakon o postupcima naknade štete zbog povreda prava tržišnog natjecanja, NN 69/17](https://www.zakon.hr/z/929/zakon-o-postupcima-naknade-%C5%A1tete-zbog-povreda-prava-tr%C5%BEi%C5%A1nog-natjecanja). U 4.3 čl. 3. t. 21. (prekomjerna cijena), čl. 5. st. 1. i 3. (potpuna naknada i predmnjeva štete kod kartela) i čl. 15. (prenošenje prekomjerne cijene).
 
 ### Dopune za 2. poglavlje
 
