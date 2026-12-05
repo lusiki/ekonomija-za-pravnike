@@ -10,6 +10,8 @@ language:
   toc-title-document: "U ovom poglavlju"
   toggle-section: "Otvori ili zatvori dio knjige"
   toggle-sidebar: "Otvori ili zatvori sadržaj"
+  toggle-dark-mode: "Svijetla ili tamna tema"
+  code-tools-source-code: "Izvorni kod na GitHubu"
   crossref-fig-title: Slika
   crossref-tbl-title: Tablica
   section-title-appendices: Dodaci
@@ -17,6 +19,8 @@ book:
   title: Osnove ekonomije za pravnike
   subtitle: Od najamnine do javnog duga
   output-file: ekonomija-za-pravnike
+  downloads: [pdf]
+  repo-url: https://github.com/lusiki/ekonomija-za-pravnike
   sidebar:
     collapse-level: 1
   chapters:

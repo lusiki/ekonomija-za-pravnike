@@ -54,7 +54,7 @@
 #show heading.where(level: 2): it => block(above: 15pt, below: 7pt, sticky: true)[
   #line(length: 100%, stroke: 1.2pt)
   #v(3pt)
-  #context text(font: "Jost", weight: "medium", size: 15pt)[#counter(heading).display(if appendix-mode.get() {"A.1"} else {"1.1"}) #h(3pt) #it.body]
+  #context text(font: "Jost", weight: "medium", size: 15pt)[#if it.numbering != none [#counter(heading).display(if appendix-mode.get() {"A.1"} else {"1.1"}) #h(3pt)] #it.body]
 ]
 #show heading.where(level: 3): set text(font: "Jost", weight: "medium", size: 12pt)
 #page(margin: 0mm, footer: none, fill: rgb("#3b1749"))[

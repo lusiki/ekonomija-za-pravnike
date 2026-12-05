@@ -21,3 +21,9 @@
   header.classList.add("zv-opener");
 })();
 </script>
+<script>
+document.querySelectorAll('a.quarto-navigation-tool[href$=".pdf"]').forEach((a) => {
+  a.title = "Preuzmi knjigu kao PDF";
+  a.setAttribute("aria-label", a.title);
+});
+</script>

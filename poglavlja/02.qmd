@@ -1,13 +1,329 @@
 # Stan za 400 eura
 
-Ana otvara oglasnik s jednostavnim pitanjem. Može li za svoj mjesečni proračun pronaći stan? Dok lista oglase, vidi samo cijene i stanove koji se nude. Druge ljude koji upravo traže isto što i ona ne vidi.
+Subota je, 5. prosinca 2026. Ana je prije mjesec dana dobila prvi posao u Zagrebu i još spava na kauču kod prijateljice. Otvara oglasnik s jednostavnim pitanjem. Može li za 400 eura mjesečno pronaći stan? Dok lista oglase, vidi samo cijene i stanove koji se nude. Druge ljude koji upravo traže isto što i ona ne vidi. Ne vidi ni vlasnike koji važu hoće li stan iznajmiti na godinu dana, izdavati ga turistima ili ga ostaviti praznim.
+
+Brojke joj ne idu u prilog. Prema Pregledu tržišta nekretnina Republike Hrvatske, medijalna najamnina stana u Zagrebu 2025. iznosila je 12,80 eura po četvornome metru mjesečno. [tportal, 30. travnja 2026.](https://www.tportal.hr/biznis/clanak/ovako-je-izgledalo-trziste-nekretnina-lani-u-ovim-gradovima-se-ne-isplati-kupiti-stan-20260430) Stan od 47 četvornih metara po toj cijeni stoji oko 600 eura. Ani nedostaje 200 eura.
+
+U gradu u kojem ćemo pratiti Anu jedna vijećnica zato predlaže jednostavno rješenje. Neka propis odredi da mjesečna najamnina ne smije biti viša od 400 eura. Prijedlog stiže na stol pravne službe s dva pitanja. Smije li se to propisati? I što će se dogoditi ako se propiše? Na prvo pitanje odgovara pravo. Na drugo ne možete odgovoriti čitanjem propisa, koliko god ga pažljivo čitali. Morate znati kako će na novu cijenu reagirati vlasnici i kućanstva. Alat za to zove se model ponude i potražnje. Ovo ga poglavlje sastavlja dio po dio, na brojevima s kojima se može računati napamet.
+
+**Što već znate.** U 1. poglavlju vidjeli ste da je svaki izbor odricanje. Vlasnik koji stan iznajmi na godinu dana odriče se prihoda od turista, i taj propušteni prihod njegov je oportunitetni trošak. Naučili ste i razlikovati pitanje što će se dogoditi od pitanja što želimo postići. Model koji slijedi odgovara samo na prvo. Drugom ćete se vratiti u bilješci za spis, kad budete znali što koja mjera stoji i koga.
+
+```{r}
+#| label: postavke-02
+#| include: false
+library(ggplot2)
+tinta <- "#2b2b2b"
+boja_ponude <- "#226657"
+boja_potraznje <- "#94521e"
+boja_propisa <- "#b5442f"
+tema_knjige <- function() {
+  theme_minimal(base_size = 11) +
+    theme(legend.position = "none", panel.grid.minor = element_blank(),
+          plot.background = element_rect(fill = "transparent", colour = NA),
+          panel.background = element_rect(fill = "transparent", colour = NA),
+          strip.text = element_text(colour = tinta, face = "bold", hjust = 0),
+          plot.margin = margin(6, 16, 6, 6),
+          text = element_text(colour = tinta))
+}
+strelica <- arrow(ends = "both", length = unit(0.07, "inches"))
+```
 
 ## Gdje se susreću ponuda i potražnja? {#tema-2-1}
 
-Kućanstva se pri nižoj najamnini češće odluče na samostalan najam. Vlasniku se pri istoj cijeni može više isplatiti da stan upotrijebi drukčije. Zato pri svakoj mogućoj cijeni zasebno brojimo koliko stanova kućanstva žele unajmiti i koliko ih vlasnici žele ponuditi. Ravnotežna je ona cijena pri kojoj se te dvije količine podudaraju. U našem zamišljenom gradu pri najamnini od 600 eura vlasnici nude 60 stanova, a kućanstva žele unajmiti upravo toliko. Ani za tu najamninu nedostaje 200 eura.
+Subotom ujutro na zagrebačkom Dolcu ne treba vam nikakva teorija da biste vidjeli tržište na djelu. Oko podneva prodavačice spuštaju cijenu salate koja neće dočekati ponedjeljak. U prosincu, kad mandarina ima na svakom štandu, nitko ih ne uspijeva prodati skuplje od susjeda. Tim cijenama nitko ne upravlja, a ipak se do kraja dana gotovo sve proda i gotovo svatko ode kući s onim po što je došao. Tržište najma nema štandove, ali radi jednako. **Tržište** je svaki način na koji se kupci i prodavatelji nekog dobra pronalaze i dogovaraju cijenu. Za stanove su to oglasnici, agencije i poznanstva. Na svakom tržištu stoje dvije skupine. Kućanstva koja traže stan čine potražnju. Vlasnici koji ga nude čine ponudu.
+
+**Potražnja.** Zamislite da svako kućanstvo u gradu pitate isto. Biste li unajmili stan da najamnina iznosi 800 eura? A 700? A 600? Pri visokoj najamnini mnogi odustaju. Student ostaje kod roditelja, a dvoje kolega i dalje dijeli sobu. Kako najamnina pada, sve više njih kaže da. To je **zakon potražnje**. Kad cijena dobra padne, tražena količina raste, a kad cijena poraste, tražena količina pada. Pritom se uvijek podrazumijeva da se ništa drugo nije promijenilo, ni plaće, ni broj stanovnika, ni cijene drugih dobara. Ekonomisti za taj uvjet imaju latinski izraz *ceteris paribus*, uz ostale uvjete nepromijenjene. Bez njega nijedna tvrdnja u ovom poglavlju ne vrijedi.
+
+**Ponuda.** Sada isto pitanje postavite vlasnicima. Biste li stan dali u najam za 400 eura? Za 500? Za 600? Pri niskoj najamnini mnogima se ne isplati. Jedna vlasnica stan radije čuva za kćer koja za tri godine dolazi na studij. Drugi ga ljeti izdaje turistima. Treći bi prije useljenja morao urediti kupaonicu, a taj mu se trošak pri 400 eura ne vraća. Kako najamnina raste, sve više vlasnika odlučuje iznajmiti. To je **zakon ponude**. Kad cijena poraste, ponuđena količina raste.
+
+Odgovore obiju skupina možete upisati u jednu tablicu. Brojevi u njoj zamišljeni su i namjerno mali. Svakih 100 eura više znači 10 ponuđenih stanova više i 10 traženih stanova manje.
+
+| Mjesečna najamnina (€) | Tražena količina (stanova) | Ponuđena količina (stanova) | Stanje na tržištu |
+|---:|---:|---:|---|
+| 400 | 80 | 40 | manjak 40 |
+| 500 | 70 | 50 | manjak 20 |
+| 600 | 60 | 60 | ravnoteža |
+| 700 | 50 | 70 | višak 20 |
+| 800 | 40 | 80 | višak 40 |
+
+: Raspored potražnje i ponude stanova u zamišljenom gradu {#tbl-raspored}
+
+Svaki redak zbraja pojedinačne odluke. Tržišna potražnja pri 600 eura iznosi 60 stanova zato što je šezdeset kućanstava, svako za sebe i ne znajući za druga, zaključilo da mu se stan po toj cijeni isplati.
+
+**Ravnoteža.** Pročitajte tablicu od dna. Pri 800 eura vlasnici nude 80 stanova, a kućanstva traže 40. Četrdeset stanova stoji prazno. To je **višak ponude**. Vlasnik praznog stana svaki mjesec gubi najamninu, pa prije ili kasnije spušta cijenu u oglasu. Sada je pročitajte od vrha. Pri 400 eura traži se 80 stanova, a nudi 40. To je **manjak**, koji se naziva i viškom potražnje. Na razgledavanje jednog stana dolazi dvadeset ljudi i netko od njih vlasniku ponudi više. U oba slučaja najamnina se kreće prema sredini tablice. Prestaje se mijenjati tek pri 600 eura, gdje se nudi i traži 60 stanova. To je **ravnotežna cijena**, a 60 stanova **ravnotežna količina**. Nitko je nije propisao.
+
+**Ista tablica kao slika i kao jednadžba.** Tablicu možete nacrtati. Na vodoravnu os ide količina, a na okomitu cijena. Točke iz stupca tražene količine tvore **krivulju potražnje**, koja pada. Točke iz stupca ponuđene količine tvore **krivulju ponude**, koja raste. Ravnoteža je njihovo sjecište (@fig-ravnoteza). Engleski ekonomist Alfred Marshall, koji je taj crtež 1890. unio u udžbenike, usporedio je dvije krivulje s oštricama škara. Besmisleno je pitati reže li papir gornja ili donja oštrica. Jednako je besmisleno pitati određuju li cijenu kupci ili prodavatelji. Tih ćete se škara sjetiti kad dođemo do poreza.
+
+```{r}
+#| label: fig-ravnoteza
+#| echo: false
+#| fig-cap: "Ponuda i potražnja u zamišljenom gradu. Pri 800 eura 40 stanova ostaje prazno, pri 400 eura 40 kućanstava ostaje bez stana, a pri 600 eura nudi se i traži 60 stanova."
+#| fig-width: 6
+#| fig-height: 4.2
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Graf s rastućom krivuljom ponude i padajućom krivuljom potražnje koje se sijeku pri 60 stanova i 600 eura. Pri 800 eura označen je višak ponude od 40 stanova, a pri 400 eura manjak od 40 stanova."
+ggplot() +
+  annotate("segment", x = 0, xend = 120, y = 1200, yend = 0, linewidth = 0.9, colour = boja_potraznje) +
+  annotate("segment", x = 0, xend = 120, y = 0, yend = 1200, linewidth = 0.9, colour = boja_ponude) +
+  annotate("segment", x = 60, xend = 60, y = 0, yend = 600, linetype = "dotted", colour = tinta) +
+  annotate("segment", x = 0, xend = 60, y = 600, yend = 600, linetype = "dotted", colour = tinta) +
+  annotate("segment", x = 41, xend = 79, y = 800, yend = 800, arrow = strelica, colour = tinta) +
+  annotate("segment", x = 41, xend = 79, y = 400, yend = 400, arrow = strelica, colour = tinta) +
+  annotate("point", x = 60, y = 600, size = 2.4, colour = tinta) +
+  annotate("text", x = 60, y = 850, label = "višak ponude 40", size = 3.3, colour = tinta) +
+  annotate("text", x = 70, y = 350, label = "manjak 40", size = 3.3, colour = tinta) +
+  annotate("text", x = 66, y = 600, label = "ravnoteža\n60 stanova po 600 €", hjust = 0, size = 3.2, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 106, y = 1150, label = "Ponuda", hjust = 1, size = 3.5, fontface = "bold", colour = boja_ponude) +
+  annotate("text", x = 106, y = 50, label = "Potražnja", hjust = 1, size = 3.5, fontface = "bold", colour = boja_potraznje) +
+  scale_x_continuous("Stanovi (broj)", limits = c(0, 120), breaks = seq(0, 120, 20), expand = c(0, 0)) +
+  scale_y_continuous("Mjesečna najamnina (€)", limits = c(0, 1200), breaks = seq(0, 1200, 200), expand = c(0, 0)) +
+  tema_knjige()
+```
+
+Tko radije računa nego crta, isto može zapisati jednadžbama. Ako je $P$ najamnina u eurima, tražena količina iznosi $Q_D = 120 - P/10$, a ponuđena $Q_S = P/10$. U ravnoteži su jednake.
+
+$$120 - \frac{P}{10} = \frac{P}{10}$$
+
+Odatle je $P = 600$ eura i $Q = 60$ stanova. Tablica, slika i jednadžba govore isto. U spisu birajte onu iz koje će čitatelj najbrže vidjeti odgovor.
+
+**Kretanje po krivulji i pomak krivulje.** Ovdje nastaje najčešća pogreška u cijelom kolegiju, pa zastanite. Do sada se mijenjala samo najamnina, a vi ste pratili kako na nju odgovaraju kućanstva i vlasnici. To je kretanje po krivulji. Krivulja pritom stoji na mjestu. Ali što ako se u grad doseli dvadeset novih kućanstava? Tada se pri svakoj najamnini traži dvadeset stanova više nego prije. Stara tablica više ne vrijedi i treba napisati novu. Na slici se cijela krivulja potražnje pomiče udesno. Ekonomisti za te dvije stvari namjerno rabe različite riječi.
+
+| | Kretanje po krivulji | Pomak krivulje |
+|---|---|---|
+| Što se promijenilo | cijena samog dobra | bilo što drugo što utječe na kupce ili prodavatelje |
+| Kako se to zove | promjena tražene ili ponuđene količine | promjena potražnje ili ponude |
+| Što vidite na slici | drugu točku na istoj krivulji | novu krivulju lijevo ili desno od stare |
+| Primjer | najamnina padne sa 600 na 500 eura, pa se traži 70 umjesto 60 stanova | doseli se 20 kućanstava, pa se pri svakoj najamnini traži 20 stanova više |
+
+: Dvije promjene koje se lako zamijene {#tbl-kretanje}
+
+Pravilo je kratko. Promjena cijene samog dobra nikad ne pomiče njegovu krivulju. Sve ostalo može.
+
+**Što pomiče potražnju.** Pet je okolnosti koje pomiču potražnju. Prva je dohodak. Kad plaće porastu, ljudi traže više stanova, više restorana i više putovanja, pa takva dobra zovemo normalnima. Kod nekih je dobara obrnuto, i s rastom dohotka kupuje se manje najjeftinije tjestenine ili rabljene odjeće. To su inferiorna dobra. Druga su okolnost cijene povezanih dobara. **Supstituti** zadovoljavaju istu potrebu, poput maslaca i margarina. Kad margarin poskupi, smanjuje se tražena količina margarina, a potražnja za maslacem pomiče se udesno. **Komplementi** se troše zajedno, poput automobila i guma. Kad gume poskupe, potražnja za automobilima pada iako se cijena automobila nije promijenila. Treća su ukusi i navike. Četvrta su očekivanja. Kad se u ponedjeljak objavi da gorivo od utorka poskupljuje, na postajama se još iste večeri stvaraju redovi. Cijena se u ponedjeljak nije promijenila. Promijenilo se ono što vozači očekuju, i potražnja se taj dan pomaknula udesno. Peta je okolnost broj kupaca, a na tržištu najma to znači doseljavanje, nove studente i strane radnike. Za Anu je supstitut najmu kupnja stana. Kad kamate na stambene kredite porastu, kupnja postaje skuplja, dio kućanstava ostaje u najmu i potražnja za najmom pomiče se udesno.
+
+**Što pomiče ponudu.** Ponudu pomiče sve što mijenja trošak ili isplativost prodaje. Kad poskupi šećer, slastičar pri svakoj cijeni nudi manje sladoleda, pa se ponuda sladoleda pomiče ulijevo. Bolja tehnologija djeluje obrnuto. Ponudu pomiče i broj prodavatelja, kao kad se u ulici otvori treća slastičarnica. Pomiče je i ono što prodavatelj može zaraditi drugdje. Vlasnik stana na dobroj lokaciji uspoređuje godišnju najamninu sa zaradom od turista, i kad noćenja poskupe, dio stanova nestaje iz dugoročnog najma. Za pravnika su najvažnije one okolnosti koje stvara propis. Porez koji plaća prodavatelj poskupljuje prodaju i pomiče ponudu ulijevo. Poticaj je pomiče udesno. Pravilo o tome tko što smije nuditi može ponudu na jednom tržištu smanjiti, a na drugom povećati. Zakon o upravljanju i održavanju zgrada (NN 152/2024) za kratkoročni najam stana u stambenoj zgradi traži suglasnost dviju trećina suvlasnika, a postojeći iznajmljivači moraju je pribaviti do kraja 2029. [tportal, 13. prosinca 2024.](https://www.tportal.hr/biznis/clanak/izglasan-zakon-koji-je-izazvao-kontroverze-od-1-sijecnja-se-puno-toga-mijenja-20241213) Stan koji tu suglasnost ne dobije ne nestaje. Njegov vlasnik ponovno bira između dugoročnog najma, prodaje i praznog stana.
+
+**Dvije promjene u istom gradu.** Vratite se u grad iz tablice i promijenite jednu okolnost. U gradu se otvara nova bolnica i doseli se dvadeset kućanstava. Pri svakoj najamnini traži se dvadeset stanova više, pa tražena količina sada iznosi $140 - P/10$. Pri starih 600 eura traži se 80 stanova, a nudi 60. Nastaje manjak i najamnina raste dok ne dosegne 700 eura, pri kojoj se nudi i traži 70 stanova. Obratite pozornost na ono što se nije dogodilo. Krivulja ponude nije se pomaknula. Vlasnici sada nude 70 stanova umjesto 60 samo zato što je najamnina viša. Povećala se ponuđena količina, a ponuda je ostala ista.
+
+Sada vratite sve na početak i promijenite nešto drugo. Dvadeset vlasnika prebaci stanove u turistički najam. Pri svakoj najamnini nudi se dvadeset stanova manje, pa ponuđena količina iznosi $P/10 - 20$. Nova je ravnoteža opet 700 eura, ali uz 50 stanova. Najamnina je porasla jednako kao u prvom slučaju, a broj stanova u najmu krenuo je u suprotnom smjeru (@fig-pomaci).
+
+```{r}
+#| label: fig-pomaci
+#| echo: false
+#| fig-cap: "Ista nova najamnina, dva različita uzroka. Lijevo se potražnja pomaknula udesno i u najmu je 70 stanova. Desno se ponuda pomaknula ulijevo i u najmu je 50 stanova. Stare krivulje nacrtane su isprekidano."
+#| fig-width: 6.6
+#| fig-height: 3.7
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Dva grafa ponude i potražnje. Na lijevom se krivulja potražnje pomiče udesno, a ravnoteža sa 60 stanova i 600 eura na 70 stanova i 700 eura. Na desnom se krivulja ponude pomiče ulijevo, a ravnoteža na 50 stanova i 700 eura."
+ploce <- c("Doselilo se 20 kućanstava", "20 stanova prešlo je turistima")
+crte <- data.frame(
+  ploca = factor(rep(ploce, each = 3), levels = ploce),
+  x = c(0, 0, 20, 0, 0, 0), xend = c(120, 120, 120, 120, 120, 100),
+  y = c(0, 1200, 1200, 1200, 0, 200), yend = c(1200, 0, 200, 0, 1200, 1200),
+  boja = c(boja_ponude, boja_potraznje, boja_potraznje, boja_potraznje, boja_ponude, boja_ponude),
+  vrsta = c("solid", "dashed", "solid", "solid", "dashed", "solid")
+)
+tocke <- data.frame(
+  ploca = factor(rep(ploce, each = 2), levels = ploce),
+  x = c(60, 70, 60, 50), y = c(600, 700, 600, 700), nova = c(FALSE, TRUE, FALSE, TRUE)
+)
+natpisi <- data.frame(
+  ploca = factor(ploce, levels = ploce),
+  x = c(76, 44), y = c(700, 700), hjust = c(0, 1),
+  tekst = c("700 €\n70 stanova", "700 €\n50 stanova")
+)
+imena <- data.frame(
+  ploca = factor(rep(ploce, each = 2), levels = ploce),
+  x = c(100, 36, 86, 14), y = c(1110, 1150, 1150, 1150), hjust = c(1, 0, 1, 0),
+  tekst = c("Ponuda", "Potražnja", "Ponuda", "Potražnja"),
+  boja = c(boja_ponude, boja_potraznje, boja_ponude, boja_potraznje)
+)
+ggplot() +
+  geom_segment(data = crte, aes(x = x, xend = xend, y = y, yend = yend, colour = boja, linetype = vrsta), linewidth = 0.8) +
+  geom_point(data = tocke, aes(x, y, shape = nova), size = 2.3, colour = tinta, fill = "white") +
+  geom_text(data = natpisi, aes(x, y, label = tekst, hjust = hjust), size = 3.1, lineheight = 0.95, colour = tinta) +
+  geom_text(data = imena, aes(x, y, label = tekst, colour = boja, hjust = hjust), size = 3.1, fontface = "bold") +
+  facet_wrap(~ploca) +
+  scale_colour_identity() + scale_linetype_identity() +
+  scale_shape_manual(values = c(`FALSE` = 21, `TRUE` = 19)) +
+  scale_x_continuous("Stanovi (broj)", limits = c(0, 120), breaks = seq(0, 120, 20), expand = c(0, 0)) +
+  scale_y_continuous("Mjesečna najamnina (€)", limits = c(0, 1200), breaks = seq(0, 1200, 200), expand = c(0, 0)) +
+  tema_knjige() + theme(panel.spacing = unit(1.4, "lines"))
+```
+
+Promjena se može dogoditi i u suprotnom smjeru, pa su moguća četiri slučaja.
+
+| Što se dogodilo | Koja se krivulja pomiče | Najamnina (€) | Stanova u najmu |
+|:---|:---|---:|---:|
+| Doselilo se 20 kućanstava | potražnja udesno | sa 600 na 700 | sa 60 na 70 |
+| Odselilo se 20 kućanstava | potražnja ulijevo | sa 600 na 500 | sa 60 na 50 |
+| 20 stanova prešlo je turistima | ponuda ulijevo | sa 600 na 700 | sa 60 na 50 |
+| U najam je ušlo 20 praznih stanova | ponuda udesno | sa 600 na 500 | sa 60 na 70 |
+
+: Četiri pomaka u zamišljenom gradu {#tbl-pomaci tbl-colwidths="[30,22,26,22]"}
+
+Zašto bi vas ta tablica trebala zanimati? Zato što ćete u praksi gotovo uvijek gledati posljedicu i tražiti uzrok. Najamnine su porasle. Je li razlog doseljavanje ili turizam? Sama cijena to ne otkriva, jer raste u oba slučaja. Otkriva količina. Ako je uz višu najamninu sklopljeno više ugovora, pomaknula se potražnja. Ako ih je sklopljeno manje, pomaknula se ponuda. Tko predlaže propis, mora znati koju od tih dviju priča popravlja.
+
+**Kad se pomaknu obje krivulje.** Stvarnost rijetko mijenja jednu po jednu okolnost. Ako se u istoj godini doseli dvadeset kućanstava i dvadeset stanova prijeđe turistima, ravnoteža se seli na 800 eura i 60 stanova. Najamnina je porasla za trećinu, a broj ugovora ostao je isti. Tko gleda samo broj ugovora, zaključit će da se na tržištu nije dogodilo ništa. Ovdje vreba i zamka u koju pravnici upadaju jednako lako kao ekonomisti. Propis stupi na snagu u siječnju, a najamnine u ožujku padnu. Je li ih spustio propis? Možda. Ali možda je završila turistička sezona ili je useljeno novo naselje. Redoslijed događaja nije dokaz uzroka. Ekonomist će pitati što se u istom razdoblju dogodilo s ponudom i s potražnjom. Isto bi trebao pitati sud kad ocjenjuje je li mjera postigla cilj.
+
+**Što cijena zapravo radi.** U rujnu 1945. austrijski ekonomist Friedrich Hayek objavio je kratak članak s pitanjem koje zvuči naivno. Kako gospodarstvo zna gdje što treba? Njegov je primjer kositar. Negdje u svijetu zatvori se rudnik ili netko pronađe novu uporabu kositra. Tisuće proizvođača koji kositar troše o tome ne znaju ništa i ne moraju znati. Vide samo da je poskupio, pa ga štede i zamjenjuju drugim materijalom. Cijena je svakome prenijela upravo onoliko informacije koliko mu je trebalo da postupi ispravno. [Hayek (1945), The Use of Knowledge in Society, American Economic Review 35(4), 519–530](https://www.econlib.org/library/Essays/hykKnw.html)
+
+Najamnina u našem gradu obavlja tri posla odjednom. Prvo, ona je **signal**. Visoka najamnina govori graditeljima i vlasnicima praznih stanova da u gradu nedostaje stanova, a da nitko nije proveo anketu. Drugo, ona je **poticaj**. Vlasniku se pri višoj najamnini isplati urediti potkrovlje, a kućanstvo razmisli treba li mu doista soba više. Treće, ona **raspodjeljuje**. Stanova je 60, zainteresiranih je više, i cijena odlučuje tko ih dobiva. To je alokativna funkcija cijena. Zapamtite ta tri posla. Kad propis cijeni zabrani da se kreće, sva tri ostaju neobavljena i netko ih mora preuzeti.
+
+Treći posao ima i neugodnu stranu. Raspodjela po cijeni daje stan onome tko je spreman i može platiti najviše. To nije isto što i onome kome najviše treba. Ana je spremna platiti, ali ne može. Model kaže da je ravnoteža učinkovita u jednom uskom smislu, jer su sklopljeni svi ugovori koji odgovaraju objema stranama. Ne kaže da je pravedna. To je razlika između pitanja što jest i pitanja što bi trebalo biti iz 1. poglavlja, i zbog nje vijećničin prijedlog nije besmislen. Pitanje je samo hoće li postići ono što želi.
+
+**Gdje pravnik susreće tržišnu cijenu.** Mogli biste pomisliti da je ravnotežna cijena posao ekonomista. Pravo se na nju, međutim, poziva neprestano, samo je drukčije zove. Polazište je članak 2. Zakona o obveznim odnosima (ZOO), prema kojem sudionici u prometu slobodno uređuju obvezne odnose, a ne mogu ih uređivati suprotno Ustavu, prisilnim propisima i moralu društva. Cijenu dakle u pravilu određuju stranke. Ali što ako je nisu odredile ili ako se spore upravo o tome je li bila primjerena? Kod trgovačke kupoprodaje bez određene cijene kupac prema članku 384. duguje cijenu koju je prodavatelj redovito naplaćivao, a ako takve nema, razumnu cijenu, pod kojom zakon razumije tekuću cijenu u vrijeme sklapanja ugovora. Članak 375. dopušta oštećenoj strani da traži poništaj ugovora ako je između činidaba u vrijeme sklapanja postojao očiti nerazmjer, a nerazmjer se ne može utvrditi bez vrijednosti koju je stvar tada imala na tržištu. Ustav u članku 50. za oduzimanje vlasništva traži naknadu tržišne vrijednosti. [ZOO](https://www.zakon.hr/z/75/Zakon-o-obveznim-odnosima); [Ustav Republike Hrvatske](https://www.zakon.hr/z/94/Ustav-Republike-Hrvatske)
+
+Zamislite da ste na ročištu na kojem vještak kaže da je tekuća cijena u vrijeme sklapanja ugovora bila osjetno niža od ugovorene jer je te jeseni ponuda bila iznimno velika. Imate dva izbora. Možete kimnuti i čekati da pitanje postavi netko drugi. Ili možete pitati ono što sada znate pitati. Na kojem je tržištu vještak tu cijenu očitao? U kojem mjesecu? I što se u tom mjesecu pomaknulo, ponuda ili potražnja? U sve tri odredbe tržišna cijena služi kao mjerilo. Mjerilo vrijedi onoliko koliko vrijede podaci iz kojih je očitano.
+
+**Riješeni primjer.** Na veletržnici u dolini Neretve potražnja za mandarinama je $P = 500 - Q/2$, a ponuda $P = 200 + 3Q/2$. Ovdje je $Q$ količina u tonama, a $P$ cijena u eurima po toni. U ravnoteži kupci plaćaju upravo onoliko koliko prodavatelji traže, pa izjednačujemo desne strane.
+
+$$500 - \frac{Q}{2} = 200 + \frac{3Q}{2}$$
+
+Odatle je $300 = 2Q$, dakle $Q = 150$ tona. Cijenu dobivamo uvrštavanjem u bilo koju od dviju jednadžbi. Iz potražnje je $P = 500 - 75 = 425$ eura po toni, a iz ponude $P = 200 + 225 = 425$. Ako se dva rezultata ne slažu, pogriješili ste u računu.
+
+**Provjerite.** Mraz uništi dio uroda i ponuda mandarina postane $P = 300 + 3Q/2$. Izračunajte novu ravnotežu. Za provjeru, cijena mora ispasti 450 eura po toni. Je li se pritom promijenila potražnja ili tražena količina? Zatim bez računanja odgovorite na tri pitanja o gradu iz tablice. Što će se dogoditi s najamninom i s brojem stanova u najmu ako banke snize kamate na stambene kredite? Što ako grad dopusti nadogradnju potkrovlja? A ako se dogodi oboje, koji od dvaju ishoda ne možete predvidjeti bez dodatnih podataka?
+
+Ravnotežna najamnina iznosi 600 eura, a Ana ima 400. Tržište je svoje reklo. Vijećnica predlaže da sada nešto kaže propis.
 
 ## Kad propis utječe na cijenu {#tema-2-2}
 
+U studenome 2021. mađarska je vlada odredila da litra goriva na postajama ne smije stajati više od 480 forinti. Trinaest mjeseci poslije, 6. prosinca 2022., granicu je ukinula gotovo preko noći, nakon što su se pred postajama stvorili dugi redovi, a gorivo je počelo nestajati. [Euronews, 7. prosinca 2022.](https://www.euronews.com/2022/12/07/hungary-scraps-cap-on-fuel-prices-after-shortages-spark-long-queues-at-petrol-stations) Što se dogodilo između ta dva datuma, možete izračunati sami. Ne treba vam gorivo. Dovoljni su stanovi iz prethodnog odsjeka.
+
+Država na cijenu može utjecati na dva načina. Može je propisati. To je **izravna regulacija**, a njezini su oblici najviša dopuštena cijena, koju zovemo gornjom granicom, i najniža dopuštena cijena, koju zovemo donjom granicom. Može i promijeniti uvjete pod kojima kupci i prodavatelji odlučuju, porezom, poticajem ili vlastitom ponudom. To je **posredna regulacija**. Cijenu tada i dalje određuje tržište, ali iz pomaknutih krivulja. Počnite s prijedlogom iz spisa.
+
 {{< include ../materijali/_najamnina.qmd >}}
 
-Isti postupak možete primijeniti na ograničenje cijene energenta, a zatim preokrenuti pitanje. Što se događa ako propis postavi donju granicu, primjerice minimalnu plaću? Odvojite cilj zaštite radnika od pitanja kako će se promijeniti zaposlenost. Kod poreza posebno istražite kako se teret dijeli između kupca i prodavatelja. Ta se podjela naziva **porezna incidencija**.
+**Granica koja veže i granica koja ne veže.** U vježbi ste usporedili dva prijedloga. Granica od 800 eura viša je od ravnotežne najamnine, pa nitko ne mora mijenjati ponašanje. Stanovi se i dalje iznajmljuju po 600 eura. Za takvu granicu kažemo da **ne veže**. Ona je poput ograničenja brzine od 200 kilometara na sat u ulici u kojoj nitko ne vozi brže od 50. Propis postoji, ali ništa ne mijenja. Granica od 400 eura niža je od ravnotežne najamnine i zato **veže**. Pri 400 eura vlasnici nude 40 stanova, a kućanstva traže 80 (@fig-granica).
+
+```{r}
+#| label: fig-granica
+#| echo: false
+#| fig-cap: "Gornja granica od 400 eura veže. U najmu je 40 stanova umjesto 60, a 80 kućanstava želi stan. Osjenčano je 8.000 eura mjesečno koje stanari više ne plaćaju vlasnicima. Granica od 800 eura ne veže i ništa ne mijenja."
+#| fig-width: 6
+#| fig-height: 4.2
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Graf ponude i potražnje s vodoravnom crtom najviše dopuštene najamnine na 400 eura. Na toj se crti nudi 40, a traži 80 stanova. Isprekidana crta na 800 eura leži iznad ravnoteže od 600 eura."
+ggplot() +
+  annotate("rect", xmin = 0, xmax = 40, ymin = 400, ymax = 600, fill = boja_potraznje, alpha = 0.25) +
+  annotate("segment", x = 0, xend = 120, y = 1200, yend = 0, linewidth = 0.9, colour = boja_potraznje) +
+  annotate("segment", x = 0, xend = 120, y = 0, yend = 1200, linewidth = 0.9, colour = boja_ponude) +
+  annotate("segment", x = 0, xend = 120, y = 800, yend = 800, linetype = "dashed", colour = "grey45") +
+  annotate("segment", x = 0, xend = 120, y = 400, yend = 400, linewidth = 0.9, colour = boja_propisa) +
+  annotate("segment", x = c(40, 60, 80), xend = c(40, 60, 80), y = 0, yend = c(400, 600, 400), linetype = "dotted", colour = tinta) +
+  annotate("segment", x = 41.5, xend = 78.5, y = 330, yend = 330, arrow = strelica, colour = tinta) +
+  annotate("point", x = c(40, 80), y = c(400, 400), size = 2.4, colour = tinta) +
+  annotate("point", x = 60, y = 600, size = 2.4, shape = 21, fill = "white", colour = tinta) +
+  annotate("text", x = 70, y = 285, label = "manjak 40", size = 3.3, colour = tinta) +
+  annotate("text", x = 20, y = 500, label = "8.000 €\nmjesečno", size = 3.1, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 118, y = 440, label = "granica 400 €", hjust = 1, size = 3.3, fontface = "bold", colour = boja_propisa) +
+  annotate("text", x = 118, y = 760, label = "granica 800 € ne veže", hjust = 1, size = 3.1, colour = "grey35") +
+  annotate("text", x = 66, y = 600, label = "ravnoteža bez granice", hjust = 0, size = 3.1, colour = tinta) +
+  annotate("text", x = 106, y = 1150, label = "Ponuda", hjust = 1, size = 3.5, fontface = "bold", colour = boja_ponude) +
+  annotate("text", x = 106, y = 50, label = "Potražnja", hjust = 1, size = 3.5, fontface = "bold", colour = boja_potraznje) +
+  scale_x_continuous("Stanovi (broj)", limits = c(0, 120), breaks = seq(0, 120, 20), expand = c(0, 0)) +
+  scale_y_continuous("Mjesečna najamnina (€)", limits = c(0, 1200), breaks = seq(0, 1200, 200), expand = c(0, 0)) +
+  tema_knjige()
+```
+
+Iz slike čitamo tri posljedice. Prva je ona koju je vijećnica željela. Četrdeset kućanstava koja dobiju stan plaća 200 eura manje nego prije, pa svaki mjesec 8.000 eura ostaje stanarima umjesto vlasnicima. Druga je ona koju nije željela. U najmu je 40 stanova umjesto 60. Dvadeset vlasnika povuklo je stan s tržišta, pa krov nad glavom ima dvadeset kućanstava manje nego prije mjere. Treća je manjak. Stan po 400 eura želi 80 kućanstava, dvostruko više nego što stanova ima.
+
+**Tko dobiva stan kad cijena više ne odlučuje.** Sjetite se tri posla koja cijena obavlja. Granica je ugasila signal, jer najamnina od 400 eura više nikome ne govori da stanova nedostaje. Oslabila je poticaj, jer se vlasniku manje isplati stan nuditi i održavati. A raspodjelu je ostavila bez pravila. Stanova je 40, zainteresiranih 80, i netko mora odlučiti tko ulazi. Ako to ne čini cijena, činit će nešto drugo. Može odlučiti red, pa stan dobiva onaj tko je prvi nazvao. Može odlučiti poznanstvo. Može odlučiti vlasnik, koji među osamdeset kandidata bira one bez djece, bez psa i sa stalnim ugovorom o radu. Može odlučiti plaćanje sa strane, ugovor na 400 eura i još 150 na ruke. Svaki od tih načina pravniku otvara novi spis, o diskriminaciji, o prividnom ugovoru ili o neprijavljenom dohotku. Zato u vježbi niste mogli reći hoće li Ana dobiti stan. Model daje manjak. Ne daje popis stanara.
+
+Dva izvora iz vježbe pokazuju iste posljedice izvan modela. Presuda *Statileo* pokazuje prvu, i to očima vlasnika, kojemu propisana najamnina nije pokrivala ni pričuvu. Istraživanje iz San Francisca pokazuje drugu. Stanari koje je propis zaštitio doista su češće ostajali u svojim stanovima, ali su vlasnici smanjili ponudu, pa su oni koji su stan tražili poslije naišli na manje tržište. Zaštitu onih koji su već unutra platili su oni koji su ostali vani.
+
+**Gornje granice koje danas vrijede.** Hrvatsko pravo poznaje najviše cijene i izvan stanovanja. Zakon o iznimnim mjerama kontrole cijena (NN 40/25) ovlašćuje Vladu da za pojedine proizvode odredi najvišu cijenu. Zakon te mjere u članku 5. naziva iznimnima, a prema članku 16. one traju dok se ne otklone razlozi zbog kojih su uvedene. [Zakon o iznimnim mjerama kontrole cijena](https://www.zakon.hr/z/842/Zakon-o-iznimnim-mjerama-kontrole-cijena-) Odlukom koja se primjenjuje od 1. prosinca 2025. popis je proširen na 100 proizvoda. Kilogram nepakiranog miješanog kruha, primjerice, ne smije stajati više od 1,70 eura, a trgovac u svakoj kategoriji mora nuditi barem jedan proizvod po ograničenoj cijeni. [Informator, Proširena lista proizvoda s ograničenim cijenama](https://informator.hr/vijesti/prosirena-lista-proizvoda-s-ogranicenim-cijenama-ukupno-ih-je-100) Popis i cijene mijenjaju se novim odlukama. Prije svake primjene provjerite inačicu koja je vrijedila na dan koji vas zanima.
+
+Što se događa s ugovorom koji granicu prekorači? Odgovor daje ZOO. Prema članku 385., kad je ugovorena cijena viša od one koju je propisalo nadležno tijelo, kupac duguje samo propisanu cijenu, a ako je platio više, ima pravo tražiti povrat razlike. Trgovcu uz to prijeti prekršajna kazna, koja za pravnu osobu prema članku 20. Zakona o iznimnim mjerama kontrole cijena iznosi od 3.000 do 30.000 eura.
+
+Veže li granica od 1,70 eura? Zakon to ne može reći. Ako bi se takav kruh i bez odluke prodavao po 1,60, granica je ograničenje brzine od 200 kilometara na sat. Ako bi se prodavao po 2,10, model predviđa da će ga na policama biti manje i da će pekari peći manje te vrste, a više onih na koje se odluka ne odnosi. Koji je od dvaju slučajeva stvaran, pokazuju samo podaci o cijenama i količinama prije i poslije odluke.
+
+Druga je granica ona iz [spisa o benzinskim postajama](06.qmd#tema-6-4), kojim počinje 6. poglavlje. Vlada uredbom propisuje najvišu cijenu litre goriva, i od 27. listopada 2026. to je za benzin bilo 1,69 eura. Zašto u Hrvatskoj nema redova kakvi su 2022. bili u Mađarskoj? Jedan je razlog u načinu na koji se granica određuje. Mađarska granica bila je čvrst iznos koji se trinaest mjeseci nije mijenjao dok je nafta na svjetskom tržištu poskupljivala. Razlika između propisane i tržišne cijene rasla je, a s njom i manjak. Hrvatska uredba vrijedi četrnaest dana i zatim se donosi iznova, a najviša cijena računa se iz burzovne cijene goriva na sredozemnom tržištu i ograničene premije trgovca. [Uredba o utvrđivanju najviših maloprodajnih cijena naftnih derivata, NN 36/2026](https://www.zakon.hr/c/vijest/956808/nn-36-2026-%286.4.2026.%29%2C-uredba-o-utvrdivanju-najvisih-maloprodajnih-cijena-naftnih-derivata) Granica tako prati trošak nabave i rijetko pada duboko ispod cijene koja bi se oblikovala bez nje. Granica koja se pomiče zajedno s ravnotežom veže slabo. Granica koja stoji dok se ravnoteža udaljava veže sve jače.
+
+**Može li najamnina pasti bez granice?** Vratite se tablici četiriju pomaka (@tbl-pomaci). U posljednjem retku najamnina pada na 500 eura zato što je u najam ušlo dvadeset dotad praznih stanova. Usporedite to s gornjom granicom od 500 eura. Najamnina je ista. Ali uz granicu je u najmu 50 stanova i dvadeset kućanstava traži stan koji ne postoji, a uz veću ponudu u najmu je 70 stanova i manjka nema. Mjera koja pomiče krivulju spušta cijenu, a da ne gasi signal.
+
+Tim putem ide Zakon o priuštivom stanovanju (NN 45/2026), koji je na snazi od 7. svibnja 2026. Prema njemu je stanovanje priuštivo kad najamnina ili rata kredita, zajedno s prosječnim režijama i održavanjem, ne prelazi 30 % neto dohotka uže obitelji (članak 2. stavak 1. točka 12.). [Informator, Zakon o priuštivom stanovanju](https://informator.hr/zakoni/1379265-zakon-o-priustivom-stanovanju) U programu priuštivog najma vlasnik stana koji je najmanje dvije godine prazan može ga na tri do deset godina prepustiti Agenciji za pravni promet i posredovanje nekretninama (APN). Agencija mu 60 % najamnine isplaćuje pri sklapanju ugovora, a ostatak na polovici razdoblja. [Informator, 19. siječnja 2026.](https://informator.hr/vijesti/javni-poziv-za-priustivi-najam-traje-do-15-veljace) U jeziku modela to je pokušaj da se ponuda pomakne udesno.
+
+U istom smjeru djeluje i porez na nekretnine, koji se od 1. siječnja 2025. plaća u godišnjem iznosu od 0,60 do 8,00 eura po četvornome metru, prema odluci grada ili općine. Porez se ne plaća na nekretninu u kojoj se stalno stanuje ni na onu koja je u dugoročnom najmu najmanje deset mjeseci u godini. [Porezna uprava, Porez na nekretnine](https://porezna-uprava.gov.hr/hr/porez-na-nekretnine-4814/4814) Prazan stan i stan za turiste time postaju skuplji, a dugoročni najam ne. Vlasnikov oportunitetni trošak iz 1. poglavlja promijenjen je jednim člankom zakona. Koliko će se krivulja doista pomaknuti, model ne zna. To ovisi o tome koliko je praznih stanova, koliki je porez u usporedbi sa zaradom od turista i koliko vlasnici vjeruju da će pravila potrajati.
+
+**Donja granica.** Propis može odrediti i cijenu ispod koje se ne smije ići. Najpoznatiji je primjer minimalna plaća. Na tržištu rada uloge su obrnute od onih na koje ste navikli. Rad nude radnici, a traže ga poslodavci, i cijena je plaća. Donja granica iznad ravnotežne plaće veže. Pri višoj plaći više ljudi želi raditi, a poslodavci žele zaposliti manje njih, pa model predviđa višak ponude rada, dakle nezaposlenost. Donja granica ispod ravnotežne plaće ne veže, baš kao ni gornja granica najamnine od 800 eura.
+
+U Hrvatskoj minimalnu plaću za svaku godinu uredbom određuje Vlada. Za 2026. iznosila je 1.050 eura bruto, a za 2027. iznosi 1.130 eura, što je 80 eura ili oko 7,6 % više. [RRiF, Minimalna plaća u 2027. godini](https://www.rrif.hr/minimalna_placa_u_2027_godini-2538-vijest/) Hoće li zbog toga netko izgubiti posao? Model kaže da hoće ako granica veže. Podaci su manje jednoznačni. David Card i Alan Krueger usporedili su restorane brze hrane u saveznoj državi New Jersey, koja je u travnju 1992. podigla minimalnu satnicu s 4,25 na 5,05 dolara, s restoranima u susjednoj Pennsylvaniji, koja to nije učinila. Nisu našli da je zaposlenost u New Jerseyju pala. [Card i Krueger (1994), American Economic Review 84(4), 772–793](https://www.nber.org/papers/w4509) Card je 2021. dobio Nobelovu nagradu za ekonomiju. Jedno je objašnjenje da poslodavac koji je u svojem mjestu gotovo jedini kupac rada može plaću držati ispod ravnotežne, pa je minimalna plaća samo vraća prema njoj. Tom ćete se poslodavcu vratiti u 12. poglavlju.
+
+I pitanje tko o minimalnoj plaći smije odlučivati pravno je pitanje. Sud Europske unije u predmetu C-19/23, *Danska protiv Parlamenta i Vijeća*, presudom od 11. studenoga 2025. poništio je dio Direktive (EU) 2022/2041 o primjerenim minimalnim plaćama, među ostalim članak 5. stavak 2., jer članak 153. stavak 5. UFEU-a plaće izuzima iz nadležnosti Unije. Ostatak direktive ostao je na snazi. [Agencija EU-a za temeljna prava, sažetak presude](https://fra.europa.eu/en/node/48898) Visinu minimalne plaće i dalje određuje svaka država članica.
+
+**Porez. Tko ga uplaćuje, a tko ga snosi.** Zamislite sastanak u ministarstvu na kojem se piše zakon o novom porezu na najam. Ekonomistica s druge strane stola izgovara rečenicu koju ćete u karijeri čuti mnogo puta. *Svejedno je koga upišete kao obveznika, incidencija će biti ista.* Imate dva izbora. Možete šutjeti i nadati se da to nije važno. Ili možete znati što je rekla i provjeriti ima li pravo.
+
+Provjerite na gradu iz tablice. Grad uvede porez od 100 eura mjesečno na svaki iznajmljeni stan i odredi da ga uplaćuje vlasnik. Vlasnik koji je prije bio spreman iznajmiti stan za 600 eura sada za isti stan traži 700, jer mu od toga ostaje 600. Krivulja ponude pomiče se za 100 eura naviše, što je na slici isto što i pomak ulijevo. Ponuđena količina sada iznosi $(P - 100)/10$. Izjednačite je s traženom količinom $120 - P/10$ i dobit ćete najamninu od 650 eura i 55 stanova. Stanar plaća 650 eura, 50 više nego prije. Vlasniku nakon poreza ostaje 550 eura, 50 manje nego prije. Porez od 100 eura podijelili su napola, iako ga je propis cijeloga stavio na vlasnika (@fig-porez).
+
+```{r}
+#| label: fig-porez
+#| echo: false
+#| fig-cap: "Porez od 100 eura po stanu koji uplaćuje vlasnik. Najamnina raste na 650 eura, vlasniku ostaje 550 eura, a u najmu je 55 stanova. Gornji dio osjenčanog pravokutnika snosi stanar, a donji vlasnik. Osi su radi preglednosti skraćene."
+#| fig-width: 6
+#| fig-height: 4.2
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Graf na kojem je krivulja ponude pomaknuta za 100 eura naviše. Nova ravnoteža je 55 stanova uz najamninu od 650 eura, a vlasniku ostaje 550 eura. Pravokutnik poreza podijeljen je na dva jednaka dijela crtom na 600 eura."
+ggplot() +
+  annotate("rect", xmin = 30, xmax = 55, ymin = 600, ymax = 650, fill = boja_potraznje, alpha = 0.3) +
+  annotate("rect", xmin = 30, xmax = 55, ymin = 550, ymax = 600, fill = boja_ponude, alpha = 0.3) +
+  annotate("segment", x = 30, xend = 90, y = 900, yend = 300, linewidth = 0.9, colour = boja_potraznje) +
+  annotate("segment", x = 30, xend = 90, y = 300, yend = 900, linewidth = 0.9, colour = boja_ponude, linetype = "dashed") +
+  annotate("segment", x = 30, xend = 80, y = 400, yend = 900, linewidth = 0.9, colour = boja_ponude) +
+  annotate("segment", x = 55, xend = 55, y = 350, yend = 650, linetype = "dotted", colour = tinta) +
+  annotate("point", x = 60, y = 600, size = 2.4, shape = 21, fill = "white", colour = tinta) +
+  annotate("point", x = c(55, 55), y = c(650, 550), size = 2.4, colour = tinta) +
+  annotate("text", x = 31, y = 625, label = "snosi stanar, 50 €", hjust = 0, size = 3.1, colour = tinta) +
+  annotate("text", x = 31, y = 575, label = "snosi vlasnik, 50 €", hjust = 0, size = 3.1, colour = tinta) +
+  annotate("text", x = 31, y = 672, label = "stanar plaća 650 €", hjust = 0, size = 3.1, colour = tinta) +
+  annotate("text", x = 57, y = 516, label = "vlasniku ostaje\n550 €", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 62.5, y = 600, label = "bez poreza\n60 stanova po 600 €", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 68.5, y = 830, label = "Ponuda s porezom", hjust = 1, size = 3.3, fontface = "bold", colour = boja_ponude) +
+  annotate("text", x = 83.5, y = 800, label = "Ponuda", hjust = 0, size = 3.3, fontface = "bold", colour = boja_ponude) +
+  annotate("text", x = 79, y = 385, label = "Potražnja", hjust = 1, size = 3.3, fontface = "bold", colour = boja_potraznje) +
+  scale_x_continuous("Stanovi (broj)", breaks = seq(30, 90, 10)) +
+  scale_y_continuous("Mjesečna najamnina (€)", breaks = seq(400, 800, 100)) +
+  coord_cartesian(xlim = c(30, 90), ylim = c(350, 850), expand = FALSE) +
+  tema_knjige()
+```
+
+Sada u propisu promijenite jednu riječ. Neka porez uplaćuje stanar. Kućanstvo koje je za stan bilo spremno izdvojiti 600 eura sada je vlasniku spremno platiti 500, jer još 100 duguje gradu. Tražena količina postaje $120 - (P + 100)/10$. Nova je ravnoteža najamnina od 550 eura i opet 55 stanova. Stanar plaća 550 eura vlasniku i 100 gradu, ukupno 650. Vlasniku ostaje 550. Ishod je isti u euro.
+
+Podjela tereta poreza između kupca i prodavatelja zove se **porezna incidencija**. Ona ne ovisi o tome koga propis imenuje obveznikom. Ovisi o tome tko na promjenu cijene reagira slabije, jer taj teže izmiče. U našem gradu obje strane reagiraju jednako, za 10 stanova na svakih 100 eura, pa teret dijele napola. To su Marshallove škare. Porez možete staviti na gornju ili na donju oštricu, a papir će biti prerezan na istome mjestu. Ekonomistica je imala pravo.
+
+Sa slike valja pročitati još dvije stvari. Grad ubire 100 eura na 55 stanova, dakle 5.500 eura mjesečno, a ne 6.000 koliko bi očekivao netko tko je porez pomnožio sa 60 stanova. Pet ugovora koji bi se bez poreza sklopili više se ne sklapa. I drugo, ugovorna odredba prema kojoj sve poreze snosi jedna strana ovu računicu mijenja samo privremeno. Dok ugovor traje, ona doista određuje tko plaća. Pri sljedećem ugovaranju stranke će je uračunati u cijenu, i teret će se opet podijeliti onako kako nalažu ponuda i potražnja.
+
+**Poticaj.** Poticaj je porez s obrnutim predznakom. Ako grad vlasniku za svaki iznajmljeni stan isplaćuje 100 eura mjesečno, ponuda se pomiče za 100 eura naniže. Najamnina pada na 550 eura, vlasnik zajedno s poticajem prima 650, a u najmu je 65 stanova. Od 100 eura poticaja stanar je dobio 50, a vlasnik 50. Tako bi bilo i da je grad novac isplaćivao stanaru. Proračun to stoji 6.500 eura mjesečno. Tko predlaže subvenciju najamnine da bi pomogao stanarima, mora znati da će dio novca završiti kod vlasnika, i koliki dio.
+
+Sve mjere iz ovog odsjeka sada stanu u jednu tablicu.
+
+| Mjera | Stanar plaća (€) | Vlasnik prima (€) | Stanova u najmu | Manjak | Proračun grada (€ mjesečno) |
+|:------------------|-----:|-----:|-----:|----:|---------:|
+| Bez mjere | 600 | 600 | 60 | 0 | 0 |
+| Granica 400 € | 400 | 400 | 40 | 40 | 0 |
+| Granica 500 € | 500 | 500 | 50 | 20 | 0 |
+| 20 praznih stanova ulazi u najam | 500 | 500 | 70 | 0 | ovisi o programu |
+| Poticaj 100 € po stanu | 550 | 650 | 65 | 0 | rashod 6.500 |
+| Porez 100 € po stanu | 650 | 550 | 55 | 0 | prihod 5.500 |
+
+: Što svaka mjera čini u zamišljenom gradu {#tbl-mjere tbl-colwidths="[30,13,13,13,11,20]"}
+
+Tablica ne kaže koja je mjera najbolja. Kaže što svaka stoji i koga. To je sve što model može, i upravo ono što vam treba za posljednji korak.
+
+**Smije li se to propisati.** Ostalo je prvo pitanje iz spisa, i ono nije ekonomsko. Najviša dopuštena najamnina ograničava vlasnika u raspolaganju stanom i u ugovaranju cijene. Ustav u članku 48. jamči pravo vlasništva i odmah dodaje da vlasništvo obvezuje. Članak 50. dopušta da se poduzetnička sloboda i vlasnička prava iznimno ograniče zakonom radi zaštite interesa i sigurnosti Republike Hrvatske, prirode, ljudskog okoliša i zdravlja ljudi. Članak 16. traži da ograničenje bude propisano zakonom i razmjerno naravi potrebe za ograničenjem u svakom pojedinom slučaju. Slično mjerilo primjenjuje Europski sud za ljudska prava kad na temelju članka 1. Protokola br. 1 uz Konvenciju ocjenjuje je li postignuta pravedna ravnoteža između općeg interesa i tereta koji snosi pojedinac. U presudi *Statileo* Sud nije osporio da je zaštita stanara legitiman cilj. Utvrdio je da je vlasnik zbog nje snosio prekomjeran pojedinačni teret. Hrvatski Zakon o najmu stanova i danas razlikuje slobodno ugovorenu i zaštićenu najamninu, a upravo je zaštićena najamnina bila predmet te presude.
+
+Ovdje se dva dijela poglavlja spajaju. Ocjena razmjernosti pita, među ostalim, postoji li blaža mjera kojom se može postići isti cilj. Na to pitanje pravnik ne može odgovoriti bez tablice kakva je @tbl-mjere. Ako veća ponuda spušta najamninu na 500 eura bez manjka, tvrdnju da je granica od 500 eura nužna bit će teže obraniti. Ekonomski model ne odlučuje o ustavnosti. Onome tko o njoj odlučuje pokazuje koje su druge mjere bile na raspolaganju i što bi stajale.
+
+**Provjerite.** Anina neto plaća iznosi 1.400 eura. Koliko prema mjerilu iz Zakona o priuštivom stanovanju smije iznositi njezina najamnina zajedno s režijama i održavanjem? Zatim izračunajte ponuđenu i traženu količinu te manjak ako grad umjesto 400 predloži granicu od 550 eura. Zamislite i da propis odredi kako kilogram jagoda ne smije stajati manje od 4 eura, a ravnotežna je cijena 3 eura. Veže li ta granica, nastaje li manjak ili višak i tko će ga otkupiti? Na kraju, porez od 100 eura u našem se gradu podijelio napola. Kako bi se podijelio kad vlasnici uopće ne bi reagirali na najamninu, primjerice zato što se stan ne može upotrijebiti ni za što drugo? Nacrtajte okomitu krivulju ponude i provjerite.
+
+## Bilješka za spis {.unnumbered}
+
+Kratku bilješku gradskom vijeću već ste napisali u vježbi. Sada je proširite na najviše jednu stranicu i uputite vijećnici s početka poglavlja. U prvom odlomku recite što model predviđa za granicu od 400 eura. Navedite najamninu, broj stanova u najmu i manjak te objasnite zašto iz toga ne slijedi hoće li Ana dobiti stan. U drugom odlomku navedite prema kojim bi se odredbama Ustava i prema kojoj presudi ocjenjivala dopuštenost takve granice i može li je grad propisati vlastitom odlukom. U trećem predložite jednu mjeru koja djeluje na ponudu, recite što bi stajala proračun i koji vam podatak o stvarnom gradu nedostaje da procijenite njezin učinak. U cijeloj bilješci odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju propisa.
+
+**Što još ne znamo.** U cijelom je poglavlju svakih 100 eura mijenjalo obje količine za 10 stanova. Zato su se porez i poticaj dijelili točno napola. U stvarnosti kupci i prodavatelji ne reagiraju jednako. Vlasnik preko ljeta može otići turistima, a obitelj s djetetom u školi teško mijenja kvart. Koliko snažno koja strana reagira na cijenu mjeri elastičnost. S njom počinje 3. poglavlje, u pekarnici koja je upravo podigla cijenu kruha.
+
+**Izvori za ovo poglavlje.** Ekonomski dio slijedi Samuelson i Nordhaus, poglavlja 3 i 4, i Pindyck i Rubinfeld, poglavlja 2 i 9. Brojevi o zamišljenom gradu i o mandarinama izmišljeni su radi računa. Pravni navodi provjereni su 5. prosinca 2026. i čekaju pravnu recenziju. Članci 375. i 384. do 386. ZOO-a prepričani su prema tekstu iz NN 35/2005 i treba ih usporediti s važećim pročišćenim tekstom.

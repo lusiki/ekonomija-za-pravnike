@@ -42,8 +42,32 @@ jobs:
           command -v pdftotext >/dev/null || sudo apt-get install -y poppler-utils
           pdftotext -enc UTF-8 _book/ekonomija-za-pravnike.pdf "$RUNNER_TEMP/knjiga.txt"
           python3 urednistvo/provjeri-kodiranje.py "$RUNNER_TEMP/knjiga.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: knjiga-pdf
+          path: _book/ekonomija-za-pravnike.pdf
+          retention-days: 7
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _book
       - id: deploy
         uses: actions/deploy-pages@v4
+  izdanje:
+    name: Priloži PDF izdanju na GitHubu
+    needs: publish
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: knjiga-pdf
+      - name: Zamijeni PDF u radnom izdanju
+        run: |
+          if ! gh release view radno-izdanje >/dev/null 2>&1; then
+            gh release create radno-izdanje --target "$GITHUB_SHA" --title "Radno izdanje" --notes "PDF knjige zamjenjuje se pri svakoj izgradnji s grane main. Mrežno izdanje nalazi se na https://lusiki.github.io/ekonomija-za-pravnike/."
+          fi
+          gh release upload radno-izdanje ekonomija-za-pravnike.pdf --clobber
