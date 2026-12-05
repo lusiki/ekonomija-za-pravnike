@@ -1,21 +1,361 @@
 # Jedan grad, dva vodovoda?
 
-Drugi opskrbljivač želi ući na tržište vode. Mora li raskopati iste ulice i položiti vlastite cijevi? Trošak mreže daje tom pitanju i ekonomski i pravni smisao.
+Gradsko vijeće dobilo je neobičan dopis. Privatno poduzeće nudi da u istim ulicama položi vlastite vodovodne cijevi i kućanstvima prodaje vodu jeftinije od gradskog vodovoda. Vijećnica koja dopis iznosi na sjednici kaže da je konkurencija uvijek dobra za kupce. Pročelnik pravne službe postavlja dva pitanja. Smije li grad to dopustiti? I bi li voda doista bila jeftinija? Na prvo pitanje odgovara propis. Na drugo ne možete odgovoriti dok ne znate kako se troškovi vodovoda mijenjaju kad kroz istu mrežu poteče više vode.
+
+Ovo poglavlje tim redom gradi odgovor. Najprije gledamo kako poduzeće od rada i strojeva dobiva proizvod. Zatim pitamo kojom kombinacijom to čini najjeftinije. Onda proizvodnju prevodimo u troškove. Na kraju dolazimo do mreže koja jednim cijevima opskrbljuje cijeli grad. Usput ćete vidjeti nešto što pravnika ne bi trebalo iznenaditi. Velik dio troškova poduzeća nije zadan tehnologijom, nego ugovorom. Najamnina za prostor ne ovisi o tome koliko je posla bilo ovaj mjesec, jer je netko potpisao ugovor o zakupu. Kad ekonomist kaže da je neki trošak fiksan, pravnik bi trebao pitati koja ga odredba drži fiksnim i koliko dugo.
+
+**Što već znate.** U 1. poglavlju naučili ste da je oportunitetni trošak vrijednost najbolje propuštene mogućnosti. Ovdje ćete ga susresti kao trošak kojeg nema na računu. U 4. poglavlju kupac je birao košaricu uz zadani dohodak i cijene. Poduzeće bira na sličan način, samo što ne traži najveće zadovoljstvo, nego najniži trošak za zadanu količinu. Sličnost je korisna, ali i opasna. Na kraju 5.2 pokazat ćemo na što treba paziti da se dva crteža ne pomiješaju.
+
+```{r}
+#| label: postavke-05
+#| include: false
+library(ggplot2)
+tinta <- "#2b2b2b"
+boja_proizvoda <- "#226657"
+boja_troska <- "#94521e"
+boja_propisa <- "#b5442f"
+boja_mreze <- "#3b6ea5"
+tema_knjige <- function() {
+  theme_minimal(base_size = 11) +
+    theme(legend.position = "bottom", panel.grid.minor = element_blank(),
+          plot.background = element_rect(fill = "transparent", colour = NA),
+          panel.background = element_rect(fill = "transparent", colour = NA),
+          strip.text = element_text(colour = tinta, face = "bold", hjust = 0),
+          plot.margin = margin(6, 16, 6, 6),
+          text = element_text(colour = tinta))
+}
+```
 
 ## Još jedan radnik na istom gradilištu {#tema-5-1}
 
-Graditelj raspolaže istim brojem strojeva, a zaposli još jednog radnika. Koliko dodatnih metara cijevi ekipa može položiti? **Proizvodna funkcija** povezuje rad ($L$) i kapital ($K$) s količinom radova ($Q$). Razlikujte učinak dodatnog radnika ($MP_L$) od prosjeka po radniku ($AP_L$). Ako se radnici počnu izmjenjivati za istim strojem, granični proizvod rada može padati.
+Gradski vodovod mijenja dotrajale cijevi u jednoj ulici. Izvođač na gradilištu ima dva bagera i ne može do kraja mjeseca nabaviti treći. Ima li smisla zaposliti još jednog radnika? Odgovor ovisi o tome koliko će dodatnih metara cijevi ekipa položiti kad dođe novi čovjek.
+
+**Faktori proizvodnje.** Poduzeće proizvodi tako što kombinira rad, sirovine i kapital. Kapital su ovdje bageri, alat i vozila, dakle stvari koje su same proizvedene da bi se njima proizvodilo. Veza između količine inputa i najveće količine proizvoda koja se s njima može dobiti zove se **proizvodna funkcija**. Pišemo je kao $Q = f(L, K)$, gdje je $L$ rad, $K$ kapital, a $Q$ količina proizvoda. Proizvodna funkcija vrijedi uz danu tehnologiju. Kad izvođač nabavi bager s boljim upravljanjem ili kad se raspored radova počne planirati računalom, ista ekipa položi više cijevi i cijela se funkcija pomiče naviše.
+
+**Kratki i dugi rok.** Izvođač može sutra zaposliti još jednog radnika, ali ne može sutra dobiti treći bager. U ekonomiji **kratki rok** nije određen brojem dana ili mjeseci. To je razdoblje u kojem je barem jedan input fiksan. **Dugi rok** je razdoblje dovoljno dugo da se mogu promijeniti svi inputi. Za kiosk s kavom dugi rok može biti nekoliko tjedana, a za elektranu desetak godina. Kad netko kratki rok opiše kao razdoblje do godine dana, to je samo gruba orijentacija. Mjerilo je uvijek pitanje može li se svaki input promijeniti.
+
+Fiksan input ne mora biti stroj. Na drugom gradilištu bageri se mogu iznajmiti preko noći, ali obučenih rukovatelja nema. Do kraja mjeseca izvođač ne može dobiti više obučenih radnika nego što ih ima, pa je tada rad fiksan input, a kapital varijabilni. Kad poslodavac radnika traži izvan Europske unije, pribavljanje dozvole za boravak i rad dodatno produljuje razdoblje u kojem je broj radnika zadan. Tim ćemo se pitanjem baviti u 12. poglavlju.
+
+**Tri mjere proizvoda.** @tbl-proizvod pokazuje koliko metara cijevi ekipa položi u danu uz dva bagera i različit broj radnika.
+
+| Radnici ($L$) | Ukupni proizvod ($Q$, metri) | Granični proizvod ($MP_L$) | Prosječni proizvod ($AP_L$) |
+|---:|---:|---:|---:|
+| 0 | 0 | | |
+| 1 | 10 | 10 | 10 |
+| 2 | 30 | 20 | 15 |
+| 3 | 60 | 30 | 20 |
+| 4 | 80 | 20 | 20 |
+| 5 | 95 | 15 | 19 |
+| 6 | 108 | 13 | 18 |
+| 7 | 112 | 4 | 16 |
+| 8 | 112 | 0 | 14 |
+| 9 | 108 | −4 | 12 |
+| 10 | 100 | −8 | 10 |
+
+: Metri cijevi položeni u danu uz dva bagera {#tbl-proizvod}
+
+**Ukupni proizvod** je sve što ekipa položi. **Granični proizvod** rada ($MP_L$) govori koliko metara donosi posljednji zaposleni radnik. **Prosječni proizvod** rada ($AP_L$) govori koliko u prosjeku položi jedan radnik. Prosječni proizvod rada je ono što se u novinama zove produktivnost rada. Kad čitate da zaposlenost raste, a produktivnost stoji, to znači da je ukupni proizvod porastao otprilike razmjerno broju radnika i ništa više.
+
+Stupci tablice povezani su trima pravilima, i svako vrijedi provjeriti na jednom retku.
+
+1. Granični proizvod je razlika ukupnog proizvoda dviju susjednih razina. Peti radnik donosi $95 - 80 = 15$ metara.
+2. Prosječni proizvod je ukupni proizvod podijeljen brojem radnika. Pri šest radnika to je $108 / 6 = 18$ metara.
+3. Ukupni proizvod je zbroj svih graničnih proizvoda do te razine. Za četiri radnika $10 + 20 + 30 + 20 = 80$. Isto se dobiva kao prosječni proizvod puta broj radnika, $20 \cdot 4 = 80$.
+
+**Zakon opadajućih graničnih prinosa.** Pogledajte stupac graničnog proizvoda. Prva tri radnika donose sve više, jer se poslovi mogu podijeliti. Jedan kopa, drugi spušta cijev, treći spaja. Od četvrtog radnika svaki sljedeći donosi manje od prethodnog. Bagera je i dalje dva, rov je jednako širok, a novi radnici sve češće čekaju da se oslobodi stroj. To je **zakon opadajućih graničnih prinosa**. Kad se jednom inputu dodaju jednaki dodaci, a ostali inputi ostaju nepromijenjeni, granični proizvod tog inputa nakon nekog trenutka počinje padati. Zakon vrijedi uz danu tehnologiju i uz barem jedan fiksan input. Ne kaže da će bolja tehnologija sutra dati jednako malo. Kaže da danas, uz dva bagera, svaki novi radnik vrijedi manje od prethodnog.
+
+Isto se vidi i na jednom čovjeku. Nitko nije jednako produktivan svih osam sati. Zakon o radu u članku 61. stavku 1. određuje da puno radno vrijeme ne smije biti dulje od četrdeset sati tjedno, a ograničava i prekovremeni rad. [Zakon o radu, pročišćeni tekst](https://www.zakon.hr/z/307/Zakon-o-radu) Ekonomist u tim granicama vidi i zaštitu radnika i činjenicu da je deseti sat rada istog čovjeka rijetko jednako vrijedan kao drugi.
+
+**Opadajući nije isto što i negativan.** Ovdje studenti najčešće griješe. Od četvrtog do sedmog radnika granični proizvod pada, ali je pozitivan. Svaki novi radnik još uvijek povećava ukupni proizvod, samo sve manje. Osmi radnik ne donosi ništa. Deveti smanjuje proizvodnju za 4 metra, jer se ljudi na uskom gradilištu počinju ometati. Tek tada su prinosi negativni. Granični proizvod dakle ne teži nuli i ne zaustavlja se na njoj. Može prijeći u minus. Nijedan izvođač koji računa ne bi zaposlio devetog radnika, ali do osmoga odluka ovisi o tome koliko radnik stoji i koliko vrijedi metar cijevi. To je pitanje troškova, i njime se bavi 5.3.
+
+```{r}
+#| label: fig-proizvod
+#| echo: false
+#| fig-cap: "Ukupni proizvod raste dok granični proizvod ne padne na nulu pri osmom radniku. Isprekidana zraka iz ishodišta prolazi točkama za tri i četiri radnika, gdje je prosječni proizvod najveći, 20 metara po radniku. Desno se vidi da prosječni proizvod raste dok je granični iznad njega, a pada kad se granični spusti ispod."
+#| fig-width: 6.6
+#| fig-height: 3.8
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Dva grafa. Lijevo krivulja ukupnog proizvoda raste od 0 do 112 metara pri sedam i osam radnika pa pada na 100 pri deset. Desno krivulja graničnog proizvoda raste do 30 pri trećem radniku pa pada ispod nule, a krivulja prosječnog proizvoda doseže 20 pri trećem i četvrtom radniku pa polako pada."
+radnici <- 0:10
+ukupni <- c(0, 10, 30, 60, 80, 95, 108, 112, 112, 108, 100)
+granicni <- c(NA, diff(ukupni))
+prosjecni <- c(NA, ukupni[-1] / radnici[-1])
+lijevo <- "Ukupni proizvod (metri)"
+desno <- "Granični i prosječni proizvod (metri po radniku)"
+podaci <- rbind(
+  data.frame(L = radnici, vrijednost = ukupni, mjera = "ukupni", ploca = lijevo),
+  data.frame(L = radnici, vrijednost = granicni, mjera = "granični", ploca = desno),
+  data.frame(L = radnici, vrijednost = prosjecni, mjera = "prosječni", ploca = desno)
+)
+podaci <- podaci[!is.na(podaci$vrijednost), ]
+podaci$ploca <- factor(podaci$ploca, levels = c(lijevo, desno))
+zraka <- data.frame(x = 0, xend = 5, y = 0, yend = 100, ploca = factor(lijevo, levels = c(lijevo, desno)))
+nula <- data.frame(y = 0, ploca = factor(desno, levels = c(lijevo, desno)))
+ggplot(podaci, aes(L, vrijednost, colour = mjera, linetype = mjera)) +
+  geom_hline(data = nula, aes(yintercept = y), colour = "grey60", linewidth = 0.4) +
+  geom_segment(data = zraka, aes(x = x, xend = xend, y = y, yend = yend), inherit.aes = FALSE,
+               linetype = "dashed", colour = "grey45") +
+  geom_line(linewidth = 0.9) +
+  geom_point(size = 1.6) +
+  facet_wrap(~ploca, scales = "free_y") +
+  scale_colour_manual(NULL, values = c("ukupni" = boja_proizvoda, "granični" = boja_troska, "prosječni" = tinta)) +
+  scale_linetype_manual(NULL, values = c("ukupni" = "solid", "granični" = "solid", "prosječni" = "longdash")) +
+  scale_x_continuous("Broj radnika uz dva bagera", breaks = 0:10) +
+  scale_y_continuous(NULL) +
+  tema_knjige()
+```
+
+**Kako čitati sliku.** Na lijevom grafu granični proizvod je nagib krivulje ukupnog proizvoda. Gdje je krivulja strma, novi radnik donosi mnogo. Gdje se izravna, ne donosi ništa. Prosječni proizvod je nagib zrake koja iz ishodišta ide do točke na krivulji. Najstrmija takva zraka dodiruje krivulju pri tri i četiri radnika, gdje je prosjek 20 metara.
+
+Desni graf pokazuje pravilo koje vrijedi daleko izvan gradilišta. Dok je granični proizvod iznad prosječnog, prosječni raste. Kad se granični spusti ispod prosječnog, prosječni pada. Zamislite prosjek ocjena. Ako na sljedećem ispitu dobijete ocjenu višu od dosadašnjeg prosjeka, prosjek raste. Ako dobijete nižu, pada. Zato granični proizvod siječe prosječni upravo u najvišoj točki prosječnog. Najveći ukupni proizvod, 112 metara, postiže se kad je granični proizvod nula.
+
+**Provjerite.** U tablici dodajte jedan stupac. Što se događa s ukupnim proizvodom ako izvođač uz osam radnika dobije treći bager? Ne morate računati brojke. Objasnite samo zašto bi granični proizvod osmog radnika vjerojatno porastao iznad nule. Zatim odgovorite na pitanje koje se postavlja svaki put kad se govori o uvozu radne snage. Ako poduzeće zaposli strane radnike, a strojeve i prostor ne poveća, što očekujete da će se dogoditi s prosječnim proizvodom rada?
+
+Na gradilištu je broj bagera bio zadan. U dugom roku izvođač bira i njega. Tada se pitanje mijenja. Više nije koliko donosi još jedan radnik, nego kojom kombinacijom radnika i strojeva najjeftinije dobiti zadanu količinu.
 
 ## Što ako udvostručimo sve što ulažemo? {#tema-5-2}
 
-U dugom roku graditelj može promijeniti i broj radnika i broj strojeva. Ako udvostruči oba, hoće li položiti dvostruko više cijevi? Odgovor razlikuje rastuće, konstantne i opadajuće **prinose na opseg**. Za istu duljinu cjevovoda usporedite kombinacije rada i strojeva na izokvanti. Izotroškovni pravac pokazuje što poduzeće može platiti, a granična stopa tehničke supstitucije ($MRTS$) koliko se jedan input može nadomjestiti drugim.
+Vodovod ima i radionicu u kojoj se na tokarskim strojevima izrađuju spojni komadi za cijevi. Voditeljica radionice treba 75 spojnica dnevno. Može zaposliti više ljudi i kupiti manje strojeva ili obrnuto. Koja je kombinacija najbolja?
+
+**Izokvante.** Neka tri stroja uz jednog radnika daju 55 spojnica, uz dva radnika 75, a uz tri radnika 90. Radionica je simetrična, pa tri radnika uz jedan stroj također daju 55, a uz dva stroja 75. Zapišimo to drukčije. Kombinacija od dva radnika i tri stroja i kombinacija od tri radnika i dva stroja daju istu količinu, 75 spojnica. Krivulja koja povezuje sve kombinacije inputa kojima se dobiva ista količina zove se **izokvanta**, od grčkog *isos*, jednak, i latinskog *quantum*, količina. Svaka razina proizvodnje ima svoju izokvantu, a cijeli skup zove se mapa izokvanti (@fig-izokvante).
+
+Pazite na brojke kad se krećete uz jedan stroj ili uz jednog radnika. S 55 na 75 spojnica proizvodnja raste za 20, a sa 75 na 90 za 15. To je opet zakon opadajućih graničnih prinosa iz 5.1, sada pročitan na mapi izokvanti.
+
+**Granična stopa tehničke supstitucije.** Izokvanta pada. Ako voditeljica oduzme jedan stroj, mora dodati radnika da bi zadržala 75 spojnica. Koliko strojeva može zamijeniti jedan radnik a da se proizvodnja ne promijeni, govori **granična stopa tehničke supstitucije** ($MRTS$). Ona je nagib izokvante, a jednaka je omjeru graničnih proizvoda.
+
+$$MRTS = \frac{MP_L}{MP_K}$$
+
+Izokvante su ispupčene prema ishodištu jer zamjena postaje sve teža. U radionici s mnogo strojeva i jednim radnikom dodatni radnik vrijedi mnogo strojeva, jer strojevi ionako stoje. U radionici s mnogo ljudi i jednim strojem jedan dodatni stroj vrijedi mnogo radnika.
+
+Dva su krajnja slučaja korisna za orijentaciju. Ako se dva inputa mogu **savršeno zamjenjivati**, izokvanta je pravac. Takvi su primjerice dva dobavljača iste sirovine. Ako se inputi rabe u **stalnom omjeru**, izokvanta ima oblik slova L. Jedan vozač vozi jedan kamion, i drugi vozač bez drugog kamiona ne donosi ništa. Stvarne radionice leže između tih dvaju slučajeva.
+
+**Izotroškovni pravac.** Izokvanta pokazuje što je tehnički moguće. Ne kaže što je jeftino. Za to trebamo cijene inputa. Neka dan rada stoji radionicu 120 eura, a dan uporabe stroja 80 eura. Sve kombinacije koje stoje jednako, primjerice 480 eura, leže na pravcu $120L + 80K = 480$. Takav pravac zove se **izotroškovni pravac**. Lako ga je nazvati budžetskim pravcem, jer ga crtamo jednako kao budžetski pravac potrošača iz 4. poglavlja. Ime ipak treba razlikovati. Potrošač ima zadan dohodak i traži najvišu krivulju indiferencije koju može dosegnuti. Poduzeće ima zadanu količinu i traži najniži izotroškovni pravac koji tu izokvantu još dodiruje.
+
+```{r}
+#| label: fig-izokvante
+#| echo: false
+#| fig-cap: "Mapa izokvanti za 55, 75 i 90 spojnica dnevno. Uz cijenu rada od 120 eura i stroja od 80 eura najjeftinija kombinacija za 75 spojnica su dva radnika i tri stroja, gdje izotroškovni pravac od 480 eura dodiruje izokvantu. Kombinacija od tri radnika i dva stroja daje istu količinu, ali stoji 520 eura."
+#| fig-width: 6
+#| fig-height: 4.4
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Tri ispupčene izokvante za 55, 75 i 90 spojnica. Puni pravac troška od 480 eura dodiruje izokvantu za 75 spojnica u točki dva radnika i tri stroja. Isprekidani pravac od 520 eura siječe istu izokvantu u točki tri radnika i dva stroja, a isprekidani pravac od 400 eura ne dosiže je."
+a <- log(90 / 55) / log(3)
+A <- 55 / 3^a
+L <- seq(0.4, 6, by = 0.02)
+izokvante <- do.call(rbind, lapply(c(55, 75, 90), function(q) {
+  data.frame(L = L, K = (q / A)^(1 / a) / L, razina = paste(q, "spojnica"))
+}))
+izokvante <- izokvante[izokvante$K <= 6.2, ]
+pravci <- do.call(rbind, lapply(c(400, 480, 520), function(c0) {
+  l <- seq(0, c0 / 120, length.out = 50)
+  data.frame(L = l, K = (c0 - 120 * l) / 80, trosak = paste(c0, "€"))
+}))
+ggplot() +
+  geom_line(data = izokvante, aes(L, K, group = razina), colour = boja_proizvoda, linewidth = 0.9) +
+  geom_line(data = pravci, aes(L, K, group = trosak, linetype = trosak), colour = boja_troska, linewidth = 0.7) +
+  annotate("point", x = c(2, 3), y = c(3, 2), size = 2.3, colour = tinta) +
+  annotate("text", x = 2.1, y = 3.2, label = "2 radnika, 3 stroja\n480 €", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 3.1, y = 2.25, label = "3 radnika, 2 stroja\n520 €", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 5.85, y = c(0.74, 1.26, 1.78), label = c("55", "75", "90"), hjust = 1, size = 3.2, fontface = "bold", colour = boja_proizvoda) +
+  scale_linetype_manual("Izotroškovni pravac", values = c("400 €" = "dotted", "480 €" = "solid", "520 €" = "dashed")) +
+  scale_x_continuous("Radnici (L)", limits = c(0, 6), breaks = 0:6, expand = c(0, 0)) +
+  scale_y_continuous("Strojevi (K)", limits = c(0, 6.2), breaks = 0:6, expand = c(0, 0)) +
+  tema_knjige()
+```
+
+**Najjeftinija kombinacija.** Pogledajte sliku. Pravac od 400 eura ne dosiže izokvantu za 75 spojnica. Toliki novac nije dovoljan. Pravac od 520 eura siječe je u točki tri radnika i dva stroja. To je moguće, ali preskupo. Pravac od 480 eura izokvantu samo dodiruje, u točki dva radnika i tri stroja. To je najniži trošak za 75 spojnica. U toj točki nagib izokvante jednak je nagibu izotroškovnog pravca.
+
+$$\frac{MP_L}{MP_K} = \frac{w}{r}$$
+
+Ovdje je $w$ cijena rada, a $r$ cijena kapitala. Uvjet se može pročitati i ovako. Posljednji euro potrošen na rad mora donositi jednako proizvoda kao posljednji euro potrošen na strojeve. Da nije tako, radionica bi premjestila euro tamo gdje donosi više.
+
+Česta je pogreška reći da točka dodira daje najveću proizvodnju. Ne daje. Proizvodnja je zadana, 75 spojnica. Točka dodira daje najniži trošak te proizvodnje. Pitanje se može postaviti i obrnuto, s kojim se troškom dobiva najveća proizvodnja, i odgovor je ista točka. Ali kad je zadana količina, mjerilo je trošak.
+
+**Kad rad poskupi.** Promijenimo jednu okolnost. Doprinosi ili minimalna plaća povećaju cijenu dana rada, a strojevi ne poskupe. Izotroškovni pravac postaje strmiji i točka dodira klizi uz izokvantu prema više strojeva i manje radnika. Tako nastaju samoposlužne blagajne i aparati za naručivanje u restoranima. Poduzeće zamjenjuje rad kapitalom jer se relativna cijena rada povećala, a tehnologija koja to omogućuje postoji.
+
+Pravo tu zamjenu prepoznaje. Zakon o radu u članku 115. stavku 1. točki 1. dopušta redoviti otkaz ako prestane potreba za obavljanjem određenog posla zbog gospodarskih, tehnoloških ili organizacijskih razloga, što se u praksi zove poslovno uvjetovani otkaz. Kad poslodavac u razdoblju od 90 dana predviđa prestanak potrebe za radom najmanje dvadeset radnika, članak 127. propisuje savjetovanje s radničkim vijećem i obavještavanje službe za zapošljavanje. [Zakon o radu, pročišćeni tekst](https://www.zakon.hr/z/307/Zakon-o-radu) Ekonomski model kaže zašto stroj zamjenjuje radnika. Pravo određuje kojim postupkom i uz koji trošak poslodavac smije to provesti. Otkazni rok i otpremnina dio su cijene rada koju poduzeće plaća kad mijenja kombinaciju inputa, i zato ulaze u njegov račun.
+
+**Prinosi na opseg.** Do sada je jedan input rastao, a drugi stajao. Što ako udvostručimo sve? Neka 5 sati rada i 2 stroja daju 10 spojnica. Ako 10 sati rada i 4 stroja daju 20, a 15 sati i 6 strojeva 30, proizvodnja raste točno razmjerno inputima. To su **stalni prinosi na opseg**. Ako udvostručenje inputa daje više od dvostruke proizvodnje, primjerice 25 spojnica, govorimo o **rastućim prinosima na opseg**. Ako daje manje, primjerice 16, riječ je o **opadajućim prinosima na opseg**.
+
+Odakle rastući prinosi? Veće poduzeće može podijeliti posao na uže zadatke, upotrijebiti stroj koji se malom pogonu ne isplati ili iskoristiti činjenicu da cijev dvostrukog promjera ne stoji dvostruko, a provodi znatno više vode. Odakle opadajući? Najčešće iz upravljanja. U vrlo velikom poduzeću sve je teže koordinirati ljude i pratiti što tko radi.
+
+**Dvije stvari istog imena.** Prinosi na opseg i opadajući granični prinosi zvuče slično, a opisuju različite situacije. Opadajući granični prinosi govore o kratkom roku, kad jedan input raste, a barem jedan stoji. Prinosi na opseg govore o dugom roku, kad svi inputi rastu zajedno. Radionica može istodobno imati opadajuće granične prinose rada i stalne prinose na opseg.
+
+Druga zamka je u nazivima. Kad rastući prinosi na opseg snižavaju prosječni trošak velikog poduzeća, hrvatska izdanja udžbenika to zovu **ekonomija razmjera**, a ponegdje ekonomija obujma. Izraz **ekonomija opsega** znači nešto drugo. To je ušteda kad jedno poduzeće proizvodi više različitih proizvoda zajedno jeftinije nego da ih proizvode odvojena poduzeća. Primjer je vodovod koji istom mrežom kanala i istim timom odvodi otpadne vode i održava oborinsku odvodnju. Zbog sličnih riječi ta se dva izraza lako zamijene. U ovoj knjizi ih razlikujemo.
+
+**Provjerite.** Cijena dana uporabe stroja padne sa 80 na 60 eura, a cijena rada ostane 120 eura. Je li kombinacija od dva radnika i tri stroja još uvijek najjeftinija? Izračunajte trošak obiju točaka sa slike uz nove cijene i objasnite u kojem smjeru voditeljica treba mijenjati kombinaciju. Zatim objasnite zašto bi rastući prinosi na opseg mogli biti razlog da u gradu postoji samo jedna radionica spojnica, a ne deset malih.
+
+Do sada smo radili s količinama. Voditeljica, izvođač i vijećnica s početka poglavlja razmišljaju u eurima. Prevedimo proizvodnju u troškove.
 
 ## Troškovi kojih nema na računu {#tema-5-3}
 
-Vlastiti stroj nema račun za najam, ali se njegovom uporabom odričemo prihoda koji bismo ostvarili iznajmljivanjem. Usporedite taj implicitni trošak s izravnim izdacima i s već nepovratno nastalim troškom. Kratkoročno vrijedi $TC = TFC + TVC$. Podjelom s količinom dobivate prosječne troškove ($ATC$, $AFC$, $AVC$). Granični trošak ($MC$) govori koliko košta proizvodnja još jedne jedinice. Dugoročno promatrajte kada širenje posla snizuje, a kada povisuje prosječni trošak.
+Odvjetnica je otvorila vlastiti ured. Unajmila je prostor za 1.000 eura mjesečno na godinu dana i zaposlila administratoricu na šest mjeseci. Za svaki predmet plaća vanjsku suradnicu po satu, sudske pristojbe i vještake. Na kraju mjeseca zanima je isplati li se ured. Što sve treba ubrojiti u trošak?
+
+**Eksplicitni i implicitni troškovi.** Cilj poduzeća u ekonomskom modelu je dobit, razlika prihoda i troškova. Ali koji troškovi? Najamnina, plaća i pristojbe imaju račun. To su **eksplicitni troškovi**. Odvjetnica je, međutim, prije ureda radila u velikom uredu za plaću od 2.500 eura mjesečno. Tu plaću više ne prima. Nitko joj za to ne šalje račun, ali to je cijena njezine odluke, oportunitetni trošak iz 1. poglavlja. Takav trošak zove se **implicitni trošak**. Isto vrijedi za prostor koji je njezin vlastiti. Ne plaća najamninu, ali se odriče najamnine koju bi dobila da ga iznajmi.
+
+Odatle dvije dobiti. **Računovodstvena dobit** oduzima od prihoda samo eksplicitne troškove. Ona ulazi u financijske izvještaje i u poreznu prijavu. **Ekonomska dobit** oduzima i implicitne troškove. Ako ured zarađuje 2.000 eura računovodstvene dobiti mjesečno, a odvjetnica je odustala od plaće od 2.500 eura, ekonomska dobit je −500 eura. Računovodstveno je na dobitku. Ekonomski bi bila bolje da je ostala zaposlena. Kad ekonomisti kažu da je u dugom roku dobit u savršenoj konkurenciji jednaka nuli, misle na ekonomsku dobit. U 6. poglavlju ta će razlika biti važna.
+
+**Fiksni i varijabilni troškovi.** Najamnina od 1.000 eura plaća se i u mjesecu u kojem ured nema nijednog predmeta. Plaća se i nedjeljom, kad je ured zatvoren. Trošak koji se u kratkom roku ne mijenja s količinom proizvodnje zove se **fiksni trošak** ($TFC$). Trošak vanjske suradnice raste sa svakim predmetom. Takav trošak zove se **varijabilni trošak** ($TVC$). Zajedno daju **ukupni trošak**.
+
+$$TC = TFC + TVC$$
+
+**Zašto je trošak fiksan.** Ovdje pravnik ulazi u ekonomsku analizu. Najamnina nije fiksna zato što je tako odredila tehnologija. Fiksna je zato što ju je odvjetnica ugovorila. Ugovor o zakupu poslovnog prostora sklapa se u pisanom obliku, a ugovor sklopljen na određeno vrijeme prestaje istekom tog vremena. Do tada se ugovorena zakupnina mora plaćati, osim u iznimkama koje zakon izrijekom navodi, primjerice kad se prostor ne može rabiti zbog popravaka za koje odgovara zakupodavac. Ugovor sklopljen na neodređeno vrijeme prestaje otkazom, a ako ugovorom nije drukčije određeno, otkazni rok iznosi 30 dana. [Zakon o zakupu i kupoprodaji poslovnoga prostora, NN 125/11, čl. 4, 12, 16 i 22 do 25](https://narodne-novine.nn.hr/clanci/sluzbeni/2011_11_125_2500.html) Kratki rok za ovaj trošak traje dakle onoliko koliko traje ugovor ili otkazni rok.
+
+S plaćom je slično, a ishod ovisi o ugovoru. Ugovor o radu na određeno vrijeme smije se sklopiti samo iznimno i najdulje na tri godine, prema članku 12. Zakona o radu. Za administratoricu zaposlenu na šest mjeseci odvjetnica u tih šest mjeseci duguje plaću bez obzira na broj predmeta. Radnik zaposlen na neodređeno vrijeme može dobiti otkaz, ali uz otkazni rok iz članka 122., koji ovisi o tome koliko je dugo radio kod poslodavca, od dva tjedna do tri mjeseca. [Zakon o radu, pročišćeni tekst](https://www.zakon.hr/z/307/Zakon-o-radu) Plaća radnika na neodređeno zato je u kratkom roku gotovo fiksan trošak. Sezonski radnik zaposlen samo dok ima posla gotovo je čisti varijabilni trošak. Kad studenti plaće navedu kao fiksni trošak, a u modelu je rad varijabilni input, obje su tvrdnje točne, svaka za drugu vrstu ugovora.
+
+Uz plaću poslodavac plaća i doprinos za zdravstveno osiguranje, koji iznosi 16,5 % bruto plaće. Administratorica s bruto plaćom od 1.288 eura stoji ured oko 1.500 eura mjesečno. Zato je fiksni trošak ureda u našem primjeru 2.500 eura, 1.000 za zakup i 1.500 za administratoricu.
+
+**Nepovratni trošak.** Fiksni trošak nije isto što i **nepovratni trošak**. Nepovratni trošak je izdatak koji se više ne može vratiti, što god poduzeće sada odlučilo. Farmaceutsko poduzeće koje je izgradilo pogon s opremom što služi samo za jedan lijek ne može tu opremu prodati nikome drugome. Taj je izdatak nepovratan. Zakupnina ureda je fiksna, ali nije nepovratna dok se ugovor može otkazati. Kad otkaže zakup, odvjetnica je prestaje plaćati.
+
+Razlika ima dvije posljedice. Prva je pravilo za odluke. Nepovratni trošak ne smije utjecati na odluku o budućnosti, jer ga se ne može izbjeći ni jednim izborom. Rečenica da smo u nešto već uložili toliko da ne možemo odustati ekonomski je pogrešna. Druga posljedica tiče se tržišnog natjecanja. Poduzeće koje mora snositi velik nepovratni trošak da bi uopće ušlo na tržište preuzima rizik koji postojeće poduzeće više ne snosi. Zato se visoki nepovratni troškovi u 6. poglavlju pojavljuju kao prepreka ulasku.
+
+**Tablica troškova.** @tbl-troskovi pokazuje troškove ureda za različit broj predmeta mjesečno. Fiksni trošak je 2.500 eura u svakom retku. Varijabilni raste s brojem predmeta.
+
+| Predmeti ($Q$) | Fiksni ($TFC$) | Varijabilni ($TVC$) | Ukupni ($TC$) | Granični ($MC$) | Prosječni fiksni ($AFC$) | Prosječni varijabilni ($AVC$) | Prosječni ukupni ($ATC$) |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 2.500 | 0 | 2.500 | | | | |
+| 1 | 2.500 | 600 | 3.100 | 600 | 2.500 | 600 | 3.100 |
+| 2 | 2.500 | 1.100 | 3.600 | 500 | 1.250 | 550 | 1.800 |
+| 3 | 2.500 | 1.500 | 4.000 | 400 | 833 | 500 | 1.333 |
+| 4 | 2.500 | 1.800 | 4.300 | 300 | 625 | 450 | 1.075 |
+| 5 | 2.500 | 2.200 | 4.700 | 400 | 500 | 440 | 940 |
+| 6 | 2.500 | 2.800 | 5.300 | 600 | 417 | 467 | 883 |
+| 7 | 2.500 | 3.800 | 6.300 | 1.000 | 357 | 543 | 900 |
+| 8 | 2.500 | 5.200 | 7.700 | 1.400 | 313 | 650 | 963 |
+
+: Mjesečni troškovi odvjetničkog ureda u eurima {#tbl-troskovi}
+
+**Granični trošak** ($MC$) je trošak još jednog predmeta, razlika ukupnog troška dviju susjednih razina. Drugi predmet stoji $3.600 - 3.100 = 500$ eura. Isti broj dobivate iz varijabilnog troška, $1.100 - 600 = 500$ eura, jer se fiksni trošak ne mijenja. Studenti se ovdje često pitaju koji je račun točan. Oba su, i zato je granični trošak najlakše računati iz onoga stupca koji je pri ruci.
+
+**Prosječni troškovi** su troškovi po predmetu. Dijelimo ih s količinom.
+
+$$ATC = \frac{TC}{Q}, \qquad AFC = \frac{TFC}{Q}, \qquad AVC = \frac{TVC}{Q}, \qquad ATC = AFC + AVC$$
+
+Pri tri predmeta prosječni varijabilni trošak je $1.500 / 3 = 500$ eura. Pri četiri predmeta prosječni ukupni trošak je $4.300 / 4 = 1.075$ eura. Pri pet predmeta prosječni fiksni trošak je $2.500 / 5 = 500$ eura. Prosječni fiksni trošak stalno pada, jer se isti iznos dijeli na sve više predmeta. To je ono što poduzetnici zovu rasipanjem fiksnih troškova.
+
+**Zašto granični trošak najprije pada, a zatim raste.** Prvih nekoliko predmeta ured obavlja sve jeftinije, jer se odvjetnica i suradnica uhodaju i dijele posao. Od petog predmeta granični trošak raste. Ured ima jednu odvjetnicu, jednu sobu za sastanke i jednu administratoricu. To su fiksni inputi iz 5.1. Svaki novi predmet traži sve više sati vanjske suradnice za isti rezultat, jer se predmeti natječu za iste ljude i isti prostor. Rastući granični trošak je opadajući granični prinos iz 5.1 izražen u eurima.
+
+```{r}
+#| label: fig-troskovi
+#| echo: false
+#| fig-cap: "Prosječni i granični troškovi odvjetničkog ureda iz tablice. Prosječni fiksni trošak stalno pada. Granični trošak siječe prosječni varijabilni i prosječni ukupni trošak u njihovim najnižim točkama. Granični trošak nacrtan je između dviju susjednih količina na koje se odnosi."
+#| fig-width: 6
+#| fig-height: 4.2
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Graf s četiri krivulje troškova po predmetu. Prosječni ukupni trošak ima oblik slova U s najnižom točkom 883 eura pri šest predmeta. Prosječni varijabilni trošak ima najnižu točku 440 eura pri pet predmeta. Granični trošak pada do 300 eura pa strmo raste i prolazi kroz najniže točke obiju prosječnih krivulja. Prosječni fiksni trošak stalno pada."
+Q <- 1:8
+TVC <- c(600, 1100, 1500, 1800, 2200, 2800, 3800, 5200)
+TC <- 2500 + TVC
+troskovi <- rbind(
+  data.frame(Q = Q, iznos = TC / Q, krivulja = "ATC"),
+  data.frame(Q = Q, iznos = TVC / Q, krivulja = "AVC"),
+  data.frame(Q = Q, iznos = 2500 / Q, krivulja = "AFC"),
+  data.frame(Q = Q - 0.5, iznos = diff(c(2500, TC)), krivulja = "MC")
+)
+ggplot(troskovi, aes(Q, iznos, colour = krivulja, linetype = krivulja)) +
+  geom_line(linewidth = 0.9) +
+  geom_point(size = 1.5) +
+  scale_colour_manual(NULL, values = c("ATC" = tinta, "AVC" = boja_proizvoda, "AFC" = "grey55", "MC" = boja_troska)) +
+  scale_linetype_manual(NULL, values = c("ATC" = "solid", "AVC" = "longdash", "AFC" = "dotted", "MC" = "solid")) +
+  scale_x_continuous("Predmeti mjesečno", limits = c(0.5, 8.2), breaks = 1:8) +
+  scale_y_continuous("Eura po predmetu", limits = c(0, 2000), breaks = seq(0, 2000, 250)) +
+  tema_knjige()
+```
+
+**Gdje se krivulje sijeku.** Pravilo iz 5.1 vraća se u eurima. Dok je trošak sljedećeg predmeta niži od dosadašnjeg prosjeka, prosjek pada. Kad postane viši, prosjek raste. Šesti predmet stoji 600 eura, a prosjek pri pet predmeta bio je 940 eura, pa prosječni ukupni trošak pada na 883. Sedmi predmet stoji 1.000 eura, više od 883, pa prosjek raste na 900. Granična krivulja zato siječe prosječnu u njezinoj najnižoj točki. Isto vrijedi za prosječni varijabilni trošak, koji je najniži pri pet predmeta.
+
+Te dvije najniže točke nisu samo školski detalj. U 6. poglavlju vidjet ćete da poduzeće u konkurenciji zatvara kad cijena padne ispod najnižeg prosječnog varijabilnog troška, a da u dugom roku cijena pada na najniži prosječni ukupni trošak. Sud Europske unije u predmetu *AKZO* (C-62/86) upravo je prosječni varijabilni i prosječni ukupni trošak uzeo kao mjerila za ocjenu je li cijena poduzeća u vladajućem položaju predatorska. Stupci ove tablice tako postaju dokaz u postupku.
+
+| Trošak | Što pokazuje | Kako se računa |
+|---|---|---|
+| Fiksni ($TFC$) | ne mijenja se s količinom u kratkom roku | zbroj ugovorenih i drugih neizbježnih izdataka |
+| Varijabilni ($TVC$) | raste s količinom | zbroj izdataka koji ovise o količini |
+| Ukupni ($TC$) | sve što proizvodnja stoji | $TFC + TVC$ |
+| Granični ($MC$) | trošak još jedne jedinice | $\Delta TC / \Delta Q$ ili $\Delta TVC / \Delta Q$ |
+| Prosječni fiksni ($AFC$) | fiksni trošak po jedinici | $TFC / Q$ |
+| Prosječni varijabilni ($AVC$) | varijabilni trošak po jedinici | $TVC / Q$ |
+| Prosječni ukupni ($ATC$) | ukupni trošak po jedinici | $TC / Q = AFC + AVC$ |
+
+: Pregled vrsta troškova {#tbl-vrste-troskova}
+
+**Dugi rok.** Kad istekne zakup, odvjetnica bira i veličinu ureda. Može ostati u maloj sobi, unajmiti kat ili zaposliti još dvoje odvjetnika. Za svaku veličinu ureda postoji kratkoročna krivulja prosječnog troška poput ove na slici. **Dugoročni prosječni trošak** ($LRAC$) za svaku količinu pokazuje najniži prosječni trošak koji se može postići kad se veličina ureda odabere upravo za tu količinu. Na grafu je to krivulja koja odozdo obavija sve kratkoročne krivulje.
+
+I dugoročna krivulja često ima oblik slova U, ali iz drugog razloga. Kratkoročna krivulja raste zbog opadajućih graničnih prinosa, jer je ured zadan. Dugoročna pada dok poduzeće ima rastuće prinose na opseg, dakle ekonomiju razmjera, stoji vodoravno pri stalnim prinosima i raste kad nastupe opadajući prinosi na opseg. Te dvije stvari ne treba miješati. Prva se tiče jednog inputa u kratkom roku, druga svih inputa u dugom roku.
+
+**Provjerite.** Zakupodavac ponudi odvjetnici da najamninu umjesto 1.000 eura mjesečno plaća 150 eura po predmetu. Preračunajte retke tablice za tri i za šest predmeta. Koji se stupci mijenjaju, a koji ostaju isti? Je li ugovor bolji za nju ako očekuje tri predmeta mjesečno? A ako očekuje osam? Objasnite zašto ugovor koji fiksni trošak pretvara u varijabilni prenosi dio rizika poslovanja sa zakupnice na zakupodavca.
+
+Ured kojem prosječni trošak počinje rasti već pri šest predmeta mjesečno nikada neće opsluživati sve stranke u gradu. Ali postoje djelatnosti u kojima dugoročni prosječni trošak pada na cijelom rasponu potražnje. Tada dolazimo do vodovoda s početka poglavlja.
 
 ## Kada jedna mreža može opslužiti cijeli grad? {#tema-5-4}
 
-Ako jedna vodovodna mreža može opskrbiti sva kućanstva uz manji ukupan trošak od dviju odvojenih mreža, riječ je o **prirodnom monopolu**. Usporedite vodovod s energetskim, prometnim i komunikacijskim mrežama. Za svaku posebno utvrdite tko odlučuje o pristupu mreži i o cijeni te koje ovlasti imaju HERA ili HAKOM.
+Ako dugoročni prosječni trošak pada na cijelom rasponu tržišne potražnje, jedno poduzeće opskrbljuje tržište jeftinije nego dva ili više njih. Takvo tržište zove se **prirodni monopol**. Pridjev prirodni nije pohvala. Znači samo da monopol nije nastao zabranom, patentom ili dogovorom, nego iz strukture troškova.
 
-**Od vodovoda do električne mreže.** Kućanstvo ovaj mjesec potroši jedan kilovatsat manje. Koje izdatke operator mreže i dalje ima? HERA zasebno objavljuje odluke o tarifnim stavkama za distribuciju i prijenos električne energije. Otvorite odluku o distribuciji, zabilježite razdoblje primjene i odaberite jednu stavku. Po kojoj se jedinici ona obračunava? Objasnite koliko iz te stavke možemo saznati o trošku održavanja zajedničke mreže. [HERA, regulirane cijene električne energije](https://www.hera.hr/hr/html/cijene_eenergija.html)
+**Zašto mreža ima takve troškove.** Vodovod mora položiti cijevi u svaku ulicu, izgraditi crpilišta i spremnike i održavati ih, bez obzira na to koliko vode kućanstva potroše. To je golem fiksni trošak. Kad je mreža izgrađena, svaki dodatni kubični metar vode stoji malo, uglavnom struju za crpke i obradu vode. Neka mreža za grad od 60.000 kućanstava stoji 6 milijuna eura godišnje, a svaki kubični metar vode još 0,50 eura. Prosječni trošak tada je
+
+$$AC = \frac{6.000.000}{Q} + 0{,}50$$
+
+gdje je $Q$ broj kubičnih metara godišnje. Što više vode poteče istom mrežom, to se fiksni trošak dijeli na više kubika i prosječni trošak pada. Krivulja se nikad ne okreće naviše, jer granični trošak ostaje 0,50 eura.
+
+**Jedna ili dvije mreže.** Neka kućanstva u gradu godišnje troše 4 milijuna kubičnih metara. Jedna mreža ih opskrbljuje uz prosječni trošak od $6 / 4 + 0{,}50 = 2{,}00$ eura po kubiku. Sada ponudu privatnog poduzeća s početka poglavlja shvatimo ozbiljno. Druga mreža u istim ulicama stoji jednako, a kupce bi dvije mreže podijelile napola. Svaka bi tada opskrbljivala 2 milijuna kubika uz prosječni trošak od $6 / 2 + 0{,}50 = 3{,}50$ eura. Konkurencija bi vodu poskupila, a ne pojeftinila, jer bi grad plaćao dvije mreže za istu vodu (@fig-prirodni-monopol).
+
+```{r}
+#| label: fig-prirodni-monopol
+#| echo: false
+#| fig-cap: "Prosječni trošak vodovoda pada na cijelom rasponu potražnje. Jedna mreža opskrbljuje 4 milijuna kubika uz 2,00 eura po kubiku, a dvije mreže koje dijele kupce napola stoje 3,50 eura po kubiku. Cijena jednaka graničnom trošku od 0,50 eura ne pokriva trošak mreže."
+#| fig-width: 6
+#| fig-height: 4.2
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Graf s padajućom krivuljom prosječnog troška, vodoravnim graničnim troškom na 0,50 eura i padajućom krivuljom potražnje. Točka jedne mreže je 4 milijuna kubika i 2 eura. Točka svake od dviju mreža je 2 milijuna kubika i 3,50 eura. Pri cijeni od 0,50 eura potražnja iznosi 7 milijuna kubika."
+q <- seq(1.2, 9.6, by = 0.02)
+krivulje <- rbind(
+  data.frame(Q = q, P = 6 / q + 0.5, krivulja = "Prosječni trošak"),
+  data.frame(Q = q, P = 0.5, krivulja = "Granični trošak"),
+  data.frame(Q = q[q <= 8], P = 4 - q[q <= 8] / 2, krivulja = "Potražnja")
+)
+ggplot(krivulje, aes(Q, P, linetype = krivulja, colour = krivulja)) +
+  geom_line(linewidth = 0.9) +
+  annotate("segment", x = 4, xend = 4, y = 0, yend = 2, linetype = "dotted", colour = tinta) +
+  annotate("segment", x = 2, xend = 2, y = 0, yend = 3.5, linetype = "dotted", colour = tinta) +
+  annotate("segment", x = 7, xend = 7, y = 0, yend = 0.5, linetype = "dotted", colour = tinta) +
+  annotate("point", x = c(4, 2, 7), y = c(2, 3.5, 0.5), size = 2.3, colour = tinta) +
+  annotate("text", x = 4.15, y = 2.2, label = "jedna mreža\n2,00 € po kubiku", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 2.15, y = 3.75, label = "svaka od dviju mreža\n3,50 € po kubiku", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 7.15, y = 0.8, label = "cijena = granični trošak", hjust = 0, size = 3.1, colour = tinta) +
+  scale_colour_manual(NULL, values = c("Prosječni trošak" = boja_mreze, "Granični trošak" = boja_troska, "Potražnja" = tinta)) +
+  scale_linetype_manual(NULL, values = c("Prosječni trošak" = "solid", "Granični trošak" = "longdash", "Potražnja" = "solid")) +
+  scale_x_continuous("Voda (milijuni kubičnih metara godišnje)", limits = c(0, 9.6), breaks = 0:9, expand = c(0, 0)) +
+  scale_y_continuous("Eura po kubičnom metru", limits = c(0, 5.5), breaks = seq(0, 5.5, 0.5), expand = c(0, 0)) +
+  tema_knjige()
+```
+
+**Što pravo već kaže.** Prvo pitanje pročelnika ima odgovor u zakonu. Zakon o vodnim uslugama uređuje vodoopskrbu i odvodnju po uslužnim područjima, čije granice Vlada određuje uredbom. Članak 8. stavak 1. propisuje da se vodne usluge na uslužnom području pružaju putem jednog javnog isporučitelja vodnih usluga. [Zakon o vodnim uslugama, NN 66/19 i kasnije izmjene](https://www.zakon.hr/z/2105/Zakon-o-vodnim-uslugama) Zakonodavac je dakle prirodni monopol pretvorio u zakonski. Privatno poduzeće s početka poglavlja ne može dobiti dopuštenje za drugu mrežu, a ekonomski račun pokazuje da gradu to i ne bi koristilo.
+
+Ali odgovor otvara novo pitanje. Ako na mreži nema konkurenta, što sprječava jedinog isporučitelja da naplaćuje monopolsku cijenu iz 6. poglavlja? Tržište to neće učiniti. To mora učiniti pravo.
+
+**Koju cijenu propisati.** Regulator koji bi htio postupiti po uzoru na savršenu konkurenciju propisao bi cijenu jednaku graničnom trošku, 0,50 eura po kubiku. Kućanstva bi tada trošila 7 milijuna kubika. Ali vodovod bi naplatio samo trošak vode, a ništa od 6 milijuna eura za mrežu. Svake bi godine poslovao s gubitkom upravo u iznosu fiksnog troška. Netko bi taj gubitak morao pokriti, a to je proračun, dakle porezni obveznici.
+
+Druga je mogućnost cijena jednaka prosječnom trošku, 2,00 eura po kubiku. Vodovod pokriva sve troškove i nema ekonomske dobiti. Ali cijena je sada viša od graničnog troška, pa kućanstva troše manje vode nego što bi trebalo. Netko tko bi kubik platio jedan euro, a vodovod ga stoji pedeset centi, ostaje bez njega. To je mrtvi teret iz 6. poglavlja, manji nego kod nereguliranog monopola, ali ne nula.
+
+Treća mogućnost spaja prednosti obiju. **Dvodijelna tarifa** naplaćuje svaki kubik po graničnom trošku, a trošak mreže dijeli na sve priključene korisnike kao fiksni iznos. Uz 60.000 kućanstava fiksni dio iznosi $6.000.000 / 60.000 = 100$ eura godišnje, dakle nešto više od 8 eura mjesečno po kućanstvu. Svaki kubik stoji 0,50 eura, pa kućanstvo troši onoliko vode koliko vrijedi više od njezina troška. Mreža je pokrivena. Upravo to propisuje članak 42. Zakona o vodnim uslugama. Cijena vodnih usluga sastoji se od fiksnog i varijabilnog dijela. Fiksni dio plaća se u fiksnom iznosu, a varijabilni prema isporučenim kubičnim metrima. Struktura troškova iz 5.3 tako je zapisana u zakonu.
+
+Tko određuje iznos? Prema člancima 43. i 45. odluku o cijeni donosi skupština javnog isporučitelja na prijedlog uprave. Vijeće za vodne usluge prema članku 67. nadzire zakonitost te odluke, a u određenim slučajevima donosi privremenu odluku o cijeni ili daje prethodnu suglasnost. Javni isporučitelji u pravilu su trgovačka društva u vlasništvu jedinica lokalne samouprave, pa je ovo spoj dvaju rješenja koje poznaje ekonomska teorija. Jedno je javno vlasništvo nad prirodnim monopolom. Drugo je nadzor cijene od strane posebnog tijela.
+
+**Regulator i njegov problem.** Regulator određuje cijenu na temelju troškova koje mu prijavi poduzeće. Ako mu prizna sve troškove i na njih razumnu stopu povrata, poduzeće nema razloga štedjeti, jer se svaki suvišan euro vraća kroz cijenu. Ako mu unaprijed odredi najvišu cijenu na nekoliko godina, poduzeće zadržava ono što uštedi, ali regulator mora dobro procijeniti koliki bi trošak trebao biti. Pindyck i Rubinfeld ta dva pristupa zovu regulacija stopom povrata i gornja granica cijene. Ni jedan nije savršen, jer regulator uvijek zna manje o troškovima od poduzeća koje nadzire. Tom problemu asimetričnih informacija vratit ćemo se u 7. poglavlju.
+
+**Mreža i ono što kroz nju teče.** Kod električne energije pravo je otišlo korak dalje. Mreža je prirodni monopol. Proizvodnja i prodaja struje nisu. Zato se te djelatnosti razdvajaju. Operator distribucijskog sustava upravlja mrežom, a opskrbljivači se natječu za kupce i plaćaju mu naknadu za korištenje mreže. Pravo EU-a, Direktiva (EU) 2019/944, traži od država članica da trećim stranama osiguraju pristup mreži po objavljenim tarifama i da tarife ili metodologije za njihov izračun utvrđuje neovisni regulator. U Hrvatskoj je to Hrvatska energetska regulatorna agencija (HERA). [Direktiva (EU) 2019/944](https://eur-lex.europa.eu/eli/dir/2019/944/oj/hrv) Slično vrijedi za elektroničke komunikacije, gdje Hrvatska regulatorna agencija za mrežne djelatnosti (HAKOM) operatoru sa značajnom tržišnom snagom može propisati obveze pristupa mreži i nadzora cijena prema Zakonu o elektroničkim komunikacijama. [Zakon o elektroničkim komunikacijama, NN 76/22](https://narodne-novine.nn.hr/clanci/sluzbeni/2022_07_76_1116.html) Konkurencija se tako vraća na tržište, ali ne na mrežu, nego na ono što kroz nju teče.
+
+**Od vodovoda do električne mreže.** Kućanstvo ovaj mjesec potroši jedan kilovatsat manje. Koje izdatke operator mreže i dalje ima? HERA odlukom od 11. prosinca 2025. odredila je tarifne stavke za distribuciju električne energije koje se primjenjuju od 1. siječnja 2026. Za kućanstvo u tarifnom modelu Bijeli naknada za obračunsko mjerno mjesto iznosi 1,983 eura mjesečno, a stavka za distribuciju energije 0,044446 eura po kilovatsatu u višoj i 0,020514 eura po kilovatsatu u nižoj tarifi. [HERA, Odluka o iznosu tarifnih stavki za distribuciju električne energije, 11. prosinca 2025.](https://www.hera.hr/hr/docs/2025/Odluka_2025-12-11_01.pdf); [HERA, regulirane cijene električne energije](https://www.hera.hr/hr/html/cijene_eenergija.html) Koja je od tih stavki fiksni, a koja varijabilni dio dvodijelne tarife? Po kojoj se jedinici svaka obračunava? Objasnite zašto se trošak mreže uglavnom ne naplaćuje mjesečnom naknadom, nego kroz cijenu kilovatsata, i što to znači za kućanstvo koje troši vrlo malo struje. Pri novom izdanju knjige otvorite važeću odluku i zamijenite brojke.
+
+**Provjerite.** Grad iz primjera naraste na 90.000 kućanstava, a potrošnja na 6 milijuna kubika. Mreža se ne mora proširivati. Koliki je sada prosječni trošak po kubiku i koliki fiksni dio godišnje po kućanstvu? Zatim zamislite da novo poduzeće nudi da položi mrežu samo u novom naselju na rubu grada, gdje gradski vodovod još nema cijevi. Je li to i dalje isto pitanje kao na početku poglavlja? Što biste trebali znati o troškovima da odgovorite?
+
+## Bilješka za spis {.unnumbered}
+
+Vratite se pročelniku s početka poglavlja. Napišite mu bilješku od najviše jedne stranice. U prvom odlomku objasnite zašto druga vodovodna mreža u istim ulicama ne bi vodu pojeftinila i potkrijepite to računom prosječnog troška. U drugom navedite propis koji određuje koliko isporučitelja smije biti na uslužnom području i tko nadzire cijenu. U trećem odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju zakona i od onoga za što vam nedostaje podatak, primjerice stvarni trošak mreže u vašem gradu.
+
+**Što još ne znamo.** U ovom poglavlju gledali smo poduzeće iznutra, njegove inpute i troškove. Nismo pitali koliko kupaca i suparnika ima. Vodovod nema nijednog suparnika, a pekara u velikom gradu ima desetke. Kako broj suparnika određuje cijenu koju poduzeće može naplatiti i kad pravo mora intervenirati, pitanje je 6. poglavlja, koje počinje dvjema benzinskim postajama s istom cijenom.
+
+**Izvori za ovo poglavlje.** Ekonomski dio slijedi Pindyck i Rubinfeld, poglavlja 6, 7 i 10, i Samuelson i Nordhaus, poglavlja 6 i 7. Brojevi o gradilištu, radionici, odvjetničkom uredu i vodovodu zamišljeni su radi računa, a funkcija iza izokvanti odabrana je tako da daje brojeve s predavanja. Pravni navodi provjereni su 5. prosinca 2026. i čekaju pravnu recenziju. Članci 115. i 127. Zakona o radu prepričani su prema pročišćenom tekstu i njihov doseg treba potvrditi. Za Direktivu (EU) 2019/944 i Zakon o elektroničkim komunikacijama pravni recenzent treba dodati članke koji uređuju pristup mreži i nadzor cijena.
