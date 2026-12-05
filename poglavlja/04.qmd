@@ -1,10 +1,10 @@
 # Knjiga za koju bismo platili više
 
-Ponedjeljak je, 7. prosinca 2026. Petra je studentica prve godine prava i na oglasnoj ploči fakulteta pronalazi rabljeni primjerak udžbenika iz rimskog prava. Prodavač traži 20 eura. Petra bi, da mora, dala i 30, jer joj je ispit za dva mjeseca, a primjerak u knjižnici stalno je posuđen. Plaća 20 eura i odlazi zadovoljna. Prodavač odlazi jednako zadovoljan, jer mu knjiga više ne treba. Nitko nikoga nije prevario, a obje strane misle da su dobro prošle.
+Utorak je, 8. prosinca 2026. Petra je studentica prve godine prava i na oglasnoj ploči fakulteta pronalazi rabljeni primjerak udžbenika iz rimskog prava. Prodavač traži 20 eura. Petra bi, da mora, dala i 30, jer joj je ispit za dva mjeseca, a primjerak u knjižnici stalno je posuđen. Plaća 20 eura i odlazi zadovoljna. Prodavač odlazi jednako zadovoljan, jer mu knjiga više ne treba. Nitko nikoga nije prevario, a obje strane misle da su dobro prošle.
 
 Kako je to moguće? Ako je knjiga vrijedila 20 eura, Petra nije ništa dobila. Ako je vrijedila 30, prodavač je izgubio. Odgovor je da knjiga nema jednu vrijednost. Za Petru vrijedi 30 eura, za prodavača manje od 20, a cijena od 20 eura samo je iznos na kojem su se dogovorili. Razliku od 10 eura Petra je odnijela kući iako je nitko ne vidi na računu. Ovo poglavlje pokazuje odakle ta razlika dolazi, kako je izmjeriti i zašto pravo za nju mari. Mari za nju kad štiti potrošača kojeg je trgovac doveo u zabludu, kad odlučuje koliko dio plaće dužnika smije zaplijeniti ovrhovoditelj i kad određuje naknadu kupcima kojima je kartel prodavao preskupo.
 
-**Što već znate.** U 2. poglavlju pratili ste potražnju cijelog tržišta. Pri nižoj najamnini više kućanstava želi stan. U 3. poglavlju mjerili ste koliko snažno kupci reagiraju na promjenu cijene. Kad je pekarnica A podigla cijenu kruha za deset centi, Marta je prešla trg do pekarnice B, a Filip nije. Elastičnost je njihove odluke zbrojila u jedan broj, ali nije rekla zašto su različite. Oba su poglavlja potražnju uzimala kao zadanu. Sada ulazimo u glavu jednog kupca i pitamo zašto kupuje upravo toliko koliko kupuje. Odgovor koji ćemo za Petru izgraditi vrijedi i za Martu i za Filipa. Na kraju ćemo se vratiti na tržište i vidjeti da je krivulja potražnje iz 2. poglavlja zbroj upravo takvih odluka.
+**Što već znate.** U 2. poglavlju pratili ste potražnju cijelog tržišta. Pri nižoj najamnini više kućanstava želi stan. U 3. poglavlju mjerili ste koliko snažno kupci reagiraju na promjenu cijene. Kad je pekarnica A podigla cijenu kruha za dvadeset centi, Marta je prešla trg do pekarnice B, a Filip nije. Elastičnost je njihove odluke zbrojila u jedan broj, ali nije rekla zašto su različite. Oba su poglavlja potražnju uzimala kao zadanu. Sada ulazimo u glavu jednog kupca i pitamo zašto kupuje upravo toliko koliko kupuje. Odgovor koji ćemo za Petru izgraditi vrijedi i za Martu i za Filipa. Na kraju ćemo se vratiti na tržište i vidjeti da je krivulja potražnje iz 2. poglavlja zbroj upravo takvih odluka.
 
 ```{r}
 #| label: postavke-04
@@ -43,7 +43,7 @@ Ekonomisti zadovoljstvo koje osoba dobiva od potrošnje nazivaju **korisnošću*
 
 : Korisnost čaša vode za žednog planinara {#tbl-voda}
 
-Ukupna korisnost raste sve sporije, a granična korisnost pada sa svakom čašom (@fig-voda). To je **zakon opadajuće granične korisnosti**, koji se u starijim udžbenicima zove i prvi Gossenov zakon, prema pruskom državnom činovniku Hermannu Heinrichu Gossenu, koji ga je opisao 1854.. Što više nekog dobra već imate, to vam još jedna jedinica znači manje. Zato Petri drugi primjerak istog udžbenika ne bi vrijedio 30 eura. Vjerojatno ne bi vrijedio ništa.
+Ukupna korisnost raste sve sporije, a granična korisnost pada sa svakom čašom (@fig-voda). To je **zakon opadajuće granične korisnosti**, koji se u starijim udžbenicima zove i prvi Gossenov zakon, prema pruskom državnom činovniku Hermannu Heinrichu Gossenu, koji ga je opisao 1854. Što više nekog dobra već imate, to vam još jedna jedinica znači manje. Zato Petri drugi primjerak istog udžbenika ne bi vrijedio 30 eura. Vjerojatno ne bi vrijedio ništa.
 
 ```{r}
 #| label: fig-voda
@@ -79,12 +79,7 @@ ggplot() +
 
 **Od mjerenja do poretka.** Bentham je vjerovao da se sreća može mjeriti i zbrajati. Suvremena ekonomija od toga je odustala. Ne treba znati koliko korisnosti Petri daje udžbenik. Dovoljno je znati što joj je draže. To je mnogo skromnija tvrdnja, i lakše ju je braniti. Pogledajmo kako se iz samog poretka želja može izvesti cijela teorija izbora.
 
-**Košarice.** Potrošač ne bira jedno dobro, nego kombinaciju više njih. Zamislite da Petra tjedni novac dijeli na hranu i odjeću. Svaku kombinaciju, primjerice 20 obroka i 3 komada odjeće, ekonomisti zovu **košaricom dobara** ili tržišnom košaricom. O Petrinim željama pretpostavljamo četiri stvari.
-
-1. **Potpunost.** Za svake dvije košarice Petra zna reći koja joj je draža ili da su joj jednako drage. Ne može reći da ne zna.
-2. **Tranzitivnost.** Ako joj je košarica A draža od B, a B od C, onda joj je i A draža od C. Bez toga njezini izbori ne bi imali smisla, jer bi je se moglo vrtjeti u krug.
-3. **Više je bolje nego manje.** Ako dvije košarice imaju jednako hrane, a jedna više odjeće, draža joj je ona s više odjeće. Ekonomisti to zovu nezasićenošću.
-4. **Opadajuća granična stopa supstitucije.** Što ima manje jednog dobra, to će teže odustati od još jedne njegove jedinice. Ovu ćemo pretpostavku objasniti za trenutak.
+**Košarice.** Potrošač ne bira jedno dobro, nego kombinaciju više njih. Zamislite da Petra tjedni novac dijeli na hranu i odjeću. Svaku kombinaciju, primjerice 20 obroka i 3 komada odjeće, ekonomisti zovu **košaricom dobara** ili tržišnom košaricom. O Petrinim željama pretpostavljamo četiri stvari. Prva je **potpunost**. Za svake dvije košarice Petra zna reći koja joj je draža ili da su joj jednako drage, i ne može reći da ne zna. Druga je **tranzitivnost**. Ako joj je košarica A draža od B, a B od C, onda joj je i A draža od C. Bez toga njezini izbori ne bi imali smisla, jer bi je se moglo vrtjeti u krug. Treća glasi da je **više bolje nego manje**. Ako dvije košarice imaju jednako hrane, a jedna više odjeće, draža joj je ona s više odjeće. Ekonomisti to zovu nezasićenošću. Četvrta je **opadajuća granična stopa supstitucije**. Što ima manje jednog dobra, to će teže odustati od još jedne njegove jedinice. Ovu ćemo pretpostavku objasniti za trenutak.
 
 Pretpostavke ne kažu što Petra voli. Jedna studentica više voli odjeću, druga hranu. Kaže se samo da su im želje dosljedne. Korisnost je subjektivna, ali to je opis, a ne peta pretpostavka.
 
@@ -168,6 +163,8 @@ Za korisnost $U = H \cdot O$, dohodak od 80 eura i cijene od 1 i 2 eura Petra bi
 $$\frac{MU_H}{P_H} = \frac{MU_O}{P_O}$$
 
 Zašto? Zamislite da posljednji euro za hranu donosi 30 jedinica korisnosti, a posljednji euro za odjeću 20. Petra bi mogla jedan euro premjestiti s odjeće na hranu, izgubiti 20, dobiti 30 i biti na boljem. To čini dok se dva omjera ne izjednače. To je **načelo jednake granične korisnosti po euru**.
+
+**Natrag na trg.** Sada možete odgovoriti na pitanje s kojim je završilo 3. poglavlje. Marta i Filip plaćaju istu cijenu kruha i pred sobom imaju istu pekarnicu preko trga. Oboje biraju tako da im posljednji euro donese onoliko koliko bi donio drugdje. Razlikuje ih ono što nijedna cijena ne pokazuje. U Filipov račun ulazi i pet minuta koje mu ujutro vrijede više od dvadeset centi. Marti jutarnje minute vrijede manje, ili joj je kruh iz B jednako dobar, pa joj dvadeset centi ostaje kao ušteda. Model ne kaže tko od njih dvoje bira bolje. Kaže da su obje odluke dosljedne, i da elastičnost iz 3. poglavlja zbraja upravo takve različite krivulje indiferencije.
 
 ::: {.callout-warning}
 ## Optimum potrošača nije tržišna ravnoteža
@@ -412,6 +409,6 @@ Ta tvrdnja ima dvije ograde koje pravnik mora znati izgovoriti, i uz njih jedan 
 
 Odvjetnica zastupa udrugu studenata koja razmatra tužbu protiv izdavača udžbenika nakon što je AZTN utvrdio da su se dogovorili o cijeni. Napišite joj bilješku od najviše jedne stranice. U prvom odlomku objasnite razliku između prekomjerne cijene koju su studenti platili i probitka studenata koji udžbenik zbog više cijene nisu kupili te izračunajte oba iznosa na brojevima iz 4.3. U drugom odlomku navedite odredbe Zakona o postupcima naknade štete zbog povreda prava tržišnog natjecanja na koje biste se pozvali i što vam predmnjeva iz članka 5. stavka 3. olakšava, a što ne rješava. U trećem recite koji vam podatak o stvarnom tržištu nedostaje da biste procijenili cijenu koja bi se plaćala bez kartela. U cijeloj bilješci odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju propisa.
 
-**Što još ne znamo.** U ovom poglavlju trošak knjižare i krojačica bio je zadan, 12 eura po primjerku i od 500 do 900 eura po haljini. Odakle ti brojevi? Zašto bi četvrtoj krojačici haljina stajala više nego prvoj i zašto bi trošak dodatnog primjerka rastao s količinom? Odgovor leži u tome kako se kombiniraju rad, oprema i vrijeme. S njim počinje 5. poglavlje.
+**Što još ne znamo.** U ovom poglavlju trošak knjižare i krojačica bio je zadan, 12 eura po primjerku i od 500 do 900 eura po haljini. Odakle ti brojevi? Zašto bi četvrtoj krojačici haljina stajala više nego prvoj i zašto bi trošak dodatnog primjerka rastao s količinom? Odgovor leži u tome kako se kombiniraju rad, oprema i vrijeme, i daje ga 5. poglavlje. Ono se vraća gradu iz 1. poglavlja, kojem je privatno poduzeće upravo ponudilo drugi vodovod.
 
 **Izvori za ovo poglavlje.** Ekonomski dio slijedi Pindyck i Rubinfeld, poglavlja 3, 4 i 9, i Samuelson i Nordhaus, poglavlje 5. Nazivi slijede raniju praksu ove knjige, uz probitak kao glavni i višak kao usporedni naziv, i prije objave ih treba usporediti s hrvatskim izdanjima tih udžbenika. Brojevi o Petri, čašama vode, ploči, krojačicama i udžbeniku zamišljeni su radi računa. Pravni navodi provjereni su 5. prosinca 2026. prema pročišćenim tekstovima na mrežnim stranicama zakon.hr i informator.hr i čekaju pravnu recenziju. Članci 1046. i 1089. ZOO-a te članak 173. Ovršnog zakona prepričani su bez navoda iznosa i treba ih usporediti s važećim tekstom u Narodnim novinama.
