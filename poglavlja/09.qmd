@@ -1,17 +1,328 @@
-# Koliko je život poskupio?
+# Je li zemlja bogatija ako sve poskupi?
 
-Ulagačica je primila obećani iznos. Na blagajni primjećuje da za istu košaricu izdvaja više nego lani. Njezin račun govori o cijenama onoga što ona kupuje. Da bismo procijenili koliko je poskupio život u cijeloj zemlji, moramo obuhvatiti i kupnje drugih kućanstava. Sličan problem nastaje kada poraste vrijednost svega što zemlja proizvede. Koliko se promijenila količina, a koliko cijene?
+Petak je, 4. prosinca 2026. Ulagačici iz 8. poglavlja dospjela je obveznica i na račun joj je stiglo točno onih 10.000 eura koje joj je izdavatelj obećao. Iste večeri čita dvije vijesti. Prema prvoj procjeni vrijednost svega što je Hrvatska proizvela u trećem tromjesečju 2026. bila je za 7,7 % veća nego godinu prije. Prema drugoj, cijene dobara i usluga koje kupuju kućanstva bile su u listopadu za 4,9 % više nego lani. Kolega joj u poruci piše da je zemlja sada gotovo osam posto bogatija. Ona nije sigurna. Ako je i sama za istu košaricu na blagajni platila pet posto više, koliko je od tih osam posto stvarno više kruha, stanova i popravaka, a koliko samo više eura za istu stvar?
+
+Ulagačica ima i drugi razlog da se zamisli. Odvjetničkom uredu iznajmljuje mali poslovni prostor za 800 eura mjesečno. U ugovoru o zakupu piše da se zakupnina svakog siječnja usklađuje s indeksom potrošačkih cijena. Ured je već pitao o kojem je indeksu riječ i koja se dva mjeseca uspoređuju. O odgovoru ovisi nekoliko desetaka eura godišnje, ali i to hoće li stranke završiti na sudu.
+
+Ovo poglavlje odgovara na tri pitanja iz njezina dana. Koliko je gospodarstvo stvarno naraslo? Kojim se brojem mjeri poskupljenje i koji od njih pripada ugovoru? I što rast BDP-a uopće govori o tome živimo li bolje?
+
+**Što već znate.** U 1. poglavlju razlikovali ste pozitivnu tvrdnju od normativne i susreli granice od 3 % i 60 % BDP-a iz europskih pravila o javnim financijama. Tada smo BDP uzeli zdravo za gotovo. Sada ćemo vidjeti kako nastaje broj koji stoji u nazivniku tih omjera. U 2. poglavlju cijena je bila najamnina jednog stana. Ovdje pitamo kako izmjeriti cijene tisuća različitih dobara odjednom i kako ih odvojiti od količina.
+
+```{r}
+#| label: postavke-09
+#| include: false
+library(ggplot2)
+tinta <- "#2b2b2b"
+boja_nominalno <- "#94521e"
+boja_realno <- "#226657"
+boja_ea <- "#3b6ea5"
+boja_isticanje <- "#b5442f"
+tema_knjige <- function() {
+  theme_minimal(base_size = 11) +
+    theme(legend.position = "bottom", panel.grid.minor = element_blank(),
+          plot.background = element_rect(fill = "transparent", colour = NA),
+          panel.background = element_rect(fill = "transparent", colour = NA),
+          strip.text = element_text(colour = tinta, face = "bold", hjust = 0),
+          plot.margin = margin(6, 16, 6, 6),
+          text = element_text(colour = tinta))
+}
+```
 
 ## Što sve ulazi u BDP? {#tema-9-1}
 
-Kad grad plati novu sudnicu, izdatak grada ujedno je nečiji prihod. **Bruto domaći proizvod** (BDP) možemo mjeriti preko proizvedene dodane vrijednosti, dohodaka ili konačnih izdataka. Razlikujte rast vrijednosti po tekućim cijenama od rasta realne proizvodnje. Njihovu vezu pokazuje deflator BDP-a.
+Do tridesetih godina prošlog stoljeća nijedna vlada nije znala koliko njezino gospodarstvo proizvodi. Kad je nastupila Velika depresija, političari su o padu mogli suditi tek po pojedinim podacima, po prijevozu tereta željeznicom, cijenama dionica ili redovima nezaposlenih. Ukupne mjere nije bilo. Sustav nacionalnih računa, iz kojeg je nastao današnji BDP, razvijen je upravo zato da bi se na takvo pitanje moglo odgovoriti jednim brojem.
+
+**Bruto domaći proizvod** (BDP) tržišna je vrijednost svih konačnih dobara i usluga proizvedenih u zemlji tijekom nekog razdoblja. Svaka riječ te definicije nešto isključuje, pa je vrijedi čitati kao pravnu odredbu.
+
+*Tržišna vrijednost.* Kruh i bicikl ne možemo zbrojiti po komadima. Možemo ih zbrojiti po eurima, pa svaki proizvod množimo s njegovom cijenom. Zato BDP uvijek ovisi i o količinama i o cijenama, a to će nam za nekoliko odlomaka stvoriti problem.
+
+*Konačnih.* Brašno koje pekar kupi od mlina ne ubrajamo zasebno, jer je njegova vrijednost već sadržana u cijeni kruha. O tome više u nastavku.
+
+*Proizvedenih.* Kad ulagačica kupi dionicu ili kad jedno poduzeće preuzme drugo, mijenja se samo vlasnik nečega što već postoji. Ništa novo nije proizvedeno, pa takva kupnja ne ulazi u BDP. Isto vrijedi za prodaju rabljenog automobila i za mirovinu koju država isplati umirovljeniku. Mirovina je prijenos novca, a ne plaćanje za uslugu proizvedenu te godine. U BDP ulazi tek ono što umirovljenik za taj novac kupi.
+
+*U zemlji.* Važno je gdje je proizvodnja obavljena, a ne tko je vlasnik. Tvornica u stranom vlasništvu u Varaždinu ulazi u hrvatski BDP. Zarada hrvatske građevinske tvrtke na gradilištu u Njemačkoj ne ulazi. Mjera koja prati dohodak domaćih rezidenata, bez obzira na to gdje je zarađen, zove se bruto nacionalni dohodak (BND). Kod većine zemalja dvije su mjere bliske. U 9.3 vidjet ćemo zemlju kod koje nisu.
+
+*Tijekom razdoblja.* BDP se mjeri za godinu ili tromjesečje. To ga razlikuje od svega što zemlja ima u određenom trenutku. Na tu razliku vratit ćemo se jer je za pravnika jedna od najvažnijih u cijeloj makroekonomiji.
+
+**Kako izbjeći dvostruko brojenje.** Zamislite lanac od četiri poduzeća. Poljoprivrednik proizvede pšenicu i proda je mlinu za 1,50 eura. Mlin od nje napravi brašno i proda ga za 3 eura. Proizvođač tijesta proda tijesto pekari za 4 eura. Pekara ispeče kruh i proda ga kupcu za 6 eura.
+
+| Faza | Vrijednost prodaje (€) | Kupljeni proizvod prethodne faze (€) | Dodana vrijednost (€) |
+|---|---:|---:|---:|
+| Pšenica | 1,50 | 0,00 | 1,50 |
+| Brašno | 3,00 | 1,50 | 1,50 |
+| Tijesto | 4,00 | 3,00 | 1,00 |
+| Kruh | 6,00 | 4,00 | 2,00 |
+| **Ukupno** | 14,50 | 8,50 | **6,00** |
+
+: Od pšenice do kruha {#tbl-kruh}
+
+Zbrojimo li sve prodaje, dobivamo 14,50 eura, iako je u gospodarstvu nastao samo jedan kruh od 6 eura. Pšenica je u tom zbroju izbrojena četiri puta, jednom kao pšenica i još tri puta skrivena u cijeni brašna, tijesta i kruha. Ispravan je jedan od dva načina. Možemo uzeti samo vrijednost konačnog proizvoda, 6 eura. Ili možemo u svakoj fazi uzeti samo ono što je ta faza dodala, dakle prodaju umanjenu za ono što je kupila od prethodne faze. Zbroj **dodanih vrijednosti** iznosi 1,50 + 1,50 + 1 + 2 = 6 eura, točno koliko stoji kruh.
+
+Pravnici taj račun već poznaju iz poreznog prava. Porez na dodanu vrijednost svaka faza plaća samo na ono što je dodala, jer od poreza na svoju prodaju odbija porez koji je platila dobavljaču. Statističar i porezni zakonodavac rješavaju isti problem.
+
+**Tri puta do istog broja.** BDP se može izmjeriti na tri načina, i svaki gleda drugu stranu iste razmjene.
+
+- **Proizvodni pristup** zbraja dodanu vrijednost svih djelatnosti, kao u tablici s kruhom.
+- **Rashodni pristup** zbraja ono što su za konačne proizvode potrošili kućanstva, poduzeća, država i strani kupci. Taj pristup razrađuje 10. poglavlje.
+- **Dohodovni pristup** zbraja dohotke nastale u proizvodnji, plaće radnika, dobit vlasnika i ostale prihode, uz porez na proizvode.
+
+Zašto bi tri zbroja morala dati isti broj? Zato što je svaki euro koji kupac kruha plati ujedno nečiji prihod. Šest eura iz tablice raspodijeljeno je kao plaće pekara i mlinara, zarada poljoprivrednika i dobit pekare. Kad grad plati novu sudnicu, izdatak grada prihod je građevinske tvrtke, a njezini troškovi plaće su radnika. U praksi se tri zbroja ne poklapaju savršeno jer se podaci prikupljaju iz različitih izvora, pa statističari razliku usklađuju.
+
+**Zašto se BDP računa po zajedničkim pravilima.** Hrvatska BDP ne računa po vlastitom nahođenju. Uredba (EU) br. 549/2013 o Europskom sustavu nacionalnih i regionalnih računa (ESA 2010) propisuje pojmove, definicije i pravila knjiženja koji vrijede u svim državama članicama. [Uredba (EU) br. 549/2013](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:32013R0549) Razlog nije samo statistička urednost. O BDP-u i srodnim mjerama u Uniji ovise novac i obveze. Najveći dio uplate svake države u proračun Unije razmjeran je njezinu bruto nacionalnom dohotku, prema članku 2. stavku 1. točki (d) Odluke Vijeća (EU, Euratom) 2020/2053 o sustavu vlastitih sredstava. [Odluka Vijeća (EU, Euratom) 2020/2053](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:32020D2053) Granice iz postupka u slučaju prekomjernog deficita izražene su kao postotak BDP-a. Država koja bi BDP računala velikodušnije od drugih plaćala bi manje u zajednički proračun ili bi lakše ostala ispod granica. Zajednička pravila zato su uvjet da bi se pravila o novcu uopće mogla primijeniti.
+
+ESA 2010 donosi i jedno pravilo koje studente prava redovito iznenadi. U BDP ulaze i nezakonite djelatnosti ako u njima kupac i prodavatelj dobrovoljno razmjenjuju dobra ili usluge, primjerice prodaja droge ili krijumčarenje. Statistika ne ocjenjuje je li razmjena dopuštena. Pita samo je li proizvedeno nešto što netko kupuje. Od 2014. države članice moraju takve procjene uključiti u svoje nacionalne račune.
+
+**Tok i stanje.** Studentica koja radi preko studentskog servisa zaradi 400 eura mjesečno. Na računu joj je danas 1.200 eura. Prvi broj mjeri koliko novca pritječe u nekom razdoblju i zove se **tok**. Drugi mjeri koliko ga ima u jednom trenutku i zove se **stanje**. Tok ima smisla samo uz razdoblje, 400 eura mjesečno ili 4.800 eura godišnje. Stanje ima smisla samo uz datum. Tok mijenja stanje. Ako studentica svakog mjeseca potroši 300 eura, njezina ušteđevina raste za 100 eura mjesečno.
+
+BDP je tok. Mjeri što je proizvedeno tijekom godine. Kuća sagrađena 2020. ulazi u BDP 2020., a ne svake godine u kojoj stoji. Za pravnika je ista razlika presudna kod javnih financija. **Proračunski manjak** opće države tok je. To je iznos za koji su u jednoj godini rashodi države veći od prihoda. **Javni dug**, točnije dug opće države, stanje je. To je ukupan iznos koji država duguje na kraju godine. Protokol br. 12 o postupku u slučaju prekomjernog deficita to razlikuje izrijekom. U članku 2. manjak određuje kao neto zaduživanje opće države, a dug kao ukupni bruto dug po nominalnoj vrijednosti na kraju godine. [UFEU, članak 126. i Protokol br. 12](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/hrv) Obje granice, 3 % za manjak i 60 % za dug, odnose se na javni dug, a ne na vanjski dug zemlje. Vanjski dug zbraja ono što nerezidentima duguju svi domaći sektori, i država i poduzeća i banke. To je drugi broj, s drugim pravnim posljedicama.
+
+Pogledajte kako se tok i stanje susreću u hrvatskim podacima. U 2025. manjak opće države iznosio je 2,83 milijarde eura. Dug opće države porastao je s 49,28 milijardi eura na kraju 2024. na 52,37 milijardi na kraju 2025., dakle za 3,09 milijardi. Manjak je dakle povećao dug, a razlika od oko 0,26 milijardi dolazi od drugih promjena, primjerice od novca koji je država posudila i zadržala na računu. Ali omjer duga i BDP-a pao je s 56,5 % na 55,7 %. Država duguje više eura, a omjer je niži. Kako? Nazivnik je porastao brže od brojnika. Nominalni BDP u 2025. bio je za 7,8 % veći nego u 2024., a dug za 6,3 %. [Eurostat, gov_10dd_edpt1 i nama_10_gdp, preuzeto 5. prosinca 2026.](https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en) Usput, u 1. poglavlju naveli smo da je omjer za 2025. iznosio 56,3 %. To je bio podatak iz travnja. Nakon što je statistika revidirala BDP, isti je dug postao 55,7 % BDP-a. Pravnik koji citira omjer mora navesti i datum objave.
+
+Taj primjer otvara pitanje koje je ulagačica postavila na početku. Nominalni BDP raste kad zemlja proizvodi više, ali i kad sve poskupi. Koji je od ta dva razloga djelovao?
+
+**Nominalni i realni BDP.** Zamislite gospodarstvo koje proizvodi samo sir i bicikle. Brojevi su zamišljeni, ali račun je isti kakav statističari provode s tisućama proizvoda.
+
+| Godina | Cijena sira (€) | Količina sira | Cijena bicikla (€) | Količina bicikala | Nominalni BDP (€) | Realni BDP u cijenama prve godine (€) | Deflator BDP-a |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Prva | 8 | 100 | 700 | 50 | 35.800 | 35.800 | 100,0 |
+| Druga | 10 | 200 | 750 | 80 | 62.000 | 57.600 | 107,6 |
+| Treća | 11 | 300 | 800 | 130 | 107.300 | 93.400 | 114,9 |
+
+: Nominalni i realni BDP u gospodarstvu sa sirom i biciklima {#tbl-sir}
+
+**Nominalni BDP** svake godine računamo po cijenama te godine. U prvoj godini to je 8 · 100 + 700 · 50 = 35.800 eura. U drugoj 10 · 200 + 750 · 80 = 62.000 eura, a u trećoj 11 · 300 + 800 · 130 = 107.300 eura. Od prve do treće godine nominalni BDP porastao je tri puta. Ali dio tog rasta nisu dodatni sirevi ni bicikli, nego više cijene.
+
+**Realni BDP** uklanja učinak cijena. Količine svake godine množimo cijenama jedne odabrane godine, koju zovemo referentnom ili baznom. Ovdje je to prva godina. Realni BDP druge godine je 8 · 200 + 700 · 80 = 57.600 eura, a treće 8 · 300 + 700 · 130 = 93.400 eura. U prvoj godini nominalni i realni BDP su jednaki, jer u referentnoj godini računamo istim cijenama. Od tada se razilaze. Realni BDP treće godine manji je od nominalnog za gotovo 14.000 eura. Toliko je u nominalnom rastu bilo samo poskupljenje.
+
+Omjer nominalnog i realnog BDP-a pomnožen sa 100 zove se **deflator BDP-a**:
+
+$$\text{deflator} = \frac{\text{nominalni BDP}}{\text{realni BDP}} \cdot 100$$
+
+U drugoj godini deflator je 62.000 / 57.600 · 100 = 107,6, a u trećoj 107.300 / 93.400 · 100 = 114,9. Cijene onoga što to gospodarstvo proizvodi od prve do treće godine prosječno su porasle za 14,9 %. Deflator je dakle indeks cijena, ali posebne vrste. Obuhvaća sve što je u zemlji proizvedeno, i bicikle koje kupuju poduzeća i mostove koje gradi država, a ne samo ono što kupuju kućanstva.
+
+Statističari danas ne drže jednu referentnu godinu desetljećima, jer bi se cijene i proizvodi previše udaljili od stvarnosti. Umjesto toga svaku godinu računaju u cijenama prethodne pa godišnje promjene ulančavaju. Tako dobiven niz zove se realni BDP u ulančanim obujmima. Referentna godina tada samo određuje razinu na kojoj je niz prikazan. Eurostat hrvatski BDP danas prikazuje uz referentne godine 2005., 2010., 2015. i 2020. Za studenta je dovoljno znati da realni rast uvijek znači rast količina uz stalne cijene.
+
+Vratimo se ulagačici. Vrijednost proizvodnje u trećem tromjesečju 2026. bila je za 7,7 % veća nego godinu prije, a realni BDP za 2,9 %. Ostatak, oko 4,7 %, otpada na više cijene. Kolega je dakle pročitao nominalni broj. Zemlja je proizvela oko 3 % više, a ne 8 %. [Eurostat, namq_10_gdp, preuzeto 5. prosinca 2026.](https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=en)
+
+```{r}
+#| label: fig-nominalni-realni
+#| echo: false
+#| fig-cap: "Hrvatski BDP po tekućim cijenama i realni BDP u ulančanim obujmima, oba prikazana kao indeks s 2015. = 100. Do 2015. linije se gotovo poklapaju jer su cijene rasle sporo. Od 2021. se razilaze. Nominalni BDP 2025. dvostruko je veći nego 2015., a realni za 42 %. Izvor Eurostat, nama_10_gdp, jedinice CP_MEUR i CLV_I15, preuzeto 5. prosinca 2026."
+#| fig-width: 6.2
+#| fig-height: 4
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Dvije linije od 2000. do 2025. Nominalni BDP raste s 52 na 207, realni s 78 na 142. Obje padaju 2009. i 2020. Razmak među njima naglo raste nakon 2021."
+godina <- 2000:2025
+# Eurostat nama_10_gdp, B1GQ, CP_MEUR (milijuni eura), Hrvatska
+nominalni_meur <- c(23631.3, 25936.5, 28760.9, 31016.3, 33802.7, 36834.9, 40621.0,
+                    44423.0, 48556.5, 45861.3, 45983.8, 45758.9, 44867.7, 44789.8,
+                    44154.2, 45379.6, 47542.3, 50175.8, 53203.8, 56015.7, 50762.2,
+                    58811.0, 68145.8, 79840.4, 87259.1, 94026.1)
+# Eurostat nama_10_gdp, B1GQ, CLV_I15 (ulančani obujmi, 2015 = 100), Hrvatska
+realni_i15 <- c(77.994, 80.420, 85.087, 89.825, 93.572, 97.621, 102.569, 107.748,
+                109.874, 102.389, 101.021, 100.909, 98.651, 98.496, 97.686, 100.000,
+                103.644, 107.057, 110.591, 114.174, 104.320, 118.239, 126.946,
+                131.826, 136.966, 141.812)
+bdp <- rbind(
+  data.frame(godina, indeks = nominalni_meur / nominalni_meur[godina == 2015] * 100,
+             mjera = "BDP po tekućim cijenama (nominalni)"),
+  data.frame(godina, indeks = realni_i15, mjera = "Realni BDP")
+)
+ggplot(bdp, aes(godina, indeks, colour = mjera)) +
+  geom_hline(yintercept = 100, colour = "grey75", linewidth = 0.4) +
+  geom_line(linewidth = 0.9) +
+  geom_point(data = subset(bdp, godina == 2025), size = 2) +
+  annotate("text", x = 2025.6, y = 207, label = "207", hjust = 0, size = 3.3, colour = boja_nominalno) +
+  annotate("text", x = 2025.6, y = 142, label = "142", hjust = 0, size = 3.3, colour = boja_realno) +
+  scale_colour_manual(NULL, values = c("BDP po tekućim cijenama (nominalni)" = boja_nominalno,
+                                       "Realni BDP" = boja_realno)) +
+  scale_x_continuous(NULL, breaks = seq(2000, 2025, 5), limits = c(2000, 2027.5)) +
+  scale_y_continuous("Indeks, 2015. = 100", limits = c(40, 215), breaks = seq(50, 200, 25)) +
+  tema_knjige()
+```
+
+@fig-nominalni-realni pokazuje istu razliku na hrvatskim podacima za četvrt stoljeća. Nominalni BDP 2025. iznosio je 94,0 milijarde eura, dvostruko više nego 2015. Realni BDP porastao je u istom razdoblju za 42 %. Razmak između linija je deflator. Od 2015. do 2025. cijene onoga što se u Hrvatskoj proizvodi porasle su za 46 %, i to najviše nakon 2021.
+
+Ista slika pokazuje i nešto drugo. Realni BDP ne raste ravnomjerno. Nakon 2008. padao je šest godina zaredom, od 2009. do 2014., i tek je 2018. nadmašio razinu iz 2008. Desetljeće je izgubljeno. Godine 2020. pao je za 8,6 %, a već 2021. porastao za 13,3 %. Takvo smjenjivanje rasta i pada zove se **poslovni ciklus**. Razdoblje rasta je **ekspanzija**, najviša točka **vrh**, razdoblje pada **recesija**, a najniža točka **dno**. Hrvatskim ciklusima vraćamo se u 21. poglavlju.
+
+**Rast se usporava, a BDP i dalje raste.** Česta zabuna izgleda ovako. Na grafu stopa rasta BDP-a pada, pa netko zaključi da BDP pada. Pogledajte hrvatske tromjesečne podatke. U posljednjem tromjesečju 2025. realni BDP bio je za 3,6 % veći nego godinu prije. U drugom tromjesečju 2026. bio je veći za 1,7 %. Stopa je pala za gotovo dva postotna boda, ali je i dalje pozitivna. BDP je i dalje rastao, samo sporije. Pad stope znači usporavanje. Pad BDP-a nastupa tek kad stopa postane negativna. Isto vrijedi za cijene u sljedećem odsjeku. Kad inflacija padne s 5 % na 3 %, cijene i dalje rastu.
+
+**Potencijalni BDP.** Ekonomisti uz stvarni BDP procjenjuju i **potencijalni BDP**, onaj koji bi gospodarstvo moglo trajno proizvoditi uz normalnu zaposlenost radnika i strojeva, a da pritom ne ubrzava inflaciju. Razlika između stvarnog i potencijalnog BDP-a zove se **proizvodni jaz**. Jaz može biti negativan, kad dio radnika i strojeva stoji neiskorišten, kao u recesiji. Ali može biti i pozitivan, kad gospodarstvo radi iznad svoje uobičajene mogućnosti, radnici rade prekovremeno, a poduzeća teško nalaze nove ljude. Takvo stanje obično prati rast cijena. Potencijalni BDP ne može se izmjeriti, nego samo procijeniti, pa se procjene različitih institucija razlikuju. Pravnika bi to trebalo zanimati jer europska fiskalna pravila koriste procjene jaza da bi razlikovala manjak nastao zbog recesije od manjka nastalog zbog politike. O tome u 17. poglavlju.
+
+**Provjerite.** U gospodarstvu sa sirom i biciklima izračunajte realni BDP treće godine u cijenama druge godine. Je li realni rast od druge do treće godine sada veći ili manji nego kad računamo u cijenama prve godine? Zašto se dva rezultata razlikuju, iako su količine iste?
+
+Deflator je odgovorio na pitanje koliko su porasle cijene svega proizvedenog. Ulagačica pak ne kupuje bicikle za tvornicu ni mostove. Kupuje hranu, plaća struju i gorivo. Za njezinu košaricu i za njezin ugovor trebamo drugi indeks.
 
 ## Kako se mjeri rast cijena? {#tema-9-2}
 
-Ugovor se može pozvati na indeks cijena, ali stranke moraju znati koji. Usporedite nacionalni indeks potrošačkih cijena (IPC) i harmonizirani indeks (HIPC). Odredite koja se košarica prati i koja se dva razdoblja uspoređuju. Isti je postupak važan za usklađivanje ugovorene naknade, plaće ili mirovine.
+Zamislite da trebate izmjeriti koliko je poskupio život kućanstva. Prva je ideja jednostavna. Sastavite popis svega što prosječno kućanstvo kupi u godini dana, zapišite koliko je ta košarica stajala lani, a koliko danas, i podijelite dva iznosa. Upravo to radi **indeks potrošačkih cijena**. Državni zavod za statistiku (DZS) svakog mjeseca prikuplja cijene nekoliko stotina proizvoda i usluga u trgovinama diljem zemlje, od kruha i struje do frizerskih usluga. Svaku skupinu ponderira prema tome koliki dio izdataka kućanstva na nju otpada. Kad poskupi hrana, na koju kućanstva troše više od četvrtine novca, indeks se pomakne mnogo više nego kad poskupe usluge obrazovanja. Neki proizvodi u košarici su samo dio godine. Sladoled ili ljetna odjeća zimi se gotovo ne kupuju, pa statistika za njih ima posebna pravila. Zato je mjesečna promjena indeksa u listopadu, kad u trgovine stiže nova sezonska odjeća, često veća nego u kolovozu, kad je odjeća na sniženju.
 
-**Od indeksa do ugovora.** U objavi DZS-a pronađite promjenu indeksa potrošačkih cijena prema prethodnom mjesecu i prema istom mjesecu prethodne godine. Zapišite oba početna mjeseca. Koja usporedba odgovara ugovoru kojim se godišnja naknada usklađuje svakog siječnja? Zatim primijenite isti postupak na [dvije naknade iz poglavlja o novcu](15.qmd#tema-15-3). [DZS, indeksi potrošačkih cijena](https://podaci.dzs.hr/hr/podaci/cijene/indeksi-potrosackih-cijena/)
+**Dva indeksa za istu zemlju.** DZS objavljuje dva indeksa potrošačkih cijena. Nacionalni **indeks potrošačkih cijena** (IPC) prati izdatke hrvatskih kućanstava. **Harmonizirani indeks potrošačkih cijena** (HIPC) računa se po pravilima koja vrijede u cijeloj Europskoj uniji i obuhvaća sve izdatke za potrošnju na hrvatskom području, pa i izdatke stranih turista. Pravni temelj HIPC-a je Uredba (EU) 2016/792 o harmoniziranim indeksima potrošačkih cijena. [Uredba (EU) 2016/792](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:32016R0792) HIPC je nastao zbog prava. Članak 140. UFEU-a i Protokol br. 13 o kriterijima konvergencije traže da se stabilnost cijena država koje žele uvesti euro mjeri indeksom potrošačkih cijena na usporedivoj osnovi. Isti indeks danas koristi Europska središnja banka kad ocjenjuje je li postigla svoj cilj stabilnosti cijena.
+
+Razlika u obuhvatu nije sitnica. Pogledajte pondere iz listopadske objave DZS-a.
+
+| Skupina | Ponder u IPC-u (‰) | Ponder u HIPC-u (‰) | Godišnja promjena cijena, IPC (%) |
+|---|---:|---:|---:|
+| Hrana i bezalkoholna pića | 269,18 | 217,66 | −0,4 |
+| Stanovanje, voda, energija | 150,07 | 109,54 | 11,7 |
+| Prijevoz | 139,31 | 122,51 | 17,3 |
+| Restorani i usluge smještaja | 55,29 | 125,87 | 5,9 |
+| **Ukupno** | 1.000,00 | 1.000,00 | **4,9** |
+
+: Odabrane skupine u indeksima potrošačkih cijena za listopad 2026. Godišnja promjena je promjena prema listopadu 2025. {#tbl-ponderi}
+
+Restorani i smještaj u HIPC-u imaju više nego dvostruko veći ponder jer u Hrvatskoj velik dio tih usluga kupuju turisti. Stanovanje i energija imaju veći ponder u IPC-u jer na njih otpada veći dio izdataka domaćih kućanstava. U listopadu 2026. upravo su energija i prijevoz najviše poskupjeli. Zato je IPC pokazao godišnji rast cijena od 4,9 %, a HIPC od 4,4 %. [DZS, Indeksi potrošačkih cijena u listopadu 2026., priopćenje CIJ-2026-1-1/10 od 16. studenoga 2026.](https://podaci.dzs.hr/2026/hr/120907) Oba broja točno mjere ono što mjere. Ne mjere isto.
+
+**Koja se dva razdoblja uspoređuju.** Isti indeks daje nekoliko različitih stopa. U istoj objavi DZS navodi da su potrošačke cijene u listopadu 2026. bile za 4,9 % više nego u listopadu 2025., ali samo za 0,7 % više nego u rujnu 2026. Prva je **godišnja stopa**, druga **mjesečna**. Eurostat uz HIPC objavljuje i prosječnu godišnju stopu za posljednjih dvanaest mjeseci, koja izglađuje pojedinačne skokove. Za listopad 2026. ona je iznosila 4,2 %. [Eurostat, prc_hicp_minr, preuzeto 5. prosinca 2026.](https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en) Godišnja i mjesečna stopa nisu dvije procjene istoga. Odgovaraju na različita pitanja.
+
+Kako izračunati usklađeni iznos? Pravilo je uvijek isto. Iznos množimo omjerom završne i početne vrijednosti indeksa:
+
+$$\text{novi iznos} = \text{stari iznos} \cdot \frac{\text{indeks u završnom mjesecu}}{\text{indeks u početnom mjesecu}}$$
+
+Kad je stopa već objavljena, omjer indeksa jednak je 1 uvećanom za stopu. Ulagačičina zakupnina od 800 eura uz godišnju stopu IPC-a od 4,9 % postaje 800 · 1,049 = 839,20 eura.
+
+```{r}
+#| label: fig-hipc
+#| echo: false
+#| fig-cap: "Godišnja stopa promjene harmoniziranog indeksa potrošačkih cijena u Hrvatskoj i europodručju, od siječnja 2019. do listopada 2026. Hrvatska je na vrhu 2022. dosegnula 12,9 %. Od 2024. stopa u Hrvatskoj trajno je viša nego u europodručju. Izvor Eurostat, prc_hicp_minr, TOTAL, RCH_A, preuzeto 5. prosinca 2026. Europodručje je prikazano u promjenjivom sastavu, s članicama koje su euro imale u pojedinom mjesecu."
+#| fig-width: 6.2
+#| fig-height: 3.8
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Dvije linije mjesečnih godišnjih stopa inflacije od 2019. do 2026. Obje su blizu nule do 2021., naglo rastu 2022. do oko 13 % u Hrvatskoj i 10,6 % u europodručju, zatim padaju. Od 2024. hrvatska linija ostaje između 3 i 5,5 %, a linija europodručja između 2 i 4 %."
+mjeseci <- seq(as.Date("2019-01-01"), as.Date("2026-10-01"), by = "month")
+# Eurostat prc_hicp_minr, coicop18 = TOTAL, unit = RCH_A
+hr <- c(0.6, 0.8, 1.1, 0.8, 1.0, 0.5, 0.9, 0.5, 0.6, 0.7, 0.8, 1.3,
+        1.8, 1.2, 0.5, -0.1, -0.7, -0.4, -0.6, -0.4, -0.3, -0.2, 0.0, -0.3,
+        0.0, 0.7, 1.6, 2.1, 2.4, 2.2, 2.7, 3.1, 3.5, 3.9, 4.7, 5.2,
+        5.5, 6.3, 7.3, 9.6, 10.7, 12.1, 12.7, 12.6, 12.5, 12.7, 12.9, 12.7,
+        12.5, 11.7, 10.6, 8.9, 8.2, 8.3, 8.0, 8.4, 7.4, 6.7, 5.5, 5.4,
+        4.8, 4.8, 4.9, 4.7, 4.3, 3.5, 3.3, 3.0, 3.1, 3.6, 4.0, 4.5,
+        5.1, 4.7, 4.3, 4.0, 4.3, 4.3, 4.5, 4.6, 4.6, 4.0, 4.3, 3.8,
+        3.6, 3.9, 4.6, 5.4, 4.9, 4.2, 3.6, 3.7, 4.3, 4.4)
+ea <- c(1.4, 1.5, 1.4, 1.7, 1.2, 1.3, 1.0, 1.0, 0.8, 0.7, 1.0, 1.3,
+        1.4, 1.2, 0.7, 0.3, 0.1, 0.3, 0.4, -0.2, -0.3, -0.3, -0.3, -0.3,
+        0.9, 0.9, 1.3, 1.6, 2.0, 1.9, 2.2, 3.0, 3.4, 4.1, 4.9, 5.0,
+        5.1, 5.9, 7.4, 7.5, 8.1, 8.6, 8.9, 9.1, 9.9, 10.6, 10.1, 9.2,
+        8.6, 8.5, 6.9, 6.9, 6.1, 5.5, 5.3, 5.2, 4.3, 2.9, 2.4, 2.9,
+        2.8, 2.6, 2.4, 2.4, 2.6, 2.5, 2.6, 2.2, 1.7, 2.0, 2.2, 2.4,
+        2.5, 2.3, 2.2, 2.2, 1.9, 2.0, 2.0, 2.0, 2.2, 2.1, 2.1, 2.0,
+        1.7, 1.9, 2.6, 3.0, 3.2, 2.8, 2.9, 3.2, 3.8, 4.0)
+hipc <- rbind(data.frame(mjesec = mjeseci, stopa = hr, podrucje = "Hrvatska"),
+              data.frame(mjesec = mjeseci, stopa = ea, podrucje = "Europodručje"))
+ggplot(hipc, aes(mjesec, stopa, colour = podrucje)) +
+  geom_hline(yintercept = 0, colour = "grey60", linewidth = 0.4) +
+  geom_hline(yintercept = 2, colour = "grey60", linewidth = 0.4, linetype = "dashed") +
+  annotate("text", x = as.Date("2019-03-01"), y = 2.6, label = "cilj ESB-a, 2 %", hjust = 0, size = 3, colour = "grey40") +
+  geom_line(linewidth = 0.8) +
+  scale_colour_manual(NULL, values = c("Hrvatska" = boja_isticanje, "Europodručje" = boja_ea)) +
+  scale_x_date(NULL, breaks = seq(as.Date("2019-01-01"), as.Date("2026-01-01"), by = "year"), date_labels = "%Y") +
+  scale_y_continuous("Godišnja stopa (%)", breaks = seq(-2, 14, 2)) +
+  tema_knjige()
+```
+
+@fig-hipc pokazuje zašto ugovorne stranke posljednjih godina toliko pažnje posvećuju indeksaciji. Do 2021. cijene su rasle oko jedan posto godišnje i mnogi su ugovori indeksnu klauzulu imali samo radi reda. U 2022. godišnja stopa u Hrvatskoj popela se do 12,9 %. Zakupnina koja se tada nije usklađivala izgubila je u jednoj godini gotovo osminu kupovne moći. Hrvatska je od siječnja 2023. u europodručju i od tada ima istu monetarnu politiku kao ostale članice, a ipak joj je stopa inflacije većinu vremena viša. Zašto se to događa, pita 21. poglavlje.
+
+**Kad se indeks promijeni pod ugovorom.** Indeks potrošačkih cijena nije zauvijek isti. DZS i Eurostat povremeno mijenjaju baznu godinu, ponderi se obnavljaju svake godine, a 2026. promijenjena je i klasifikacija skupina proizvoda. Eurostat je HIPC donedavno objavljivao uz bazu 2015. = 100, a sada ga objavljuje i uz bazu 2025. = 100. Za listopad 2026. hrvatski HIPC iznosi 145,70 u staroj bazi i 105,72 u novoj. Ugovor koji spominje samo broj indeksa tada postaje nejasan. Ugovor koji spominje stopu promjene ne postaje. Omjer listopada 2026. i listopada 2025. u obje baze daje isti rast od 4,4 %, jer promjena baze mijenja razinu indeksa, a ne njegovo kretanje.
+
+Što to znači za pravnika koji sastavlja indeksnu klauzulu? Ugovor treba odrediti barem četiri stvari. Koji indeks, IPC ili HIPC. Koja se dva razdoblja uspoređuju, primjerice prosinac prema prosincu prethodne godine ili prosjek godine prema prosjeku prethodne. Koja se objava uzima, jer DZS najprije objavljuje prvu procjenu, a nekoliko tjedana poslije konačne podatke. I što se događa ako se indeks prestane objavljivati ili promijeni bazu. Ugovorna sloboda dopušta strankama da novčanu obvezu vežu uz kretanje cijena, a što zakon kaže kad toga nisu ugovorile, obrađuje [odsjek o ugovorima i inflaciji u 15. poglavlju](15.qmd#tema-15-3).
+
+{{< include ../ucenje/indeks.md >}}
+
+**Je li indeks potrošačkih cijena savršen?** Nije, i to iz razloga koje će pravnik prepoznati kao probleme dokaza.
+
+- *Zamjena proizvoda.* Kad poskupi govedina, dio kućanstava kupuje piletinu. Indeks s nepromijenjenom košaricom pretpostavlja da i dalje kupuju govedinu, pa precjenjuje koliko je život poskupio.
+- *Kvaliteta.* Mobitel koji danas stoji isto kao prije pet godina bolji je mobitel. Ako statističar ne ispravi cijenu za kvalitetu, indeks precjenjuje poskupljenje. Ako ispravak pretjera, indeks ga podcjenjuje.
+- *Novi proizvodi.* Usluga koje prije nije bilo ulazi u košaricu tek kad se ponderi obnove.
+- *Prosjek nije vaša košarica.* Umirovljenica koja velik dio mirovine troši na hranu i grijanje i student koji troši na prijevoz i izlaske doživljavaju različitu inflaciju. U listopadu 2026., kad je hrana bila nešto jeftinija nego lani, a energija mnogo skuplja, kućanstvo koje grije stan i vozi na posao osjetilo je više od prosječnih 4,9 %.
+
+**Deflator ili indeks potrošačkih cijena?** Oba mjere cijene, ali različitih košarica. Deflator obuhvaća sve što je u zemlji proizvedeno, uključujući investicijska dobra i izvoz, a ne obuhvaća uvoz. Indeks potrošačkih cijena obuhvaća ono što kupuju kućanstva, pa i uvoznu robu. Kad poskupi uvezena nafta, IPC raste odmah, a deflator tek ako poskupljenje prijeđe na domaće proizvode. Za ugovor o zakupu, plaću ili alimentaciju prikladan je indeks potrošačkih cijena, jer pita koliko vjerovnik može kupiti za dobiveni iznos. Deflator služi tome da iz nominalnog BDP-a izdvojimo realni.
+
+**Realna plaća i drugi indeksi.** Isti račun koji iz nominalnog BDP-a izdvaja realni vrijedi i za plaću. Ako je bruto plaća u godini dana porasla za 8 %, a potrošačke cijene za 5 %, radnik za svoju plaću može kupiti otprilike 3 % više, točnije 1,08 / 1,05 − 1 = 2,9 %. Razmak između nominalne i realne plaće jest inflacija. DZS uz potrošačke cijene objavljuje i indekse cijena proizvođača, koji prate cijene po kojima tvornice prodaju svoje proizvode. Oni često najavljuju kretanje potrošačkih cijena, jer poskupljenje na izlazu iz tvornice nekoliko mjeseci kasnije stiže na policu. Za ugovor između dva poduzeća koje prodaje sirovinu taj indeks može biti prikladniji od potrošačkog.
+
+Sada ulagačica zna da je zemlja realno proizvela oko 3 % više i da je njezina zakupnina, ovisno o indeksu, trebala porasti za 4,4 % ili 4,9 %. Ostaje treće pitanje. Znači li 3 % više proizvodnje da ljudi žive 3 % bolje?
 
 ## Što BDP prešućuje o životnom standardu? {#tema-9-3}
 
-Rast BDP-a govori o proizvodnji. Za tvrdnju o blagostanju trebaju i podaci o tome tko raspolaže dohotkom, kako se živi i kakva je šteta nastala u okolišu. Razmotrite zašto siva ekonomija i neprijavljeni rad otežavaju mjerenje.
+Ulagačica ima susjeda koji drži instrukcije iz matematike. Uzima 20 eura za sat, gotovinom, bez računa. Susjeda preko puta čuva tuđu djecu i kuha za starijeg oca. Njezin muž popravlja svoj krov. Nijedan od tih poslova ne ulazi u BDP, ili ulazi tek kao procjena. Instrukcije bez računa nisu nigdje zabilježene. Briga za vlastitu obitelj i popravak vlastitog krova nisu prodani nikome. Kad bi susjeda istu djecu čuvala u vrtiću za plaću, BDP bi porastao, iako bi djeca dobila istu skrb.
+
+**Siva ekonomija.** Rad koji je zakonit, ali se skriva od poreza i doprinosa, zove se siva ekonomija. To su neprijavljeni obrt, instrukcije bez računa, popravci u kućanstvu na crno ili konobar kojemu dio plaće stiže u omotnici. Koliko je velika? Odgovor ovisi o metodi, i to jako. Procjena koju su za Visu Europe izradili konzultantska tvrtka Kearney i austrijski ekonomist Friedrich Schneider za Hrvatsku u 2022. navodi 30,5 % BDP-a, oko 21 milijardu eura. [Visa Europe i Kearney, prezentacija studije o sivoj ekonomiji u Hrvatskoj](https://sabor.hr/sites/default/files/uploads/inline-files/VISA%20HR%20Prezentacija%20rezultata%20studije%20o%20sivoj%20ekonomiji%20u%20Hrvatskoj.pdf) Takve procjene polaze od posrednih tragova, primjerice od količine gotovine u optjecaju ili potrošnje električne energije, i redovito su znatno veće od procjena koje polaze od anketa ili poreznih nadzora. Za tvrdnju u spisu zato uvijek navedite metodu, autora i godinu na koju se broj odnosi. Iznos u eurima bez godine ne znači mnogo. Trinaest milijardi eura bilo je 2014. blizu trećine hrvatskog BDP-a, a 2025. bilo bi manje od sedmine.
+
+Važno je razumjeti i što statistika već radi. ESA 2010 traži da BDP bude iscrpan. DZS zato procjenjuje i dio proizvodnje koji se ne vidi u poreznim prijavama i dodaje ga službenom BDP-u. Siva ekonomija nije dakle sasvim izvan BDP-a. Problem je u tome što se procjenjuje, a ne mjeri.
+
+**Kako pravo smanjuje sivu zonu.** Hrvatska je 2013. uvela fiskalizaciju u prometu gotovinom. Zakon o fiskalizaciji u prometu gotovinom obvezao je prodavatelje da svaki račun plaćen novčanicama, kovanicama ili karticom prije izdavanja elektronički prijave Poreznoj upravi, koja mu dodjeljuje jedinstvenu oznaku. [Zakon o fiskalizaciji u prometu gotovinom, NN 133/2012](https://www.zakon.hr/z/1473/zakon-o-fiskalizaciji-u-prometu-gotovinom-2013-2016) Kupac koji uzme račun može provjeriti je li prijavljen. Ekonomska logika je jednostavna. Prodavatelj koji ne izda račun riskira kaznu, a kupac postaje nadzornik bez plaće. Zakon o fiskalizaciji iz 2025. obvezu je proširio. Od 1. siječnja 2026. fiskaliziraju se i računi plaćeni preko transakcijskog računa, a poduzetnici u sustavu PDV-a međusobno razmjenjuju i fiskaliziraju elektroničke račune. [Zakon o fiskalizaciji, NN 89/2025](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2025_06_89_1233.html) Svaki takav propis mijenja i BDP. Posao koji izađe iz sive zone prestaje biti procjena i postaje zabilježena proizvodnja, pa službeni BDP može porasti iako nitko nije proizveo ništa novo.
+
+**Utaja nije isto što i porezno planiranje.** U raspravama o porezima često se u istu rečenicu stave dvije različite stvari. Instruktor koji ne prijavi prihod skriva porezno relevantnu činjenicu. Kad je skriveni porez dovoljno velik, to je kazneno djelo utaje poreza ili carine iz članka 256. Kaznenog zakona. Multinacionalno poduzeće koje sjedište i prava intelektualnog vlasništva preseli u državu s nižom stopom poreza na dobit postupa drukčije. Ako je preseljenje stvarno i prijavljeno, to je zakonito porezno planiranje, koliko god ga netko smatrao nepravednim. Granicu između njih povlače pravila o zlouporabi prava i o stvarnom sjedištu, a ne ekonomska analiza.
+
+Za mjerenje je drugi slučaj zanimljiviji, jer može napuhati BDP. Irska je najpoznatiji primjer. Kad je nekoliko velikih tehnoloških i farmaceutskih poduzeća 2015. u Irsku prenijelo prava intelektualnog vlasništva, irski realni BDP u jednoj je godini porastao za oko četvrtinu. Irci nisu počeli raditi četvrtinu više. Dobit od tih prava knjiži se u Irskoj, ali velik dio odlazi stranim vlasnicima. Zato irski statistički ured uz BDP objavljuje posebnu mjeru dohotka koja uklanja te učinke.
+
+```{r}
+#| label: fig-bdp-potrosnja
+#| echo: false
+#| fig-cap: "BDP po stanovniku i stvarna individualna potrošnja po stanovniku u državama članicama EU-a 2024., u standardu kupovne moći, prosjek EU-a = 100. Države su poredane po BDP-u. Kod Irske i Luksemburga dvije mjere jako se razilaze, kod Hrvatske gotovo se poklapaju. Izvor Eurostat, prc_ppp_ind, VI_PPS_EU27_2020_HAB, kategorije GDP i A01, preuzeto 5. prosinca 2026."
+#| fig-width: 6.2
+#| fig-height: 6.4
+#| dev: png
+#| dpi: 200
+#| fig-alt: "Graf s točkama za 27 država. Luksemburg ima BDP po stanovniku 242 i potrošnju 141, Irska 211 i 99. Hrvatska ima 77 i 78. Bugarska je na dnu s BDP-om 66 i potrošnjom 74."
+# Eurostat prc_ppp_ind, na_item = VI_PPS_EU27_2020_HAB, 2024
+drzave <- c(BE = "Belgija", BG = "Bugarska", CZ = "Češka", DK = "Danska", DE = "Njemačka",
+            EE = "Estonija", IE = "Irska", EL = "Grčka", ES = "Španjolska", FR = "Francuska",
+            HR = "Hrvatska", IT = "Italija", CY = "Cipar", LV = "Latvija", LT = "Litva",
+            LU = "Luksemburg", HU = "Mađarska", MT = "Malta", NL = "Nizozemska", AT = "Austrija",
+            PL = "Poljska", PT = "Portugal", RO = "Rumunjska", SI = "Slovenija", SK = "Slovačka",
+            FI = "Finska", SE = "Švedska")
+bdp_pc <- c(116, 66, 91, 128, 115, 79, 211, 70, 92, 99, 77, 98, 95, 71, 88, 242, 77, 109,
+            136, 116, 79, 82, 78, 91, 75, 103, 113)
+sip_pc <- c(112, 74, 82, 108, 118, 74, 99, 81, 92, 106, 78, 98, 96, 76, 89, 141, 72, 92,
+            120, 112, 84, 85, 88, 85, 78, 104, 105)
+usporedba <- data.frame(drzava = unname(drzave), bdp = bdp_pc, sip = sip_pc)
+usporedba$drzava <- factor(usporedba$drzava, levels = usporedba$drzava[order(usporedba$bdp)])
+usporedba$hr <- usporedba$drzava == "Hrvatska"
+dugo <- rbind(data.frame(drzava = usporedba$drzava, vrijednost = usporedba$bdp, mjera = "BDP po stanovniku"),
+              data.frame(drzava = usporedba$drzava, vrijednost = usporedba$sip, mjera = "Stvarna individualna potrošnja po stanovniku"))
+ggplot() +
+  geom_vline(xintercept = 100, colour = "grey60", linewidth = 0.4, linetype = "dashed") +
+  geom_segment(data = usporedba, aes(x = bdp, xend = sip, y = drzava, yend = drzava),
+               colour = "grey70", linewidth = 0.6) +
+  geom_point(data = dugo, aes(vrijednost, drzava, colour = mjera, shape = mjera), size = 2.2) +
+  scale_colour_manual(NULL, values = c("BDP po stanovniku" = boja_nominalno,
+                                       "Stvarna individualna potrošnja po stanovniku" = boja_realno)) +
+  scale_shape_manual(NULL, values = c("BDP po stanovniku" = 16,
+                                      "Stvarna individualna potrošnja po stanovniku" = 17)) +
+  scale_x_continuous("EU = 100, standard kupovne moći", breaks = seq(50, 250, 25)) +
+  scale_y_discrete(NULL) +
+  guides(colour = guide_legend(nrow = 2), shape = guide_legend(nrow = 2)) +
+  tema_knjige() +
+  theme(axis.text.y = element_text(colour = ifelse(levels(usporedba$drzava) == "Hrvatska", boja_isticanje, tinta),
+                                   face = ifelse(levels(usporedba$drzava) == "Hrvatska", "bold", "plain")))
+```
+
+**Proizvodnja ili potrošnja.** Kad želimo usporediti životni standard u različitim zemljama, dvije stvari treba ispraviti. Prvo, BDP treba podijeliti brojem stanovnika. Hrvatska je 2025. proizvela 94,0 milijarde eura, a imala je oko 3,87 milijuna stanovnika, pa BDP po stanovniku iznosi oko 24.300 eura. Drugo, isti euro ne kupuje svugdje isto. Frizer u Zagrebu jeftiniji je od frizera u Beču. Eurostat zato iznose preračunava u **standard kupovne moći**, umjetnu valutu u kojoj jedna jedinica svugdje kupuje istu košaricu. Tako se uklanja razlika u razini cijena među zemljama.
+
+Ali ni tada BDP po stanovniku nije najbolja mjera standarda kućanstava. On mjeri što je u zemlji proizvedeno, a ne što su stanovnici potrošili. Eurostat zato objavljuje i **stvarnu individualnu potrošnju** po stanovniku. Ona obuhvaća ono što kućanstva kupe sama i usluge koje im država ili udruge pruže bez plaćanja, poput javnog zdravstva i školovanja. @fig-bdp-potrosnja usporedno prikazuje obje mjere. Irska po BDP-u po stanovniku stoji na 211 % prosjeka Unije, a po stvarnoj individualnoj potrošnji na 99 %, dakle točno na prosjeku. Luksemburg ima 242 i 141. Velik dio luksemburškog BDP-a proizvode radnici koji svaki dan dolaze iz Francuske, Belgije i Njemačke, a broje se kao stanovnici svojih zemalja. Hrvatska ima 77 i 78. Kod nas dvije mjere govore gotovo istu priču. [Eurostat, prc_ppp_ind, preuzeto 5. prosinca 2026.](https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table?lang=en)
+
+Pravniku je ta razlika važna jer o BDP-u po stanovniku ovisi novac. Prema članku 108. stavku 2. Uredbe (EU) 2021/1060 o zajedničkim odredbama za europske fondove, regija čiji je BDP po stanovniku u standardu kupovne moći manji od 75 % prosjeka Unije svrstava se među slabije razvijene regije i može dobiti najviše sredstava kohezijske politike. [Uredba (EU) 2021/1060](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:32021R1060) Mjera koja pravo na sredstva dijeli po proizvodnji, a ne po potrošnji, može regiju s mnogo dnevnih migranata ili s velikom tvornicom u stranom vlasništvu prikazati bogatijom nego što su njezini stanovnici.
+
+**Što još izostaje.** I kad uzmemo potrošnju po stanovniku u standardu kupovne moći, BDP i srodne mjere prešućuju nekoliko stvari.
+
+- *Slobodno vrijeme.* Kad bi svi radili deset sati tjedno više, BDP bi porastao. Jesmo li time bolje živjeli, ovisi o tome koliko vrednujemo izgubljene večeri.
+- *Raspodjelu.* Prosjek po stanovniku isti je kad dohodak ravnomjerno dijele svi i kad gotovo sav odlazi malom broju ljudi. Za tvrdnju o standardu tipičnog kućanstva trebaju podaci o raspodjeli dohotka.
+- *Okoliš.* Tvornica koja onečišćuje rijeku povećava BDP svojom proizvodnjom. Kad grad potom plati čišćenje rijeke, BDP raste još jednom. Šteta se nigdje ne oduzima. Kako pravo može natjerati onečišćivača da štetu uzme u račun, pokazuje 7. poglavlje.
+- *Kvalitetu i nove proizvode.* Lijek koji je prije dvadeset godina bio nedostupan, a danas stoji koliko i stari, u BDP ulazi po svojoj cijeni, a ne po vrijednosti spašenih života.
+- *Kućanski rad.* Briga za djecu i starije, kuhanje i popravci u vlastitoj kući ne prodaju se pa ne ulaze u BDP, iako bi ista usluga kupljena na tržištu ušla.
+
+Zato ekonomisti BDP po stanovniku smatraju mjerom proizvodnje i potrošnje, a ne mjerom sreće. Koliko su to dvije različite stvari, pokazuju ankete o zadovoljstvu životom. Prema Izvješću o svjetskoj sreći za 2026., koje se temelji na anketama iz 2023. do 2025., najzadovoljniji su ispitanici u Finskoj, devetu godinu zaredom, a Hrvatska je sedamdeseta. Luksemburg, s najvećim BDP-om po stanovniku u Uniji, deveti je. [World Happiness Report 2026, ljestvica](https://www.happierlivesinstitute.org/2026/03/19/world-happiness-report-2026-full-country-rankings-our-favourite-finding/) Bogatije zemlje u prosjeku imaju zadovoljnije stanovnike, ali veza nije savršena, i dodatni euro donosi to manje zadovoljstva što je zemlja već bogatija.
+
+Slično vrijedi za kvalitetu institucija, koju BDP ne mjeri izravno, a o kojoj ovisi koliko će se truda pretvoriti u proizvodnju. Indeks percepcije korupcije organizacije Transparency International za 2025. Hrvatskoj daje 47 od 100 bodova i 63. mjesto među 182 zemlje. [Transparency International, CPI 2025, Hrvatska](https://www.transparency.org/country/HRV) Pazite na naziv. To je indeks percepcije, sastavljen iz procjena stručnjaka i poslovnih ljudi, a ne broj otkrivenih kaznenih djela. Kao i kod kartela u 6. poglavlju, malo osuđenih slučajeva može značiti malo korupcije, ali i slabo otkrivanje.
+
+**Zadatak.** Za svaku tvrdnju odredite je li za nju prikladniji BDP po stanovniku, stvarna individualna potrošnja po stanovniku ili ni jedno ni drugo, i obrazložite u jednoj rečenici. Hrvatska ima pravo na najviši udio kohezijskih sredstava. Prosječno hrvatsko kućanstvo troši manje od prosječnog irskog. Hrvatski građani 2025. žive bolje nego 2015. Siromašni u Hrvatskoj žive bolje nego prije deset godina.
+
+## Bilješka za spis {.unnumbered}
+
+Vratite se ulagačici s početka poglavlja. Napišite joj bilješku od najviše jedne stranice. U prvom odlomku objasnite kolegi zašto rast vrijednosti proizvodnje od 7,7 % ne znači da je zemlja 7,7 % bogatija i koji broj treba gledati umjesto njega. U drugom odlomku predložite novu indeksnu klauzulu za ugovor o zakupu. Navedite indeks, dva razdoblja koja se uspoređuju, objavu iz koje se uzima podatak i rješenje za slučaj promjene baze. Izračunajte koliko bi zakupnina od 800 eura iznosila prema vašoj klauzuli uz podatke iz ovog poglavlja. U trećem odlomku odvojite ono što tvrdite na temelju statističke definicije od onoga što tvrdite na temelju ugovora i propisa, i navedite koji vam podatak još nedostaje.
+
+**Što još ne znamo.** U ovom poglavlju BDP smo samo izmjerili. Nismo pitali tko ga kupuje ni zašto se jedne godine proizvede više, a druge manje. Vratimo se zato gradu iz 1. poglavlja, koji je birao između sudnice i škole. Kad naruči obnovu škole, izvođač isplati radnike, a radnici dio plaće potroše u lokalnim trgovinama. Koliko proizvodnje pokrene jedan gradski izdatak, pita 10. poglavlje.
+
+**Izvori za ovo poglavlje.** Ekonomski dio slijedi Blanchard, poglavlje 2, i Samuelson i Nordhaus, poglavlje 20. Primjeri sa sirom i biciklima te s pšenicom i kruhom preuzeti su s predavanja, a ulagačica, zakupnina od 800 eura, studentica sa studentskog servisa i susjedi izmišljeni su radi računa. Podaci o BDP-u, dugu i manjku opće države, HIPC-u i standardu kupovne moći preuzeti su s Eurostatove baze 5. prosinca 2026., a podaci o IPC-u iz priopćenja DZS-a od 16. studenoga 2026. Pravni navodi provjereni su 5. prosinca 2026. i čekaju pravnu recenziju. Članak 2. Protokola br. 12, članak 2. stavak 1. točka (d) Odluke 2020/2053, članak 108. stavak 2. Uredbe 2021/1060 i članak 256. Kaznenog zakona prepričani su i treba ih usporediti sa službenim tekstom. Za Zakon o fiskalizaciji u prometu gotovinom treba potvrditi datum početka primjene i koja je sredstva plaćanja obuhvatio, a za Zakon o fiskalizaciji iz 2025. obveze po skupinama obveznika i rokove. Opis obuhvata IPC-a i HIPC-a treba usporediti s metodološkim objašnjenjima DZS-a.
