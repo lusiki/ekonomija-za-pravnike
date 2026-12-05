@@ -1,11 +1,20 @@
 #set document(title: [$title$])
-#set text(font: "Literata", size: 10.5pt, lang: "hr")
-#set par(leading: 4pt, spacing: 7pt)
+#set text(font: "Literata", size: 10.5pt, lang: "hr", hyphenate: true)
+// Odlomci su poravnati na obje strane, uz hrvatsko rastavljanje riječi.
+// Prored i razmak između odlomaka daju tekstu zraka, a slike, tablice i
+// okviri dobivaju veći razmak od teksta oko sebe.
+#set par(justify: true, leading: 5.6pt, spacing: 10pt)
+#show figure: set block(above: 18pt, below: 18pt)
+#show figure.caption: set par(justify: false)
+#show math.equation.where(block: true): set block(above: 12pt, below: 12pt)
+#show list: set block(above: 10pt, below: 10pt)
+#show enum: set block(above: 10pt, below: 10pt)
 #set page(paper: "iso-b5", margin: (inside: 22mm, outside: 33mm, top: 21mm, bottom: 23mm),
   footer: context align(end, text(font: "JetBrains Mono", size: 8pt, counter(page).display())))
 #set heading(numbering: "1.1")
 #show raw: set text(font: "JetBrains Mono", ligatures: false)
 #show figure.caption: set text(font: "Jost", size: 9pt)
+#show figure.caption: it => pad(top: 4pt, it)
 #show table.cell.where(y: 0): set text(font: "Jost", weight: "medium")
 #show table.cell: it => if it.y > 0 { text(font: "JetBrains Mono", size: 9pt, it) } else { it }
 #let part-name = state("dio", [])
@@ -51,12 +60,13 @@
   v(.7em)
   line(length: 100%, stroke: 1.2pt)
 }
-#show heading.where(level: 2): it => block(above: 15pt, below: 7pt, sticky: true)[
+#show heading.where(level: 2): it => block(above: 22pt, below: 10pt, sticky: true)[
   #line(length: 100%, stroke: 1.2pt)
   #v(3pt)
   #context text(font: "Jost", weight: "medium", size: 15pt)[#if it.numbering != none [#counter(heading).display(if appendix-mode.get() {"A.1"} else {"1.1"}) #h(3pt)] #it.body]
 ]
 #show heading.where(level: 3): set text(font: "Jost", weight: "medium", size: 12pt)
+#show heading.where(level: 3): set block(above: 16pt, below: 8pt)
 #page(margin: 0mm, footer: none, fill: rgb("#3b1749"))[
   #place(top + right, image("dizajn/ravnoteza.svg", width: 78mm))
   #place(top + left, dx: 15mm, dy: 17mm, text(font: "Jost", size: 10pt, fill: white, tracking: 1pt)[RADNO IZDANJE])
