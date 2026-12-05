@@ -55,3 +55,35 @@ html {font-size:16px;}
 body {font-size:1.0625rem;line-height:1.62;}
 main section p, main section li {max-width:66ch;}
 .econ-controls svg text {fill:var(--tok-ink);}
+
+/* Prijelom teksta. Odlomci su poravnati na obje strane, uz hrvatsko
+   rastavljanje riječi (lang="hr"), da obostrano poravnanje ne otvara
+   rijeke bjeline. Razmaci slijede jedan ritam od oko 1,4 rem između
+   odlomaka, s većim razmakom oko naslova, slika, tablica i okvira. */
+main p, main li, main dd {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  hyphenate-limit-chars: 6 3 3;
+}
+main figcaption, main .figure-caption, main caption, main .table-caption,
+main .callout-title-container, main td, main th,
+main .sidebar p, main nav p, main #title-block-header p {
+  text-align: left;
+}
+body {line-height:1.7;}
+main p {margin:0 0 1.4rem;}
+main li {margin-bottom:.45rem;}
+main ul, main ol {margin:0 0 1.4rem;}
+main h2 {margin-top:4.75rem;margin-bottom:1.35rem;}
+main h3 {margin-top:2.9rem;margin-bottom:1rem;}
+main h4, main h5, main h6 {margin-top:2.25rem;margin-bottom:.8rem;}
+main .cell, main .quarto-figure, main figure, main .quarto-float {margin-top:2.6rem;margin-bottom:2.6rem;}
+main .cell .quarto-figure, main .cell figure {margin-top:0;margin-bottom:0;}
+main .quarto-figure figcaption, main figure figcaption {margin-top:1rem;}
+main table, main .table {margin-top:.4rem;margin-bottom:2.6rem;}
+main caption, main .table-caption, main .quarto-float-tbl figcaption {padding-bottom:.75rem;}
+main .callout {margin-top:2.6rem;margin-bottom:2.6rem;}
+main .math.display, main mjx-container[display="true"] {margin-top:1.4rem;margin-bottom:1.4rem;}
+main blockquote {margin-top:2rem;margin-bottom:2rem;}
