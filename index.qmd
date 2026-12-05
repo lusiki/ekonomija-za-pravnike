@@ -15,5 +15,6 @@ Za učenje uz asistenta odaberite jednu vježbu i priložite joj [mentorsku uput
 
 - [Stan za 400 eura](ucenje/najamnina.md)
 - [Kamo su otišli kupci kruha?](ucenje/trziste.md)
+- [Koji indeks piše u ugovoru?](ucenje/indeks.md)
 - [Kojem će dužniku porasti kamata?](ucenje/kamate.md)
 :::

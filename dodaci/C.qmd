@@ -1,12 +1,18 @@
 # Mali rječnik ekonomije i prava
 
+**Deflator BDP-a** (*GDP deflator*). Omjer nominalnog i realnog BDP-a pomnožen sa 100. Pokazuje kako su se promijenile cijene svega što je u zemlji proizvedeno. [Gospodarstvo sa sirom i biciklima](../poglavlja/09.qmd#tema-9-1).
+
 **Gornja granica cijene** (*price ceiling*). Najviša dopuštena cijena. U [primjeru najma](../poglavlja/02.qmd#tema-2-2) granica od 800 eura dopušta sklapanje ugovora po nižoj ravnotežnoj cijeni.
+
+**Harmonizirani indeks potrošačkih cijena** (*harmonised index of consumer prices*, HICP). Indeks potrošačkih cijena koji se u svim državama članicama EU-a računa po istim pravilima i obuhvaća svu potrošnju na području zemlje, pa i potrošnju stranih turista. [Koji indeks piše u ugovoru](../poglavlja/09.qmd#tema-9-2).
 
 **Indeksna klauzula** (*indexation clause*). Ugovorna odredba kojom se novčani iznos veže uz kretanje indeksa. U [primjeru naknade](../poglavlja/15.qmd#tema-15-3) omjer završnog i početnog indeksa određuje novi iznos.
 
 **Mjerodavno tržište** (*relevant market*). U analizi tržišnog natjecanja određuje se koje proizvode i koje područje treba zajedno promatrati kako bi se ocijenio konkurentski pritisak. [Primjer s pekarnicama i trgovinama](../poglavlja/03.qmd#tema-3-2).
 
 **Postotni bod** (*percentage point*). Jedinica razlike između dviju stopa iskazanih u postocima. Porast stope s 3 % na 4 % iznosi jedan postotni bod. [Primjer s kamatama](../poglavlja/15.qmd#tema-15-1).
+
+**Tok i stanje** (*flow and stock*). Tok mjeri iznos u nekom razdoblju, primjerice godišnji BDP ili proračunski manjak. Stanje mjeri iznos na određeni dan, primjerice dug opće države na kraju godine. [Manjak i dug](../poglavlja/09.qmd#tema-9-1).
 
 **Transakcijski troškovi** (*transaction costs*). Troškovi pronalaženja druge strane, pregovora te praćenja i provedbe dogovora. [Tvornica i susjedi](../poglavlja/07.qmd#tema-7-1).
 
