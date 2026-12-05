@@ -224,6 +224,17 @@ ggplot(hipc, aes(mjesec, stopa, colour = podrucje)) +
 
 Što to znači za pravnika koji sastavlja indeksnu klauzulu? Ugovor treba odrediti barem četiri stvari. Koji indeks, IPC ili HIPC. Koja se dva razdoblja uspoređuju, primjerice prosinac prema prosincu prethodne godine ili prosjek godine prema prosjeku prethodne. Koja se objava uzima, jer DZS najprije objavljuje prvu procjenu, a nekoliko tjedana poslije konačne podatke. I što se događa ako se indeks prestane objavljivati ili promijeni bazu. Ugovorna sloboda dopušta strankama da novčanu obvezu vežu uz kretanje cijena, a što zakon kaže kad toga nisu ugovorile, obrađuje [odsjek o ugovorima i inflaciji u 15. poglavlju](15.qmd#tema-15-3).
 
+::: {.callout-note title="Iz sudske prakse · Ustavni sud, U-I-283/1997"}
+
+Koji indeks pripada isplati, ne pitaju se samo stranke ugovora o zakupu. Do kraja 1996. mirovine su se po zakonu usklađivale s kretanjem plaća svih zaposlenih u Hrvatskoj. Vladine uredbe ograničile su ukupna sredstva za isplatu mirovina, pa ih mirovinski fond nije redovito usklađivao. Zakon o usklađivanju mirovina iz 1997. (NN 20/97) zatim je odredio da se mirovine od 1. siječnja 1997. svakih šest mjeseci usklađuju s kretanjem prosječnih troškova života u prethodnih šest mjeseci.
+
+Ustavni sud je na prijedlog sindikata i udruga umirovljenika te pojedinaca odlukom od 12. svibnja 1998. ukinuo članke 1., 2., 3., 4. i 6. tog zakona. Prije toga je naložio vještačenje kretanja mirovina prema plaćama i prema troškovima života i održao javnu raspravu o nalazu. Utvrdio je da su mirovine od srpnja 1993. do prosinca 1997. rasle gotovo dvostruko manje od plaća i da je prosječna mirovina 1997. iznosila oko polovine prosječne plaće. Zakon je, prema odluci, privremeno stanje nastalo uredbama pretvorio u trajno, bez mogućnosti da se ispravi šteta koju su umirovljenici pretrpjeli. Sud je zaključio da su ukinute odredbe protivne načelima iz članaka 1., 3., 5. i 14. stavka 2. Ustava, socijalnoj državi, socijalnoj pravdi, vladavini prava i jednakosti pred zakonom.
+
+Pročitajte spor kao pitanje iz ovog odsjeka. Usklađivanje s troškovima života čuva kupovnu moć mirovine, dakle njezinu realnu vrijednost. Usklađivanje s plaćama čuva nešto drugo, položaj umirovljenika u odnosu na one koji rade. Kad plaće rastu brže od cijena, razlika između dvaju pravila svake je godine veća. Isti iznos na računu može biti pošten po jednom mjerilu, a nedostatan po drugom. Zato pravnik koji piše indeksnu klauzulu najprije mora odlučiti što ona treba čuvati.
+
+*Odluka Ustavnog suda Republike Hrvatske broj U-I-283/1997 od 12. svibnja 1998., NN 69/1998, [Narodne novine](https://narodne-novine.nn.hr/clanci/sluzbeni/1998_05_69_843.html). Kako je odluka provedena, utvrđuje pravni recenzent. Pravni navod provjeren je 5. prosinca 2026. i čeka pravnu recenziju.*
+:::
+
 {{< include ../ucenje/indeks.md >}}
 
 **Je li indeks potrošačkih cijena savršen?** Nije, i to iz razloga koje će pravnik prepoznati kao probleme dokaza. Prvi je zamjena proizvoda. Kad poskupi govedina, dio kućanstava kupuje piletinu. Indeks s nepromijenjenom košaricom pretpostavlja da i dalje kupuju govedinu, pa precjenjuje koliko je život poskupio. Drugi je kvaliteta. Mobitel koji danas stoji isto kao prije pet godina bolji je mobitel. Ako statističar ne ispravi cijenu za kvalitetu, indeks precjenjuje poskupljenje, a ako ispravak pretjera, podcjenjuje ga. Treći su novi proizvodi, jer usluga koje prije nije bilo ulazi u košaricu tek kad se ponderi obnove.

@@ -185,6 +185,17 @@ Pravo tržišnog natjecanja u Hrvatskoj primjenjuju dva tijela. Za ponašanje ko
 
 **Zabranjeni sporazumi.** To su karteli iz prethodnog odsjeka. Karteli su tajni, pa ih je teško otkriti. Zato i Komisija i AZTN imaju **pokajnički program**. Poduzeće koje prvo prijavi kartel i preda dokaze može biti oslobođeno novčane kazne. Ekonomska logika je logika zatvorenikove dileme. Svaki član kartela zna da bi ga drugi mogao prijaviti prvi, pa se kartel lakše raspada.
 
+::: {.callout-note title="Iz prakse AZTN-a · kućne telefonske centrale"}
+
+Kako izgleda kartel koji je AZTN doista utvrdio? Rješenjem od 18. prosinca 2024., objavljenim u Narodnim novinama, Agencija je utvrdila da su Ericsson Nikola Tesla, Retel, Kodeks, Vatel i Lumiss, koji su prodavali, ugrađivali i održavali kućne telefonske centrale proizvođača Ericsson, Aastra i Mitel, od 1. listopada 2010. do 14. srpnja 2015. međusobno podijelili tržište i utvrđivali cijene. To je zabranjeni horizontalni sporazum iz članka 8. stavka 1. ZZTN-a, a takav je sporazum prema stavku 4. istog članka ništetan. Prema rješenju u sporazumu je sudjelovao i Mitel Austria. Kazne zajedno iznose 1.170.968,24 eura, od čega 785.570,58 eura otpada na Ericsson Nikola Tesla.
+
+Postupak je počeo onako kako predviđa logika pokajničkog programa. Agencija je 1. lipnja 2015. zaprimila prijavu jednog od sudionika, Steiner telekomunikacija, za oslobođenje od kazne i oslobođenje mu uvjetno odobrila uz obvezu potpune suradnje. Nenajavljene pretrage poslovnih prostorija provedene su 14. srpnja 2015., i taj je dan Agencija uzela kao kraj sporazuma. Steiner nije među poduzetnicima kojima je rješenjem izrečena kazna.
+
+Pogledajte što je kartel prodavao kupcima. Sva su poduzeća nudila proizvode istog proizvođača, pa je kupac koji je prikupio nekoliko ponuda vjerovao da bira između konkurenata. Agencija u obrazloženju piše da su sudionici stvorili privid tržišnog natjecanja među distributerima iste marke i time privid izbora za potrošače. Kupac je mislio da je na tržištu iz 6.4 na kojem se suparnici obaraju cijenom, a kupovao je od monopolista s nekoliko izloga.
+
+*Rješenje AZTN-a klasa UP/I 034-03/15-01/020, urbroj 580-09/132-24-389 od 18. prosinca 2024., NN 81/2025, izreka i obrazloženje, [Narodne novine](https://narodne-novine.nn.hr/clanci/sluzbeni/2025_05_81_1075.html). Je li rješenje osporeno pred Visokim upravnim sudom i je li pravomoćno, provjerava pravni recenzent. Pravni navod provjeren je 5. prosinca 2026. i čeka pravnu recenziju.*
+:::
+
 **Zlouporaba vladajućeg položaja.** Sud Europske unije u predmetu *United Brands* (27/76) definirao je vladajući položaj kao položaj ekonomske snage koji poduzetniku omogućuje da sprječava učinkovito tržišno natjecanje na mjerodavnom tržištu, jer se može u znatnoj mjeri ponašati neovisno o konkurentima, kupcima i, u konačnici, potrošačima. To je pravni izraz za ono što smo u 6.2 opisali kao mogućnost da se cijena drži iznad graničnog troška.
 
 Važno je razlikovati položaj od ponašanja. Vladajući položaj sam po sebi nije zabranjen. Poduzeće ga može steći boljim proizvodom ili nižim troškovima, a prirodni monopol iz 5. poglavlja ga ima po definiciji. Zabranjena je **zlouporaba**. Članak 102. UFEU-a i članak 13. ZZTN-a navode primjere. To su nametanje nepravednih cijena ili uvjeta, ograničavanje proizvodnje na štetu potrošača, nejednaki uvjeti za istovrsne poslove i uvjetovanje ugovora dodatnim obvezama koje s njim nisu povezane.
