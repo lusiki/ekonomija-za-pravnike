@@ -18,6 +18,10 @@ Za prvo ili sljedeće predavanje otvorite [postupak obrade s primjerom za 2.2](u
 
 Instalirajte Quarto 1.9.38. Za uređivanje koristite `quarto preview --to html`. Naredba `quarto render --to all` izgrađuje mrežno izdanje i B5 PDF u mapi _book. Push na main pokreće izgradnju i objavu na GitHub Pages. Konačnu naslovnicu s hrptom pripremite nakon utvrđivanja tiskare i broja stranica.
 
+## Oblikovanje
+
+Izgled knjige zove se Mjera i nalazi se u mapi `dizajn` i u datoteci `tisak/typst-show.typ`. Mrežno izdanje ima dva izgleda koje čitatelj bira u bočnom izborniku, moderni i klasični, a oba imaju svijetlu i tamnu temu. Boje i pisma zadani su u `dizajn/_tokens.scss`, pravila u `dizajn/_mjera.scss`, a otvaranje poglavlja i prekidač izdanja u `dizajn/otvaranje.html`. Slike iz R-a uzimaju boje i temu iz `dizajn/slike.R`. Novo poglavlje ne treba ništa od toga dirati. Izgled se može otvoriti i izravno, dodavanjem `?izdanje=klasicno` ili `?izdanje=moderno` adresi stranice.
+
 ## Urednički uzor
 
 Iz [knjige Statistika](https://github.com/lusiki/statistika-knjiga/tree/e240baee664772257895ccd388672d65e25c3911) preuzeta su načela zajedničkog izvora za web i tisak, formata B5, statičkog para uz interaktivnu sliku, provjere empirijskih tvrdnji i zasebnog materijala za učenje uz AI. Ovaj projekt za PDF koristi Typst dostupan uz Quarto.

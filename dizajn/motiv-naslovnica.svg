@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+<path fill="none" stroke="#d9d3c6" stroke-width="0.6" d="M30 8V180M50 8V180M70 8V180M90 8V180M110 8V180M130 8V180M150 8V180M170 8V180M190 8V180M210 8V180M230 8V180M250 8V180M270 8V180M290 8V180M310 8V180M30 20H310M30 40H310M30 60H310M30 80H310M30 100H310M30 120H310M30 140H310M30 160H310M30 180H310"/>
+<path fill="none" stroke="#23262b" stroke-width="0.9" d="M30 8V180H310"/>
+<path fill="none" stroke="#7d838c" stroke-width="0.8" stroke-dasharray="3 4" d="M30 119.8H310M170.75 119.8V172"/>
+<path fill="none" stroke="#23262b" stroke-width="1.6" d="M52 28Q130 128 292 156"/>
+<path fill="none" stroke="#23262b" stroke-width="1.6" d="M52 166Q176 138 292 30"/>
+<path fill="#d39a22" d="M170.75 168l8 12h-16z"/>
+<circle cx="170.75" cy="119.8" r="6" fill="#b8321f"/>
+</svg>

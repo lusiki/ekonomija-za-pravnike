@@ -1,24 +1,93 @@
 <script>
 (() => {
+  // Crtež ponude, potražnje i vage. Krivulje se sijeku u (170,7; 119,8),
+  // gdje stoji uteg, a ispod je oslonac. Boje dolaze iz CSS varijabli.
+  const crtez = (klasa) => {
+    let mreza = "";
+    for (let x = 30; x <= 310; x += 20) mreza += `M${x} 8V180`;
+    for (let y = 20; y <= 180; y += 20) mreza += `M30 ${y}H310`;
+    return `<svg class="mjera-crtez ${klasa || ""}" viewBox="0 0 320 200" aria-hidden="true" focusable="false">
+      <path class="mreza" fill="none" d="${mreza}"/>
+      <path class="os" fill="none" d="M30 8V180H310"/>
+      <path class="greda" d="M30 119.8H310"/>
+      <path class="krivulja" d="M52 28Q130 128 292 156"/>
+      <path class="krivulja" d="M52 166Q176 138 292 30"/>
+      <path class="greda" d="M170.75 119.8V172"/>
+      <path class="oslonac" d="M170.75 168l8 12h-16z"/>
+      <circle class="uteg" cx="170.75" cy="119.8" r="6"/>
+    </svg>`;
+  };
+  const rimski = (n) => {
+    const t = [[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]];
+    let s = ""; for (const [v, z] of t) while (n >= v) { s += z; n -= v; }
+    return s;
+  };
+
   const header = document.querySelector("#title-block-header");
-  const number = header?.querySelector("h1 .chapter-number")?.textContent.trim();
-  if (!/^\d+$/.test(number)) return;
-  const part = header.querySelector(".breadcrumb-item")?.textContent.trim();
-  const title = header.querySelector(".quarto-title");
-  const rail = document.createElement("div");
-  rail.className = "zv-rail";
-  rail.setAttribute("aria-hidden","true");
-  const disc = document.createElement("span");
-  disc.className = "zv-rail__disc";
-  disc.textContent = number.padStart(2,"0");
-  rail.append(disc);
-  const kicker = document.createElement("p");
-  kicker.className = "chapter-kicker kicker";
-  kicker.textContent = ["Poglavlje " + number, part].filter(Boolean).join(" · ");
-  const spacer = header.querySelector("h1 .chapter-number").nextSibling;
-  if (spacer?.nodeType === Node.TEXT_NODE) spacer.textContent = spacer.textContent.trimStart();
-  title.prepend(rail,kicker);
-  header.classList.add("zv-opener");
+  // Dodatak dolazi kao „Dodatak A — Naslov”, pa ga pretvaramo u oblik poglavlja.
+  const h1 = header?.querySelector("h1.title");
+  const dod = h1 && !h1.querySelector(".chapter-number") && h1.textContent.trim().match(/^Dodatak ([A-Z]) — (.+)$/);
+  if (dod) h1.innerHTML = `<span class="chapter-number">${dod[1]}</span>&nbsp; <span class="chapter-title">${dod[2]}</span>`;
+  const broj = header?.querySelector("h1 .chapter-number")?.textContent.trim();
+
+  // Otvaranje poglavlja (broj) ili dodatka (slovo).
+  if (header && /^(\d+|[A-Z])$/.test(broj || "")) {
+    const dodatak = /^[A-Z]$/.test(broj);
+    const dio = header.querySelector(".breadcrumb-item")?.textContent.trim();
+    const title = header.querySelector(".quarto-title");
+    const natpis = document.createElement("p");
+    natpis.className = "mjera-natpis";
+    const oznaka = document.createElement("span");
+    oznaka.className = "mjera-broj";
+    oznaka.setAttribute("aria-hidden", "true");
+    oznaka.innerHTML = `<span class="arapski">${dodatak ? broj : broj.padStart(2, "0")}</span>` +
+      `<span class="rimski">${dodatak ? "Dodatak " + broj : "Poglavlje " + rimski(Number(broj))}</span>`;
+    const tekst = document.createElement("span");
+    tekst.className = "mjera-dio";
+    const dioTekst = dio && dio !== "Dodaci" && !dodatak ? dio : "";
+    tekst.innerHTML = `<span class="mjera-dio-broj">${dodatak ? "Dodatak " + broj : "Poglavlje " + broj}${dioTekst ? " · " : ""}</span>`;
+    tekst.append(dioTekst);
+    natpis.append(oznaka, tekst);
+    const razmak = header.querySelector("h1 .chapter-number").nextSibling;
+    if (razmak?.nodeType === Node.TEXT_NODE) razmak.textContent = razmak.textContent.trimStart();
+    title.prepend(natpis);
+    header.insertAdjacentHTML("afterbegin", crtez());
+    header.classList.add("mjera-otvaranje");
+  }
+
+  // Naslovnica knjige.
+  const naslovnica = document.querySelector("#title-block-header .quarto-title .subtitle")?.closest(".quarto-title");
+  if (naslovnica) {
+    naslovnica.insertAdjacentHTML("afterbegin", crtez());
+    document.body.classList.add("mjera-naslovnica");
+  }
+
+  // Tihi crtež ispod izbornika na širokom zaslonu.
+  document.body.insertAdjacentHTML("beforeend", crtez("mjera-pozadina"));
+
+  // Prekidač izdanja u bočnom izborniku.
+  const postavi = (izdanje) => {
+    document.documentElement.dataset.izdanje = izdanje;
+    try { localStorage.setItem("mjera-izdanje", izdanje); } catch (e) {}
+    document.querySelectorAll(".mjera-izdanje button").forEach((b) =>
+      b.setAttribute("aria-pressed", String(b.dataset.izdanje === izdanje)));
+  };
+  const prekidac = document.createElement("div");
+  prekidac.className = "mjera-izdanje";
+  prekidac.setAttribute("role", "group");
+  prekidac.setAttribute("aria-label", "Izgled knjige");
+  prekidac.innerHTML =
+    '<button type="button" data-izdanje="moderno" title="Moderno izdanje"><span class="znak znak-moderno" aria-hidden="true"></span>Moderno</button>' +
+    '<button type="button" data-izdanje="klasicno" title="Klasično izdanje"><span class="znak znak-klasicno" aria-hidden="true">§</span>Klasično</button>';
+  prekidac.addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (b) postavi(b.dataset.izdanje);
+  });
+  const mjesto = document.querySelector("#quarto-sidebar .sidebar-header");
+  if (mjesto) {
+    mjesto.append(prekidac);
+    postavi(document.documentElement.dataset.izdanje || "moderno");
+  }
 })();
 </script>
 <script>

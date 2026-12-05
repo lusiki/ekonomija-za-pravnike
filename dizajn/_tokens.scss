@@ -1,102 +1,115 @@
-$tok-paper:       #faf9fc !default;
-$tok-paper-soft:  #ece9ef !default;
-$tok-surface:     #ffffff !default;
+// =====================================================================
+//  Mjera. Tokeni.
+//
+//  Knjiga ima dva izdanja koja čitatelj bira u bočnom izborniku.
+//  Moderno je geometrijsko i hladno, s naslovima u pismu Jost, modrom
+//  bojom za poveznice i crvenom za oznake. Klasično podsjeća na staru
+//  pravnu knjigu, s papirom boje bjelokosti, naslovima u Literati i
+//  tamnocrvenom bojom. Tijelo teksta u oba je izdanja Literata, jer
+//  udobnost čitanja dolazi prije svega.
+//
+//  Svaka boja postoji kao CSS varijabla (--m-…), pa se izdanje i tamna
+//  tema mijenjaju bez novog prevođenja stila.
+// =====================================================================
 
-// --- tekst -----------------------------------------------------------
-$tok-ink:         #271c30 !default;
-$tok-ink-soft:    #342b38 !default;
-$tok-ink-mute:    #504956 !default;
-$tok-ink-faint:   #605866 !default;
+$mjera-tamno: false !default;
 
-// --- vlas linije -----------------------------------------------------
-// Strukturne, ne izvedene iz tinte: topli papir traži toplu liniju.
-$tok-rule:        #beb7c4 !default;
-$tok-rule-soft:   #dbd7df !default;
+// --- izdanja: svijetla tema ---------------------------------------------
+$moderno-svijetlo: (
+  paper:   #f8f7f4,   // podloga stranice
+  panel:   #efede7,   // bočni izbornik
+  sheet:   #ffffff,   // okviri i tablice
+  ink:     #121417,   // naslovi
+  text:    #24272c,   // tijelo teksta, 14,0 : 1 na podlozi
+  mute:    #575c64,   // opisi i natpisi, 6,3 : 1
+  rule:    #d6d3cb,
+  rule2:   #e6e3dc,
+  link:    #1c4f8f,   // modra, 7,6 : 1
+  mark:    #c23b22,   // crvena oznaka, samo za geometriju i brojeve
+  mark2:   #d99a1e,   // oker, samo za sitne oblike
+  wash:    #e7eef7,   // oznaka odabira i pozadina koda
+  orn:     rgba(18, 20, 23, .085),  // linije ornamenta
+  orn2:    rgba(18, 20, 23, .32),
+  plate:   transparent
+);
+$klasicno-svijetlo: (
+  paper:   #f5efe2,
+  panel:   #ece3cf,
+  sheet:   #fbf7ee,
+  ink:     #1d1712,
+  text:    #2a221b,   // 13,6 : 1
+  mute:    #65584a,   // 6,0 : 1
+  rule:    #d3c4a7,
+  rule2:   #e3d8c2,
+  link:    #8b2c1d,   // tamnocrvena, 7,4 : 1
+  mark:    #8b2c1d,
+  mark2:   #a07a2c,
+  wash:    #efe0c9,
+  orn:     rgba(74, 52, 28, .10),
+  orn2:    rgba(74, 52, 28, .38),
+  plate:   transparent
+);
 
-// --- akcent: OKER. Samo dodir i navođenje. ----------------------------
-// Na papiru oker ima 1,6 : 1, pa ga uvijek prati tinta, rub ili debljina.
-$tok-accent:      #a1d1bd !default;
-$tok-on-accent:   #19352c !default;
-$tok-accent-deep: #20574e !default;
-$tok-accent-dark: #12372f !default;
-$tok-accent-wash: #dcf2e7 !default;
+// --- izdanja: tamna tema --------------------------------------------------
+$moderno-tamno: (
+  paper:   #15171b,
+  panel:   #1b1e23,
+  sheet:   #1e2227,
+  ink:     #f1efe9,
+  text:    #dcd9d2,
+  mute:    #a6a49e,
+  rule:    #363b43,
+  rule2:   #2a2e35,
+  link:    #8db4ea,
+  mark:    #e2694f,
+  mark2:   #e0b04a,
+  wash:    #23324a,
+  orn:     rgba(241, 239, 233, .07),
+  orn2:    rgba(241, 239, 233, .30),
+  plate:   #f8f7f4    // slike iz R-a dobivaju svijetlu ploču
+);
+$klasicno-tamno: (
+  paper:   #1a1612,
+  panel:   #211c17,
+  sheet:   #261f19,
+  ink:     #f3ead9,
+  text:    #e3d7c3,
+  mute:    #b5a790,
+  rule:    #40362b,
+  rule2:   #30281f,
+  link:    #e7a28a,
+  mark:    #d9785f,
+  mark2:   #d1ab5e,
+  wash:    #3a2a20,
+  orn:     rgba(243, 234, 217, .07),
+  orn2:    rgba(243, 234, 217, .30),
+  plate:   #f5efe2
+);
 
-// --- modra gradi pojam, crvena označava grešku -----------------------
-$tok-concept:     #593666 !default;
-$tok-error:       #a12e63 !default;
-$tok-alert:       #84214e !default;
+// --- pisma -------------------------------------------------------------
+// Sva tri pisma imaju licencu SIL Open Font License i sve hrvatske znakove.
+$m-geom:  "Jost", "Futura", "Century Gothic", sans-serif;
+$m-serif: "Literata", "Georgia", serif;
+$m-mono:  "JetBrains Mono", ui-monospace, monospace;
 
-// --- paleta podataka, poredana po svjetlini --------------------------
-$tok-data-1:      #29242d !default;
-$tok-data-2:      #47404e !default;
-$tok-data-3:      #676370 !default;
-$tok-data-4:      #93909a !default;
-$tok-data-5:      #c3bfca !default;
-
-// --- naslovna zona: iste vrijednosti u obje teme ---------------------
-// _dark.scss ih namjerno ne nadjačava.
-$tok-brand-mustard: #3b1749 !default;
-$tok-brand-navy:    #d7c8ec !default;
-$tok-brand-cream:   #f4fff6 !default;
-$tok-brand-red:     #20574e !default;
-$tok-brand-ink:     #271c30 !default;
-
-// --- izvedene prozirnosti (nikad novi hex) ---------------------------
-$tok-rule-strong: rgba($tok-ink, 0.34) !default;
-$tok-shadow:      rgba($tok-ink, 0.16) !default;
-
-// --- pisma -----------------------------------------------------------
-// Jost displej, naslovi i sučelje · Literata tijelo · JetBrains Mono brojke
-// i kod. Učitava ih styles/head.html.
-$tok-font-display: "Jost", Futura, "Century Gothic", sans-serif !default;            // token-font:display
-$tok-font-serif:   "Literata", Georgia, serif !default;                              // token-font:serif
-$tok-font-sans:    "Jost", Futura, "Century Gothic", sans-serif !default;            // token-font:sans
-$tok-font-mono:    "JetBrains Mono", ui-monospace, SFMono-Regular, monospace !default; // token-font:mono
-
-// --- mjerilo, crte i ritam --------------------------------------------
-$tok-measure:          66ch !default;    // mjera retka — najvažnije pravilo u knjizi
-$tok-radius:           0 !default;       // pravi kut; krug i kupola su oblici
-$tok-radius-lg:        0 !default;
-$tok-radius-dome:      9999px !default;  // kupola: samo gornji (ili samo donji) kutovi
-$tok-rule-width:       2px !default;     // os
-$tok-definition-width: 4px !default;     // lijeva os definicije
-$tok-heading-width:    3px !default;     // crta iznad naslova odjeljka
-$tok-baseline-width:   6px !default;     // osnovica
-$tok-touch:            44px !default;    // najmanja visina kontrole
-$tok-space:            1.15rem !default; // osnovni razmak između pasusa
-
-// --- Bootstrap preslikavanje ----------------------------------------
-// !default da _dark.scss može nadjačati pri tamnom compileu.
-$body-color:             $tok-ink-soft !default;
-$body-bg:                $tok-paper !default;
-$font-family-base:       $tok-font-serif;
-$font-family-serif:      $tok-font-serif;
-$font-family-sans-serif: $tok-font-sans;
-$font-family-monospace:  $tok-font-mono;
-
-$headings-font-family:   $tok-font-sans;
-$headings-font-weight:   500;          // Jost 500; displejni registar je 400
-$headings-color:         $tok-ink !default;
+// --- Bootstrap: vrijednosti za prvo iscrtavanje -------------------------
+// Pravila u _mjera.scss sve to preuzimaju preko CSS varijabli.
+$body-bg:                #f8f7f4 !default;
+$body-color:             #24272c !default;
+$headings-color:         #121417 !default;
+$link-color:             #1c4f8f !default;
+$border-color:           #d6d3cb !default;
+$primary:                $link-color;
+$font-family-base:       $m-serif;
+$font-family-sans-serif: $m-geom;
+$font-family-monospace:  $m-mono;
+$headings-font-family:   $m-geom;
+$headings-font-weight:   500;
 $headings-line-height:   1.2;
-
-$font-size-base:         1.0625rem;    // 17 px
-$line-height-base:       1.62;
-$h1-font-size:           3.25rem;
-$h2-font-size:           1.75rem;
-$h3-font-size:           1.25rem;
-$h4-font-size:           1.0625rem;
-
-$primary:                $tok-accent-deep !default;
-$secondary:              $tok-ink-mute !default;
-$link-color:             $tok-accent-deep !default;
-$link-hover-color:       $tok-accent-dark !default;
-$border-color:           $tok-rule !default;
+$font-size-base:         1.0625rem;
+$line-height-base:       1.7;
 $border-radius:          0;
 $border-radius-sm:       0;
 $border-radius-lg:       0;
-$card-bg:                $tok-surface !default;
-$card-border-color:      $tok-rule !default;
-$code-color:             $tok-ink !default;
-$code-bg:                $tok-accent-wash !default;
-$callout-border-width:   $tok-rule-width;
+$callout-border-width:   0;
 $callout-border-radius:  0;

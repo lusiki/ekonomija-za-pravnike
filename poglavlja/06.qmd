@@ -77,8 +77,7 @@ Cijenu zatim očitava s krivulje potražnje. Pri 4 tisuće kutija kupci su sprem
 #| dev: png
 #| dpi: 200
 #| fig-alt: "Graf s padajućom krivuljom potražnje, strmijom krivuljom graničnog prihoda i vodoravnim graničnim troškom na 3 eura. Monopolska točka je 4 tisuće kutija po 7 eura, konkurentska 8 tisuća po 3 eura."
-library(ggplot2)
-tinta <- "#2b2b2b"
+source("../dizajn/slike.R")
 q <- seq(0, 11, by = 0.05)
 krivulje <- rbind(
   data.frame(Q = q, P = 11 - q, krivulja = "Potražnja"),
@@ -88,8 +87,8 @@ krivulje <- rbind(
 dobit <- data.frame(x = c(0, 4, 4, 0), y = c(3, 3, 7, 7))
 mrtvi <- data.frame(x = c(4, 8, 4), y = c(7, 3, 3))
 ggplot() +
-  geom_polygon(data = dobit, aes(x, y), fill = "#3b6ea5", alpha = 0.35) +
-  geom_polygon(data = mrtvi, aes(x, y), fill = "#b5442f", alpha = 0.45) +
+  geom_polygon(data = dobit, aes(x, y), fill = boja_modra, alpha = 0.3) +
+  geom_polygon(data = mrtvi, aes(x, y), fill = boja_crvena, alpha = 0.4) +
   geom_line(data = krivulje, aes(Q, P, linetype = krivulja), linewidth = 0.8, colour = tinta) +
   geom_segment(aes(x = 4, xend = 4, y = 0, yend = 7), linetype = "dotted", colour = tinta) +
   geom_segment(aes(x = 0, xend = 4, y = 7, yend = 7), linetype = "dotted", colour = tinta) +
@@ -102,12 +101,8 @@ ggplot() +
   scale_x_continuous("Količina (tisuće kutija mjesečno)", limits = c(0, 11.5), breaks = 0:11, expand = c(0, 0)) +
   scale_y_continuous("Cijena (€ po kutiji)", limits = c(0, 11.5), breaks = seq(0, 11, 1), expand = c(0, 0)) +
   scale_linetype_manual(NULL, values = c("Potražnja" = "solid", "Granični prihod (MR)" = "dashed", "Granični trošak (MC)" = "longdash")) +
-  theme_minimal(base_size = 11) +
-  guides(linetype = guide_legend(nrow = 2)) +
-  theme(legend.position = "bottom", panel.grid.minor = element_blank(),
-        plot.background = element_rect(fill = "transparent", colour = NA),
-        panel.background = element_rect(fill = "transparent", colour = NA),
-        text = element_text(colour = tinta))
+  tema_mjere("bottom") +
+  guides(linetype = guide_legend(nrow = 2))
 ```
 
 **Koliko to stoji društvo.** Da je cijena jednaka graničnom trošku, kao u savršenoj konkurenciji, kupci bi uz 3 eura kupili 8 tisuća kutija. Monopolist ih prodaje 4 tisuće. Četiri tisuće kupaca koji lijek vrednuju između 3 i 7 eura ostaju bez njega, iako bi ga bilo moguće proizvesti jeftinije nego što ga oni vrednuju. Gubitak tih razmjena zove se **mrtvi teret** (*deadweight loss*). To je crveni trokut na grafu (@fig-monopol):

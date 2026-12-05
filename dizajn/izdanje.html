@@ -1,0 +1,10 @@
+<script>
+// Izdanje se postavlja prije prvog iscrtavanja, da stranica ne trepne.
+// Redoslijed: ?izdanje= u adresi, zatim čitateljev izbor, zatim moderno.
+(() => {
+  const dopusteno = ["moderno", "klasicno"];
+  let izbor = new URLSearchParams(location.search).get("izdanje");
+  try { if (!dopusteno.includes(izbor)) izbor = localStorage.getItem("mjera-izdanje"); } catch (e) {}
+  document.documentElement.dataset.izdanje = dopusteno.includes(izbor) ? izbor : "moderno";
+})();
+</script>
