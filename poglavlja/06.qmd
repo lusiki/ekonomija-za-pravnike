@@ -19,7 +19,7 @@ Odgovor za taj utorak već postoji u Narodnim novinama. Vlada na temelju članka
 
 ## Kad nitko ne može diktirati cijenu {#tema-6-1}
 
-Pekara u velikom gradu prodaje kruh kakav peku i deseci drugih pekara u blizini. Ako podigne cijenu iznad one koju naplaćuju ostali, kupci će jednostavno prijeći ulicu. Ako je spusti ispod, prodat će sve što stigne ispeći, ali na svakoj štruci gubit će novac. Takva pekara cijenu ne bira. Ona je prihvaća.
+Na trgu iz 3. poglavlja stajale su samo dvije pekarnice, i svaka je imala kupce poput Filipa, kojima se nije dalo prijeći trg. Pekara u velikom gradu je u drukčijem položaju. Prodaje kruh kakav peku i deseci drugih pekara u blizini. Ako podigne cijenu iznad one koju naplaćuju ostali, kupci će jednostavno prijeći ulicu. Ako je spusti ispod, prodat će sve što stigne ispeći, ali na svakoj štruci gubit će novac. Takva pekara cijenu ne bira. Ona je prihvaća.
 
 U modelu **savršene konkurencije** to vrijedi za svako poduzeće. Prodavatelja je toliko da nijedan svojom odlukom ne pomiče tržišnu cijenu, proizvodi su isti, kupci znaju cijene, a poduzeća mogu slobodno ući na tržište i izaći s njega. Primjeri iz stvarnosti samo su približni. Najbliže su im sirovine kojima se trguje na robnim burzama, poput pšenice, šećera ili bakra.
 
@@ -39,7 +39,7 @@ Benzinske postaje na raskrižju nisu pekare u velikom gradu. Malo ih je, a za sv
 
 ## Kad na tržištu ostane jedan prodavatelj {#tema-6-2}
 
-Farmaceutsko poduzeće drži patent na jedini lijek za rijetku bolest. Dok patent traje, nitko drugi ne smije proizvoditi isti lijek. Hoće li poduzeće prodati svaku kutiju koju može proizvesti? Neće. Razlog nije u troškovima proizvodnje. Razlog je u kupcima.
+U 3. poglavlju obećali smo da ćemo se vratiti kupcu kojemu je lijek nužan. Evo prodavatelja s kojim se takav kupac suočava. Farmaceutsko poduzeće drži patent na jedini lijek za rijetku bolest. Dok patent traje, nitko drugi ne smije proizvoditi isti lijek. Hoće li poduzeće prodati svaku kutiju koju može proizvesti? Neće. Razlog nije u troškovima proizvodnje. Razlog je u kupcima.
 
 **Zašto dodatna kutija donosi manje od svoje cijene.** Jedini prodavatelj suočava se s cijelom krivuljom potražnje. Želi li prodati još jednu kutiju, mora spustiti cijenu, a nižu cijenu plaćaju i svi kupci koji bi kupili i po staroj. Dodatna kutija zato donosi cijenu koju za nju plati novi kupac, ali i umanjenje prihoda od svih ostalih kutija. Ekonomisti to zovu **graničnim prihodom** ($MR$). Kod monopolista on je uvijek niži od cijene.
 
@@ -114,7 +114,7 @@ ggplot() +
 
 $$\tfrac{1}{2} \cdot (8 - 4) \cdot (7 - 3) = 8 \text{ tisuća eura mjesečno}$$
 
-Usporedite zbrojeve. Uz konkurentsku cijenu kupci bi imali probitak od 32 tisuće eura mjesečno. Uz monopolsku cijenu kupcima ostaje 8, monopolistu pripada 16, a 8 nestaje. Dobit monopolista je prijenos od kupaca prema prodavatelju. Mrtvi teret nije ničiji. To je razlika koju pravo tržišnog natjecanja najčešće ima na umu kada kaže da neko ponašanje šteti potrošačima.
+Usporedite zbrojeve. Uz konkurentsku cijenu kupci bi imali probitak od 32 tisuće eura mjesečno. Uz monopolsku cijenu kupcima ostaje 8, monopolistu pripada 16, a 8 nestaje. Dobit monopolista je prijenos od kupaca prema prodavatelju. Mrtvi teret nije ničiji. Isti ste trokut u 4. poglavlju izračunali za kartel izdavača udžbenika, gdje je pedeset studenata ostalo bez knjige koju bi kupili po konkurentskoj cijeni. To je razlika koju pravo tržišnog natjecanja najčešće ima na umu kada kaže da neko ponašanje šteti potrošačima.
 
 **Kad patent istekne.** Zašto onda pravo uopće daje patent? Zato što bez izgleda za monopolsku dobit nitko ne bi platio istraživanje novog lijeka. Patent je svjesna nagodba. Društvo dvadeset godina trpi mrtvi teret da bi lijek uopće postojao. Kad patent istekne, ulaze proizvođači generičkih lijekova, cijena pada prema graničnom trošku i trokut nestaje. Zato je za tržišno natjecanje tako važno pitanje smije li proizvođač originalnog lijeka platiti generičkim proizvođačima da odgode ulazak. Sud Europske unije u predmetu *Lundbeck* (C-591/16 P) potvrdio je da takav sporazum može biti zabranjen.
 
@@ -142,7 +142,7 @@ Velike grupe to koriste sustavno. Ista tvrtka može imati desetak marki odjeće 
 
 **Kratki i dugi rok.** U kratkom roku poduzeće bira količinu kao monopolist, gdje je $MR = MC$, i može ostvariti dobit. Ali dobit privlači nove marke. Svaka nova marka odnese dio kupaca, pa se potražnja za postojećom smanjuje. Ulazak traje dok dobit ne padne na nulu. U dugom roku vrijedi $P = ATC$, ali i dalje $P > MC$. Poduzeće prodaje manje nego što bi moglo uz najniži prosječni trošak. Ekonomisti to zovu viškom kapaciteta.
 
-Je li to gubitak za društvo? Djelomično. Svaka marka proizvodi skuplje nego što bi jedna velika tvornica šampona proizvodila. Ali kupci dobivaju izbor, a izbor ima vrijednost. Pravo tu razliku među proizvodima štiti. Žig osigurava da nitko drugi ne smije prodavati svoj šampon pod tuđim imenom, pa kupac može vjerovati da je dobio ono što je izabrao. Granica postoji kod oglašavanja koje kupca zavarava o svojstvima proizvoda. Taj problem obrađujemo u 7. poglavlju.
+Je li to gubitak za društvo? Djelomično. Svaka marka proizvodi skuplje nego što bi jedna velika tvornica šampona proizvodila. Ali kupci dobivaju izbor, a izbor ima vrijednost. Pravo tu razliku među proizvodima štiti. Žig osigurava da nitko drugi ne smije prodavati svoj šampon pod tuđim imenom, pa kupac može vjerovati da je dobio ono što je izabrao. Granica postoji kod oglašavanja koje kupca zavarava o svojstvima proizvoda. Pravila o zavaravajućoj poslovnoj praksi upoznali ste u 4. poglavlju, na Petrinu udžbeniku. Zašto prodavatelj koji zna više od kupca može pokvariti i cijelo tržište, pokazuje 7. poglavlje.
 
 **Provjerite.** Navedite tri tržišta na kojima kupujete i za koja mislite da su monopolistička konkurencija. Što bi se dogodilo s cijenom vaše omiljene marke kad bi zakon zabranio sve žigove i proizvođači morali prodavati pod općim nazivom proizvoda?
 
@@ -169,17 +169,15 @@ Ishod u kojem nijedan igrač ne može sam sebi popraviti položaj mijenjajući s
 
 Ali postaje na raskrižju ne igraju samo jednom. Igraju svaki dan, godinama. U **ponovljenoj igri** postaja koja danas spusti cijenu zna da će joj suparnik sutra uzvratiti. Ako obje to znaju, mogu bez ijedne riječi održavati visoke cijene, jer bi rat cijenama obje stajao više od jednodnevne koristi. To se zove **prešutna koordinacija**. Ona nije zabranjena, jer nema dogovora. Ali za kupce je posljedica slična kao kod kartela.
 
-**Tri klasična modela.** Ekonomisti oligopol opisuju i modelima koji pobliže kažu što poduzeća biraju.
-
-- U **Cournotovu** modelu (1838.) dva poduzeća istodobno biraju količine. Svako proizvodi najbolje što može uz očekivanu količinu suparnika. Cijena završava između monopolske i konkurentske.
-- U **Stackelbergovu** modelu jedno poduzeće bira prvo, a drugo odgovara. Prvi potez donosi prednost. Tim se modelom često opisuje položaj bivšeg monopolista nakon liberalizacije, primjerice u telekomunikacijama, koji svoju ponudu postavlja prije nego što novi operateri izgrade mrežu.
-- U **Bertrandovu** modelu poduzeća biraju cijene, a kupci kupuju samo kod jeftinijega. Već dva jednako učinkovita poduzeća spuštaju cijenu sve do graničnog troška. Ako je jedno učinkovitije, može spustiti cijenu tik ispod troška drugoga i istisnuti ga s tržišta.
+**Tri klasična modela.** Ekonomisti oligopol opisuju i modelima koji pobliže kažu što poduzeća biraju. U **Cournotovu** modelu iz 1838. dva poduzeća istodobno biraju količine. Svako proizvodi najbolje što može uz očekivanu količinu suparnika, a cijena završava između monopolske i konkurentske. U **Stackelbergovu** modelu jedno poduzeće bira prvo, a drugo odgovara, i prvi potez donosi prednost. Tim se modelom često opisuje položaj bivšeg monopolista nakon liberalizacije, primjerice u telekomunikacijama, koji svoju ponudu postavlja prije nego što novi operateri izgrade mrežu. U **Bertrandovu** modelu poduzeća biraju cijene, a kupci kupuju samo kod jeftinijega. Već dva jednako učinkovita poduzeća spuštaju cijenu sve do graničnog troška. Ako je jedno učinkovitije, može spustiti cijenu tik ispod troška drugoga i istisnuti ga s tržišta.
 
 Koji model odgovara benzinskim postajama? Gorivo je gotovo isti proizvod, kupci lako uspoređuju cijene na ploči, a postaje mijenjaju cijene brzo. To upućuje na Bertranda i na nisku cijenu. Ali vozač na autocesti nema drugu postaju idućih trideset kilometara, pa tamo iste postaje mogu naplatiti više. Hrvatska uredba to priznaje izrijekom, jer premiju postaja na autocestama ne ograničava.
 
 **Kada ista cijena postaje dokaz.** Pravo razlikuje prešutnu koordinaciju od zabranjenog sporazuma. Članak 101. UFEU-a i članak 8. ZZTN-a zabranjuju sporazume među poduzetnicima i **usklađeno djelovanje** koji imaju za cilj ili posljedicu ograničavanje tržišnog natjecanja, osobito izravno ili neizravno utvrđivanje cijena. Sud Europske unije u predmetu *Wood Pulp* (C-89/85) zaključio je da paralelno ponašanje dokazuje usklađeno djelovanje samo ako je usklađivanje jedino uvjerljivo objašnjenje tog ponašanja. [UFEU, pročišćena inačica](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/hrv) Ista cijena sama po sebi zato nije dokaz. Istražiteljica traži nešto više. To mogu biti poruke među konkurentima, sastanci, razmjena podataka o budućim cijenama ili cijena koja se ne može objasniti troškovima.
 
 **Zadatak za spis.** Pretpostavite da uredba o najvišim cijenama goriva prestane važiti i da dvije postaje na raskrižju i dalje mijenjaju cijene istoga dana, za isti iznos. Napišite istražiteljici popis od četiri podatka koje bi trebala pribaviti. Za svaki podatak napišite kojem bi objašnjenju išao u prilog, zajedničkom trošku, prešutnoj koordinaciji ili dogovoru.
+
+Kad istražiteljica te podatke prikupi, ne odlučuje sama. Iza nje stoji cijeli sustav tijela i postupaka, i on se ne bavi samo kartelima.
 
 ## Tko štiti tržišno natjecanje? {#tema-6-5}
 
@@ -203,6 +201,8 @@ Agencija se pritom ne pita samo koliki će biti udio novog poduzeća, nego na ko
 
 **Dva načina nadzora.** AZTN nadzire sve djelatnosti, ali uglavnom naknadno, kad se sumnja na povredu. Za mrežne djelatnosti postoje i sektorski regulatori, HAKOM za elektroničke komunikacije i HERA za energetiku. Oni djeluju unaprijed. Propisuju cijene pristupa mreži, traže od operatora u vladajućem položaju da objavi uvjete i da vodi odvojeno računovodstvo za svaku djelatnost. Prvi način traži manje tehničkog znanja o pojedinoj djelatnosti, a drugi više. Zato se rabi tamo gdje je tržišna moć trajna, kao kod prirodnog monopola.
 
+Sva tijela iz ovog odsjeka nadziru poduzeća. Ponekad, međutim, tržišno natjecanje ne narušava poduzeće, nego država koja jednome od njih pomogne.
+
 ## Kada država pomaže jednom poduzeću? {#tema-6-6}
 
 U siječnju 2018. Europska komisija odobrila je Hrvatskoj državno jamstvo za kredit od 96 milijuna eura brodogradilištu Uljanik u Puli, koje je tada zapošljavalo oko 1.800 ljudi. Komisija je potporu odobrila kao potporu za sanaciju, uz uvjet da Hrvatska u roku od najviše šest mjeseci dostavi plan restrukturiranja koji će brodogradilištu vratiti dugoročnu održivost bez daljnje javne potpore. [Europska komisija, priopćenje od 22. siječnja 2018.](https://ca.marketscreener.com/news/latest/State-aid-Commission-clears-rescue-aid-for-Croatian-shipbuilder-Uljanik-25849767) U ožujku 2019. Vlada je odbila predloženi plan restrukturiranja brodogradilišta Uljanik i 3. Maj, procijenjen na najmanje 7,5 milijardi kuna, uz obrazloženje da je trošak za porezne obveznike prevelik. [N1, 28. ožujka 2019.](https://n1info.hr/english/news/a380987-Government-rejects-euro1-billion-restructuring-plan-for-shipyards) Nakon toga uslijedio je stečaj.
@@ -213,9 +213,11 @@ Zašto država ne može jednostavno pomoći poduzeću koje zapošljava tisuće l
 
 **Zadatak.** Vlada razmatra tri mjere. Prva snižava porez na dobit svim poduzećima za dva postotna boda. Druga daje bespovratna sredstva jednom proizvođaču cementa. Treća financira cestu koju će koristiti svi. Za svaku utvrdite koji od četiri uvjeta iz članka 107. stavka 1. nije ispunjen, ako takav postoji.
 
+Posljednji slučaj u ovom poglavlju vraća nas tržišnoj moći, ali u obliku koji klasični alati teško hvataju.
+
 ## Kad mreža postane tržište {#tema-6-7}
 
-Neka dobra imaju **mrežne učinke**. Društvena mreža ili trgovina aplikacijama vrijedi korisniku to više što je više drugih korisnika na njoj. Takva tržišta brzo se priklanjaju jednom pobjedniku, jer novi korisnik bira mrežu na kojoj su već svi. Kad se to dogodi, platforma postaje vratar između poduzeća i kupaca.
+U 4. poglavlju razlikovali smo čizme koje kupcu vrijede više zato što ih nose svi od telefona koji vrijedi više zato što ga ima više ljudi s kojima možete razgovarati. Drugi slučaj ima posljedicu koju prvi nema, i ona pripada pravu tržišnog natjecanja. Takva dobra imaju **mrežne učinke**. Društvena mreža ili trgovina aplikacijama vrijedi korisniku to više što je više drugih korisnika na njoj. Takva tržišta brzo se priklanjaju jednom pobjedniku, jer novi korisnik bira mrežu na kojoj su već svi. Kad se to dogodi, platforma postaje vratar između poduzeća i kupaca.
 
 Klasično pravo tržišnog natjecanja na to odgovara sporo. Postupak zbog zlouporabe vladajućeg položaja traži da se najprije odredi mjerodavno tržište, zatim dokaže vladajući položaj i na kraju zlouporaba, a sve to može trajati godinama. Na tržištu koje se brzo priklanja jednom poduzeću konkurent do tada može nestati.
 

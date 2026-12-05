@@ -1,6 +1,6 @@
 # Jedan grad, dva vodovoda?
 
-Gradsko vijeće dobilo je neobičan dopis. Privatno poduzeće nudi da u istim ulicama položi vlastite vodovodne cijevi i kućanstvima prodaje vodu jeftinije od gradskog vodovoda. Vijećnica koja dopis iznosi na sjednici kaže da je konkurencija uvijek dobra za kupce. Pročelnik pravne službe postavlja dva pitanja. Smije li grad to dopustiti? I bi li voda doista bila jeftinija? Na prvo pitanje odgovara propis. Na drugo ne možete odgovoriti dok ne znate kako se troškovi vodovoda mijenjaju kad kroz istu mrežu poteče više vode.
+Gradsko vijeće koje je u 1. poglavlju dijelilo paviljone stare vojarne dobilo je nekoliko tjedana poslije neobičan dopis. Privatno poduzeće nudi da u istim ulicama položi vlastite vodovodne cijevi i kućanstvima prodaje vodu jeftinije od gradskog vodovoda. Vijećnica koja dopis iznosi na sjednici kaže da je konkurencija uvijek dobra za kupce. Pročelnica pravne službe, ista koja vam je dala spis o vojarni, postavlja dva pitanja. Smije li grad to dopustiti? I bi li voda doista bila jeftinija? Na prvo pitanje odgovara propis. Na drugo ne možete odgovoriti dok ne znate kako se troškovi vodovoda mijenjaju kad kroz istu mrežu poteče više vode.
 
 Ovo poglavlje tim redom gradi odgovor. Najprije gledamo kako poduzeće od rada i strojeva dobiva proizvod. Zatim pitamo kojom kombinacijom to čini najjeftinije. Onda proizvodnju prevodimo u troškove. Na kraju dolazimo do mreže koja jednim cijevima opskrbljuje cijeli grad. Usput ćete vidjeti nešto što pravnika ne bi trebalo iznenaditi. Velik dio troškova poduzeća nije zadan tehnologijom, nego ugovorom. Najamnina za prostor ne ovisi o tome koliko je posla bilo ovaj mjesec, jer je netko potpisao ugovor o zakupu. Kad ekonomist kaže da je neki trošak fiksan, pravnik bi trebao pitati koja ga odredba drži fiksnim i koliko dugo.
 
@@ -56,11 +56,7 @@ Fiksan input ne mora biti stroj. Na drugom gradilištu bageri se mogu iznajmiti 
 
 **Ukupni proizvod** je sve što ekipa položi. **Granični proizvod** rada ($MP_L$) govori koliko metara donosi posljednji zaposleni radnik. **Prosječni proizvod** rada ($AP_L$) govori koliko u prosjeku položi jedan radnik. Prosječni proizvod rada je ono što se u novinama zove produktivnost rada. Kad čitate da zaposlenost raste, a produktivnost stoji, to znači da je ukupni proizvod porastao otprilike razmjerno broju radnika i ništa više.
 
-Stupci tablice povezani su trima pravilima, i svako vrijedi provjeriti na jednom retku.
-
-1. Granični proizvod je razlika ukupnog proizvoda dviju susjednih razina. Peti radnik donosi $95 - 80 = 15$ metara.
-2. Prosječni proizvod je ukupni proizvod podijeljen brojem radnika. Pri šest radnika to je $108 / 6 = 18$ metara.
-3. Ukupni proizvod je zbroj svih graničnih proizvoda do te razine. Za četiri radnika $10 + 20 + 30 + 20 = 80$. Isto se dobiva kao prosječni proizvod puta broj radnika, $20 \cdot 4 = 80$.
+Stupci tablice povezani su trima pravilima, i svako vrijedi provjeriti na jednom retku. Granični proizvod je razlika ukupnog proizvoda dviju susjednih razina, pa peti radnik donosi $95 - 80 = 15$ metara. Prosječni proizvod je ukupni proizvod podijeljen brojem radnika, pa pri šest radnika iznosi $108 / 6 = 18$ metara. Ukupni proizvod je zbroj svih graničnih proizvoda do te razine. Za četiri radnika to je $10 + 20 + 30 + 20 = 80$, a isto se dobiva kao prosječni proizvod puta broj radnika, $20 \cdot 4 = 80$.
 
 **Zakon opadajućih graničnih prinosa.** Pogledajte stupac graničnog proizvoda. Prva tri radnika donose sve više, jer se poslovi mogu podijeliti. Jedan kopa, drugi spušta cijev, treći spaja. Od četvrtog radnika svaki sljedeći donosi manje od prethodnog. Bagera je i dalje dva, rov je jednako širok, a novi radnici sve češće čekaju da se oslobodi stroj. To je **zakon opadajućih graničnih prinosa**. Kad se jednom inputu dodaju jednaki dodaci, a ostali inputi ostaju nepromijenjeni, granični proizvod tog inputa nakon nekog trenutka počinje padati. Zakon vrijedi uz danu tehnologiju i uz barem jedan fiksan input. Ne kaže da će bolja tehnologija sutra dati jednako malo. Kaže da danas, uz dva bagera, svaki novi radnik vrijedi manje od prethodnog.
 
@@ -332,7 +328,7 @@ ggplot(krivulje, aes(Q, P, linetype = krivulja, colour = krivulja)) +
   tema_knjige()
 ```
 
-**Što pravo već kaže.** Prvo pitanje pročelnika ima odgovor u zakonu. Zakon o vodnim uslugama uređuje vodoopskrbu i odvodnju po uslužnim područjima, čije granice Vlada određuje uredbom. Članak 8. stavak 1. propisuje da se vodne usluge na uslužnom području pružaju putem jednog javnog isporučitelja vodnih usluga. [Zakon o vodnim uslugama, NN 66/19 i kasnije izmjene](https://www.zakon.hr/z/2105/Zakon-o-vodnim-uslugama) Zakonodavac je dakle prirodni monopol pretvorio u zakonski. Privatno poduzeće s početka poglavlja ne može dobiti dopuštenje za drugu mrežu, a ekonomski račun pokazuje da gradu to i ne bi koristilo.
+**Što pravo već kaže.** Prvo pitanje pročelnice ima odgovor u zakonu. Zakon o vodnim uslugama uređuje vodoopskrbu i odvodnju po uslužnim područjima, čije granice Vlada određuje uredbom. Članak 8. stavak 1. propisuje da se vodne usluge na uslužnom području pružaju putem jednog javnog isporučitelja vodnih usluga. [Zakon o vodnim uslugama, NN 66/19 i kasnije izmjene](https://www.zakon.hr/z/2105/Zakon-o-vodnim-uslugama) Zakonodavac je dakle prirodni monopol pretvorio u zakonski. Privatno poduzeće s početka poglavlja ne može dobiti dopuštenje za drugu mrežu, a ekonomski račun pokazuje da gradu to i ne bi koristilo.
 
 Ali odgovor otvara novo pitanje. Ako na mreži nema konkurenta, što sprječava jedinog isporučitelja da naplaćuje monopolsku cijenu iz 6. poglavlja? Tržište to neće učiniti. To mora učiniti pravo.
 
@@ -354,7 +350,7 @@ Tko određuje iznos? Prema člancima 43. i 45. odluku o cijeni donosi skupština
 
 ## Bilješka za spis {.unnumbered}
 
-Vratite se pročelniku s početka poglavlja. Napišite mu bilješku od najviše jedne stranice. U prvom odlomku objasnite zašto druga vodovodna mreža u istim ulicama ne bi vodu pojeftinila i potkrijepite to računom prosječnog troška. U drugom navedite propis koji određuje koliko isporučitelja smije biti na uslužnom području i tko nadzire cijenu. U trećem odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju zakona i od onoga za što vam nedostaje podatak, primjerice stvarni trošak mreže u vašem gradu.
+Vratite se pročelnici s početka poglavlja. Napišite joj bilješku od najviše jedne stranice. U prvom odlomku objasnite zašto druga vodovodna mreža u istim ulicama ne bi vodu pojeftinila i potkrijepite to računom prosječnog troška. U drugom navedite propis koji određuje koliko isporučitelja smije biti na uslužnom području i tko nadzire cijenu. U trećem odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju zakona i od onoga za što vam nedostaje podatak, primjerice stvarni trošak mreže u vašem gradu.
 
 **Što još ne znamo.** U ovom poglavlju gledali smo poduzeće iznutra, njegove inpute i troškove. Nismo pitali koliko kupaca i suparnika ima. Vodovod nema nijednog suparnika, a pekara u velikom gradu ima desetke. Kako broj suparnika određuje cijenu koju poduzeće može naplatiti i kad pravo mora intervenirati, pitanje je 6. poglavlja, koje počinje dvjema benzinskim postajama s istom cijenom.
 

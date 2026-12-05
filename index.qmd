@@ -4,6 +4,8 @@ Ana može izdvojiti 400 eura za stan. Ako grad upravo na taj iznos ograniči naj
 
 Ovo je radno izdanje. Svako poglavlje donosi uvod u temu. Za samostalan rad počnite vježbom o najamninama, granicama tržišta ili kamatama na kredit. Na kraju knjige možete provjeriti kako se čita graf, pronaći članak Ugovora i razjasniti pojam.
 
+Knjigu možete čitati i kao jedan dugi spis, jer se ljudi i slučajevi iz njega vraćaju. Grad koji u 1. poglavlju dijeli paviljone stare vojarne u 5. poglavlju dobiva ponudu za drugi vodovod, a u 10. naručuje obnovu škole. Kupci koji mogu otići drugamo vode vas od Anine potrage za stanom u 2. poglavlju preko Marte i Filipa na trgu s dvjema pekarnicama u 3. i Petre s rabljenim udžbenikom u 4. do benzinskih postaja u 6. poglavlju. Ulagačica koja u 8. poglavlju bira između dionice i obveznice u 9. provjerava koliko joj isplata stvarno vrijedi, a pregovori o plaći iz 12. poglavlja nastavljaju se u 13. Poglavlja koja još nisu napisana zasad donose nacrt pitanja i vježbi, pa uputa na njih znači da ondje slučaj tek čeka svoj nastavak.
+
 Prije računa pokušajte predvidjeti čiju će odluku pravilo promijeniti. Kad izračunate rezultat, vratite se osobi iz uvodnog slučaja. Možete li joj odgovoriti iz modela ili vam treba podatak o tržištu, odredba ugovora ili obrazloženje suda? Uz izvore u tekstu navedeni su članci, odlomci ili tablice koji pomažu u tom koraku.
 
 ::: {.content-visible when-format="html"}
