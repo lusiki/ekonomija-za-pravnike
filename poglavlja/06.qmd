@@ -124,7 +124,7 @@ Usporedite zbrojeve. Uz konkurentsku cijenu kupci bi imali probitak od 32 tisuć
 
 Diskriminacija ima neočekivanu posljedicu. Monopolist koji može naplatiti nižu cijenu onima koji više ne bi platili prodaje veću količinu, pa se mrtvi teret smanjuje. Kod savršene diskriminacije on potpuno nestaje, ali sav probitak tada pripada prodavatelju.
 
-Je li diskriminacija dopuštena, ovisi o tome tko je diskriminiran. Članak 102. točka (c) UFEU-a i članak 13. Zakona o zaštiti tržišnog natjecanja (ZZTN) zabranjuju poduzeću u vladajućem položaju da primjenjuje nejednake uvjete na istovrsne poslove s drugim trgovinskim partnerima i tako ih stavlja u nepovoljniji položaj. Studentski popust u kinu ne potpada pod tu odredbu. [ZZTN, pročišćeni tekst](https://www.zakon.hr/z/114/zakon-o-za%C5%A1titi-tr%C5%BEi%C5%A1nog-natjecanja)
+Je li diskriminacija dopuštena, ovisi o tome tko je diskriminiran. Članak 102. točka (c) UFEU-a i članak 13. Zakona o zaštiti tržišnog natjecanja (ZZTN) zabranjuju poduzeću u vladajućem položaju da primjenjuje nejednake uvjete na istovrsne poslove s drugim trgovinskim partnerima i tako ih stavlja u nepovoljniji položaj. Studentski popust u kinu ne potpada pod tu odredbu. [Zakon o zaštiti tržišnog natjecanja, pročišćeni tekst](https://www.zakon.hr/z/114/zakon-o-za%C5%A1titi-tr%C5%BEi%C5%A1nog-natjecanja)
 
 **Zadatak.** Razvrstajte primjere po stupnju diskriminacije i za svaki navedite kako prodavatelj sprječava preprodaju. Studentski ručak u menzi. Avionska karta koja poskupljuje kako se bliži let. Ulaznica za žičaru koja je jeftinija za stanovnike grada. Šestomjesečna članarina u teretani po nižoj mjesečnoj cijeni. Dodatni popust za novog korisnika internetske trgovine. Za koji biste primjer pitali je li prodavatelj uopće u vladajućem položaju?
 
@@ -240,7 +240,11 @@ To je isti pomak koji smo vidjeli kod HERA-e i HAKOM-a. Kad je tržišna moć tr
 
 ## Bilješka za spis {.unnumbered}
 
-Vratite se vozaču s početka poglavlja. Napišite mu bilješku od najviše jedne stranice. U prvom odlomku objasnite zašto ista cijena na dvije postaje 27. listopada 2026. ne upućuje na dogovor. U drugom navedite što bi se moralo promijeniti da biste predložili prijavu AZTN-u. U trećem odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju propisa i onoga za što vam još nedostaje podatak.
+**Za koga i do kada.** Vozač s početka poglavlja pita treba li fotografiju dviju postaja poslati AZTN-u kao prijavu. Odgovorite mu bilješkom od najviše jedne stranice prije nego što istekne četrnaest dana u kojima vrijede najviše cijene iz uredbe.
+
+**Što bilješka mora sadržavati.** U prvom odlomku objasnite zašto ista cijena na dvije postaje 27. listopada 2026. ne upućuje na dogovor. U drugom navedite što bi se moralo promijeniti da biste predložili prijavu AZTN-u, primjerice kako bi se cijene kretale kad uredba više ne bi vrijedila, i zašto prema presudi *Wood Pulp* paralelno ponašanje samo po sebi nije dokaz usklađenog djelovanja. U trećem odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju propisa i onoga za što vam još nedostaje podatak.
+
+**Odakle crpite pravo.** Članak 9. stavak 2. Zakona o tržištu nafte i naftnih derivata i uredba o najvišim maloprodajnim cijenama koja je vrijedila 27. listopada 2026., članak 101. UFEU-a i članak 8. Zakona o zaštiti tržišnog natjecanja o zabranjenim sporazumima i usklađenom djelovanju te presuda Suda Europske unije u predmetu *Wood Pulp* (C-89/85). Sve su odredbe upisane u [popis pravnih izvora](../dodaci/D.qmd), gdje piše i jesu li pravno provjerene. Prije nego što se na njih pozovete, otvorite važeći tekst.
 
 **Što još ne znamo.** U svim slučajevima iz ovog poglavlja trošak loše cijene snose kupci, dakle oni koji sudjeluju u razmjeni. Što ako trošak snosi netko tko u razmjeni uopće ne sudjeluje, poput susjeda tvornice koja dimi? Tim spisom počinje 7. poglavlje.
 

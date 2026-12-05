@@ -1,0 +1,63 @@
+# Popis pravnih izvora
+
+```{r}
+#| include: false
+izvori <- read.delim("../urednistvo/pravni-izvori.tsv", encoding = "UTF-8",
+                     colClasses = "character", check.names = FALSE)
+ukupno <- nrow(izvori)
+provjereno <- sum(izvori[["Pravna recenzija"]] == "Provjereno")
+akata <- length(unique(izvori$Izvor))
+```
+
+Ovdje su na jednom mjestu svi propisi, članci i presude na koje se pozivaju napisana poglavlja. Popis služi dvjema svrhama. Čitatelju pokazuje gdje se ista odredba vraća u različitim poglavljima, pa se primjerice članak 12. Zakona o radu jednom pojavljuje kao trošak odvjetničkog ureda, a drugi put kao razlog zbog kojeg nezaposlenost raste bez ijednog otkaza. Pravnom recenzentu služi kao popis za provjeru, jer uz svaku odredbu stoji jesu li je pravnici već pročitali u važećem tekstu.
+
+Popis trenutačno obuhvaća `r ukupno` navoda iz `r akata` propisa, presuda i odluka. Pravni recenzent dosad je potvrdio `r provjereno` od njih. Svi su navodi autorski provjereni 5. prosinca 2026. prema tekstovima objavljenima na mreži, ali ni jedan ne zamjenjuje čitanje važećeg pročišćenog teksta prije nego što se na odredbu pozovete u stvarnom predmetu. Uz odredbu je naveden odsjek u kojem se koristi. Broj poglavlja bez odsjeka znači da se odredba pojavljuje u uvodnom spisu tog poglavlja.
+
+Radna inačica popisa nalazi se u repozitoriju knjige, u datoteci `urednistvo/pravni-izvori.tsv`. Ondje uz svaku odredbu stoji i kratak sadržaj tvrdnje iz teksta i napomena za recenzenta.
+
+```{r}
+#| echo: false
+#| results: asis
+poveznica <- function(oznaka) {
+  dijelovi <- strsplit(oznaka, ".", fixed = TRUE)[[1]]
+  datoteka <- sprintf("../poglavlja/%02d.qmd", as.integer(dijelovi[1]))
+  if (length(dijelovi) == 1) {
+    sprintf("[%s. poglavlje](%s)", dijelovi[1], datoteka)
+  } else {
+    sprintf("[%s](%s#tema-%s-%s)", oznaka, datoteka, dijelovi[1], dijelovi[2])
+  }
+}
+nabroji <- function(x) {
+  if (length(x) == 1) return(x)
+  paste(paste(head(x, -1), collapse = ", "), "i", tail(x, 1))
+}
+skupine <- c("Ustav" = "Ustav Republike Hrvatske",
+             "Zakon" = "Zakoni",
+             "Podzakonski propis" = "Uredbe Vlade i podzakonski propisi",
+             "Pravo EU" = "Ugovori i pravni akti Europske unije",
+             "Međunarodni ugovor" = "Međunarodni ugovori",
+             "Presuda" = "Presude",
+             "Odluka tijela" = "Odluke i obavijesti tijela")
+for (vrsta in names(skupine)) {
+  dio <- izvori[izvori$Vrsta == vrsta, ]
+  if (nrow(dio) == 0) next
+  cat("\n## ", skupine[[vrsta]], " {.unnumbered}\n\n", sep = "")
+  for (akt in unique(dio$Izvor)) {
+    redci <- dio[dio$Izvor == akt, ]
+    odredbe <- vapply(seq_len(nrow(redci)), function(i) {
+      odsjeci <- vapply(strsplit(redci$Odsjeci[i], " ")[[1]], poveznica, "")
+      paste0(redci$Odredba[i], " (", nabroji(odsjeci), ")")
+    }, "")
+    odredbe[1] <- paste0(toupper(substr(odredbe[1], 1, 1)), substr(odredbe[1], 2, nchar(odredbe[1])))
+    stanje <- redci[["Pravna recenzija"]]
+    recenzija <- if (all(stanje == "Čeka")) {
+      "Čeka pravnu recenziju."
+    } else if (all(stanje == "Provjereno")) {
+      "Pravno provjereno."
+    } else {
+      sprintf("Pravno provjereno %d od %d navoda.", sum(stanje == "Provjereno"), length(stanje))
+    }
+    cat("**", sub("\\.$", "", akt), ".** ", nabroji(odredbe), ". ", recenzija, "\n\n", sep = "")
+  }
+}
+```

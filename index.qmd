@@ -8,6 +8,8 @@ Knjigu možete čitati i kao jedan dugi spis, jer se ljudi i slučajevi iz njega
 
 Prije računa pokušajte predvidjeti čiju će odluku pravilo promijeniti. Kad izračunate rezultat, vratite se osobi iz uvodnog slučaja. Možete li joj odgovoriti iz modela ili vam treba podatak o tržištu, odredba ugovora ili obrazloženje suda? Uz izvore u tekstu navedeni su članci, odlomci ili tablice koji pomažu u tom koraku.
 
+Svako napisano poglavlje završava bilješkom za spis. To je zadatak kakav bi pravnik dobio na poslu, upućen osobi iz uvodnog slučaja, s rokom, opsegom od jedne stranice i popisom odredbi na koje se bilješka oslanja. Ako u knjigu ulazite s predmetom iz određene grane prava, počnite [kartom od grane prava do ekonomskog alata](pravo-i-ekonomija.qmd). Svi propisi i presude iz teksta skupljeni su u [popisu pravnih izvora](dodaci/D.qmd), uz oznaku jesu li pravno provjereni.
+
 ::: {.content-visible when-format="html"}
 [Isprobajte slučaj s najamninom](poglavlja/02.qmd#tema-2-2){.btn-knjiga .primarni}
 
