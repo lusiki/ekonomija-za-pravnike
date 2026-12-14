@@ -80,7 +80,9 @@ Kad se propis prepričava prema starijem ili neslužbenom tekstu, to se kaže u 
 
 [Popis pravnih izvora](pravni-izvori.tsv) ima jedan redak za svaku odredbu ili presudu iz teksta. Oznaka upućuje na [registar izvora](izvori.md), a odsjeci na sidra u rukopisu. Broj poglavlja bez odsjeka označava uvodni spis tog poglavlja. Rubrika „Pravna recenzija” prima vrijednosti „Čeka”, „Provjereno” i „Treba ispraviti”. Iz popisa se pri izgradnji knjige sastavlja Dodatak D.
 
-Kad novo poglavlje navede odredbu, dodajte redak. Kad pravni recenzent provjeri navod, upišite stanje, datum i po potrebi napomenu, a tekst poglavlja uskladite s nalazom. Naredba `python3 urednistvo/provjeri-pokrivenost.py` provjerava jesu li oznake poznate, postoje li navedeni odsjeci i je li datum upisan samo uz obavljenu recenziju.
+Kad novo poglavlje navede odredbu, dodajte redak. Kad pravni recenzent provjeri navod, upišite stanje, datum i po potrebi napomenu, a tekst poglavlja uskladite s nalazom. Za poveznicu na početak poglavlja dodajte sidro naslovu i poveznici, npr. `08.qmd#poglavlje-08`. Za popis pravnih izvora koristite `../dodaci/D.qmd#pravni-izvori`. Tako se u PDF-u otvara stranica knjige. Nakon prijeloma provjera kodiranja uz pomoć alata `pdfinfo` traži i zaostale poveznice na lokalne datoteke rukopisa.
+
+Naredba `python3 urednistvo/provjeri-pokrivenost.py` provjerava jesu li oznake poznate, postoje li navedeni odsjeci i je li datum upisan samo uz obavljenu recenziju.
 
 ## Karta prava
 

@@ -1,4 +1,4 @@
-# Kako kredit postane novac na računu
+# Kako kredit postane novac na računu {#poglavlje-14}
 
 Srijeda je, 9. prosinca 2026. U 9 sati banka knjižari iz 4. poglavlja isplaćuje kredit od 900 eura na račun. U 9.05 knjižara tim novcem plaća tiskaru koja ima račun u drugoj banci. U 9.10 na računu knjižare opet je nula. Direktorica pokazuje pravnici izvadak. „Ako novca više nema, kome sada dugujemo onih 900 eura?”
 
@@ -108,7 +108,7 @@ Stope od 7 % i 10 % izabrali smo za račun. Iz njih se ne može prognozirati kol
 
 **Što bilješka mora sadržavati.** U prvom odlomku pokažite tri knjižbe iz tablice i izračunajte preostalu glavnicu nakon kasnije uplate. U drugom objasnite što članak 128. stavak 1. UFEU-a govori o novčanicama i zašto vam za zaključak o vraćanju kredita treba i ugovor. U trećem objasnite zašto multiplikator iz vježbe ne određuje kreditni limit knjižare. Imenujte podatak koji biste tražili od banke.
 
-**Odakle crpite pravo.** Usporedite članak 128. stavak 1. UFEU-a i presudu *Dietrich i Häring* u [Dodatku D](../dodaci/D.qmd). Ograničenja gotovinske naplate javne pristojbe imaju drukčiji činjenični okvir od plaćanja tiskare.
+**Odakle crpite pravo.** Usporedite članak 128. stavak 1. UFEU-a i presudu *Dietrich i Häring* u [Dodatku D](../dodaci/D.qmd#pravni-izvori). Ograničenja gotovinske naplate javne pristojbe imaju drukčiji činjenični okvir od plaćanja tiskare.
 
 **Što još ne znamo.** Izdvojili smo glavnicu, a cijenu financiranja ostavili po strani. U 15. poglavlju direktorica donosi još dva ugovora. Samo se jedan od njih mijenja nakon rasta tržišne stope.
 

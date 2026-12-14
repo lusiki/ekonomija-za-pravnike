@@ -1,4 +1,4 @@
-# Tko plaća tvornički dim?
+# Tko plaća tvornički dim? {#poglavlje-07}
 
 Četvrtak je, 10. prosinca 2026. Poslije probe zbora tri stanarke pokazuju pravnici fotografije svojih prozora. Prozore su oprale u ponedjeljak. U četvrtak je na njima opet čađa. Tvornica preko puta ima dopuštenje za rad. Voditelj pogona tvrdi da bi zbog ugradnje filtra morao povisiti cijenu proizvoda.
 
@@ -77,7 +77,7 @@ Prodavatelj zna koje je kvarove imao automobil koji prodaje. U našem primjeru p
 
 **Što bilješka mora sadržavati.** U prvom odlomku pokažite zajedničku korist i najveći trošak dogovaranja pri kojem se ugradnja još isplati. U drugom navedite kako dopuštenje za rad mijenja moguće zahtjeve. U trećem odvojite pretpostavku o učinku filtra od onoga što dokazuju fotografije. Navedite koji biste nalaz naručili.
 
-**Odakle crpite pravo.** U [Dodatku D](../dodaci/D.qmd) otvorite članak 110. stavke 1. do 3. Zakona o vlasništvu i drugim stvarnim pravima. Usporedite ulogu dopuštenja u predmetu *ČEZ* i granice te usporedbe.
+**Odakle crpite pravo.** U [Dodatku D](../dodaci/D.qmd#pravni-izvori) otvorite članak 110. stavke 1. do 3. Zakona o vlasništvu i drugim stvarnim pravima. Usporedite ulogu dopuštenja u predmetu *ČEZ* i granice te usporedbe.
 
 **Što još ne znamo.** Kad poduzeće za filtar mora posuditi novac, moguća je i skrivena informacija o njegovoj sposobnosti otplate. U idućem poglavlju ulagačica odlučuje hoće li poduzeću posuditi novac ili postati dioničarka.
 

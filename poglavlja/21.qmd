@@ -1,4 +1,4 @@
-# Hrvatska, EU i SAD u brojkama
+# Hrvatska, EU i SAD u brojkama {#poglavlje-21}
 
 Petak je, 18. prosinca 2026. Uvoznik je iz arhive izvukao dva cjenika i tri naslova iz novina. Prvi govori o brzom oporavku Hrvatske, drugi o poskupljenjima nakon prelaska na euro, a treći o padu duga. „Mogu li sva tri staviti u izvještaj vlasnicima?” Pravnica počinje od datuma. Jedan je broj objavljen prije nego što je godina na koju se odnosi uopće završila.
 
@@ -87,7 +87,7 @@ Usporedite dvije završene godine iz iste statističke objave. Iznosi su u milij
 
 **Što bilješka mora sadržavati.** U prvom odlomku usporedite rast s razinom i dug u eurima s njegovim udjelom. U drugom odvojite odluku o uvođenju eura od procjene njezina učinka na cijene. U trećem preoblikujte svaku tvrdnju tako da je podatak podupire i zapišite što biste još morali provjeriti. Za prvu provjerite i [stvarnu individualnu potrošnju po stanovniku](https://ec.europa.eu/eurostat/en/web/purchasing-power-parities/information-data).
 
-**Odakle crpite pravo.** Za euro otvorite članak 1. Odluke Vijeća (EU) 2022/1211 u [Dodatku D](../dodaci/D.qmd). Vratite se [preporuci o neto rashodima](17.qmd#tema-17-2) prije nego što je upotrijebite kao dokaz o dugu.
+**Odakle crpite pravo.** Za euro otvorite članak 1. Odluke Vijeća (EU) 2022/1211 u [Dodatku D](../dodaci/D.qmd#pravni-izvori). Vratite se [preporuci o neto rashodima](17.qmd#tema-17-2) prije nego što je upotrijebite kao dokaz o dugu.
 
 **Što još ne znamo.** Iz stope rasta zemlje ne znamo može li Ana iz 2. poglavlja danas naći stan za 400 eura. Otvorite njezin spis još jednom. Sad uz podatak o plaći i indeksu cijena možete zatražiti i broj raspoloživih stanova te pravilo po kojem se stan dodjeljuje. Koji od tih dokaza nedostaje u prvom odgovoru koji ste joj napisali?
 

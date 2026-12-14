@@ -1,4 +1,4 @@
-# Tko na kraju plaća carinu?
+# Tko na kraju plaća carinu? {#poglavlje-19}
 
 Srijeda je, 16. prosinca 2026. Uvoznik ima račun za stotinu zaslona iz treće zemlje. Zadržimo trošak od 9.000 eura iz prethodnog poglavlja. Posrednik u poruci pita treba li robu razvrstati kao računalne monitore. Voditelj prodaje već je školama ponudio cijenu od 110 eura po komadu.
 
@@ -50,7 +50,7 @@ Za našeg uvoznika tražite tehnički list. Nemojte mu prepisati tarifnu oznaku 
 
 **Što bilješka mora sadržavati.** U prvom odlomku izračunajte iznos po zaslonu uz obje prodajne cijene. U drugom utvrdite tko može biti carinski dužnik. U trećem odvojite pretpostavljenu stopu od stvarne i navedite što još trebate za razvrstavanje robe i procjenu pada prodaje.
 
-**Odakle crpite pravo.** Otvorite članke 70. i 77. Carinskog zakonika Unije i predmet *Kamino* u [Dodatku D](../dodaci/D.qmd).
+**Odakle crpite pravo.** Otvorite članke 70. i 77. Carinskog zakonika Unije i predmet *Kamino* u [Dodatku D](../dodaci/D.qmd#pravni-izvori).
 
 **Što još ne znamo.** Uvoznik je dobio i ponudu iz Italije u eurima. Usporedit ćemo što duguje zajedničkoj valuti, a što pravilima unutarnjeg tržišta.
 

@@ -1,4 +1,4 @@
-# Most danas, porezi sutra?
+# Most danas, porezi sutra? {#poglavlje-16}
 
 Petak je, 11. prosinca 2026. Vijećnica se vraća iz obilaska škole. Od autobusne postaje do škole djeca obilaze potok, iako se s postaje vidi školsko dvorište. Grad ima ponudu za most od četiri milijuna eura. Jedan vijećnik predlaže da se izdatak pokrije odmah iz poreznih prihoda. Drugi bi posudio novac. „Ako zajam vraćamo deset godina, hoćemo li i trošak gradnje rasporediti na deset godina?”
 
@@ -101,7 +101,7 @@ Obitelj uz potok ove bi godine platila 100 eura manje poreza. Za godinu dana pla
 
 **Što bilješka mora sadržavati.** U prvom odlomku uskladite manjak, bruto izdanje, promjenu novca i završni dug. U drugom razvrstajte radove, kamate i glavnicu po računima proračuna. U trećem navedite pod kojim bi uvjetima obitelj uštedjela cijelu poreznu olakšicu i koji podatak o kućanstvima nedostaje. Označite koje pitanje o dopuštenosti zaduživanja ostaje otvoreno.
 
-**Odakle crpite pravo.** Za razvrstavanje otvorite članke 16., 29. i 30. Zakona o proračunu u [Dodatku D](../dodaci/D.qmd). Predmet *Pringle* objašnjava položaj države primateljice pomoći. Ovlast grada za zaduživanje tražite u hrvatskom pravu.
+**Odakle crpite pravo.** Za razvrstavanje otvorite članke 16., 29. i 30. Zakona o proračunu u [Dodatku D](../dodaci/D.qmd#pravni-izvori). Predmet *Pringle* objašnjava položaj države primateljice pomoći. Ovlast grada za zaduživanje tražite u hrvatskom pravu.
 
 **Što još ne znamo.** Račun se slaže i kad za zajam nedostaje suglasnost. U 17. poglavlju pravnica odvaja gradsku odluku o mostu od prijedloga državnog proračuna koji joj je vijećnica priložila.
 

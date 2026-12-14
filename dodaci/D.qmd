@@ -1,4 +1,4 @@
-# Popis pravnih izvora
+# Popis pravnih izvora {#pravni-izvori}
 
 ```{r}
 #| include: false
@@ -22,7 +22,7 @@ poveznica <- function(oznaka) {
   dijelovi <- strsplit(oznaka, ".", fixed = TRUE)[[1]]
   datoteka <- sprintf("../poglavlja/%02d.qmd", as.integer(dijelovi[1]))
   if (length(dijelovi) == 1) {
-    sprintf("[%s. poglavlje](%s)", dijelovi[1], datoteka)
+    sprintf("[%s. poglavlje](%s#poglavlje-%02d)", dijelovi[1], datoteka, as.integer(dijelovi[1]))
   } else {
     sprintf("[%s](%s#tema-%s-%s)", oznaka, datoteka, dijelovi[1], dijelovi[2])
   }

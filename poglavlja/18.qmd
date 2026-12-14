@@ -1,4 +1,4 @@
-# Račun u dolarima, prihod u eurima
+# Račun u dolarima, prihod u eurima {#poglavlje-18}
 
 Utorak je, 15. prosinca 2026. Uvoznik je ugovorio kupnju stotinu zaslona za 10.000 dolara s plaćanjem za mjesec dana. Škole kojima će ih isporučiti plaćaju u eurima. Na dan narudžbe jedan dolar stoji 0,90 eura. Za nabavu je odvojio 9.000 eura. U ponudi banke broj uz tečaj izgleda drukčije. Ondje piše koliko se dolara dobije za jedan euro.
 
@@ -54,7 +54,7 @@ Ako središnja banka želi spriječiti slabljenje domaće valute, može bankama 
 
 **Što bilješka mora sadržavati.** U prvom odlomku pokažite iznos računa u eurima uz dva tečaja. U drugom navedite koje biste ugovorne podatke provjerili i objasnite doseg potrošačkog predmeta. U trećem usporedite dva ishoda terminske kupnje i zatražite podatak o valuti prihoda i mogućnosti otkaza.
 
-**Odakle crpite pravo.** U [Dodatku D](../dodaci/D.qmd) pronađite predmet *Kásler* i članak 4. stavak 2. Direktive 93/13/EEZ. Za sam obračun krenite od ugovora i tečajne liste na koju upućuje.
+**Odakle crpite pravo.** U [Dodatku D](../dodaci/D.qmd#pravni-izvori) pronađite predmet *Kásler* i članak 4. stavak 2. Direktive 93/13/EEZ. Za sam obračun krenite od ugovora i tečajne liste na koju upućuje.
 
 **Što još ne znamo.** U idućem poglavlju vratit ćemo tečaj na 0,90 eura za dolar i zadržati istu pošiljku. Trošak će se ovaj put promijeniti na carini.
 

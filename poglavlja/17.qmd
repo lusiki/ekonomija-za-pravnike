@@ -1,4 +1,4 @@
-# Koliko se država smije zadužiti?
+# Koliko se država smije zadužiti? {#poglavlje-17}
 
 Ponedjeljak je, 14. prosinca 2026. Uz prijedlog gradskog zajma za most vijećnica šalje pravnici članak o dugu Hrvatske. Podcrtala je da je dug ispod 60 % BDP-a. Na poleđini je pitanje može li gradonačelnik zato sutra potpisati ugovor.
 
@@ -69,7 +69,7 @@ Sud je razlikovao izostanak potrebne većine od donošenja akta s pravnim učinc
 
 **Što bilješka mora sadržavati.** U prvom odlomku pokažite oba izračuna godišnjeg opterećenja. U drugom navedite tko odlučuje, tko daje suglasnost i tko sklapa ugovor. U trećem objasnite čiji je dug u novinskom izresku i zatražite ispravu koja bi mogla promijeniti izbor primjenjivog pravila.
 
-**Odakle crpite pravo.** Za grad otvorite članke 120. do 123. Zakona o proračunu. Za usporedbu s državom pogledajte članak 91. Ustava i članak 105. Zakona o proračunu. Za izrezak o općoj državi služite se člankom 126. UFEU-a i Protokolom br. 12 u [Dodatku D](../dodaci/D.qmd).
+**Odakle crpite pravo.** Za grad otvorite članke 120. do 123. Zakona o proračunu. Za usporedbu s državom pogledajte članak 91. Ustava i članak 105. Zakona o proračunu. Za izrezak o općoj državi služite se člankom 126. UFEU-a i Protokolom br. 12 u [Dodatku D](../dodaci/D.qmd#pravni-izvori).
 
 **Što još ne znamo.** Cijeli račun vodili smo u eurima. Uvozniku u idućem spisu obveza je iskazana u dolarima. Iznos na njegovu računu ostaje isti dok se trošak u eurima mijenja.
 

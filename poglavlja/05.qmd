@@ -1,4 +1,4 @@
-# Jedan grad, dva vodovoda?
+# Jedan grad, dva vodovoda? {#poglavlje-05}
 
 Gradsko vijeće koje je u 1. poglavlju dijelilo paviljone stare vojarne dobilo je nekoliko tjedana poslije neobičan dopis. Privatno poduzeće nudi da u istim ulicama položi vlastite vodovodne cijevi i kućanstvima prodaje vodu jeftinije od gradskog vodovoda. Vijećnica koja dopis iznosi na sjednici kaže da je konkurencija uvijek dobra za kupce. Pročelnica pravne službe, ista koja vam je dala spis o vojarni, postavlja dva pitanja. Smije li grad to dopustiti? I bi li voda doista bila jeftinija? Na prvo pitanje odgovara propis. Na drugo ne možete odgovoriti dok ne znate kako se troškovi vodovoda mijenjaju kad kroz istu mrežu poteče više vode.
 
@@ -352,7 +352,7 @@ Sud je presudom od 24. srpnja 2003. odredio kada naknada za obavljanje javne usl
 
 **Što bilješka mora sadržavati.** U prvom odlomku objasnite zašto druga vodovodna mreža u istim ulicama ne bi vodu pojeftinila i potkrijepite to računom prosječnog troška. U drugom navedite propis koji određuje koliko isporučitelja smije biti na uslužnom području i tko nadzire cijenu. U trećem odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju zakona i od onoga za što vam nedostaje podatak, primjerice stvarni trošak mreže u vašem gradu.
 
-**Odakle crpite pravo.** Članak 8. stavak 1. Zakona o vodnim uslugama o jednom javnom isporučitelju na uslužnom području, članci 42., 43. i 45. o cijeni vodnih usluga i odluci o njoj te članak 67. o nadzoru Vijeća za vodne usluge. Sve su odredbe upisane u [popis pravnih izvora](../dodaci/D.qmd), gdje piše i jesu li pravno provjerene. Prije nego što se na njih pozovete, otvorite važeći tekst.
+**Odakle crpite pravo.** Članak 8. stavak 1. Zakona o vodnim uslugama o jednom javnom isporučitelju na uslužnom području, članci 42., 43. i 45. o cijeni vodnih usluga i odluci o njoj te članak 67. o nadzoru Vijeća za vodne usluge. Sve su odredbe upisane u [popis pravnih izvora](../dodaci/D.qmd#pravni-izvori), gdje piše i jesu li pravno provjerene. Prije nego što se na njih pozovete, otvorite važeći tekst.
 
 **Što još ne znamo.** U ovom poglavlju gledali smo poduzeće iznutra, njegove inpute i troškove. Nismo pitali koliko kupaca i suparnika ima. Vodovod nema nijednog suparnika, a pekara u velikom gradu ima desetke. Kako broj suparnika određuje cijenu koju poduzeće može naplatiti i kad pravo mora intervenirati, pitanje je 6. poglavlja, koje počinje dvjema benzinskim postajama s istom cijenom.
 

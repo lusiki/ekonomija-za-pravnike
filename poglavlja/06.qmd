@@ -1,4 +1,4 @@
-# Ista cijena na dvije benzinske postaje
+# Ista cijena na dvije benzinske postaje {#poglavlje-06}
 
 Utorak je, 27. listopada 2026. Na dvjema benzinskim postajama na istom raskrižju litra benzina stoji 1,69 eura. Vozač koji to fotografira i pošalje Agenciji za zaštitu tržišnog natjecanja (AZTN) pita jednostavno pitanje. Jesu li se vlasnici postaja dogovorili? Istražiteljica koja otvara spis mora razmotriti barem tri objašnjenja. Oba su poduzeća mogla reagirati na isti trošak nafte. Cijenu je mogla odrediti Vlada. Ili su se konkurenti zaista dogovorili. Prvo objašnjenje je ekonomija, drugo je propis, a samo treće je povreda prava. Ovo poglavlje daje alat da ih razlikujete.
 
@@ -239,7 +239,7 @@ To je isti pomak koji smo vidjeli kod HERA-e i HAKOM-a. Kad je tržišna moć tr
 
 **Što bilješka mora sadržavati.** U prvom odlomku objasnite zašto ista cijena na dvije postaje 27. listopada 2026. ne upućuje na dogovor. U drugom navedite što bi se moralo promijeniti da biste predložili prijavu AZTN-u, primjerice kako bi se cijene kretale kad uredba više ne bi vrijedila, i zašto prema presudi *Wood Pulp* paralelno ponašanje samo po sebi nije dokaz usklađenog djelovanja. U trećem odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju propisa i onoga za što vam još nedostaje podatak.
 
-**Odakle crpite pravo.** Članak 9. stavak 2. Zakona o tržištu nafte i naftnih derivata i uredba o najvišim maloprodajnim cijenama koja je vrijedila 27. listopada 2026., članak 101. UFEU-a i članak 8. Zakona o zaštiti tržišnog natjecanja o zabranjenim sporazumima i usklađenom djelovanju te presuda Suda Europske unije u predmetu *Wood Pulp* (C-89/85). Sve su odredbe upisane u [popis pravnih izvora](../dodaci/D.qmd), gdje piše i jesu li pravno provjerene. Prije nego što se na njih pozovete, otvorite važeći tekst.
+**Odakle crpite pravo.** Članak 9. stavak 2. Zakona o tržištu nafte i naftnih derivata i uredba o najvišim maloprodajnim cijenama koja je vrijedila 27. listopada 2026., članak 101. UFEU-a i članak 8. Zakona o zaštiti tržišnog natjecanja o zabranjenim sporazumima i usklađenom djelovanju te presuda Suda Europske unije u predmetu *Wood Pulp* (C-89/85). Sve su odredbe upisane u [popis pravnih izvora](../dodaci/D.qmd#pravni-izvori), gdje piše i jesu li pravno provjerene. Prije nego što se na njih pozovete, otvorite važeći tekst.
 
 **Što još ne znamo.** U svim slučajevima iz ovog poglavlja trošak loše cijene snose kupci, dakle oni koji sudjeluju u razmjeni. Što ako trošak snosi netko tko u razmjeni uopće ne sudjeluje, poput susjeda tvornice koja dimi? Tim spisom počinje 7. poglavlje.
 

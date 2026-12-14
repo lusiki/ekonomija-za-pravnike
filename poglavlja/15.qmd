@@ -1,4 +1,4 @@
-# Jedna odluka o kamatama, dva kredita
+# Jedna odluka o kamatama, dva kredita {#poglavlje-15}
 
 Četvrtak je, 10. prosinca 2026. Direktorica knjižare i vlasnica tiskare dolaze u ured s ugovorima o ranijim poslovnim kreditima. Svaka još duguje 10.000 eura. Nakon vijesti o rastu kamata obje su u plan za siječanj unijele dodatnih 50 eura. Pravnica zaokruži riječi „na prvi dan polugodišta”. Što se događa ako objavljena tržišna stopa poraste drugog dana?
 
@@ -77,7 +77,7 @@ Prema članku 21. Zakona o obveznim odnosima dužnik duguje ugovoreni broj novč
 
 **Što bilješka mora sadržavati.** U prvom odlomku pokažite iznos kamate uz oba moguća datuma promjene. U drugom odvojite nadležnost za monetarnu politiku od pravila o novčanim obvezama. U trećem objasnite zašto za točan iznos još trebate ugovoreni pokazatelj i njegovo očitanje. Recite komu se promijenila kupovna moć i kad uplata ostane ista.
 
-**Odakle crpite pravo.** Za cilj i neovisnost otvorite članke 127. i 130. UFEU-a. Za nominalni iznos, indeksaciju i zakašnjenje usporedite članke 21., 23. i 29. Zakona o obveznim odnosima u [Dodatku D](../dodaci/D.qmd).
+**Odakle crpite pravo.** Za cilj i neovisnost otvorite članke 127. i 130. UFEU-a. Za nominalni iznos, indeksaciju i zakašnjenje usporedite članke 21., 23. i 29. Zakona o obveznim odnosima u [Dodatku D](../dodaci/D.qmd#pravni-izvori).
 
 **Što još ne znamo.** Kad se grad zaduži za most, i njemu je važna kamata. Vijećnicu zanima nešto više. Tko će platiti gradnju ako grad sada odgodi naplatu poreza?
 

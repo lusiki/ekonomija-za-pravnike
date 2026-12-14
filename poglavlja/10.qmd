@@ -1,4 +1,4 @@
-# Kamo stiže novac za obnovu škole?
+# Kamo stiže novac za obnovu škole? {#poglavlje-10}
 
 Ponedjeljak je, 7. prosinca 2026. Grad iz 1. poglavlja razmatra dogradnju još jedne učionice. Pred pročelnicom je ponuda na 100.000 eura. Na sjednici čuje dva različita odgovora o učinku tog posla. Izvođač tvrdi da će u zemlji nastati barem 100.000 eura nove proizvodnje jer će radnici odmah trošiti svoje plaće. Vijećnica na posljednjoj stranici ponude vidi uvoznu opremu.
 
@@ -100,7 +100,7 @@ Uz $c=0{,}5$ multiplikator iznosi dva. Od 80.000 eura početne domaće narudžbe
 
 **Što bilješka mora sadržavati.** U prvom odlomku pokažite iznos domaće proizvodnje u prva tri kruga uz obje cijene uvozne opreme. U drugom obrazložite kako se dogradnja razlikuje od tekućeg održavanja. U trećem objasnite što proizlazi iz računa, a što ovisi o pretpostavci da druga gradilišta neće ostati bez radnika. Zatražite jedan dokaz za tu pretpostavku.
 
-**Odakle crpite pravo.** Za razvrstavanje dogradnje otvorite Prilog A Uredbi (EU) br. 549/2013, točke 3.124. i 3.125. U [Dodatku D](../dodaci/D.qmd) pronađite i predmet *Humbel* te objasnite zašto sam po sebi ne određuje vrijednost učionice.
+**Odakle crpite pravo.** Za razvrstavanje dogradnje otvorite Prilog A Uredbi (EU) br. 549/2013, točke 3.124. i 3.125. U [Dodatku D](../dodaci/D.qmd#pravni-izvori) pronađite i predmet *Humbel* te objasnite zašto sam po sebi ne određuje vrijednost učionice.
 
 **Što još ne znamo.** Držali smo kamatu stalnom. Poduzetnica koja bi istu ekipu angažirala za novi pogon sada pita po kojoj će cijeni moći dobiti kredit. S njom ulazimo u 11. poglavlje.
 

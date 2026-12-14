@@ -27,7 +27,11 @@
   // Dodatak dolazi kao „Dodatak A — Naslov”, pa ga pretvaramo u oblik poglavlja.
   const h1 = header?.querySelector("h1.title");
   const dod = h1 && !h1.querySelector(".chapter-number") && h1.textContent.trim().match(/^Dodatak ([A-Z]) — (.+)$/);
-  if (dod) h1.innerHTML = `<span class="chapter-number">${dod[1]}</span>&nbsp; <span class="chapter-title">${dod[2]}</span>`;
+  if (dod) {
+    // Sačuvaj sidro za poveznice iz poglavlja i karte prava.
+    const naslov = h1.querySelector(".quarto-section-identifier") || h1;
+    naslov.innerHTML = `<span class="chapter-number">${dod[1]}</span>&nbsp; <span class="chapter-title">${dod[2]}</span>`;
+  }
   const broj = header?.querySelector("h1 .chapter-number")?.textContent.trim();
 
   // Otvaranje poglavlja (broj) ili dodatka (slovo).

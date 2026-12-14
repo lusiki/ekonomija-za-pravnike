@@ -1,4 +1,4 @@
-# Sudnica ili škola?
+# Sudnica ili škola? {#poglavlje-01}
 
 Četvrtak je, 3. prosinca 2026. Gradsko vijeće sutra raspravlja nacrt proračuna za 2027. godinu, a vi ste pravnica u gradskoj upravi kojoj je pročelnica na stol stavila jedan spis. Grad je prije nekoliko godina od države dobio staru vojarnu s pet paviljona. Zgrade stoje prazne. Osnovna škola u susjedstvu radi u dvije smjene, pa djeca naizmjence dolaze ujutro i poslijepodne. Općinski sud u istom gradu ima premalo raspravnih dvorana, i stranke na prvo ročište čekaju više od godinu dana. Ministarstvo pravosuđa pita bi li grad dio vojarne prepustio za nove sudnice.
 
@@ -239,7 +239,7 @@ Treća je **zaboravljeni ceteris paribus**. Model kaže da kupci pri višoj cije
 
 **Što bilješka mora sadržavati.** U prvom odlomku objasnite zašto bilješka na margini proračuna nije točna i koliki je oportunitetni trošak školskog rješenja kad se uračuna vrijednost vojarne. U drugom pokažite da nacrt proračuna leži ispod granice proizvodnih mogućnosti i predložite raspodjelu paviljona koja sudu daje isto, a školi više. Navedite koji paviljoni idu kome. U trećem odlomku navedite tko o vojarni odlučuje i prema kojim odredbama te kako bi trajanje zakupa utjecalo na odluku ministarstva da uloži u opremu. U cijeloj bilješci odvojite pozitivne tvrdnje, za koje imate račun ili podatak, od izbora između suda i škole, koji ostavljate vijeću.
 
-**Odakle crpite pravo.** Članak 391. Zakona o vlasništvu i drugim stvarnim pravima o otuđenju gradskih nekretnina, članak 48. Zakona o lokalnoj i područnoj (regionalnoj) samoupravi o tome odlučuje li gradonačelnik ili vijeće i članak 49. Ustava o gospodarskom ustroju. Presuda *Seydaland* iz okvira u 1.1 pokazuje kako sud mjeri tržišnu vrijednost javne imovine koju vlasnik ustupa. Sve su odredbe upisane u [popis pravnih izvora](../dodaci/D.qmd), gdje piše i jesu li pravno provjerene. Prije nego što se na njih pozovete, otvorite važeći tekst.
+**Odakle crpite pravo.** Članak 391. Zakona o vlasništvu i drugim stvarnim pravima o otuđenju gradskih nekretnina, članak 48. Zakona o lokalnoj i područnoj (regionalnoj) samoupravi o tome odlučuje li gradonačelnik ili vijeće i članak 49. Ustava o gospodarskom ustroju. Presuda *Seydaland* iz okvira u 1.1 pokazuje kako sud mjeri tržišnu vrijednost javne imovine koju vlasnik ustupa. Sve su odredbe upisane u [popis pravnih izvora](../dodaci/D.qmd#pravni-izvori), gdje piše i jesu li pravno provjerene. Prije nego što se na njih pozovete, otvorite važeći tekst.
 
 **Što još ne znamo.** Vojarna je imala vlasnika koji je odlučivao, i cijena u spisu nije igrala glavnu ulogu. Na većini tržišta nitko ne odlučuje sam. Tisuće kupaca i prodavatelja bira svaki za sebe, a cijena se oblikuje iz njihovih izbora. Kako se to događa i što se dogodi kad propis pokuša cijenu odrediti umjesto njih, pokazuje 2. poglavlje. Počinje istog tjedna, s mladom pravnicom koja za 400 eura traži stan u Zagrebu.
 

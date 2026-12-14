@@ -1,4 +1,4 @@
-# Kad novi pogon može pričekati
+# Kad novi pogon može pričekati {#poglavlje-11}
 
 Utorak je, 8. prosinca 2026. Poduzetnica koja gradu isporučuje prozore za školu dobila je i drugu veliku narudžbu. Za novi pogon treba 100.000 eura. Ponuda banke vrijedi do petka. Njezin suradnik predlaže da pričekaju sljedeću odluku o kamatama. Smije li ministar zbog školskih radova naložiti središnjoj banci da osigura jeftinije kredite? I bi li niža kamatna stopa uopće bila dovoljna da se ulaganje isplati?
 
@@ -82,7 +82,7 @@ Kad središnja banka određuje kratkoročnu stopu i osigurava potrebnu likvidnos
 
 **Što bilješka mora sadržavati.** U prvom odlomku pokažite ostatak nakon otplate pri obje stope. U drugom objasnite doseg članka 130. U trećem navedite koja pretpostavka o ponudi novca stoji iza izračuna od 6 % i koju biste obvezu banke potražili u ponudi prije nego što tu stopu primijenite na poduzeće.
 
-**Odakle crpite pravo.** Članak 130. UFEU-a naći ćete u [Dodatku D](../dodaci/D.qmd). Usporedite ga s odlukom ESB-a u okviru.
+**Odakle crpite pravo.** Članak 130. UFEU-a naći ćete u [Dodatku D](../dodaci/D.qmd#pravni-izvori). Usporedite ga s odlukom ESB-a u okviru.
 
 **Što još ne znamo.** Kad pogon ipak otvori vrata, trebaju mu radnici. U sljedećem spisu drugi pogon, onaj za preradu voća, mora dogovoriti plaće za iduću godinu.
 

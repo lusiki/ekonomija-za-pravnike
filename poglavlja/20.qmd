@@ -1,4 +1,4 @@
-# Jedan euro, različita gospodarstva
+# Jedan euro, različita gospodarstva {#poglavlje-20}
 
 Četvrtak je, 17. prosinca 2026. Uvoznik je za istu pošiljku dobio dvije ponude. Talijanski dobavljač traži 9.000 eura. Drugi traži 10.000 dolara s plaćanjem za mjesec dana. Uvoznik otvara staru mapu iz 2022. Tada je i za plaćanje u Italiji morao preračunavati cijenu u kune.
 
@@ -60,7 +60,7 @@ Zamislite da je pravnica došla samo radi jednog ugovora, a zatim da iz stalnog 
 
 **Što bilješka mora sadržavati.** U prvom odlomku pokažite razmak do obje referentne stope i promjenu omjera duga. U drugom izdvojite tri datuma u postupku i pravilo koje se odnosi na robu. U trećem objasnite zašto podatak o kasnijoj inflaciji ne daje odgovor o ispunjenju kriterija ni o učinku uvođenja eura na cijene. Napišite kakva bi usporedba bila potrebna.
 
-**Odakle crpite pravo.** U [Dodatku D](../dodaci/D.qmd) pronađite članke 34., 126. i 140. UFEU-a, Protokole br. 12 i 13 te članak 1. Odluke Vijeća (EU) 2022/1211.
+**Odakle crpite pravo.** U [Dodatku D](../dodaci/D.qmd#pravni-izvori) pronađite članke 34., 126. i 140. UFEU-a, Protokole br. 12 i 13 te članak 1. Odluke Vijeća (EU) 2022/1211.
 
 **Što još ne znamo.** Uvoznik je sačuvao cijene iz prosinca i siječnja. U 21. poglavlju usporedit će vlastiti račun s procjenom što bi se dogodilo s cijenama u Hrvatskoj da se valuta nije promijenila.
 

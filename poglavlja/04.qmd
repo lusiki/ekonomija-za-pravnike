@@ -1,4 +1,4 @@
-# Knjiga za koju bismo platili više
+# Knjiga za koju bismo platili više {#poglavlje-04}
 
 Utorak je, 8. prosinca 2026. Petra je studentica prve godine prava i na oglasnoj ploči fakulteta pronalazi rabljeni primjerak udžbenika iz rimskog prava. Prodavač traži 20 eura. Petra bi, da mora, dala i 30, jer joj je ispit za dva mjeseca, a primjerak u knjižnici stalno je posuđen. Plaća 20 eura i odlazi zadovoljna. Prodavač odlazi jednako zadovoljan, jer mu knjiga više ne treba. Nitko nikoga nije prevario, a obje strane misle da su dobro prošle.
 
@@ -408,7 +408,7 @@ Ta tvrdnja ima dvije ograde koje pravnik mora znati izgovoriti, i uz njih jedan 
 
 **Što bilješka mora sadržavati.** U prvom odlomku objasnite razliku između prekomjerne cijene koju su studenti platili i probitka studenata koji udžbenik zbog više cijene nisu kupili te izračunajte oba iznosa na brojevima iz 4.3. U drugom odlomku navedite odredbe Zakona o postupcima naknade štete zbog povreda prava tržišnog natjecanja na koje biste se pozvali i što vam predmnjeva iz članka 5. stavka 3. olakšava, a što ne rješava. U trećem recite koji vam podatak o stvarnom tržištu nedostaje da biste procijenili cijenu koja bi se plaćala bez kartela. U cijeloj bilješci odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju propisa.
 
-**Odakle crpite pravo.** Članak 3. točka 21. i članak 5. stavci 1. i 3. Zakona o postupcima naknade štete zbog povreda prava tržišnog natjecanja te članci 1046. i 1089. Zakona o obveznim odnosima o običnoj šteti i izmakloj koristi. Presuda *Manfredi* iz okvira u 4.3 potvrđuje da naknadu može tražiti svatko tko dokaže uzročnu vezu između štete i zabranjenog sporazuma. Sve su odredbe upisane u [popis pravnih izvora](../dodaci/D.qmd), gdje piše i jesu li pravno provjerene. Prije nego što se na njih pozovete, otvorite važeći tekst.
+**Odakle crpite pravo.** Članak 3. točka 21. i članak 5. stavci 1. i 3. Zakona o postupcima naknade štete zbog povreda prava tržišnog natjecanja te članci 1046. i 1089. Zakona o obveznim odnosima o običnoj šteti i izmakloj koristi. Presuda *Manfredi* iz okvira u 4.3 potvrđuje da naknadu može tražiti svatko tko dokaže uzročnu vezu između štete i zabranjenog sporazuma. Sve su odredbe upisane u [popis pravnih izvora](../dodaci/D.qmd#pravni-izvori), gdje piše i jesu li pravno provjerene. Prije nego što se na njih pozovete, otvorite važeći tekst.
 
 **Što još ne znamo.** U ovom poglavlju trošak knjižare i krojačica bio je zadan, 12 eura po primjerku i od 500 do 900 eura po haljini. Odakle ti brojevi? Zašto bi četvrtoj krojačici haljina stajala više nego prvoj i zašto bi trošak dodatnog primjerka rastao s količinom? Odgovor leži u tome kako se kombiniraju rad, oprema i vrijeme, i daje ga 5. poglavlje. Ono se vraća gradu iz 1. poglavlja, kojem je privatno poduzeće upravo ponudilo drugi vodovod.
 

@@ -1,4 +1,4 @@
-# Ista plaća, skuplja košarica
+# Ista plaća, skuplja košarica {#poglavlje-13}
 
 Utorak je, 8. prosinca 2026. U pogonu za preradu voća pravnica sindikata stavlja na stol ponudu uprave iz 12. poglavlja. Umjesto 1.000 eura mjesečno radnica bi primala 1.040. Jedan član odbora predlaže da potpišu ako će cijene porasti 2 %. Drugi je upravo dobio ponudu dobavljača ambalaže s mnogo višom cijenom.
 
@@ -87,7 +87,7 @@ Za bankovnih panika početkom tridesetih godina prošlog stoljeća povlačenje d
 
 **Što bilješka mora sadržavati.** U prvom odlomku usporedite realnu plaću pri rastu cijena od 2 % i 6 %. U drugom navedite što tražite u tekstu kolektivnog ugovora. U trećem objasnite koje biste podatke o narudžbama, zalihama i cijeni ambalaže trebali prije zaključka o uzroku poskupljenja.
 
-**Odakle crpite pravo.** Usporedite članak 9. stavak 3. i članak 192. stavak 1. Zakona o radu u [Dodatku D](../dodaci/D.qmd). Za okvir kolektivnih pregovora vratite se predmetu *Albany* u [12.1](12.qmd#tema-12-1).
+**Odakle crpite pravo.** Usporedite članak 9. stavak 3. i članak 192. stavak 1. Zakona o radu u [Dodatku D](../dodaci/D.qmd#pravni-izvori). Za okvir kolektivnih pregovora vratite se predmetu *Albany* u [12.1](12.qmd#tema-12-1).
 
 **Što još ne znamo.** Radnica svoju plaću vidi kao broj na računu. U knjižari iz 14. poglavlja na istom se mjestu iznenada pojavi iznos kredita. Što se tog jutra promijenilo u banci?
 

@@ -1,4 +1,4 @@
-# Dionica ili obveznica?
+# Dionica ili obveznica? {#poglavlje-08}
 
 Četvrtak je, 4. prosinca 2025., godinu dana prije isplate koju ćemo pratiti u idućem poglavlju. Ulagačica ima 9.500 eura. Poduzeće koje želi ugraditi novi filtar nudi joj dionice. Druga je mogućnost obveznica koja za godinu dana donosi jednu ugovorenu isplatu od 10.000 eura. Ulagačici upravo tada treba novac za obnovu poslovnog prostora.
 
@@ -94,7 +94,7 @@ Sud je prema tadašnjim direktivama potvrdio da može. U spisu zato nacrtajte vr
 
 **Što bilješka mora sadržavati.** U prvom odlomku usporedite dvije sadašnje vrijednosti i isplatu na dospijeću. U drugom odvojite prava iz uvjeta izdanja od pravila o povlaštenoj informaciji. U trećem navedite zašto je rizik prisilne prodaje važan za obnovu prostora te koji vam podatak o izdavatelju nedostaje.
 
-**Odakle crpite pravo.** Za hipotetski iznos služe uvjeti izdanja. U [Dodatku D](../dodaci/D.qmd) pronađite članak 7. Uredbe o zlouporabi tržišta i predmet *Geltl*. Za događaj u 2025. otvorite verziju na datum trgovanja prije zaključka o obvezama.
+**Odakle crpite pravo.** Za hipotetski iznos služe uvjeti izdanja. U [Dodatku D](../dodaci/D.qmd#pravni-izvori) pronađite članak 7. Uredbe o zlouporabi tržišta i predmet *Geltl*. Za događaj u 2025. otvorite verziju na datum trgovanja prije zaključka o obvezama.
 
 **Što još ne znamo.** Ulagačica izabire obveznicu i drži je do dospijeća. U petak 4. prosinca 2026. prima svih 10.000 eura. Za obnovu prostora bitno joj je koliko sada koštaju isti radovi.
 

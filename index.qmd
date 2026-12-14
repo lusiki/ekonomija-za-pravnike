@@ -2,17 +2,17 @@
 
 Ana može izdvojiti 400 eura za stan. Ako grad upravo na taj iznos ograniči najamninu, hoće li Ana lakše naći stan? Za odgovor trebamo znati što mogu učiniti i vlasnici i drugi ljudi koji traže stan. U ovoj knjizi pravo i ekonomija susreću se u takvim pitanjima.
 
-Ovo radno izdanje ima 21 poglavlje. Ako imate pred sobom konkretan predmet, počnite [kartom od grane prava do ekonomskog alata](pravo-i-ekonomija.qmd). Ako slijedite priču jedne stranke, izaberite jedan od ovih putova kroz knjigu.
+Ovo radno izdanje ima 21 poglavlje. Ako imate pred sobom konkretan predmet, počnite [kartom od grane prava do ekonomskog alata](pravo-i-ekonomija.qmd#karta-prava). Ako slijedite priču jedne stranke, izaberite jedan od ovih putova kroz knjigu.
 
-**Grad i škola.** U [1. poglavlju](poglavlja/01.qmd) grad bira kako će iskoristiti staru vojarnu. U [10. poglavlju](poglavlja/10.qmd) treba procijeniti koliko domaće proizvodnje donosi dogradnja škole. Kad se pojavi i prijedlog mosta do škole, u [16. poglavlju](poglavlja/16.qmd) računamo koliko novca treba posuditi, a u [17.](poglavlja/17.qmd) provjeravamo tko smije potpisati ugovor.
+**Grad i škola.** U [1. poglavlju](poglavlja/01.qmd#poglavlje-01) grad bira kako će iskoristiti staru vojarnu. U [10. poglavlju](poglavlja/10.qmd#poglavlje-10) treba procijeniti koliko domaće proizvodnje donosi dogradnja škole. Kad se pojavi i prijedlog mosta do škole, u [16. poglavlju](poglavlja/16.qmd#poglavlje-16) računamo koliko novca treba posuditi, a u [17.](poglavlja/17.qmd#poglavlje-17) provjeravamo tko smije potpisati ugovor.
 
-**Štednja, kredit i cijene.** U [8. poglavlju](poglavlja/08.qmd) ulagačica bira između dionice i obveznice. Godinu poslije u [9.](poglavlja/09.qmd) provjerava koliko joj isplata vrijedi. U [14.](poglavlja/14.qmd) pratimo knjižaru koja u pet minuta potroši sav novac od kredita. U [15.](poglavlja/15.qmd) otvaramo ugovor da vidimo kad će se promijeniti kamata.
+**Štednja, kredit i cijene.** U [8. poglavlju](poglavlja/08.qmd#poglavlje-08) ulagačica bira između dionice i obveznice. Godinu poslije u [9.](poglavlja/09.qmd#poglavlje-09) provjerava koliko joj isplata vrijedi. U [14.](poglavlja/14.qmd#poglavlje-14) pratimo knjižaru koja u pet minuta potroši sav novac od kredita. U [15.](poglavlja/15.qmd#poglavlje-15) otvaramo ugovor da vidimo kad će se promijeniti kamata.
 
-**Uvoznik i njegova ponuda.** Krenite od [računa u dolarima](poglavlja/18.qmd), dodajte [carinu](poglavlja/19.qmd) i usporedite ga s [ponudom u eurima](poglavlja/20.qmd). U [posljednjem poglavlju](poglavlja/21.qmd) provjerite što od novinskih naslova o hrvatskom gospodarstvu uvoznik može preuzeti u izvještaj vlasnicima.
+**Uvoznik i njegova ponuda.** Krenite od [računa u dolarima](poglavlja/18.qmd#poglavlje-18), dodajte [carinu](poglavlja/19.qmd#poglavlje-19) i usporedite ga s [ponudom u eurima](poglavlja/20.qmd#poglavlje-20). U [posljednjem poglavlju](poglavlja/21.qmd#poglavlje-21) provjerite što od novinskih naslova o hrvatskom gospodarstvu uvoznik može preuzeti u izvještaj vlasnicima.
 
 Prije računa pokušajte predvidjeti čiju će odluku pravilo promijeniti. Kad izračunate rezultat, vratite se osobi iz uvodnog slučaja. Možete li joj odgovoriti iz modela ili vam treba podatak o tržištu, odredba ugovora ili obrazloženje suda? Uz izvore u tekstu navedeni su članci, odlomci ili tablice koji pomažu u tom koraku.
 
-Svako poglavlje završava bilješkom za spis. To je zadatak kakav bi pravnik dobio na poslu, upućen osobi iz uvodnog slučaja, s rokom, opsegom od jedne stranice i popisom odredbi na koje se bilješka oslanja. Svi propisi i presude iz teksta skupljeni su u [popisu pravnih izvora](dodaci/D.qmd), uz oznaku jesu li pravno provjereni.
+Svako poglavlje završava bilješkom za spis. To je zadatak kakav bi pravnik dobio na poslu, upućen osobi iz uvodnog slučaja, s rokom, opsegom od jedne stranice i popisom odredbi na koje se bilješka oslanja. Svi propisi i presude iz teksta skupljeni su u [popisu pravnih izvora](dodaci/D.qmd#pravni-izvori), uz oznaku jesu li pravno provjereni.
 
 ::: {.content-visible when-format="html"}
 [Isprobajte slučaj s najamninom](poglavlja/02.qmd#tema-2-2){.btn-knjiga .primarni}
