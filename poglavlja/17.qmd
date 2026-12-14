@@ -4,7 +4,7 @@ Ponedjeljak je, 14. prosinca 2026. Uz prijedlog gradskog zajma za most vijećnic
 
 Pravnica otvara tri mape. U prvoj je odluka grada, u drugoj državni proračun, u trećoj statistika opće države. U kojoj se od njih nalazi suglasnost potrebna za potpis? A iz koje bi se moglo saznati raste li teret duga? Krenut ćemo od dužnika i njegove godišnje obveze, zatim pratiti donošenje proračuna i na kraju usporediti hrvatski plan s podacima kojima raspolaže Vijeće Europske unije.
 
-**Što već znate.** U [16. poglavlju](16.qmd#tema-16-2) vijećnica je odvojila trošak mosta od novca posuđenog za njegovu gradnju. U [9. poglavlju](09.qmd#tema-9-1) naučili ste razlikovati godišnji manjak od duga na kraju godine. Prije izbora postotka sada valja odabrati i nazivnik.
+**Što već znate.** [U 16. poglavlju](16.qmd#tema-16-2) vijećnica je odvojila trošak mosta od novca posuđenog za njegovu gradnju. [U 9. poglavlju](09.qmd#tema-9-1) naučili ste razlikovati godišnji manjak od duga na kraju godine. Prije izbora postotka sada valja odabrati i nazivnik.
 
 ```{r}
 #| label: postavke-17

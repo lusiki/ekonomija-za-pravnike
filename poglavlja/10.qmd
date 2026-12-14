@@ -4,7 +4,7 @@ Ponedjeljak je, 7. prosinca 2026. Grad iz 1. poglavlja razmatra dogradnju još j
 
 Kako će se dogradnja razvrstati u nacionalnim računima? Koliko će domaćih narudžbi zaista nastati zbog nje? Za prvo nam treba pravilo o ulaganju. Za drugo ćemo razdvojiti prvi račun od kasnijih kupnji i provjeriti bi li ljudi i strojevi u međuvremenu radili na drugom gradilištu.
 
-**Što već znate.** U [9. poglavlju](09.qmd#tema-9-1) zbroj svih prodaja na putu od pšenice do kruha bio je veći od vrijednosti kruha. Isti se problem javlja ako računu za učionicu pribrojite plaće iz kojih je taj račun sastavljen. U 8. ste poglavlju odvojili kupnju obveznice od kupnje stroja koji se financira tim novcem.
+**Što već znate.** [U 9. poglavlju](09.qmd#tema-9-1) zbroj svih prodaja na putu od pšenice do kruha bio je veći od vrijednosti kruha. Isti se problem javlja ako računu za učionicu pribrojite plaće iz kojih je taj račun sastavljen. U 8. ste poglavlju odvojili kupnju obveznice od kupnje stroja koji se financira tim novcem.
 
 ```{r}
 #| label: postavke-10

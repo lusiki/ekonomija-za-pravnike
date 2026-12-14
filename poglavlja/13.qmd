@@ -74,7 +74,7 @@ ggplot(d, aes(iznos)) +
 **Koliko je slobodnih kapaciteta?** Uzmite gospodarstvo čija je procijenjena održiva proizvodnja 100 milijardi eura u stalnim cijenama. Pri ostvarenih 96 milijardi proizvodni jaz iznosi −4 %. Pri 102 milijarde iznosi +2 %. Privremeni rad prekovremeno pokazuje zašto se potencijalna proizvodnja može premašiti. Ona se procjenjuje. Revizija same procjene promijenit će izračun jaza i bez novog podatka o stvarnoj proizvodnji.
 
 ::: {.callout-note title="Dvije krize u starim novinama"}
-Za bankovnih panika početkom tridesetih godina prošlog stoljeća povlačenje depozita i propadanje banaka otežavali su pristup novcu i kreditima. U krizi hipotekarnih kredita iz [8. poglavlja](08.qmd#tema-8-1) gubitak se prenosio i kroz vrijednosne papire. U oba slučaja pronađite put do našeg pogona. Može li naručiti voće za cijelu sezonu ako mu banka uskrati obrtna sredstva? Može li prodati sok ako i kupci izgube pristup kreditu?
+Za bankovnih panika početkom tridesetih godina prošlog stoljeća povlačenje depozita i propadanje banaka otežavali su pristup novcu i kreditima. U krizi hipotekarnih kredita [iz 8. poglavlja](08.qmd#tema-8-1) gubitak se prenosio i kroz vrijednosne papire. U oba slučaja pronađite put do našeg pogona. Može li naručiti voće za cijelu sezonu ako mu banka uskrati obrtna sredstva? Može li prodati sok ako i kupci izgube pristup kreditu?
 
 [Federal Reserve History, bankovne panike 1930. i 1931.](https://www.federalreservehistory.org/essays/banking-panics-1930-31) · [Financijska kriza i recesija 2007.–2009.](https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath/)
 :::

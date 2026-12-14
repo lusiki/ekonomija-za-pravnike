@@ -4,7 +4,7 @@
 
 Ugovor određuje koji se broj uzima i kada. Zašto se uopće promijenila cijena novca koji banka nudi poduzetnicima? Najprije ćemo slijediti odluku od središnje banke do ugovora. Zatim ćemo pogledati kupnju obveznica i na kraju izmjeriti što vjerovniku nakon naplate ostaje u kupovnoj moći.
 
-**Što već znate.** U [14. poglavlju](14.qmd#tema-14-2) banka A izgubila je pričuve kad je knjižara platila tiskari. Cijena po kojoj ih može nadomjestiti utječe na novu ponudu kredita. Za postojeći ugovor trebat će vam i izračun s indeksom cijena iz [9. poglavlja](09.qmd#tema-9-2).
+**Što već znate.** [U 14. poglavlju](14.qmd#tema-14-2) banka A izgubila je pričuve kad je knjižara platila tiskari. Cijena po kojoj ih može nadomjestiti utječe na novu ponudu kredita. Za postojeći ugovor trebat će vam i izračun s indeksom cijena [iz 9. poglavlja](09.qmd#tema-9-2).
 
 ```{r}
 #| label: postavke-15
@@ -28,7 +28,7 @@ Kad joj treba još 900 eura, direktorica odlazi u poslovnu banku. Kada njezinoj 
 
 **Riješeni primjer.** Označite 1. siječnja kao dan očitanja, a 2. siječnja kao dan promjene referentne stope. Obje dužnice duguju po 150 eura za prvo polugodište. Ako viša stopa ostane do 1. srpnja, tada će se promijeniti obračun za tiskaru. Odvojite datum odluke ESB-a, promjenu ugovorenog pokazatelja i trenutak kad se taj pokazatelj primjenjuje. U anuitetnom kreditu za mjesečnu uplatu trebali biste još preostali rok i raspored otplate glavnice.
 
-**Zašto je to važno u krizi?** Ako istodobno padne prodaja knjiga, direktorica s nepromijenjenom kamatom može imati više teškoća s otplatom od tiskare kojoj je kamata porasla. U [8. poglavlju](08.qmd#tema-8-1) vidjeli ste kako se kašnjenje dužnika odražava na banku. Produljenje roka može smanjiti današnju uplatu, ali i povećati ukupnu kamatu. Usporedite otplatne planove prije nego što zaključite koliko je dužnica uštedjela.
+**Zašto je to važno u krizi?** Ako istodobno padne prodaja knjiga, direktorica s nepromijenjenom kamatom može imati više teškoća s otplatom od tiskare kojoj je kamata porasla. [U 8. poglavlju](08.qmd#tema-8-1) vidjeli ste kako se kašnjenje dužnika odražava na banku. Produljenje roka može smanjiti današnju uplatu, ali i povećati ukupnu kamatu. Usporedite otplatne planove prije nego što zaključite koliko je dužnica uštedjela.
 
 ## Što središnja banka još može učiniti? {#tema-15-2}
 
@@ -69,7 +69,7 @@ Nominalnu stopu označili smo s $i$, inflaciju s $\pi$, a ostvarenu realnu stopu
 
 **Što piše u ugovoru?** Dva poduzeća ugovorila su naknadu od 1.000 eura. U prvom ugovoru iznos je fiksan. U drugome se iznos množi omjerom završne i početne vrijednosti ugovorenog indeksa cijena. Ako indeks poraste sa 100 na 104, prvi vjerovnik prima 1.000 eura, odnosno 961,54 eura početne kupovne moći. Drugi prima 1.040 eura i zadržava početnu kupovnu moć mjerenu tim indeksom.
 
-Prema članku 21. Zakona o obveznim odnosima dužnik duguje ugovoreni broj novčanih jedinica osim kad zakon određuje drukčije. To je **monetarni nominalizam**. Članak 23. dopušta vezanje iznosa obveze u domaćem novcu uz propisno utvrđen indeks cijena. Pronađite u ugovoru naziv indeksa, izdavača i oba razdoblja. Ako je dužnik zakasnio s ispunjenjem novčane obveze, članak 29. stavak 1. otvara zasebno pitanje zateznih kamata. Za valutnu klauzulu trebali biste pročitati ugovoreno pravilo preračunavanja i tečaj, kao u [18. poglavlju](18.qmd#tema-18-1). [Zakon o obveznim odnosima, NN 35/2005](https://narodne-novine.nn.hr/clanci/sluzbeni/2005_03_35_707.html) · [Pročišćeni tekst s izmjenama](https://www.zakon.hr/z/75/zakon-o-obveznim-odnosima)
+Prema članku 21. Zakona o obveznim odnosima dužnik duguje ugovoreni broj novčanih jedinica osim kad zakon određuje drukčije. To je **monetarni nominalizam**. Članak 23. dopušta vezanje iznosa obveze u domaćem novcu uz propisno utvrđen indeks cijena. Pronađite u ugovoru naziv indeksa, izdavača i oba razdoblja. Ako je dužnik zakasnio s ispunjenjem novčane obveze, članak 29. stavak 1. otvara zasebno pitanje zateznih kamata. Za valutnu klauzulu trebali biste pročitati ugovoreno pravilo preračunavanja i tečaj, kao [u 18. poglavlju](18.qmd#tema-18-1). [Zakon o obveznim odnosima, NN 35/2005](https://narodne-novine.nn.hr/clanci/sluzbeni/2005_03_35_707.html) · [Pročišćeni tekst s izmjenama](https://www.zakon.hr/z/75/zakon-o-obveznim-odnosima)
 
 ## Bilješka za spis {.unnumbered}
 
