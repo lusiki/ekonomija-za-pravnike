@@ -1,6 +1,6 @@
 # Kako pisati novo poglavlje
 
-Ova uputa opisuje kako su napisana poglavlja 1, 2, 3, 4, 5, 6, 9 i 12, da bi poglavlje napisano iz novog predavanja pristalo uz njih bez naknadnog povezivanja. Postupak preuzimanja građe iz predavanja opisan je u [obradi predavanja](obrada-predavanja.md), a ovdje je ono što mora vrijediti za gotov tekst. Kad se uputa i napisano poglavlje razilaze, prednost ima uputa, a razliku valja ispraviti u poglavlju.
+Ova uputa opisuje zajednički predložak za 21 poglavlje radnog izdanja. Postupak preuzimanja građe iz predavanja opisan je u [obradi predavanja](obrada-predavanja.md), a ovdje je ono što mora vrijediti za gotov tekst. Kad se uputa i napisano poglavlje razilaze, prednost ima uputa, a razliku valja ispraviti u poglavlju.
 
 ## Pravila koja već vrijede
 
@@ -36,10 +36,11 @@ Tekst teče u odlomcima. Nabrajanje u natuknicama koristi se samo u dodacima i u
 
 ## Osobe, mjesta i vremenska crta
 
-Knjiga se može čitati kao jedan dugi spis. Osobe se vraćaju, a radnja većine poglavlja pada u isti prosinački tjedan 2026. Novo poglavlje treba se uklopiti u tu crtu ili izrijekom reći da počinje kasnije.
+Knjiga se može čitati kao jedan dugi spis. Osobe se vraćaju, a radnja većine poglavlja pada u prosinac 2026. Novo poglavlje treba se uklopiti u tu crtu ili izrijekom označiti promjenu vremena.
 
 | Kada | Poglavlje | Osobe i mjesto | Kamo se vraća |
 |---|---|---|---|
+| četvrtak, 4. prosinca 2025. | 8 | ulagačica odlučuje kako uložiti 9.500 eura | isplata godinu poslije u 9. poglavlju |
 | utorak, 27. listopada 2026. | 6 | vozač koji fotografira dvije benzinske postaje na istom raskrižju s cijenom od 1,69 eura, istražiteljica AZTN-a | ista uredba o gorivu spominje se u 2.2 |
 | četvrtak, 3. prosinca 2026. | 1 | pravnica u gradskoj upravi, pročelnica pravne službe, stara vojarna s pet paviljona, škola u dvije smjene, općinski sud, Ministarstvo pravosuđa | isti grad u 5., 10., 11., 16. i 17. poglavlju |
 | petak, 4. prosinca 2026. | 9 | ulagačica kojoj je dospjela obveznica od 10.000 eura i koja odvjetničkom uredu iznajmljuje prostor za 800 eura mjesečno | ista ulagačica bira u 8. poglavlju |
@@ -47,9 +48,15 @@ Knjiga se može čitati kao jedan dugi spis. Osobe se vraćaju, a radnja većine
 | ponedjeljak, 7. prosinca 2026. | 3 | dvije pekarnice, A i B, na trgu grada od šezdesetak tisuća stanovnika, Marta, Filip i treći kupac iz supermarketa, istražiteljica AZTN-a | Marta i Filip u 4. poglavlju, Studenac/Pemo u 6.5 |
 | utorak, 8. prosinca 2026. | 4 | Petra, studentica prve godine, i rabljeni udžbenik rimskog prava za 20 eura | knjižara i udžbenik u 4.3 i 4.4 |
 | početak prosinca 2026., rok u petak | 12 | pogon za preradu voća s 300 radnika u gradu od dvanaest tisuća stanovnika, pravnica sindikata, kolektivni ugovor koji istječe 31. prosinca | isti kolektivni ugovor u 13. poglavlju |
+| ponedjeljak, 7. prosinca 2026. | 10 | grad naručuje dogradnju škole za 100.000 eura | ulaganje i javni radovi u 11. i 16. poglavlju |
+| utorak, 8. prosinca 2026. | 11 i 13 | dobavljačica prozora razmatra otvaranje pogona, sindikat pregovara o plaćama | dva odvojena spisa iz 10. i 12. poglavlja |
+| srijeda i četvrtak, 9. i 10. prosinca 2026. | 14 i 15 | knjižara plaća tiskaru novcem od kredita, obje provjeravaju kamate na ranije kredite | knjižara iz 4. poglavlja |
+| četvrtak, 10. prosinca 2026. | 7 | stanarke nasuprot tvornici, čađa i rasvjeta na trgu | vanjski učinci i financiranje filtra u 8. poglavlju |
+| petak i ponedjeljak, 11. i 14. prosinca 2026. | 16 i 17 | most do škole za četiri milijuna eura | od manjka do suglasnosti za zaduživanje |
+| od utorka do petka, 15. do 18. prosinca 2026. | 18 do 21 | uvoznik stotinu zaslona | račun u dolarima, carina, euro i izvještaj vlasnicima |
 | nekoliko tjedana nakon 3. prosinca | 5 | isti grad, pročelnica i vijećnica, privatno poduzeće koje nudi drugi vodovod, odvjetnički ured iz primjera troškova | |
 
-Poglavlja koja još nisu napisana već imaju svoje osobe u nacrtu. U 7. poglavlju to su tvornica i njezini susjedi, u 8. ulagačica, u 10. grad koji naručuje obnovu škole, u 13. pregovarači iz 12. poglavlja, u 15. dužnik s kreditom, u 17. grad koji gradi most, a od 18. do 21. hrvatski uvoznik. Putovi slučajeva kroz poglavlja opisani su u tablici „Slučajevi kojima se vrijedi vratiti” u [obradi predavanja](obrada-predavanja.md).
+Putovi slučajeva kroz poglavlja opisani su u tablici „Slučajevi kojima se vrijedi vratiti” u [obradi predavanja](obrada-predavanja.md).
 
 Čitatelju se obraća u drugom licu množine. Osobe u spisu imaju ime samo kad se vraćaju, a ostale se zovu prema ulozi, pročelnica, vijećnica, istražiteljica. Osoba koja se vraća zadržava ime, ulogu i rod.
 
@@ -77,4 +84,4 @@ Kad novo poglavlje navede odredbu, dodajte redak. Kad pravni recenzent provjeri 
 
 ## Karta prava
 
-Stranica [od grane prava do ekonomskog alata](../pravo-i-ekonomija.qmd) na početku knjige navodi za svaku granu prava odsjeke i alate koji joj služe te što od nje donose nenapisana poglavlja. Kad poglavlje bude napisano, premjestite rečenicu o njemu iz dijela o onome što čeka u dio o napisanim odsjecima i dodajte poveznice.
+Stranica [od grane prava do ekonomskog alata](../pravo-i-ekonomija.qmd) na početku knjige navodi za svaku granu prava odsjeke i alate koji joj služe i povezuje ih sa spisom. Kad promijenite primjer ili odredbu, provjerite upućuje li karta i dalje na pravo mjesto.

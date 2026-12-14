@@ -4,6 +4,7 @@ project:
   resources:
     - ucenje/*.md
     - dizajn/fontovi/*
+    - dizajn/racuni.js
 lang: hr
 language:
   toc-title-document: "U ovom poglavlju"
@@ -83,8 +84,8 @@ format:
     css: dizajn/knjiga.css
     toc: true
   typst:
+    fig-format: png
     font-paths: [dizajn/fontovi]
     papersize: iso-b5
     template-partials:
       - tisak/typst-show.typ
-

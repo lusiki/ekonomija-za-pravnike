@@ -2,23 +2,33 @@
 
 Ana može izdvojiti 400 eura za stan. Ako grad upravo na taj iznos ograniči najamninu, hoće li Ana lakše naći stan? Za odgovor trebamo znati što mogu učiniti i vlasnici i drugi ljudi koji traže stan. U ovoj knjizi pravo i ekonomija susreću se u takvim pitanjima.
 
-Ovo je radno izdanje. Svako poglavlje donosi uvod u temu. Za samostalan rad počnite vježbom o najamninama, granicama tržišta ili kamatama na kredit. Na kraju knjige možete provjeriti kako se čita graf, pronaći članak Ugovora i razjasniti pojam.
+Ovo radno izdanje ima 21 poglavlje. Ako imate pred sobom konkretan predmet, počnite [kartom od grane prava do ekonomskog alata](pravo-i-ekonomija.qmd). Ako slijedite priču jedne stranke, izaberite jedan od ovih putova kroz knjigu.
 
-Knjigu možete čitati i kao jedan dugi spis, jer se ljudi i slučajevi iz njega vraćaju. Grad koji u 1. poglavlju dijeli paviljone stare vojarne u 5. poglavlju dobiva ponudu za drugi vodovod, a u 10. naručuje obnovu škole. Kupci koji mogu otići drugamo vode vas od Anine potrage za stanom u 2. poglavlju preko Marte i Filipa na trgu s dvjema pekarnicama u 3. i Petre s rabljenim udžbenikom u 4. do benzinskih postaja u 6. poglavlju. Ulagačica koja u 8. poglavlju bira između dionice i obveznice u 9. provjerava koliko joj isplata stvarno vrijedi, a pregovori o plaći iz 12. poglavlja nastavljaju se u 13. Poglavlja koja još nisu napisana zasad donose nacrt pitanja i vježbi, pa uputa na njih znači da ondje slučaj tek čeka svoj nastavak.
+**Grad i škola.** U [1. poglavlju](poglavlja/01.qmd) grad bira kako će iskoristiti staru vojarnu. U [10. poglavlju](poglavlja/10.qmd) treba procijeniti koliko domaće proizvodnje donosi dogradnja škole. Kad se pojavi i prijedlog mosta do škole, u [16. poglavlju](poglavlja/16.qmd) računamo koliko novca treba posuditi, a u [17.](poglavlja/17.qmd) provjeravamo tko smije potpisati ugovor.
+
+**Štednja, kredit i cijene.** U [8. poglavlju](poglavlja/08.qmd) ulagačica bira između dionice i obveznice. Godinu poslije u [9.](poglavlja/09.qmd) provjerava koliko joj isplata vrijedi. U [14.](poglavlja/14.qmd) pratimo knjižaru koja u pet minuta potroši sav novac od kredita. U [15.](poglavlja/15.qmd) otvaramo ugovor da vidimo kad će se promijeniti kamata.
+
+**Uvoznik i njegova ponuda.** Krenite od [računa u dolarima](poglavlja/18.qmd), dodajte [carinu](poglavlja/19.qmd) i usporedite ga s [ponudom u eurima](poglavlja/20.qmd). U [posljednjem poglavlju](poglavlja/21.qmd) provjerite što od novinskih naslova o hrvatskom gospodarstvu uvoznik može preuzeti u izvještaj vlasnicima.
 
 Prije računa pokušajte predvidjeti čiju će odluku pravilo promijeniti. Kad izračunate rezultat, vratite se osobi iz uvodnog slučaja. Možete li joj odgovoriti iz modela ili vam treba podatak o tržištu, odredba ugovora ili obrazloženje suda? Uz izvore u tekstu navedeni su članci, odlomci ili tablice koji pomažu u tom koraku.
 
-Svako napisano poglavlje završava bilješkom za spis. To je zadatak kakav bi pravnik dobio na poslu, upućen osobi iz uvodnog slučaja, s rokom, opsegom od jedne stranice i popisom odredbi na koje se bilješka oslanja. Ako u knjigu ulazite s predmetom iz određene grane prava, počnite [kartom od grane prava do ekonomskog alata](pravo-i-ekonomija.qmd). Svi propisi i presude iz teksta skupljeni su u [popisu pravnih izvora](dodaci/D.qmd), uz oznaku jesu li pravno provjereni.
+Svako poglavlje završava bilješkom za spis. To je zadatak kakav bi pravnik dobio na poslu, upućen osobi iz uvodnog slučaja, s rokom, opsegom od jedne stranice i popisom odredbi na koje se bilješka oslanja. Svi propisi i presude iz teksta skupljeni su u [popisu pravnih izvora](dodaci/D.qmd), uz oznaku jesu li pravno provjereni.
 
 ::: {.content-visible when-format="html"}
 [Isprobajte slučaj s najamninom](poglavlja/02.qmd#tema-2-2){.btn-knjiga .primarni}
 
 [Preuzmite radni prijelom za tisak (PDF)](ekonomija-za-pravnike.pdf)
 
+U mrežnom izdanju možete mijenjati i [trošak rasvjete](poglavlja/07.qmd#tema-7-2), [udio uvoza u dogradnji škole](poglavlja/10.qmd#tema-10-2), [stopu pričuve](poglavlja/14.qmd#tema-14-2), [inflaciju i kamatu](poglavlja/15.qmd#tema-15-3) te [iznos novih obveznica](poglavlja/16.qmd#tema-16-2). Najprije zapišite što očekujete, potom promijenite jedan uvjet i objasnite razliku.
+
 Za učenje uz asistenta odaberite jednu vježbu i priložite joj [mentorsku uputu](ucenje/mentor.md).
 
 - [Stan za 400 eura](ucenje/najamnina.md)
 - [Kamo su otišli kupci kruha?](ucenje/trziste.md)
+- [Tko bi platio svjetlo na trgu?](ucenje/rasvjeta.md)
 - [Koji indeks piše u ugovoru?](ucenje/indeks.md)
+- [Koliko je obnove ostalo u domaćem gospodarstvu?](ucenje/skola.md)
+- [Koliko banaka stane u račun?](ucenje/depoziti.md)
 - [Kojem će dužniku porasti kamata?](ucenje/kamate.md)
+- [Zašto je izdano osam milijuna ako nedostaju tri?](ucenje/most.md)
 :::

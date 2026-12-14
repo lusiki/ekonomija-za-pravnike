@@ -1,19 +1,84 @@
 # Tko plaća tvornički dim?
 
-Tvornica plaća gorivo, a susjedi češće peru prozore. Kad se odlučuje o još jednom satu proizvodnje, čiji trošak ulazi u računicu?
+Četvrtak je, 10. prosinca 2026. Poslije probe zbora tri stanarke pokazuju pravnici fotografije svojih prozora. Prozore su oprale u ponedjeljak. U četvrtak je na njima opet čađa. Tvornica preko puta ima dopuštenje za rad. Voditelj pogona tvrdi da bi zbog ugradnje filtra morao povisiti cijenu proizvoda.
+
+Što vlasnice stanova mogu zahtijevati dok dopuštenje traje? Bi li se filtar isplatio i kad kupci u trgovini ne bi pristali platiti ni cent više? Najprije ćemo usporediti trošak filtra sa štetom, zatim vidjeti zašto susjedi teško skupe novac za nešto što svima koristi. Na kraju ćemo ispitati kako bira kupac kad ne može provjeriti što mu prodavatelj nudi.
+
+**Što već znate.** U 5. ste poglavlju računali trošak dodatne jedinice proizvoda. U 6. je vozač mogao birati gdje će natočiti gorivo. Susjedi tvornice mogu podnijeti trošak proizvodnje čak i ako nikada ne kupe njezin proizvod.
+
+```{r}
+#| label: postavke-07
+#| include: false
+source("../dizajn/slike.R")
+```
 
 ## Mogu li se tvornica i susjedi dogovoriti? {#tema-7-1}
 
-Čađa na susjedovu prozoru stvara trošak koji tvornica možda ne uračunava u odluku o proizvodnji. To je negativna **eksternalija**. Kod pozitivne eksternalije drugi primaju korist. Coaseov teorem daje polazište za pitanje kada će pregovori riješiti problem. Usporedite pregovore i provedbu prava pred sudom s drugim mogućnostima, među njima Pigouovim porezom, subvencijom i sustavom trgovanja emisijama EU-a.
+U knjigama tvornice naći ćete račun za gorivo, ali račun za pranje prozora plaćaju stanarke. Ako tvornica odlučuje koliko sati raditi prema vlastitim prihodima i troškovima, može joj se isplatiti sat proizvodnje koji susjedima nanosi veću štetu nego što tvornici donosi koristi. Učinak na treću osobu koji izmiče računu donositelja odluke zovemo **eksternalijom**.
 
-**Tko bi s kim pregovarao?** Pretpostavite da filtar stoji 600 eura, a šteta od dima jednom susjedu iznosi 900 eura. Ako susjed ima provedivo pravo na čist zrak, koliko bi tvornica bila spremna platiti za dopuštenje da nastavi dimiti kad može ugraditi filtar? Obrnite početno pravo. Koliko bi susjed tada bio spreman platiti tvornici da ugradi filtar? Sada podijelite istih 900 eura štete između devedeset susjeda. Iznos ukupne štete ostaje jednak, ali netko mora okupiti susjede, ugovoriti uplatu i pratiti provedbu. [Ronald Coase (1960), The Problem of Social Cost](https://doi.org/10.1086/466560)
+Uzmite zadnji sat smjene. Prihod je 100 eura, dodatni trošak pogona 80, a dodatna šteta susjedima 30 eura. Pogonu ostaje 20. Zajedno s gubitkom susjeda rezultat je −10 eura. Za tu usporedbu pretpostavljamo da je tržišna cijena dobra mjera koristi kupcima i da nema drugih učinaka. Pogledajte sada suprotan slučaj. Prolaznik je na povratku kući zastao slušati zbor. Njegovo zadovoljstvo može biti pozitivna eksternalija probe. Stanarka koja u isto vrijeme pokušava uspavati dijete mogla bi isti zvuk drukčije ocijeniti.
+
+**Riješeni primjer.** Za cijelu sezonu pranje i ostala šteta stoje 900 eura. Filtar bi svu štetu uklonio za 600. Ako ga postave, stanarkama i tvornici zajedno ostaje 300 eura više. Zamislite najprije jednog susjeda i dvije moguće raspodjele prava. Za potrebe računa pravu je moguće odrediti cijenu, obje ga strane mogu prenijeti i njegovo provođenje ništa ne stoji.
+
+Ako susjed može zaustaviti onečišćenje, tvornica bi za pristanak na dim platila najviše 600 eura jer za toliko može ugraditi filtar. Susjed bi za pristanak tražio barem 900. Do trgovine neće doći. Tvornica postavlja filtar. Dajte sada tvornici pravo nastaviti proizvodnju bez filtra. Susjedu se isplati ponuditi 750 eura za njegovu ugradnju. Njemu ostaje 150 eura ušteđene štete, a tvornici 150 nakon troška filtra.
+
+Oba puta zrak je čišći, ali pogledajte izvode računa. U drugom slučaju novac je prešao od susjeda tvornici. **Coaseov teorem** pomaže razlučiti djelotvornost dogovora od raspodjele koristi kad su prava jasna, dogovaranje besplatno i procjene koristi ne ovise o početnom bogatstvu. Što se događa kad se pojavi devedeset susjeda sa štetom od po deset eura? Ako sastanci, mjerenje i provedba dogovora stoje 350 eura, nestaje cijeli prostor za uzajamni dobitak. [Ronald Coase, *The Problem of Social Cost*, 1960.](https://doi.org/10.1086/466560)
+
+**Koje pravo doista postoji?** Prema članku 110. stavcima 1. i 2. Zakona o vlasništvu i drugim stvarnim pravima za posredne imisije valja ispitati, među ostalim, mjesne i vremenske okolnosti, namjenu nekretnine, štetu i posebne propise. Ako prekomjerne posredne imisije potječu od djelatnosti za koju postoji dopuštenje nadležne vlasti, stavak 3. ograničava zahtjev za prestanak obavljanja djelatnosti dok dopuštenje traje. Ostaju zahtjevi za naknadu štete i za prikladne mjere koje bi ubuduće spriječile ili smanjile prekomjerne imisije. Zatražite tekst dopuštenja i nalaz o izvoru čađe. Fotografija sama ne utvrđuje ni jedno ni drugo. [Zakon o vlasništvu i drugim stvarnim pravima, pročišćeni tekst](https://www.zakon.hr/z/241/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima)
+
+::: {.callout-note title="Iz sudske prakse · Dopuštenje s druge strane granice"}
+Gornja Austrija tražila je sudsku zaštitu zbog mogućih učinaka češke elektrane Temelín. U austrijskom je postupku bilo važno ima li češko odobrenje isti učinak na raspoloživu zaštitu kao domaće.
+
+Sud EU-a u predmetu *ČEZ* utvrdio je da se u području primjene Ugovora o Euratomu ne može prema mjestu izdavanja tako različito postupati s odobrenjima da je protiv postrojenja iz druge članice dostupan zahtjev za prestanak smetanja, a za odobreno domaće postrojenje samo naknada. Za naš spis važan je redoslijed. Čak i kad znamo iznos štete, vrsta zaštite koja je susjedu dostupna mijenja njegov položaj u pregovorima. Hrvatski zahtjev i dalje treba ispitati prema mjerodavnom pravu.
+
+*[Sud EU-a, C-115/08, 27. listopada 2009., točke 90., 91. i 139. te izreka](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62008CJ0115). Tekst pregledan 14. prosinca 2026.*
+:::
+
+**Ako pregovori zapnu.** Propis može izravno odrediti dopuštenu razinu emisije. Pigouov porez nastoji uključiti dodatnu vanjsku štetu u odluku o dodatnoj jedinici onečišćenja. U primjeru sa zadnjim satom namet od 30 eura za emisiju iz tog sata preokrenuo bi odluku pogona. Potpora za filtar smanjila bi njegov privatni trošak, a zahtijevala bi novac od drugih. Kod trgovanja emisijskim jedinicama postavlja se ukupno ograničenje, a poduzeća uspoređuju trošak smanjenja emisija s cijenom jedinice. Prije primjene na tvornicu utvrdite koju tvar sustav obuhvaća. Čađa na prozoru sama ne govori potpada li pogon pod sustav EU-a. [Europska komisija, sustav trgovanja emisijama](https://climate.ec.europa.eu/eu-action/eu-emissions-trading-system-eu-ets/about-eu-ets_en)
 
 ## Tko čuva ono što svi koristimo? {#tema-7-2}
 
-Ulično svjetlo može koristiti još jednom prolazniku bez gubitka za prvoga. Riba koju netko ulovi u zajedničkom jezeru više nije dostupna drugom ribaru. Pri razlikovanju **javnih dobara** od zajedničkih resursa važna su dva svojstva. Može li se korisnika isključiti iz korištenja (isključivost)? Umanjuje li njegova uporaba ono što preostaje drugima (rivalnost)? Kako prikupiti priloge za rasvjetu ako i onaj tko ne sudjeluje dobiva jednako svjetla? Taj problem zovemo problemom slobodnog jahača. Za jezero razmotrite pravilo koje bi spriječilo prekomjerni izlov.
+Kad zbor završi probu, stanarke moraju prijeći neosvijetljen trg. Jedna bi platila rasvjetu, ali joj smeta što će se drugi njome služiti besplatno. Druga predlaže da grad kupi još jednu klupu. Rješavaju li obje isti problem?
+
+Postavite dva pitanja. Može li se uz razuman trošak spriječiti korištenje onome tko ne plati? To je **isključivost**. Ako još jedna osoba koristi dobro, ostaje li ga manje drugima? To je **rivalnost** ili suparništvo u potrošnji. Prodavatelj može zadržati bocu vode dok kupac ne plati, a popijena voda nestaje. To je privatno dobro. Kod ulične rasvjete teško je uskratiti svjetlo prolazniku i dodatni prolaznik ne oduzima ga drugima. U tim je uvjetima rasvjeta čisto **javno dobro**.
+
+Pogledajte preostala dva slučaja. U dvoranu se ulazi s iskaznicom, a dok ima mnogo mjesta dodatni član gotovo nikome ne smeta. To je primjer klupskog dobra. Kad se popune sva sjedala, nastaje suparništvo za mjesto. Riba u jezeru otvorenog pristupa zajednički je resurs. Teško je isključiti ribara, ali ribu koju on ulovi drugi više ne može uloviti. Na trgu jednaku razliku vidite između svjetla i zadnjeg slobodnog mjesta na klupi.
+
+**Tko plaća školu?** Grad može školovanje financirati iz poreza. Za određeni razred ipak postoje uvjeti upisa, ograničen broj mjesta i vrijeme nastavnice. Javno financiranje može se obrazlagati dostupnošću obrazovanja i koristima za druge. Da biste razvrstali dobro, navedite što promatrate, primjerice mjesto u učionici ili javno dostupan prijenos predavanja.
+
+{{< include ../ucenje/rasvjeta.md >}}
+
+**Riješeni primjer.** Prvi sat svima zajedno vrijedi 12 eura, drugi devet, treći tri. Za prva dva sata koristi iznose 21, a trošak 16 eura. Treći bi sat poništio svih pet eura neto koristi. Za prvi sat Ana može dati četiri, Marta tri, a Petra jedan euro. Svakoj nešto ostaje. Ipak, ako očekuje da će druge prikupiti osam eura, svakoj bi bilo još povoljnije prešutjeti koliko joj svjetlo vrijedi. To je poticaj **slobodnog jahača**.
+
+Za isti dodatni sat zbrojili smo tri spremnosti na plaćanje. Kod boca vode po zadanoj cijeni zbrajamo količine koje kupuje svaka osoba. Različite cijene studentskog i redovnog pokaza za istu tramvajsku liniju govore o tarifi. Iz njih ne možete očitati zbroj koristi za sve putnike.
+
+::: {.content-visible when-format="html"}
+```{=html}
+<div data-racun="svjetlo"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+:::
+
+**Tko odlučuje umjesto stanarki?** Pretpostavite da vijeće uvodi obvezni doprinos u jednakim dijelovima. Za drugi sat svaka bi platila oko 2,67 eura. Petra ga cijeni na dva pa bi glasovala protiv. Druge dvije glasovale bi za. Izglasani sat nosi veću ukupnu korist od troška, ali Petri je lošije. Promjena bi bila **Paretovo poboljšanje** kada bi barem jednoj bilo bolje i nijednoj lošije. Pronađite drukčiju podjelu osam eura koja to postiže.
+
+Teorija javnog izbora pita kako pravilo glasovanja, raspodjela troška i poticaji donositelja odluke utječu na ishod. Vijećnica koja traži glasove može htjeti još jedan sat rasvjete prije izbora, čak i kad korist pada. Za ozbiljnu ocjenu zatražite zapisnik, podatke o prolaznicima i ponudu dobavljača. Sljedeća poteškoća krije se u toj ponudi. Tko zna koliko će dugo svjetiljke trajati?
 
 ## Kad prodavatelj zna više od kupca {#tema-7-3}
 
-Ako jedna strana prije ugovora bolje poznaje kvalitetu, može doći do **nepovoljnog izbora**. Ako nakon ugovora teže nadziremo njezino ponašanje, može se pojaviti **moralni hazard**. Za svaki problem posebno razmotrite obvezu objave podataka, jamstvo ili obvezno osiguranje.
+Prodavatelj zna koje je kvarove imao automobil koji prodaje. U našem primjeru polovica vozila kupcu vrijedi 6.000 eura, a polovica 2.000. Ako kupac ne razlikuje dvije skupine i spreman je platiti očekivanu vrijednost, ponudit će 4.000 eura. Vlasnici dobrih vozila traže najmanje 5.000. Kad oni odu, prvotna prosječna cijena više nema uporišta. Taj odlazak bolje kvalitete zbog skrivene informacije prije ugovora zovemo **nepovoljnim izborom**. [George Akerlof, *The Market for “Lemons”*, 1970.](https://doi.org/10.2307/1879431)
 
-Prodavatelj rabljenog automobila poznaje povijest kvarova. Kupac je prije sklapanja ugovora ne može pouzdano provjeriti pa nudi cijenu koja uzima u obzir i mogućnost skupog kvara. Vlasniku dobro održavanog automobila ponuda može biti toliko niska da povuče oglas. Što se tada događa s prosječnom kvalitetom preostalih vozila? Predložite provjerljiv podatak ili jamstvo koje bi dobrom prodavatelju pomoglo da ostane na tržištu. [George Akerlof (1970), The Market for “Lemons”](https://doi.org/10.2307/1879431)
+**Promijenite trenutak.** Kupac nakon kupnje ugovori pokriće svih kvarova pa počne preskakati održavanje koje osiguratelj teško prati. Povećani rizik zbog promjene ponašanja nakon sklapanja ugovora primjer je **moralnog hazarda**. Prije kupnje neovisni pregled i provjerljivo jamstvo mogu otkriti kvalitetu. Nakon kupnje sudjelovanje u trošku kvara može promijeniti poticaj na održavanje. Obvezno osiguranje proširilo bi krug osiguranika, ali bi pitanje održavanja ostalo.
+
+**Zadatak.** Dobavljač rasvjete obećava da će ugrađene svjetiljke svijetliti deset godina. Predložite dokaz koji biste tražili prije narudžbe i obvezu koju biste ugovorili za slučaj kvara. Tko bi morao moći provjeriti je li kvar posljedica proizvodnje ili održavanja?
+
+## Bilješka za spis {.unnumbered}
+
+**Za koga i do kada.** Do petka 11. prosinca sastavite za tri vlasnice stanova bilješku od najviše jedne stranice o filtru.
+
+**Što bilješka mora sadržavati.** U prvom odlomku pokažite zajedničku korist i najveći trošak dogovaranja pri kojem se ugradnja još isplati. U drugom navedite kako dopuštenje za rad mijenja moguće zahtjeve. U trećem odvojite pretpostavku o učinku filtra od onoga što dokazuju fotografije. Navedite koji biste nalaz naručili.
+
+**Odakle crpite pravo.** U [Dodatku D](../dodaci/D.qmd) otvorite članak 110. stavke 1. do 3. Zakona o vlasništvu i drugim stvarnim pravima. Usporedite ulogu dopuštenja u predmetu *ČEZ* i granice te usporedbe.
+
+**Što još ne znamo.** Kad poduzeće za filtar mora posuditi novac, moguća je i skrivena informacija o njegovoj sposobnosti otplate. U idućem poglavlju ulagačica odlučuje hoće li poduzeću posuditi novac ili postati dioničarka.
+
+**Izvori za ovo poglavlje.** Pindyck i Rubinfeld, poglavlje 18, Samuelson i Nordhaus, poglavlja 17 i 18, te navedeni radovi Coasea i Akerlofa. Iznosi, ponude i osobe u zadacima su zamišljeni. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.

@@ -32,7 +32,7 @@ Poveznice poglavlja i literature prenesene su iz plana. Prije citiranja provjeri
 ## Literatura iz nastavnog plana
 
 - Samuelson, P.; Nordhaus, W.D. (2011). Ekonomija. Zagreb: MATE
-- Pindyck, R. S. (2018). MicroeconoMics ninth edition GLoBAL edition. Pearson Education Limited.
+- Pindyck, R. S. (2018). Microeconomics, ninth edition, Global Edition. Pearson Education Limited.
 - Blanchard, Olivier. Makroekonomija. Zagreb: Mate d.o.o., 2005/2007. (prijevod Macroeconomics).
 
 ## Radni registar dodatnih izvora
@@ -159,3 +159,48 @@ Svaki članak, stavak i presuda iz napisanih poglavlja upisani su u [popis pravn
 76. **FONDOVI** · [Uredba (EU) 2021/1060 o zajedničkim odredbama](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:32021R1060). U 9.3 čl. 108. st. 2. o slabije razvijenim regijama ispod 75 % prosjeka Unije.
 77. **FISKAL** · [Zakon o fiskalizaciji u prometu gotovinom, NN 133/2012](https://www.zakon.hr/z/1473/zakon-o-fiskalizaciji-u-prometu-gotovinom-2013-2016) i [Zakon o fiskalizaciji, NN 89/2025](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2025_06_89_1233.html). U 9.3 prijava računa Poreznoj upravi i proširenje na bezgotovinske račune od 1. siječnja 2026. Članke, datume primjene i obveze po skupinama obveznika potvrđuje pravni recenzent.
 78. **KZ** · Kazneni zakon, NN 125/2011 i kasnije izmjene. U 9.3 čl. 256. o utaji poreza ili carine. Pravni recenzent dodaje poveznicu na pročišćeni tekst.
+
+### Dopune za poglavlja 7–21 i reviziju pokazatelja u uvodu
+
+Urednički pregled 14. prosinca 2026. Uz navedene akte i presude u [pravnom registru](pravni-izvori.tsv) stoje članci, točke, odsjeci i stanje stručne recenzije.
+
+79. **ZP** · [Zakon o proračunu, NN 144/2021](https://narodne-novine.nn.hr/clanci/sluzbeni/2021_12_144_2457.html). Razvrstavanje u 16. poglavlju, postupak i ovlasti u 17.1.
+80. **ZFO** · [Zakon o fiskalnoj odgovornosti, pročišćeni tekst](https://www.zakon.hr/z/425/zakon-o-fiskalnoj-odgovornosti). Izjava iz članka 34. u 17.1. Za potpis provjeriti važeće izdanje u službenom glasilu.
+81. **VIJECE** · [Preporuka Vijeća C/2025/638](https://eur-lex.europa.eu/eli/C/2025/638/oj/hrv). Za 17.2 usporediti Prilog I. s ocjenom provedbe.
+82. **PROVEDBA** · [Preporuka Vijeća C/2026/3924](https://eur-lex.europa.eu/eli/C/2026/3924/oj/hrv). Uvodne izjave 6., 7., 15. i 16. Razlikovati godišnji rast, kumulativni rast i odstupanje u odnosu na BDP.
+83. **SECUR** · [Uredba (EU) 2017/2402](https://eur-lex.europa.eu/eli/reg/2017/2402/oj/hrv). Pojam sekuritizacije u 8.2.
+84. **MAR** · [Uredba (EU) br. 596/2014, pročišćeni tekst od 5. lipnja 2026.](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:02014R0596-20260605). Za događaj u 8.4 odrediti vremenski mjerodavnu verziju.
+85. **CARINA** · [Uredba (EU) br. 952/2013 o Carinskom zakoniku Unije](https://eur-lex.europa.eu/eli/reg/2013/952/oj/hrv). Vrijednost robe i odgovornost za dug u 19.2.
+86. **TARIC** · [Europska komisija, TARIC](https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=hr). Za 19.2 provjeriti datum, oznaku robe i podrijetlo.
+87. **KLAUZULA** · [Direktiva Vijeća 93/13/EEZ](https://eur-lex.europa.eu/eli/dir/1993/13/oj/hrv). Za 18.1 usporediti članak 4. stavak 2. s presudom Kásler.
+88. **CEZ** · [Sud EU-a, ČEZ, C-115/08](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62008CJ0115). U 7.1 provjeriti značenje mjesta izdavanja odobrenja.
+89. **GELTL** · [Sud EU-a, Geltl, C-19/11](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62011CJ0019). U 8.4 utvrditi ulogu međukoraka.
+90. **HUMBEL** · [Sud EU-a, Humbel, 263/86](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61986CJ0263). Nastava i naknada u 10.1.
+91. **DIETRICH** · [Sud EU-a, Dietrich i Häring, C-422/19 i C-423/19](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0422). Gotovina i plaćanje javne pristojbe u 14.1.
+92. **WEISS** · [Sud EU-a, Weiss i dr., C-493/17](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62017CJ0493). Otkup na sekundarnom tržištu u 15.2.
+93. **PRINGLE** · [Sud EU-a, Pringle, C-370/12](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CJ0370). Pomoć pod uvjetima i odgovornost za dug u 16.2.
+94. **KOMISIJA** · [Sud EU-a, Komisija protiv Vijeća, C-27/04](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62004CJ0027). Učinak zaključaka Vijeća u 17.2.
+95. **KASLER** · [Sud EU-a, Kásler i Káslerné Rábai, C-26/13](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62013CJ0026). Razumljivost obračuna u 18.1.
+96. **KAMINO** · [Sud EU-a, Kamino International Logistics, C-376/07](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62007CJ0376). Obilježja monitora za razvrstavanje u 19.2.
+97. **GEBHARD** · [Sud EU-a, Gebhard, C-55/94](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61994CJ0055). Usluga ili poslovni nastan u 20.3.
+98. **ETS** · [Europska komisija, sustav trgovanja emisijama](https://climate.ec.europa.eu/eu-action/eu-emissions-trading-system-eu-ets/about-eu-ets_en). Od količine prema cijeni u 7.1.
+99. **KRIZA** · [Federal Reserve History, The Great Recession and Its Aftermath](https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath/). Kreditni rizik u 8.2 i posljedice u 13.2.
+100. **PANIKA** · [Federal Reserve History, Banking Panics of 1930–31](https://www.federalreservehistory.org/essays/banking-panics-1930-31). U 13.2 usporediti posljedice paničnog povlačenja depozita i kreditnog šoka.
+101. **ESBG** · [ESB, odluke od 6. lipnja 2024.](https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.mp240606~2148ecdb3c.en.html). U 11.2 usporediti odluku i primjenu.
+102. **NOVAC** · [ESB, Što je novac?](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_money.hr.html). Funkcije novca u 14.1.
+103. **BOE** · [Bank of England, Money creation in the modern economy](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy). Uz 14.2 pročitati str. 14–17 i objasniti knjiženje pri odobravanju kredita.
+104. **BAZEL** · [Bazelski odbor za nadzor banaka, Basel III](https://www.bis.org/bcbs/basel3.htm). U 14.2 razlikovati kapital, likvidnost i pričuve.
+105. **SUSTAV** · [ESB, ESSB i Eurosustav](https://www.ecb.europa.eu/ecb/orga/escb/html/index.en.html). Sastav institucija u 15.1 i 20.1.
+106. **OPERACIJE** · [ESB, provedba monetarne politike](https://www.ecb.europa.eu/mopo/implement/html/index.en.html). Za 15.1 provjeriti instrumente i karakteristike operacija.
+107. **ELA** · [ESB, hitna likvidnosna pomoć](https://www.ecb.europa.eu/mopo/ela/html/index.en.html). Uvjeti i nadležnost u 15.1.
+108. **KUPNJE** · [ESB, najava proširenog programa kupnje 22. siječnja 2015.](https://www.ecb.europa.eu/press/pr/date/2015/html/pr150122_1.en.html). Program, datum i tržište u 15.2.
+109. **TECAJ** · [Centralna banka Bosne i Hercegovine, valutni odbor](https://cbbh.ba/press/readfaq/1). U 18.3 i 20.1 provjeriti jedinice i pravilo tečaja.
+110. **IZVAN** · [Europska komisija, uporaba eura izvan europodručja](https://economy-finance.ec.europa.eu/euro/use-euro/euro-outside-euro-area_en). U 20.1 razdvojiti uporabu valute od članstva u Eurosustavu.
+111. **KONVERGENCIJA** · [ESB, izvješće o konvergenciji iz lipnja 2022.](https://www.ecb.europa.eu/press/other-publications/convergence/html/ecb.cr202206~e0fe4e1874.en.html). Za 20.2 provjeriti razdoblja i tada raspoložive podatke.
+112. **RACUNI** · [ESB, godišnji računi za 2022.](https://www.ecb.europa.eu/press/annual-reports-financial-statements/annual/annual-accounts/html/ecb.annualaccounts2022~ee9329bf6f.en.html). Potraživanje HNB-a pri ulasku u Eurosustav u 20.2.
+113. **EDP** · [DZS, NR-2026-4-1/2, listopad 2026.](https://podaci.dzs.hr/2026/hr/121047). U 1.3, 9.1, 16.2, 17.2 i 21.4 usporediti vrijednosti iz tablice 1 i čitati metodološka objašnjenja.
+114. **BDP** · [DZS, NR-2026-2-2](https://podaci.dzs.hr/2026/hr/121035). U 21.1 rabiti tablicu 1 s godišnjim stopama realnog rasta.
+115. **EURAST** · [Eurostat, National accounts and GDP](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=National_accounts_and_GDP). Za 21.1 sačuvati izdanje podataka od 21. srpnja 2026.
+116. **BEA** · [BEA, godišnja revizija američkih nacionalnih računa iz rujna 2026.](https://apps.bea.gov/scb/issues/2026/09-september/0926-nea-annual-update.htm). Za 21.1 pročitati grafikon 2.
+117. **MLADI** · [Eurostat, nezaposlenost mladih](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary%3AYouth_unemployment). Za 12.2 i 21.3 provjeriti nazivnike stope i udjela.
+118. **RRF** · [Europska komisija, ocjena hrvatskog zahtjeva za plaćanje od 29. srpnja 2025.](https://commission.europa.eu/document/download/b79ee3c9-eb22-4fec-ab64-6359ce91606d_en?filename=C_2025_5360_1_EN_annexe_acte_autonome_nlw_part1_v1.pdf). Za 21.4 usporediti pokazatelj s dokazom o njegovu ispunjenju.

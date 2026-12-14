@@ -1,23 +1,101 @@
 # Dionica ili obveznica?
 
-Poduzeće treba novac i nudi ulagačici izbor između dionice i obveznice. Ako posao krene loše, važna će biti razlika između onoga što posjeduje i onoga što potražuje.
+Četvrtak je, 4. prosinca 2025., godinu dana prije isplate koju ćemo pratiti u idućem poglavlju. Ulagačica ima 9.500 eura. Poduzeće koje želi ugraditi novi filtar nudi joj dionice. Druga je mogućnost obveznica koja za godinu dana donosi jednu ugovorenu isplatu od 10.000 eura. Ulagačici upravo tada treba novac za obnovu poslovnog prostora.
+
+Može li od izdavatelja tražiti točno 10.000 eura čak i ako je godina bila loša? Koliko bi dobila da joj novac zatreba već u lipnju? Najprije ćemo slijediti uplate, zatim pročitati prava uz svaki papir, izračunati današnju vrijednost isplate i provjeriti što je kupac mogao znati na dan trgovanja.
+
+**Što već znate.** U 7. poglavlju kupac rabljenog vozila bio je spreman ponuditi manje zato što nije poznavao povijest kvarova. Ulagačica ima sličan problem s obećanjem isplate. Iz 1. poglavlja zna da je za vrijednost jedne mogućnosti bitno što dobiva u najboljoj dostupnoj drugoj.
+
+```{r}
+#| label: postavke-08
+#| include: false
+source("../dizajn/slike.R")
+```
 
 ## Kako štednja stiže do poduzeća {#tema-8-1}
 
-Štediša može izravno kupiti obveznicu poduzeća ili položiti novac u banku koja odobrava kredite. Pratite posrednika, rok i primatelja svake uplate. Razlikujte tržište novca od tržišta kapitala te početno izdavanje instrumenta na primarnom tržištu od kasnije preprodaje na sekundarnom.
+Ako ulagačica uplati novac pri izdavanju obveznice, izdavatelj dobiva novac, a ona tražbinu prema njemu. Ako isti papir za šest mjeseci proda susjedi, susjeda plaća njoj. Otvorite izvadak izdavatelja za taj drugi dan. Tamo nema druge uplate. Upravo po primatelju novca možete razlikovati **primarno tržište** novog izdanja od **sekundarnog tržišta** na kojem se već izdani papir preprodaje.
+
+Na tržištu novca trguje se kratkoročnim instrumentima, primjerice trezorskim zapisima. Dionice i dugoročne obveznice pripadaju tržištu kapitala. Dospijeće za nekoliko mjeseci samo po sebi ne jamči da ćete danas naći kupca po cijeni koju očekujete. Razlikujte rok do isplate i likvidnost.
+
+**Što ako posreduje banka?** Ulagačica može ugovoriti depozit s bankom, a poduzeće kredit. Tada ima tražbinu prema banci. Banka od poduzeća traži otplatu kredita. Neka na 10.000 eura tijekom godine banka prima 6 % aktivne kamate na kredit i plaća 2 % pasivne kamate na jednak depozit. Razlika je 600 − 200 = 400 eura. Ako poslovanje stoji 150, a očekivani kreditni gubitak 300 eura, nakon tih stavki ostaje −50 eura. Pozitivna kamatna razlika može pratiti posao na kojem banka gubi.
+
+**Kako poteškoća prelazi na druge?** Zamislite da obitelj izgubi dio dohotka i zakasni s otplatom stambenoga kredita. Prodajom nekretnine možda se neće prikupiti cijeli iznos duga, osobito ako se istodobno prodaje mnogo sličnih stanova. Banka očekuje manju naplatu. Onaj tko joj je dosad posuđivao na kratak rok sada može tražiti višu kamatu ili odbiti obnoviti zajam. Poduzeće kojem banka potom smanji kreditnu liniju odgađa ugradnju filtra. Prvi dužnik i izvođač radova ne moraju se ni poznavati.
+
+U krizi koja je pogodila američko stambeno tržište i financijski sustav 2007. i 2008. dio se rizika proširio preko vrijednosnih papira povezanih s hipotekarnim kreditima. Da biste razlikovali pad prodaje od pada cijena, na svakom grafu označite mjeri li broj prodanih kuća, indeks cijena ili kamatnu stopu. Broj prodaja može naglo pasti dok vlasnici još odbijaju spustiti cijenu. [Federal Reserve History, *The Great Recession and Its Aftermath*](https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath/)
 
 ## Što ulagač dobiva potpisom? {#tema-8-2}
 
-Kupac obveznice stječe tražbinu. Razlikujte nominalnu vrijednost, kupon i prinos do dospijeća ($YTM$). Kupac dionice stječe udio u društvu pa njegov položaj određuju, među ostalim, prava na dividendu i glas. Opcije, terminski ugovori i zamjene su **izvedeni financijski instrumenti**. U primjeru uvoznika obrazložite kada služe zaštiti od rizika, a kada preuzimanju dodatnog rizika.
+U našem primjeru obveznica daje pravo tražiti isplatu 10.000 eura na dan dospijeća. Kupona, odnosno posebne periodične isplate kamate, nema. Izdavatelj može imati poslovni gubitak i još uvijek dugovati cijeli ugovoreni iznos. Hoće li ga moći platiti drugo je pitanje. Ako umjesto toga kupi obične dionice, ulagačica stječe članska prava. Prije odluke o isplati dobiti ne može upisati 10.000 eura dividende u vlastiti plan sigurnih primitaka. Provjerite rod dionica, glasačka prava i odluku o uporabi dobiti.
 
-**Čitanje portfelja.** U statistici investicijskih fondova pronađite izvještajno razdoblje i kategoriju ulaganja u obveznice. U lancu financiranja razlikujte izdavatelja obveznice, fond koji ulaže u nju i ulagatelja koji kupuje udjel u fondu. Kome izdavatelj obećava isplatu? Gdje biste potražili rok dospijeća pojedine obveznice i prava koja proizlaze iz udjela? [HANFA, statistika financijskih tržišta](https://hanfa.hr/statistika/)
+**Državna obveznica.** Promijenite samo izdavatelja. Pri upisu novog izdanja država prima novac i preuzima obvezu. Kupcu je isti papir imovina. Ako kamate u međuvremenu porastu, vlasnik koji prodaje prije dospijeća može dobiti manje i kad država svaku obvezu podmiruje na vrijeme. U [16.2](16.qmd#tema-16-2) otvorit ćemo račun financiranja upravo na dan izdanja.
+
+**Dva ugovora koja se lako zamijene.** Kad obitelj uzme novi kredit kako bi zatvorila stari, govorimo o refinanciranju. Pratite sada drugi posao. Stotinu obitelji i dalje otplaćuje svoje kredite. U našem pojednostavnjenom primjeru banka prenosi tražbine posebnom društvu. Ono za njih plaća novcem prikupljenim od ulagača izdavanjem vrijednosnih papira. Na dan naplate novac teče od obitelji prema naplatitelju pa dalje imateljima papira prema ugovorenom redu prvenstva. Ugovor o prijenosu i ugovor o naplati mogu dodijeliti različite uloge istoj banci.
+
+**Tko prvi snosi gubitak?** Očekivana naplata iznosi 100.000 eura. Prvih 80.000 pripada višoj skupini ulagatelja, a ostatak do 20.000 nižoj. Zanemarimo troškove i sve druge isplate. Ako stigne samo 85.000 eura, višoj skupini pripada 80.000, a nižoj 5.000. Gubitak od 15 % na cijelom skupu znači gubitak od 75 % za nižu skupinu. Što se mijenja ako stigne 75.000 eura?
+
+```{r}
+#| label: fig-transe
+#| echo: false
+#| dev: png
+#| dpi: 200
+#| fig-height: 3.2
+#| fig-width: 6
+#| fig-cap: "Prvih 20 tisuća eura gubitka snosi niža tranša. Pri naplati od 75 tisuća i višoj tranši nedostaje pet tisuća."
+#| fig-alt: "Za naplatu od 100, 85 i 75 tisuća eura viša tranša dobiva 80, 80 i 75, a niža 20, 5 i nula tisuća."
+naplata <- c(100, 85, 75)
+d <- data.frame(x = factor(rep(naplata,2), levels = naplata),
+                vrsta = factor(rep(c("Viša tranša", "Niža tranša"), each = 3), levels = c("Niža tranša", "Viša tranša")),
+                y = c(pmin(naplata,80), pmax(naplata-80,0)))
+ggplot(d, aes(x, y, fill = vrsta)) +
+  geom_col(width = .56, position = position_stack(reverse = FALSE)) +
+  geom_text(aes(label = ifelse(y > 5, y, "")), colour = "white", size = 3.6,
+            position = position_stack(vjust = .5)) +
+  geom_text(data = subset(d, y == 5), aes(y = 91, label = y), size = 3.7, colour = tinta) +
+  scale_fill_manual(values = c("Viša tranša" = boja_modra, "Niža tranša" = boja_oker),
+                    breaks = c("Viša tranša", "Niža tranša")) +
+  labs(x = "Ukupna naplata (tisuće eura)", y = "Isplata (tisuće eura)") +
+  tema_mjere("bottom")
+```
+
+U drugom i trećem stupcu naplaćen je manji iznos od očekivanoga, ali tek u trećem gubitak dolazi do više skupine. Ti slojevi rizika nazivaju se **tranšama**. Članak 2. točka 1. Uredbe (EU) 2017/2402 za **sekuritizaciju** traži podjelu kreditnog rizika na tranše, ovisnost isplata o uspješnosti naplate i raspodjelu gubitaka prema podređenosti. Za pravnu kvalifikaciju provjerite i isključenje iz podtočke (c). Sama prodaja više tražbina nije dovoljan opis. [Uredba (EU) 2017/2402](https://eur-lex.europa.eu/eli/reg/2017/2402/oj/hrv)
+
+**Provjerite.** U dokumentaciji je uz jednu tranšu visoka kreditna ocjena. Pronađite odnosi li se na tu tranšu ili na izdavatelja. Ako klijent tvrdi da mu je isplata zajamčena, zatražite ime jamca i obvezu koju je preuzeo. Ocjena je procjena rizika. Iz nje same ne nastaje dužnost treće osobe da plati razliku.
+
+**Drugi put do obveznice.** Ulagačica može kupiti i udjel u fondu. U [statistici HANFA-e](https://www.hanfa.hr/statistika/) odaberite izvještajno razdoblje i stavku ulaganja fondova u obveznice. Za prava iz udjela pročitajte pravila fonda, a za obećanu isplatu pojedine obveznice uvjete njezina izdanja. Uvoznik iz 18. poglavlja uz osnovni posao može ugovoriti i izvedeni instrument. Terminski ugovor zaključava tečaj za buduću kupnju, opcija kupcu daje pravo izbora uz premiju, a zamjena uređuje razmjenu novčanih tokova. Kako se rizik mijenja ako nestane račun za koji je uvoznik unaprijed ugovorio kupnju dolara?
 
 ## Koliko danas vrijedi sutrašnja isplata? {#tema-8-3}
 
-Biste li danas platili 100 eura za pravo na isplatu 100 eura za godinu dana? Diskontiranje svodi buduću isplatu na sadašnju vrijednost. Oduzimanjem početnog ulaganja dobiva se neto sadašnja vrijednost ($NPV$). Pomoću **hipoteze efikasnog tržišta** pitamo koje su informacije već ugrađene u cijenu po kojoj možemo kupiti instrument.
+Ulagačica može na drugom poslu istog roka i rizika dobiti 5 %. Kojeg se iznosa mora odreći danas kako bi za godinu dana dobila 10.000 eura? Ako današnji iznos pomnožen s 1,05 mora dati 10.000, dovoljno je podijeliti.
+
+**Riješeni primjer.** Današnja vrijednost isplate iznosi 10.000 / 1,05 = 9.523,81 eura. Pri cijeni od 9.500 eura **neto sadašnja vrijednost** ulaganja iznosi 23,81 eura. Prinos do dospijeća uz punu isplatu jest 500 / 9.500, približno 5,26 %. Usporedite ga s kuponom od nula. Odakle razlika? Papir je kupljen ispod nominalne vrijednosti.
+
+Zadržite godinu do dospijeća, a usporedivi tržišni prinos povećajte na 8 %. Sada je vrijednost 9.259,26 eura. Isti se iznos na dospijeću kupuje jeftinije. Kupac koji bi morao prodati odmah mogao bi pretrpjeti gubitak. Za prodaju u lipnju račun treba ponoviti s preostalih pola godine i tadašnjim prinosom.
+
+**Kada se vijest vidi u cijeni?** Hipoteza efikasnog tržišta u obliku koji se odnosi na javne informacije pita jesu li one već ugrađene u cijenu. Najava velike dobiti može biti popraćena padom cijene dionice ako su ulagači očekivali još više. U spisu zabilježite ranija očekivanja, točno vrijeme objave i prvu cijenu nakon objave. Iz samog pada cijene ne može se zaključiti tko je unaprijed znao sadržaj vijesti.
 
 ## Tko nadzire financijska tržišta? {#tema-8-4}
 
-U spisu potražite tko je trgovao, kojim instrumentom i kojim je informacijama raspolagao. Za povlaštene informacije i manipuliranje tržištem istražite Uredbu o zlouporabi tržišta (MAR), a za zaštitu ulagatelja pravila MiFID-a II. Razlučite ovlasti hrvatske HANFA-e, europske ESMA-e i američkog SEC-a.
+Ulagačica čuje da je direktor prodao dionice dan prije nego što je objavljen njegov odlazak. Za hrvatsko tržište krenite od Hrvatske agencije za nadzor financijskih usluga (HANFA). Utvrdite o kojem je instrumentu i mjestu trgovanja riječ. Za europski okvir pregledajte i upute Europskog nadzornog tijela za vrijednosne papire i tržišta kapitala (ESMA). Američki SEC ima drugu nadležnost. Za savjet koji je kupcu dao posrednik istražite pravila o pružanju investicijskih usluga prema MiFID-u II. Taj spis traži druge dokaze od sumnje na trgovanje na temelju povlaštene informacije.
 
-Vratimo se ulagačici iz uvoda. U uvjetima izdanja obveznice može pročitati iznos koji joj izdavatelj obećava na dospijeću. Čak i ako iznos primi u cijelosti, ostaje otvoreno koliko će za taj novac tada moći kupiti.
+U članku 7. stavku 1. točki (a) Uredbe (EU) br. 596/2014 o zlouporabi tržišta tražite preciznost, nedostupnost javnosti, vezu s izdavateljem ili instrumentom i vjerojatan značajan utjecaj na cijenu pri objavi. Stavci 2. i 3. upućuju i na međukorake duljeg procesa. U člancima 8. i 14. zasebno ispitajte uporabu informacije i zabranu trgovanja. Za sumnju na stvaranje pogrešne slike o ponudi ili potražnji otvorite članke 12. i 15. [Uredba o zlouporabi tržišta, pročišćeni tekst od 5. lipnja 2026.](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:02014R0596-20260605)
+
+::: {.callout-note title="Iz sudske prakse · Kada je odlazak direktora postao dovoljno izvjestan?"}
+U predmetu *Geltl protiv Daimlera* ulagač je prodao dionice prije objave o prijevremenom odlasku predsjednika uprave. U sporu je trebalo odrediti može li već pojedini korak u pripremi odluke biti dovoljno precizna informacija.
+
+Sud je prema tadašnjim direktivama potvrdio da može. U spisu zato nacrtajte vremensku crtu razgovora, sjednica i objave. Uz svaki događaj zapišite što se tada već moglo znati. Današnje uvjete iz članka 7. provjerite zasebno za svaki korak.
+
+*[Sud EU-a, C-19/11, 28. lipnja 2012., točke 31. do 40.](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62011CJ0019) Tekst pregledan 14. prosinca 2026.*
+:::
+
+## Bilješka za spis {.unnumbered}
+
+**Za koga i do kada.** Do kraja dana 4. prosinca 2025. sastavite ulagačici jednu stranicu za odluku o ulaganju.
+
+**Što bilješka mora sadržavati.** U prvom odlomku usporedite dvije sadašnje vrijednosti i isplatu na dospijeću. U drugom odvojite prava iz uvjeta izdanja od pravila o povlaštenoj informaciji. U trećem navedite zašto je rizik prisilne prodaje važan za obnovu prostora te koji vam podatak o izdavatelju nedostaje.
+
+**Odakle crpite pravo.** Za hipotetski iznos služe uvjeti izdanja. U [Dodatku D](../dodaci/D.qmd) pronađite članak 7. Uredbe o zlouporabi tržišta i predmet *Geltl*. Za događaj u 2025. otvorite verziju na datum trgovanja prije zaključka o obvezama.
+
+**Što još ne znamo.** Ulagačica izabire obveznicu i drži je do dospijeća. U petak 4. prosinca 2026. prima svih 10.000 eura. Za obnovu prostora bitno joj je koliko sada koštaju isti radovi.
+
+**Izvori za ovo poglavlje.** Samuelson i Nordhaus, poglavlje 25, i Pindyck i Rubinfeld, poglavlje 15. Ugovori, portfelj, cijene i kamate su zamišljeni. Iznosi zanemaruju poreze i naknade. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.

@@ -1,27 +1,94 @@
 # Hrvatska, EU i SAD u brojkama
 
-Uvoznik iz svojih računa može razabrati koliko njega stoji jedna pošiljka. Za usporedbu životnog standarda u Hrvatskoj, EU-u i SAD-u moramo prijeći s jednog poduzeća na cijelo gospodarstvo. Krenimo od BDP-a po stanovniku. Isti novčani iznos u različitim zemljama ne kupuje istu količinu dobara.
+Petak je, 18. prosinca 2026. Uvoznik je iz arhive izvukao dva cjenika i tri naslova iz novina. Prvi govori o brzom oporavku Hrvatske, drugi o poskupljenjima nakon prelaska na euro, a treći o padu duga. „Mogu li sva tri staviti u izvještaj vlasnicima?” Pravnica počinje od datuma. Jedan je broj objavljen prije nego što je godina na koju se odnosi uopće završila.
+
+Koji je akt promijenio valutu plaćanja i može li se iz njega izračunati koliko su zbog promjene porasle cijene? Počet ćemo od proizvodnje i životnog standarda. Zatim ćemo ispitati tvrdnje o cijenama, radu i javnom dugu. Na kraju ćete za svaku napisati rečenicu koju biste bili spremni potpisati.
+
+**Što već znate.** U 9. poglavlju ulagačica je birala indeks koji odgovara njezinu ugovoru. U 12. ste utvrdili tko ulazi u radnu snagu. U 17. ste usporedili plan i ostvarenje. Za uvoznika sve tri provjere stanu na marginu uz broj. Zapišite što mjeri, prema čemu ga dijelite i na koje se razdoblje odnosi.
+
+```{r}
+#| label: postavke-21
+#| include: false
+source("../dizajn/slike.R")
+```
 
 ## Kako usporediti dohodak po stanovniku? {#tema-21-1}
 
-Za usporedbu Hrvatske s prosjekom EU-a odaberite BDP po stanovniku prema paritetu kupovne moći. Za usporedbu rasta s europodručjem i SAD-om trebate i realne podatke za ista razdoblja. Može li zemlja rasti brže, a još imati niži BDP po stanovniku?
+Uvoznik je 2020. dostavljao robu hotelima. Kad je izostao dio gostiju iz inozemstva, hoteli su naručivali manje robe. Trošak stranoga gosta u hotelu dio je hrvatskog izvoza usluga. Manji hotelski račun ne otkriva sam koliko se promijenila potrošnja hrvatskih kućanstava. Zato izdvojite redak izvoza, redak osobne potrošnje i redak ulaganja.
+
+**Kako vratiti izgubljenu proizvodnju?** Uzmite 2019. kao 100. Prema godišnjoj seriji DZS-a realni BDP Hrvatske u 2020. pao je 8,6 %, a u 2021. porastao 13,3 %. Na kraju prvog koraka imate 91,4. U drugom množite 91,4 s 1,133. Dobivate 103,56. Da se gospodarstvo samo vratilo na 100, bio bi dovoljan rast od približno 9,41 %. Postotak koji nadoknađuje pad računa se na manju osnovicu. [DZS, NR-2026-2-2, tablica 1, realne godišnje stope, preuzeto 14. prosinca 2026.](https://podaci.dzs.hr/2026/hr/121035)
+
+```{r}
+#| label: fig-oporavak
+#| echo: false
+#| dev: png
+#| dpi: 200
+#| fig-height: 3.3
+#| fig-width: 6
+#| fig-cap: "Realni BDP Hrvatske, 2019. = 100. Vlastiti račun iz zaokruženih godišnjih stopa DZS-a, NR-2026-2-2, tablica 1. Podatak za 2025. je privremen."
+#| fig-alt: "Indeks realnog BDP-a pada sa 100 u 2019. na 91,4 u 2020. Prelazi 100 u 2021. i raste do oko 124 u 2025."
+d <- data.frame(godina = 2019:2025, stopa = c(0, -8.6, 13.3, 7.4, 3.8, 3.9, 3.5))
+d$indeks <- 100 * cumprod(1 + d$stopa/100)
+stopifnot(round(d$indeks[3], 2) == 103.56)
+ggplot(d, aes(godina, indeks)) +
+  geom_hline(yintercept = 100, colour = boja_siva, linetype = "dashed") +
+  geom_line(colour = boja_modra, linewidth = 1) +
+  geom_point(colour = boja_modra, size = 2.4) +
+  geom_point(data = d[2,], colour = boja_crvena, size = 3) +
+  scale_x_continuous(breaks = d$godina) +
+  scale_y_continuous(breaks = seq(90,130,10), limits = c(87,130)) +
+  labs(x = NULL, y = "Realni BDP (2019. = 100)") + tema_knjige()
+```
+
+Presjek s crtom 100 pokazuje kada je godišnja proizvodnja nadmašila razinu prije pada. Iz njega ne možete odrediti tromjesečje u kojem je oporavak počeo. Za taj zadatak usporedite uzastopna desezonirana tromjesečja, a zatim isto tromjesečje s prethodnom godinom. Ni oznaka „2008. = 100” na starijem grafikonu o financijskoj krizi sama ne govori jesu li promjene cijena uklonjene.
+
+**Tri značenja istog retka.** U malom gospodarstvu od 100 milijuna eura potrošnja kućanstava iznosi 60 milijuna. Iduće godine uz iste cijene poraste na 63 milijuna, dok druge sastavnice ostanu iste. Početni udio je 60 %, stopa rasta potrošnje 5 %, a doprinos rastu BDP-a tri postotna boda. Za doprinos dijelite prirast od tri ukupnim početnim BDP-om. U stvarnim lančano povezanim serijama koristite objavljene doprinose jer se razine sastavnica ne zbrajaju uvijek do ukupne razine.
+
+**Koja zemlja raste brže?** Usporedite godišnju promjenu realnog BDP-a u 2025. prema 2024. U navedenim izdanjima statistike Hrvatska bilježi 3,5 %, EU 1,4 %, a SAD 2,3 %. Američki je podatak u godišnjoj reviziji promijenjen s 2,1 % na 2,3 %. Uz hrvatsku tablicu zato sačuvajte i datum europske te američke objave. [DZS, NR-2026-2-2, tablica 1](https://podaci.dzs.hr/2026/hr/121035) · [Eurostat, *National accounts and GDP*, podaci od 21. srpnja 2026.](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=National_accounts_and_GDP) · [BEA, godišnja revizija iz rujna 2026., grafikon 2](https://apps.bea.gov/scb/issues/2026/09-september/0926-nea-annual-update.htm)
+
+Brži rast još ne određuje životni standard. Za razinu proizvodnje po stanovniku podijelite BDP brojem stanovnika i uskladite kupovnu moć. Za potrošnju koju ljudi doista koriste dodajte i usluge koje za njih plaća država, primjerice liječenje. Eurostat za 2025. svrstava Hrvatsku u skupinu zemalja čiji je BDP po stanovniku u standardima kupovne moći između 20 % i 30 % ispod prosjeka EU-a. Tako se u istoj godini mogu susresti brži rast i niža razina. [Eurostat, usporedba BDP-a i stvarne individualne potrošnje po stanovniku, 2025.](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=GDP_per_capita,_consumption_per_capita_and_price_level_indices)
 
 ## Što se dogodilo s cijenama pri uvođenju eura? {#tema-21-2}
 
-Hrvatska je od upravljanog tečaja kune prešla na euro. Za odabrano razdoblje usporedite kretanje cijena u Hrvatskoj, europodručju i SAD-u te odvojeno pratite odluke ESB-a i američkih Federalnih rezervi. Za procjenu učinka same promjene valute poslužite se Eurostatovom usporedbom u završnom zadatku.
+Uvoznik ima račun iz prosinca 2022. i drugi iz siječnja 2023. za jednaku robu. Članak 1. Odluke Vijeća (EU) 2022/1211 potvrđuje dan od kojega je za Hrvatsku ukinuto odstupanje. Za promjenu cijene još treba utvrditi kako bi dobavljač postupio da je i dalje naplaćivao u kunama. [Odluka Vijeća (EU) 2022/1211](https://eur-lex.europa.eu/eli/dec/2022/1211/oj/hrv)
+
+**Riješeni primjer.** Za sva dobra i usluge u hrvatskom HIPC-u mjesečni rast u siječnju 2023. iznosio je 0,25 %. Eurostat je procijenio da bi bez promjene valute bio između 0,08 % i 0,22 %. Objavljeni raspon učinka prelaska na euro iznosi od 0,04 do 0,18 postotnih bodova. Pri oduzimanju već zaokruženih stopa možete dobiti za stotinku drukčije granice. Prenesite objavljeni raspon i označite ga kao procjenu. [Eurostat, procjena učinka uvođenja eura u Hrvatskoj, tablica 1](https://ec.europa.eu/eurostat/documents/272892/7106809/euro-changeover-note-croatia-2023.pdf/77066723-5f47-c561-e10d-46b7422a2564?t=1698403841492)
+
+**Provjerite.** Zašto listopadska godišnja stopa iz 2022. ne odgovara na ovo pitanje? Zašto ga ne rješava ni usporedba jedne cijene u Hrvatskoj i SAD-u? Usporedba s drugim zemljama pomaže ako dobro opisuje kako bi se domaće cijene kretale bez promjene valute. Razlike u cijenama energije, porezima i strukturi potrošnje mogu narušiti tu pretpostavku.
 
 ## Tko ima posao i koliko proizvede? {#tema-21-3}
 
-Odaberite istu definiciju nezaposlenosti u Hrvatskoj, EU-u i SAD-u. Zatim usporedite produktivnost po zaposlenome ili po satu rada. Bi li razlike u radnom vremenu promijenile odgovor? Posebno obrazložite koje bi podatke trebalo prikupiti za usporedbu prilagodljivosti tržišta rada.
+Klijent u priopćenju nalazi stopu nezaposlenosti mladih od 18,3 %. Njegov nacrt kaže da je gotovo svaki peti stanovnik od 15 do 24 godine bio nezaposlen. U tablici DZS-a za 2025. u istom retku pročitajte i stopu aktivnosti od 29,7 %. Tek je taj dio dobne skupine u radnoj snazi. DZS uz stopu nezaposlenosti mladih stavlja oznaku „p” za manje preciznu procjenu. [DZS, RAD-2026-3-2, tablica 3 i znakovi, prosjek 2025.](https://podaci.dzs.hr/2026/hr/121383)
+
+Zamislite 1.000 mladih s tim stopama. Oko 297 ih radi ili su nezaposleni prema anketnim mjerilima. Od njih je oko 54 nezaposleno, jer je 297 puta 0,183 približno 54. U cijeloj dobnoj skupini njihov udio tako iznosi približno 5,4 %. Student koji ne radi i ne traži posao može biti izvan radne snage. [Eurostat, stopa i udio nezaposlenih mladih](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary%3AYouth_unemployment)
+
+**Zadatak.** Prije usporedbe Hrvatske, EU-a i SAD-a provjerite jesu li dobne granice i kriteriji traženja posla jednaki. Zatim usporedite dva zamišljena pogona. U svakome deset ljudi proizvede tisuću jedinica na tjedan. U prvome svatko radi 40 sati, u drugome 25. Po zaposlenome oba proizvode sto jedinica. Po satu prvi proizvodi 2,5, a drugi četiri. Iz toga se još ne vidi koliko za razliku znače oprema, obrazovanje i sastav poslova.
 
 ## Kako pratiti javni dug i novac iz fondova EU-a? {#tema-21-4}
 
-Za javni dug usporedite stanje na kraju godine i njegov udio u BDP-u. Za ulaganje financirano sredstvima EU-a, primjerice iz Mehanizma za oporavak i otpornost, razlikujte odobreni iznos, isplatu i dovršeno ulaganje. Koji bi dokazi bili potrebni za procjenu učinka na buduću proizvodnju?
+Usporedite dvije završene godine iz iste statističke objave. Iznosi su u milijunima eura. BDP i saldo odnose se na cijelu godinu, a dug na 31. prosinca. Negativan saldo označava manjak.
 
-### Tri tvrdnje koje klijent želi provjeriti {#završna-bilješka-klijentu}
+| Godina | Nominalni BDP | Saldo opće države | Dug | Dug u BDP-u |
+|:---|---:|---:|---:|---:|
+| 2024. | 87.259 | −2.141 | 49.285 | 56,5 % |
+| 2025. | 94.026 | −2.827 | 52.371 | 55,7 % |
 
-Klijent iznosi tri tvrdnje. Za svaku napišite što biste mogli zaključiti iz izvora i koji vam podatak nedostaje.
+[DZS, NR-2026-4-1/2, listopad 2026., tablica 1, preuzeto 14. prosinca 2026.](https://podaci.dzs.hr/2026/hr/121047)
 
-1. **„Hrvatski životni standard dosegnuo je prosjek Unije.”** Odaberite godinu i usporedite BDP po stanovniku sa stvarnom individualnom potrošnjom po stanovniku, oboje u standardima kupovne moći. Objasnite što izabrani pokazatelj mjeri i zašto bi izbor drugog pokazatelja mogao promijeniti odgovor. [Eurostat, pariteti kupovne moći i pokazatelji](https://ec.europa.eu/eurostat/en/web/purchasing-power-parities/information-data)
-2. **„Sve poskupljenje u siječnju 2023. posljedica je uvođenja eura.”** Eurostat je za Hrvatsku procijenio da je učinak promjene valute na mjesečnu harmoniziranu inflaciju u siječnju iznosio između 0,04 i 0,18 postotnih bodova. U prvom retku tablice 1 pronađite opaženu stopu i procijenjeni raspon bez promjene valute. Objasnite koji od tih brojeva zahtijeva procjenu onoga što bi se dogodilo da je kuna ostala u uporabi. [Eurostat, bilješka o uvođenju eura u Hrvatskoj, tablica 1](https://ec.europa.eu/eurostat/documents/272892/7106809/euro-changeover-note-croatia-2023.pdf/77066723-5f47-c561-e10d-46b7422a2564?t=1698403841492)
-3. **„Fiskalni plan dokazuje da se dug smanjio.”** Vratite se [tablici iz poglavlja o zaduživanju](17.qmd#tema-17-2). Razlikujte cilj rasta rashoda, projekciju udjela duga u BDP-u i naknadno izmjereni udio. Napišite koju biste od tih veličina morali usporediti za dvije završene godine da provjerite tvrdnju o smanjenju udjela duga.
+**Riješeni primjer.** Dug je porastao za 3.086 milijuna eura. Oduzmite manjak od 2.827 milijuna. Ostaje 259 milijuna eura koje treba objasniti usklađenjem toka i stanja. U [primjeru s mostom](16.qmd#tema-16-2) razliku smo mogli pripisati novcu na računu jer smo znali sve transakcije. Iz ova dva retka ne znamo sastav razlike. Za to treba potražiti detaljne tablice o financijskoj imovini i drugim promjenama duga. Udio duga smanjio se za 0,8 postotnih bodova jer je nominalni BDP porastao brže od duga.
+
+**Tko je vjerovnik?** Domaća banka i strani fond mogu držati istu državnu obveznicu u eurima. Preprodaja od banke fondu mijenja rezidentnost vjerovnika, a valuta i dospijeće ostaju isti. U tablici iz razdoblja kune razlikujte i valutnu klauzulu. Odgovor o valutnom riziku ne dobiva se iz adrese kupca.
+
+**Je li škola dovršena?** Uz projekt iz Mehanizma za oporavak i otpornost odvojite odobrenje sredstava, ispunjenje dogovorenih pokazatelja, isplatu i stvarnu predaju učionice. Otvorite [ocjenu Europske komisije za hrvatski zahtjev za plaćanje od 29. srpnja 2025.](https://commission.europa.eu/document/download/b79ee3c9-eb22-4fec-ab64-6359ce91606d_en?filename=C_2025_5360_1_EN_annexe_acte_autonome_nlw_part1_v1.pdf) i odaberite jedan pokazatelj. Koji dokument dokazuje njegovo ispunjenje? Za učinak naše zamišljene škole na održavanje nastave u jednoj smjeni potražite raspored prije i poslije radova te podatak o broju upisanih učenika.
+
+## Bilješka za spis {#završna-bilješka-klijentu .unnumbered}
+
+**Za koga i do kada.** Do ponedjeljka 21. prosinca uvozniku predajte jednu stranicu za vlasnike. Njegove su tri tvrdnje da je Hrvatska dosegnula prosjek životnog standarda EU-a, da je sva siječanjska inflacija posljedica eura i da fiskalni plan dokazuje smanjenje duga.
+
+**Što bilješka mora sadržavati.** U prvom odlomku usporedite rast s razinom i dug u eurima s njegovim udjelom. U drugom odvojite odluku o uvođenju eura od procjene njezina učinka na cijene. U trećem preoblikujte svaku tvrdnju tako da je podatak podupire i zapišite što biste još morali provjeriti. Za prvu provjerite i [stvarnu individualnu potrošnju po stanovniku](https://ec.europa.eu/eurostat/en/web/purchasing-power-parities/information-data).
+
+**Odakle crpite pravo.** Za euro otvorite članak 1. Odluke Vijeća (EU) 2022/1211 u [Dodatku D](../dodaci/D.qmd). Vratite se [preporuci o neto rashodima](17.qmd#tema-17-2) prije nego što je upotrijebite kao dokaz o dugu.
+
+**Što još ne znamo.** Iz stope rasta zemlje ne znamo može li Ana iz 2. poglavlja danas naći stan za 400 eura. Otvorite njezin spis još jednom. Sad uz podatak o plaći i indeksu cijena možete zatražiti i broj raspoloživih stanova te pravilo po kojem se stan dodjeljuje. Koji od tih dokaza nedostaje u prvom odgovoru koji ste joj napisali?
+
+**Izvori za ovo poglavlje.** Izvori uz podatke navode razdoblje i tablicu ili grafikon. Pristupljeno 14. prosinca 2026. Preračun indeksa, skupina od tisuću mladih, dva pogona i računi uvoznika služe za vježbu. Pravni navod pregledan je istoga dana i čeka pravnu recenziju.

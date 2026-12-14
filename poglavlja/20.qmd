@@ -1,17 +1,67 @@
 # Jedan euro, različita gospodarstva
 
-Uvoznik koji prihode prima u eurima zna koliko mu eura treba za podmirenje računa izdanog u istoj valuti. Za račun u dolarima još mora pratiti tečaj. Zajednička valuta mijenja i odluke izvan njegova poduzeća. Kada u jednoj zemlji raste potražnja, a u drugoj se zatvaraju pogoni, obje i dalje dijele istu monetarnu politiku.
+Četvrtak je, 17. prosinca 2026. Uvoznik je za istu pošiljku dobio dvije ponude. Talijanski dobavljač traži 9.000 eura. Drugi traži 10.000 dolara s plaćanjem za mjesec dana. Uvoznik otvara staru mapu iz 2022. Tada je i za plaćanje u Italiji morao preračunavati cijenu u kune.
+
+Kojim je aktom nestala potreba za tim preračunavanjem? I je li za Hrvatsku prednost zajedničke valute jednako velika kad domaćim poduzećima pada prodaja, a drugdje raste? Usporedit ćemo prilagodbu dvaju gospodarstava, pročitati hrvatski spis o konvergenciji i odvojiti promjenu valute od prava na prekogranično poslovanje.
+
+**Što već znate.** U 18. poglavlju jedan je dolar poskupio s 0,90 na 0,99 eura. U 19. je tečaj ostao isti, a promijenila se carina. Iz 15. znate tko određuje zajedničku monetarnu politiku, a iz 17. zašto jedan omjer duga ne rješava pravno pitanje.
+
+```{r}
+#| label: postavke-20
+#| include: false
+source("../dizajn/slike.R")
+```
 
 ## Kada zemljama odgovara zajednička valuta? {#tema-20-1}
 
-Dvije zemlje mogu dijeliti valutu i imati različite gospodarske potrebe. U teoriji **optimalnog valutnog područja**, povezanoj s Robertom Mundellom, usporedite uštedu pri plaćanju zajedničkom valutom s troškom gubitka zasebnog tečaja. Kako se radnici i poduzeća mogu prilagoditi ako potražnja padne samo u jednoj zemlji?
+Uvoznik zna da za prvu ponudu mora pripremiti 9.000 eura. Kad bi dobavljač zadržao cijenu u dolarima, rast cijene dolara iz 18. poglavlja i dalje bi mu dodao 900 eura troška. Prva korist zajedničke valute ovisi o tome u kojoj valuti dobavljač izražava cijenu i u kojoj uvoznik ostvaruje prihod.
+
+Sada se odmaknite od jednoga ugovora. U jednoj zemlji ljeti izostanu gosti. U drugoj industrija radi prekovremeno. U prvoj bi smanjenje kamate moglo pomoći hotelu da obnovi sobe dok su prazne. U drugoj bi moglo povećati već veliku potražnju za radnicima. Jedna zajednička stopa mora uzeti u obzir prilike u cijelom području.
+
+Teorija **optimalnog valutnog područja** pita koliko se dobro članice mogu prilagoditi kad nemaju zaseban nominalni tečaj. Ako se radnici mogu zaposliti ondje gdje nedostaje ljudi, dio prilagodbe ide preko zaposlenosti. Ako se ugovori o cijenama i nadnicama mogu promijeniti, mijenjaju se relativni troškovi. Privremene isplate kućanstvima mogu ublažiti pad dohotka. Za svaku mogućnost navedite komu je dostupna i koliko traje.
+
+**Riješeni primjer.** Od sto radnika kojima je otkazan sezonski posao četrdeset može odmah prijeći u drugu zemlju, a dvadeset može prijeći tek kad im se prizna kvalifikacija. Za koliko bi se smanjio broj osoba bez posla kad bi se postupak skratio na tjedan dana? Najviše za dodatnih dvadeset, i to ako za njih postoje radna mjesta i ako se mogu preseliti. Pravilo o priznavanju kvalifikacija može tako utjecati na trošak zajedničke valute.
+
+**Ista novčanica, različit položaj.** U Crnoj Gori kupac također može platiti eurima. Jednostrana uporaba eura ondje ne daje mjesto u Upravnom vijeću ESB-a. U Bosni i Hercegovini postoji domaća valuta vezana uz euro. U Hrvatskoj HNB kao član Eurosustava provodi zajedničku politiku. Za blagajnika je dovoljno znati koji novac primiti. Za pitanje o ovlasti odlučivanja trebate statut i članstvo. [Europska komisija, euro izvan europodručja](https://economy-finance.ec.europa.eu/euro/use-euro/euro-outside-euro-area_en) · [ESB, sastav Eurosustava](https://www.ecb.europa.eu/ecb/orga/escb/html/index.en.html) · [Središnja banka BiH, tečajna lista](https://cbbh.ba/CurrencyExchange/?lang=en)
 
 ## Kako članica EU-a uvodi euro? {#tema-20-2}
 
-Članak 140. UFEU-a postavlja pravni okvir za ocjenu konvergencije. U Ugovoru i pripadajućim protokolima pronađite kriterije koji se odnose na stabilnost cijena, održivost javnih financija, sudjelovanje u tečajnom mehanizmu ERM II i dugoročne kamatne stope. Utvrdite kako se određuje referentna vrijednost za inflaciju, kako se tumače vrijednosti od 3 % BDP-a za deficit i 60 % za dug te pod kojim se uvjetima ocjenjuju najmanje dvije godine sudjelovanja u ERM II.
+Uvoznik donosi novinski tekst iz jeseni 2022. Cijene su tada brzo rasle. „Kako smo uz toliku inflaciju ispunili uvjet za euro?” Na prazan list najprije upišite završni mjesec razdoblja u kojem je ocjena provedena. Time ste već odvojili dvije različite tvrdnje.
 
-**Dvije procjene zajedničke valute.** Vratite se dvjema zemljama iz uvoda. Koje mogućnosti prilagodbe ima poduzeće u zemlji kojoj pada potražnja dok je kamatna politika zajednička? Zatim otvorite članak 140. UFEU-a i članak 1. Odluke Vijeća (EU) 2022/1211. Izdvojite instituciju koja donosi odluku i datum od kojega je Hrvatska uvela euro. Jedan odgovor obrazlažete ekonomskim mehanizmom, a drugi potkrepljujete odredbom. [Paul De Grauwe, Economics of Monetary Union](https://learninglink.oup.com/access/degrauwe15e) · [Odluka Vijeća od 12. srpnja 2022.](https://eur-lex.europa.eu/eli/dec/2022/1211/oj/hrv)
+Prema članku 140. stavku 1. Ugovora o funkcioniranju Europske unije (UFEU) Komisija i ESB sastavljaju izvješća. Uz gospodarske kriterije provjeravaju i usklađenost nacionalnog zakonodavstva s Ugovorima i Statutom ESSB-a i ESB-a. Za četiri gospodarska kriterija otvorite članke 1. do 4. Protokola br. 13. Za svaki kriterij utvrdite što se mjeri, koliko dugo i prema čemu se ocjenjuje. [UFEU i Protokol br. 13, pročišćena inačica iz 2016.](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/hrv)
+
+**Cijene.** Promatra se održivost kretanja cijena i prosječna stopa inflacije u godini prije ocjene. Granica je najviše 1,5 postotnih bodova iznad usporedne vrijednosti za najviše tri članice s najboljim rezultatima u stabilnosti cijena. Hrvatska je u dvanaest mjeseci zaključno s travnjem 2022. imala prosječnu stopu prema HIPC-u od 4,7 %. Referentna vrijednost iznosila je 4,9 %. Hrvatska je zadovoljila kriterij s razlikom od 0,2 postotna boda. Kasniji podatak iz jeseni govori o novom razdoblju. Ne mijenja račun za travanj. [ESB, ocjena od 1. lipnja 2022., odjeljak o Hrvatskoj](https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.pr220601_1~207feb131d.en.html)
+
+**Javne financije.** Provjerite je li u trenutku ispitivanja na snazi odluka Vijeća iz članka 126. stavka 6. o postojanju prekomjernog deficita. U ocjeni iz 2022. za prethodnu je godinu naveden manjak od 2,9 % BDP-a. Omjer duga spustio se s 87,3 % u 2020. na 79,8 % u 2021. Oduzmite te dvije vrijednosti. Pad od 7,5 postotnih bodova objašnjava zašto je u ocjeni važna putanja i kada je razina iznad 60 %. U tom trenutku Hrvatska nije bila obuhvaćena takvom odlukom. Za rekonstrukciju koristite tada dostupne brojke. [ESB, izvješće iz lipnja 2022.](https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.pr220601_1~207feb131d.en.html) · [Odluka Vijeća (EU) 2022/1211](https://eur-lex.europa.eu/eli/dec/2022/1211/oj/hrv)
+
+**Tečaj.** Potrebno je najmanje dvije godine sudjelovanja u mehanizmu ERM II bez ozbiljnih napetosti i osobito bez samoinicijativne devalvacije središnjeg pariteta prema euru. Kuna je ušla u ERM II 10. srpnja 2020. Između tog datuma i objave izvješća 1. lipnja 2022. još nema dvije pune godine. Između ulaska i odluke Vijeća 12. srpnja 2022. ima. Usporedite razdoblje promatranja tečaja u izvješću s trajanjem formalnog članstva na dan odluke. [ESB, izvješće o konvergenciji, lipanj 2022.](https://www.ecb.europa.eu/press/other-publications/convergence/html/ecb.cr202206~e0fe4e1874.en.html) · [Odluka Vijeća (EU) 2022/1211](https://eur-lex.europa.eu/eli/dec/2022/1211/oj/hrv)
+
+**Dugoročne kamate.** Uspoređuju se prosječne nominalne dugoročne kamatne stope tijekom godine prije ocjene, prema dugoročnim državnim obveznicama ili usporedivim papirima. Dopušteni razmak iznosi najviše dva postotna boda u odnosu na usporedne članice s najboljim rezultatima u stabilnosti cijena. Od svibnja 2021. do travnja 2022. hrvatska je stopa iznosila 0,8 %, a referentna 2,6 %. Razlika je 1,8 postotnih bodova. Što biste pogrešno mjerili da ste uzeli kamatu iz ugovora tiskare iz 15. poglavlja? [ESB, odjeljak o dugoročnim kamatama](https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.pr220601_1~207feb131d.en.html)
+
+**Koji je datum važan za račun?** Prema članku 140. stavku 2. UFEU-a Vijeće odlučuje koje članice s odstupanjem ispunjavaju uvjete. U članku 1. Odluke Vijeća od 12. srpnja 2022. pročitajte od kojega je dana ukinuto odstupanje za Hrvatsku. Uvoznik u spis upisuje 1. siječnja 2023. Datum izvješća, datum odluke i dan njezina učinka pripadaju trima različitim retcima. [Odluka Vijeća (EU) 2022/1211, članak 1.](https://eur-lex.europa.eu/eli/dec/2022/1211/oj/hrv)
+
+U knjigama središnjih banaka također postoji trag prelaska. Za prenesenu deviznu imovinu HNB-u je priznato potraživanje prema ESB-u. Kad u bilanci vidite smanjenje jedne stavke, potražite drugu stranu prije zaključka o gubitku imovine. [ESB, godišnji računi za 2022., bilješka o ulasku Hrvatske u europodručje](https://www.ecb.europa.eu/press/annual-reports-financial-statements/annual/annual-accounts/html/ecb.annualaccounts2022~ee9329bf6f.en.html)
 
 ## Četiri slobode na jednom tržištu {#tema-20-3}
 
-Radnik prihvaća posao u drugoj članici, poduzeće šalje robu preko granice, pravnica pruža uslugu klijentu u drugoj zemlji, a ulagač ondje ulaže kapital. Pridružite svaki primjer jednoj od četiriju sloboda unutarnjeg tržišta. Kada je trgovinski partner izvan Unije, istražite ulogu zajedničke trgovinske politike.
+Dobavljač šalje robu u Hrvatsku, njegov zaposlenik prihvaća posao u hrvatskom društvu, pravnica iz druge članice povremeno savjetuje uvoznika, a ulagačica kupuje obveznicu. Za robu počnite s člankom 34. UFEU-a o uvoznim količinskim ograničenjima i mjerama s istovrsnim učinkom. Za radnike otvorite članak 45., za usluge članak 56., a za kretanje kapitala članak 63. Plaćanje u istoj valuti nije uvjet za postavljanje tih pitanja. Za zajedničku trgovinsku politiku prema trećim zemljama pogledajte članak 207. [UFEU, pročišćena inačica iz 2016.](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/hrv)
+
+::: {.callout-note title="Iz sudske prakse · Jedan savjet ili trajni ured?"}
+Njemački odvjetnik Reinhard Gebhard obavljao je djelatnost u Italiji. Za izbor pravila trebalo je utvrditi pruža li privremeno usluge ili trajno sudjeluje u gospodarskom životu druge države. Sud EU-a u točkama 25. do 28. traži da se uz trajanje razmotre redovitost, učestalost i kontinuitet. Pritom i pružatelju privremene usluge može trebati određena infrastruktura.
+
+Zamislite da je pravnica došla samo radi jednog ugovora, a zatim da iz stalnog ureda godinama prima domaće klijente. U drugom slučaju otvorite i članak 49. UFEU-a o poslovnom nastanu. Na izbor pravila više utječe način rada nego valuta odvjetničkog računa.
+
+*[Sud EU-a, Gebhard, C-55/94, 30. studenoga 1995., točke 25. do 28.](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61994CJ0055) · [UFEU, članak 49.](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/hrv) Tekstovi pregledani 14. prosinca 2026.*
+:::
+
+## Bilješka za spis {.unnumbered}
+
+**Za koga i do kada.** Uvoznik do petka 18. prosinca traži jednu stranicu za suradnika koji je pomiješao uvjete za euro s pravom na prodaju robe drugoj članici.
+
+**Što bilješka mora sadržavati.** U prvom odlomku pokažite razmak do obje referentne stope i promjenu omjera duga. U drugom izdvojite tri datuma u postupku i pravilo koje se odnosi na robu. U trećem objasnite zašto podatak o kasnijoj inflaciji ne daje odgovor o ispunjenju kriterija ni o učinku uvođenja eura na cijene. Napišite kakva bi usporedba bila potrebna.
+
+**Odakle crpite pravo.** U [Dodatku D](../dodaci/D.qmd) pronađite članke 34., 126. i 140. UFEU-a, Protokole br. 12 i 13 te članak 1. Odluke Vijeća (EU) 2022/1211.
+
+**Što još ne znamo.** Uvoznik je sačuvao cijene iz prosinca i siječnja. U 21. poglavlju usporedit će vlastiti račun s procjenom što bi se dogodilo s cijenama u Hrvatskoj da se valuta nije promijenila.
+
+**Izvori za ovo poglavlje.** Blanchard, poglavlje 21, i [Paul De Grauwe, *Economics of Monetary Union*](https://learninglink.oup.com/access/degrauwe15e). Ponude i zapošljavanje su zamišljeni. Podaci o Hrvatskoj pripadaju ocjeni ESB-a iz lipnja 2022. Izvori su pregledani 14. prosinca 2026. Pravna recenzija još je potrebna.

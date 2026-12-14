@@ -8,3 +8,8 @@ Pođite od pitanja u spisu. U hrvatskom tekstu Ugovora o funkcioniranju Europske
 - **Koji postupak slijedi zbog prekomjernog deficita?** Pratite uloge Komisije i Vijeća u članku 126. Potom otvorite [primjer hrvatskog plana](../poglavlja/17.qmd#tema-17-2).
 - **Koji je glavni cilj Europskog sustava središnjih banaka?** Potražite ga u članku 127. stavku 1. U [primjeru s kreditima](../poglavlja/15.qmd#tema-15-1) objasnite kako se odluka može prenijeti do kućanstva.
 - **Kako članica uvodi euro?** U članku 140. razlikujte izvješća o konvergenciji od odluke Vijeća. Provjerite kako je taj put izgledao [za Hrvatsku](../poglavlja/20.qmd#tema-20-2).
+
+- **Tko smije izdavati euronovčanice?** U članku 128. stavku 1. odvojite pravo odobrenja od izdavanja. Otvorite [primjer naplate u gotovini](../poglavlja/14.qmd#tema-14-1).
+- **Od koga se kupuje državna obveznica?** U članku 123. stavku 1. potražite izravnu kupnju, a u [predmetu Weiss](../poglavlja/15.qmd#tema-15-2) provjerite što se ispituje na sekundarnom tržištu.
+- **Tko vraća zajam?** Usporedite članak 125. s [predmetom Pringle](../poglavlja/16.qmd#tema-16-2). Odvojite primatelja pomoći od vjerovnika i jamca.
+- **Prelazi li granicu roba ili pružatelj usluge?** Usporedite članke 34., 45., 49., 56. i 63. s [uvoznikovim spisom](../poglavlja/20.qmd#tema-20-3).

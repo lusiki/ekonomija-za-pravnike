@@ -1,15 +1,108 @@
 # Most danas, porezi sutra?
 
-Most se može financirati porezima ove godine ili zaduživanjem. Gradnja u oba slučaja počinje danas. Kada se iz proračuna plaća račun i tko ga snosi?
+Petak je, 11. prosinca 2026. Vijećnica se vraća iz obilaska škole. Od autobusne postaje do škole djeca obilaze potok, iako se s postaje vidi školsko dvorište. Grad ima ponudu za most od četiri milijuna eura. Jedan vijećnik predlaže da se izdatak pokrije odmah iz poreznih prihoda. Drugi bi posudio novac. „Ako zajam vraćamo deset godina, hoćemo li i trošak gradnje rasporediti na deset godina?”
+
+Pravnica mora ustanoviti gdje bi se u proračunu vidjele gradnja, kamata i otplata. Vijećnicu zanima i što se mijenja za obitelji čija će djeca preko mosta prijeći samo ove godine. Pratit ćemo narudžbu, izračunati godišnji manjak i završni dug te vidjeti kako očekivanje budućih poreza mijenja današnju potrošnju. Ovlast za zaduživanje posebno ćemo provjeriti u 17. poglavlju.
+
+**Što već znate.** U 1. poglavlju za školu je trebalo ustupiti prostor koji se mogao upotrijebiti za sudnicu. U 10. poglavlju dio novca za obnovu završio je kod dobavljača iz inozemstva. U 15. poglavlju upoznali ste cijenu posuđivanja. Pitanje je kada se na gradilištu koriste rad i materijal, a kada se za njih prikuplja novac.
+
+```{r}
+#| label: postavke-16
+#| include: false
+source("../dizajn/slike.R")
+```
 
 ## Porezi, javni radovi i naknade {#tema-16-1}
 
-Kad država naruči gradnju, izravno kupuje radove. Kad isplati transfer kućanstvu, kućanstvo odlučuje kako će ga potrošiti. Usporedite te instrumente fiskalne politike s promjenom poreza. Koji bi se prihodi i izdaci u recesiji promijenili i bez nove odluke vlasti? Tu djeluju automatski stabilizatori.
+Ako se most izgradi idućeg ljeta, sati rada, beton i čelik potrebni su idućeg ljeta. Te iste sate izvođač ne može istodobno upotrijebiti za obnovu druge škole. Prodaja obveznice određuje kome će grad morati platiti u budućnosti. Radove može odgoditi jedino promjena rasporeda gradnje.
+
+**Tri računa pred vijećnicom.** Na prvom je račun izvođača za most. Na drugom je prijedlog jednokratne naknade kućanstvima koja djecu voze u školu. Na trećem je procjena utjecaja porezne olakšice. Sva tri prijedloga mogu pogoršati proračunski saldo za jednak iznos. Kako će se razlikovati prvi učinak na narudžbe?
+
+Grad koji ugovori most kupuje radove. U prikazu iz [10.1](10.qmd#tema-10-1) novi je most investicija. Kod novčane naknade bez protučinidbe riječ je o **transferu**. Kućanstvo može platiti prijevoz, vratiti dug ili dio naknade ostaviti na računu. Porezna olakšica oslobađa novac onome tko bi inače platio porez. Ako obitelj nema odgovarajuću poreznu obvezu, olakšica bez mogućnosti povrata može joj vrijediti manje od naknade.
+
+**Riješeni primjer.** Za dodatnih 100 eura naknade obitelj potroši 75, od toga 15 na uvoz. Domaći proizvođači u prvom krugu dobiju 60 eura novih narudžbi. Da je grad izravno naručio domaće usluge za 100 eura bez uvoznih inputa, prvi bi iznos bio 100 eura. Za konačan učinak još trebate znati što bi izvođači radili bez te narudžbe i koliko bi se promijenile cijene.
+
+**Odakle dolazi novac?** Plaću i socijalnu naknadu tražite po ekonomskoj vrsti rashoda. Želite li znati koje tijelo troši, otvorite organizacijsku klasifikaciju. Ako vas zanimaju svi rashodi za obrazovanje neovisno o tijelu koje ih plaća, otvorite funkcijsku. Isti se iznos može pojaviti u sva tri prikaza pa ih nemojte zbrojiti. Članci 16., 29. i 30. Zakona o proračunu upućuju na klasifikacije te opći i posebni dio proračuna. [Zakon o proračunu, NN 144/2021](https://narodne-novine.nn.hr/clanci/sluzbeni/2021_12_144_2457.html)
+
+Porezi na dohodak i dobit izravno se vežu uz dohodak odnosno dobit. PDV plaćamo kroz cijenu. Doprinos potražite uz sustav osiguranja koji financira, a pristojbu uz radnju za koju se plaća. Pri usporedbi tereta vratite se poreznoj incidenciji iz 2. poglavlja. Dvije obitelji plate po 20 eura poreza pri istoj kupnji. Prva mjesečno raspolaže s 1.000, a druga s 2.000 eura. Isti iznos uzima prvoj 2 %, a drugoj 1 % mjesečnog dohotka. Za zaključak o ukupnoj raspodjeli tereta trebat će vam svi njihovi izdaci i porezi.
+
+**Kad se ništa ne izglasa.** Zamislite da hotel uz potok izgubi narudžbe. Smanje se dobici, sati rada i prodaja u obližnjim trgovinama. Porezni prihodi mogu pasti, a isplate naknada za nezaposlene porasti po već postojećim pravilima. Takvi **automatski stabilizatori** ublažavaju pad raspoloživog dohotka. Nova odluka o prijevremenom početku gradnje bila bi diskrecijska mjera. Ako projekt još čeka dozvolu, prvi radnici možda će doći tek kad se hotel opet napuni.
+
+U toj se raspravi vide tri zadaće fiskalne politike. Grad osigurava prijelaz koji je teško naplatiti svakom prolazniku. Odabirom korisnika naknade raspoređuje teret prijevoza. Vremenom početka radova može ublažiti ili pojačati kolebanje aktivnosti. Za svaku zadaću uspjeh ćete mjeriti drukčije. Kraći put do škole može opravdati most i kad su svi građevinari zaposleni.
 
 ## Od godišnjeg manjka do javnog duga {#tema-16-2}
 
-Deficit mjerimo tijekom godine, a dug na određeni dan. Za most financiran zaduživanjem odvojite primarni saldo proračuna od izdataka za kamate. Pratite kako rast gospodarstva i trošak kamata utječu na teret duga te kada postaje upitna sposobnost države da podmiri dospjele obveze.
+Vijećnica otvara račun prihoda i rashoda. Kolega pokazuje izvadak na kojem se vidi velika uplata kupaca obveznica. „Dodaj i to prihodima pa smo u plusu.” Što su kupci dobili zauzvrat? Dobili su tražbinu. Novac je na računu, ali grad sada duguje glavnicu. Zato članak 29. stavak 3. Zakona o proračunu primitke od zaduživanja i otplatu glavnice vodi u Računu financiranja. Kamata je rashod. [Zakon o proračunu, NN 144/2021](https://narodne-novine.nn.hr/clanci/sluzbeni/2021_12_144_2457.html)
+
+{{< include ../ucenje/most.md >}}
+
+**Riješeni primjer.** Ukupni saldo iznosi 50 − 53 = −3 milijuna eura. Manjak iznosi tri milijuna. Uklonimo li dvije jedinice kamata iz rashoda, preostaje 51 milijun. **Primarni saldo** je 50 − 51 = −1 milijun. Radove od četiri milijuna već smo ubrojili u rashode. Kad bismo ih dodali još jednom, izračunali bismo lažan manjak od sedam milijuna.
+
+Za pokriće manjka trebaju tri milijuna, a za povrat stare glavnice još četiri. Zajam od sedam milijuna bio bi dovoljan. Grad je primio osam, pa je na računu ostao milijun više nego na početku. Zbrojite novčane tokove, 50 + 8 − 53 − 4 = 1. Zatim otvorite popis dugova. Izdavanje osam i otplata četiri znače da je na kraju godine dug 60 + 8 − 4 = 64 milijuna. Dug je porastao za četiri, iako je manjak tri.
+
+```{r}
+#| label: fig-most
+#| echo: false
+#| dev: png
+#| dpi: 200
+#| fig-width: 6
+#| fig-height: 2.7
+#| fig-cap: "Od osam milijuna novog zaduženja četiri zamjenjuju dospjelu glavnicu. Preostala četiri pokrivaju manjak i povećavaju novac na računu."
+#| fig-alt: "Tri vodoravna stupca prikazuju četiri milijuna za otplatu glavnice, tri za manjak i jedan za porast novca na računu."
+svrhe <- data.frame(stavka = c("Otplata glavnice", "Manjak", "Promjena novca"), iznos = c(4,3,1))
+stopifnot(sum(svrhe$iznos) == 8)
+ggplot(svrhe, aes(iznos, reorder(stavka, iznos))) +
+  geom_col(width = .55, fill = boja_modra) +
+  geom_text(aes(label = iznos), hjust = -.55, colour = tinta) +
+  scale_x_continuous(breaks = 0:4, limits = c(0,4.4), expand = c(0,0)) +
+  labs(y = NULL, x = "Namjena novog zaduženja (milijuni eura)") + tema_knjige()
+```
+
+Smanjite izdanje na sedam milijuna. Nestaje posljednji stupac, novčani se saldo ne mijenja, dug završava na 63 milijuna, a godišnji manjak ostaje tri. U računu pratimo samo novčane tokove. Dopuštene namjene gradskog zaduživanja, uključujući mogućnost refinanciranja, moraju se zasebno ispitati. Stupci prikazuju računsku vezu među iznosima, bez tvrdnje da grad smije posuditi sav taj novac jednim poslom.
+
+::: {.content-visible when-format="html"}
+```{=html}
+<div data-racun="dug"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+:::
+
+**Promijenimo razinu.** Za cijelu državu uspoređujemo konsolidirani bruto dug opće države s godišnjim nominalnim BDP-om. Zamislite sada državu kojoj dug poraste sa 60 na 64 milijarde eura, a BDP sa 100 na 110 milijardi. Početni omjer je 60 %, završni oko 58,18 %. Porast duga za četiri milijarde prati pad udjela za 1,82 postotna boda. Provjerite što bi se dogodilo da je završni BDP 95 milijardi. [Hrvatski primjer](21.qmd#tema-21-4) pokazuje zašto su nam potrebna oba stupca.
+
+::: {.callout-note collapse="true" title="Kada omjer duga može ostati isti?"}
+Početni dug označimo s $B_0$, kamatnu stopu na taj dug s $i$, primarni suficit s $P$ i ostale promjene koje povećavaju dug s $A$. Ako je primarni saldo negativan, $P$ je negativan. Uz godišnji obračun vrijedi
+
+$$
+B_1=(1+i)B_0-P+A.
+$$
+
+Uz početni dug od 60 milijardi, kamatu od 5 %, rast nominalnog BDP-a od 3 % i $A=0$, dug smije porasti za 1,8 milijardi ako želimo zadržati isti omjer. Kamate iznose tri milijarde pa treba primarni suficit od 1,2 milijarde. Niži omjer danas ne jamči da sutra ima dovoljno novca za dospjelu glavnicu. Za to otvorite kalendar dospijeća.
+:::
+
+::: {.callout-note title="Iz sudske prakse · Tko ostaje dužnik?"}
+U predmetu *Pringle* Sud EU-a razmatrao je može li se uspostaviti Europski stabilizacijski mehanizam. Članak 125. stavak 1. Ugovora o funkcioniranju Europske unije (UFEU) uređuje odgovornost za obveze drugih država članica. Sud u točki 137. razlikuje preuzimanje obveza od financijske pomoći uz uvjete koji potiču zdravu proračunsku politiku, pri kojoj država primateljica i dalje odgovara svojim vjerovnicima.
+
+Pratite stari i novi dug baš kao u računu za most. Kad novim zajmom podmiri dospjelu obveznicu, država je promijenila vjerovnika. Iz same uplate pomoći ne slijedi da je druga država preuzela njezine obveze.
+
+*[UFEU, članak 125.](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/hrv) · [Sud EU-a, C-370/12, 27. studenoga 2012., točke 135. do 147.](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CJ0370) Tekstovi pregledani 14. prosinca 2026.*
+:::
 
 ## Štedimo li danas za sutrašnji porez? {#tema-16-3}
 
-Kućanstvo danas plaća manji porez jer se država zadužila. Hoće li razliku potrošiti ili je sačuvati za budući porez? **Ricardijanska jednakost** opisuje uvjete pod kojima zamjena današnjeg poreza dugom ne mijenja potrošnju. Razmislite što se događa ako kućanstvu novac treba odmah, a ne može se zadužiti.
+Obitelj uz potok ove bi godine platila 100 eura manje poreza. Za godinu dana platila bi 105 eura više. Ako može uštedjeti svih 100 uz prinos od 5 %, na dospijeće će imati točno 105 eura. Tako može zadržati istu potrošnju u obje godine. Postoji li razlog da zbog odgode večeras naruči skuplju večeru?
+
+**Ricardijanska jednakost** opisuje slučaj u kojem se uz iste javne izdatke promjenom vremena oporezivanja privatna potrošnja ne mijenja. Kućanstvo predviđa buduću obvezu i uzima je u obzir, ima pristup štednji i zaduživanju po odgovarajućoj stopi, a porez ne mijenja poticaje za rad. Bitno je i tko snosi budući porez. Ako dospijeva tek za iduću generaciju, u račun treba uključiti koliko joj današnja obitelj želi ostaviti.
+
+**Provjerite.** Roditelj mora danas kupiti djetetu naočale za 100 eura, a nitko mu ne odobrava kredit. Što mu znači odgoda? Zatim vratite mogućnost štednje, ali uz prinos od samo 2 %. Nakon godine dana nedostajat će tri eura. Razlikujte problem današnje likvidnosti od razlike u kamatama.
+
+## Bilješka za spis {.unnumbered}
+
+**Za koga i do kada.** Za vijećnicu do ponedjeljka 14. prosinca sastavite bilješku od jedne stranice o financiranju mosta.
+
+**Što bilješka mora sadržavati.** U prvom odlomku uskladite manjak, bruto izdanje, promjenu novca i završni dug. U drugom razvrstajte radove, kamate i glavnicu po računima proračuna. U trećem navedite pod kojim bi uvjetima obitelj uštedjela cijelu poreznu olakšicu i koji podatak o kućanstvima nedostaje. Označite koje pitanje o dopuštenosti zaduživanja ostaje otvoreno.
+
+**Odakle crpite pravo.** Za razvrstavanje otvorite članke 16., 29. i 30. Zakona o proračunu u [Dodatku D](../dodaci/D.qmd). Predmet *Pringle* objašnjava položaj države primateljice pomoći. Ovlast grada za zaduživanje tražite u hrvatskom pravu.
+
+**Što još ne znamo.** Račun se slaže i kad za zajam nedostaje suglasnost. U 17. poglavlju pravnica odvaja gradsku odluku o mostu od prijedloga državnog proračuna koji joj je vijećnica priložila.
+
+**Izvori za ovo poglavlje.** Blanchard, poglavlje 22, i Samuelson i Nordhaus, poglavlje 31. Grad, obitelji, svi iznosi i stope služe za račun. Za primjenu na opću državu pogledajte i [metodološka objašnjenja DZS-a, NR-2026-4-1/2](https://podaci.dzs.hr/2026/hr/121047). Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.

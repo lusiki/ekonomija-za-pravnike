@@ -5,3 +5,9 @@ Na slici uz [vježbu o najamnini](../poglavlja/02.qmd#tema-2-2) duljina stupca p
 Pri granici od 400 eura očitajte 40 ponuđenih i 80 traženih stanova. Razlika od 40 stanova mjeri višak potražnje. Pri granici od 800 eura tržišna najamnina ostaje 600 eura i oba stupca imaju duljinu koja odgovara 60 stanova. Viša dopuštena cijena vlasnicima dopušta, ali im ne jamči, da skuplje iznajme stan.
 
 **Pokušajte sami.** Pomaknite granicu na 500 eura ili u tiskanom izdanju krenite od retka s granicom od 400 eura. Za svakih 100 eura više vlasnici nude još 10 stanova, a kućanstva žele 10 manje. Skicirajte oba stupca, označite jedinicu i napišite rečenicu o razlici. Provjera računa daje 50 ponuđenih i 70 traženih stanova.
+
+**Je li visina stupca prirast ili zbroj?** Uz [dogradnju škole](../poglavlja/10.qmd#tema-10-2) prvi stupac iznosi 80, drugi 120, a treći 140 tisuća eura. Za izdatak samo u trećem krugu oduzmite 120 od 140. Na [slici s depozitima](../poglavlja/14.qmd#tema-14-2) isti postupak daje novi polog u odabranom krugu.
+
+**Što se u modelu promijenilo?** Na [slici s pogonom](../poglavlja/11.qmd#tema-11-2) usporedite dvije točke na istoj novoj krivulji IS. Zatim na [slikama narudžbi i ambalaže](../poglavlja/13.qmd#tema-13-2) provjerite koja se krivulja pomiče. Na vodoravnoj je osi svaki put proizvodnja. Što mjerite na okomitoj osi u prvom, a što u drugom poglavlju?
+
+**Što označuje crta na 100?** Na [slici o oporavku](../poglavlja/21.qmd#tema-21-1) riječ je o razini realnog BDP-a u 2019. Prijelaz s 91,4 na 103,56 iznosi 12,16 indeksnih bodova. Podijelite tih 12,16 s početnih 91,4 pa ćete dobiti stopu rasta od približno 13,3 %.

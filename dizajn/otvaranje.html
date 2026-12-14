@@ -96,3 +96,31 @@ document.querySelectorAll('a.quarto-navigation-tool[href$=".pdf"]').forEach((a) 
   a.setAttribute("aria-label", a.title);
 });
 </script>
+
+<script>
+// Na uskom zaslonu pomiče se samo široka tablica, ne i tekst oko nje.
+for (const tablica of document.querySelectorAll("main table")) {
+  if (tablica.closest(".table-responsive, .pomak-tablice")) continue;
+  const okvir = document.createElement("div");
+  okvir.className = "pomak-tablice";
+  tablica.before(okvir);
+  okvir.append(tablica);
+  const osvjeziTablicu = () => {
+    if (okvir.scrollWidth > okvir.clientWidth + 1) {
+      okvir.tabIndex = 0;
+      okvir.setAttribute("role","region");
+      const naslov = okvir.closest("figure")?.querySelector("figcaption")?.textContent.trim()
+        || tablica.caption?.textContent.trim() || "Tablica";
+      okvir.setAttribute("aria-label", naslov + " · Pomičite lijevo i desno");
+    } else {
+      for (const ime of ["tabindex","role","aria-label"]) okvir.removeAttribute(ime);
+    }
+  };
+  osvjeziTablicu();
+  if ("ResizeObserver" in window) {
+    const promjene = new ResizeObserver(osvjeziTablicu);
+    promjene.observe(okvir);
+    promjene.observe(tablica);
+  }
+}
+</script>

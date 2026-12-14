@@ -1,11 +1,107 @@
 # Kamo stiže novac za obnovu škole?
 
-Vratimo se gradu koji je birao između sudnice i škole. Pretpostavimo da je naručio obnovu škole. Izvođač isplati radnike, a dio njihove plaće završi u lokalnim trgovinama. Koliki se dio početnog izdatka prenosi dalje?
+Ponedjeljak je, 7. prosinca 2026. Grad iz 1. poglavlja razmatra dogradnju još jedne učionice. Pred pročelnicom je ponuda na 100.000 eura. Na sjednici čuje dva različita odgovora o učinku tog posla. Izvođač tvrdi da će u zemlji nastati barem 100.000 eura nove proizvodnje jer će radnici odmah trošiti svoje plaće. Vijećnica na posljednjoj stranici ponude vidi uvoznu opremu.
+
+Kako će se dogradnja razvrstati u nacionalnim računima? Koliko će domaćih narudžbi zaista nastati zbog nje? Za prvo nam treba pravilo o ulaganju. Za drugo ćemo razdvojiti prvi račun od kasnijih kupnji i provjeriti bi li ljudi i strojevi u međuvremenu radili na drugom gradilištu.
+
+**Što već znate.** U [9. poglavlju](09.qmd#tema-9-1) zbroj svih prodaja na putu od pšenice do kruha bio je veći od vrijednosti kruha. Isti se problem javlja ako računu za učionicu pribrojite plaće iz kojih je taj račun sastavljen. U 8. ste poglavlju odvojili kupnju obveznice od kupnje stroja koji se financira tim novcem.
+
+```{r}
+#| label: postavke-10
+#| include: false
+source("../dizajn/slike.R")
+```
 
 ## Tko kupuje ono što proizvedemo? {#tema-10-1}
 
-Tko je platio obnovu škole, a tko radnicima njihov ručak? U rashodnom prikazu BDP-a razlikujemo osobnu potrošnju ($C$), investicije ($I$), državnu potrošnju ($G$) i neto izvoz ($NX$). Kod uvoznog materijala pratite koji dio izdatka doista odgovara domaćoj proizvodnji.
+Pođite od računa koji glasi na grad. Dogradnjom nastaje prostor koji će škola upotrebljavati godinama. Ulaganje koje povećava kapacitet zgrade pripada bruto investicijama u fiksni kapital. Redovito čišćenje postojeće učionice ulaz je u tekuće pružanje usluge obrazovanja. Isti naručitelj, ista adresa i dvije različite stavke. U Prilogu A Uredbi (EU) br. 549/2013 o europskom sustavu nacionalnih i regionalnih računa potražite točke 3.124. i 3.125. o fiksnoj imovini i većim poboljšanjima. [Uredba (EU) br. 549/2013](https://eur-lex.europa.eu/eli/reg/2013/549/oj/hrv)
+
+**Četiri odluke o kupnji.** Roditelj kupi stolac za djetetovu sobu. U računima kućanstva riječ je o trajnom dobru, a u rashodnom prikazu BDP-a o osobnoj potrošnji. Stolac može trajati dulje od godine. Kad ista obitelj naruči gradnju novog stana, stambena je izgradnja investicija. Ako poduzeće kupi novi stroj za proizvodnju stolaca, i to je investicija. Kupnja postojeće dionice proizvođača mijenja vlasništvo nad financijskom imovinom. Posebno bi se računala usluga posredovanja da je naplaćena.
+
+Kako sve te odluke stanu u jedan račun? Prvo zbrojimo izdatke za konačnu potrošnju kućanstava i neprofitnih ustanova koje im služe ($C$), bruto investicije svih sektora ($I$) i državnu konačnu potrošnju ($G$). Dodamo izvoz ($X$), a oduzmemo uvoz ($M$). Vrijednost domaće proizvodnje označimo s $Y$.
+
+$$
+Y=C+I+G+X-M.
+$$
+
+Razliku izvoza i uvoza zovemo neto izvozom. Oprema iz inozemstva već je u iznosu investicije. Oduzimamo je jednom da iz ukupne vrijednosti izdvojimo domaću proizvodnju. U investicije smo uključili i promjenu zaliha. Ako tvornica do 31. prosinca proizvede sto stolaca, proda devedeset i deset spremi, tih deset pridonosi ovogodišnjoj proizvodnji. Kad ih škola dogodine preuzme, pad zaliha sprječava da isti stolci još jednom povećaju BDP.
+
+**Zašto neka knjiga navodi gradnju pod državnim kupnjama?** U pojednostavnjenom modelu sva državna ulaganja mogu se uključiti u državne kupnje. U tom zapisu moraju se izostaviti iz privatnih investicija. Ovdje pratimo rashodne kategorije nacionalnih računa. Dogradnja je jednom u $I$, dok $G$ obuhvaća državnu konačnu potrošnju. Provjerite što autor uključuje u svako slovo prije usporedbe dviju tablica.
+
+::: {.callout-note title="Iz sudske prakse · Učionica bez školarine"}
+U belgijskom predmetu *Humbel* obitelj učenika osporavala je obvezu plaćanja upisnine. Sud je ispitivao je li nastava u nacionalnom sustavu školovanja usluga uz naknadu prema tadašnjem pravu Zajednice. U točkama 17. do 20. objasnio je da kod školovanja koje država organizira radi svojih društvenih i obrazovnih zadaća te u pravilu financira iz javnih sredstava izostaje tražena gospodarska protučinidba. Doprinos učenika pojedinim troškovima sam po sebi ne mijenja ocjenu.
+
+Bi li zato škola imala proizvodnju jednaku nuli? Statistika mora mjeriti i netržišnu uslugu. Kad nema odgovarajuće tržišne cijene, za vrednovanje proizvodnje upotrebljava troškove. Pravno pitanje o naknadi i statističko pitanje o vrijednosti nastave traže različita mjerila.
+
+*[Sud EU-a, 263/86, 27. rujna 1988., točke 17. do 20.](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61986CJ0263) · [Uredba (EU) br. 549/2013, Prilog A, točka 3.49.](https://eur-lex.europa.eu/eli/reg/2013/549/oj/hrv) Tekstovi pregledani 14. prosinca 2026.*
+:::
+
+{{< include ../ucenje/skola.md >}}
+
+**Riješeni primjer.** Dogradnja povećava investicije za 100.000 eura i uvoz za 20.000. Izravno ostaje 80.000 eura domaće proizvodnje. Plaće su dio dohotka iz te proizvodnje. Ako ih pribrojite, dvaput brojite isti rad. Novčana pomoć može dovesti do naknadne kupnje. Treba utvrditi koliko su obitelji stvarno potrošile i na što.
+
+**Promijenite kupca.** Za ručak pokraj gradilišta račun plaća domaći radnik. Uvrštavamo ga u osobnu potrošnju. Ako isti ručak kupi turist koji je rezident druge zemlje, imamo izvoz usluge. Za vrijeme prekida putovanja zato se na prometu jednoga restorana mogao vidjeti i pad izvoza. Prije zaključka o uzroku pada treba utvrditi tko je ranije sjedio za stolovima.
 
 ## Kako jedan izdatak pokreće drugi {#tema-10-2}
 
-Radnici mogu potrošiti dio dodatne plaće, a ostatak uštedjeti. Prihod trgovaca zato raste za dio početne isplate. U jednostavnom modelu sa zadanim cijenama **multiplikator** povezuje početnu promjenu autonomne potrošnje s konačnom promjenom ravnotežne proizvodnje. Pratite što se mijenja ako kućanstva veći dio dodatnog dohotka štede.
+Vijećnica se vraća izvođaču. „U računu za dogradnju već imamo vaše plaće. Koji novi račun nastaje kad ih radnici potroše?” Izvođač joj pokazuje narudžbu u restoranu. Kuhar priprema dodatni ručak. Ako je prije radio skraćeno i imao slobodnu kuhinju, može pripremiti više obroka po istoj cijeni. Tu je nastala druga proizvodnja.
+
+**Tri kruga.** U primjeru sa školom svaki euro novog domaćeg dohotka stvara još pola eura izdatka za domaću proizvodnju. Iz prvih 80.000 eura nastaje 40.000, a iz njih 20.000. Nakon tri kruga zbroj je 140.000 eura. Promotrite preostali razmak do vodoravne crte. Zašto se svaki put prepolovi?
+
+```{r}
+#| label: fig-skola
+#| echo: false
+#| dev: png
+#| dpi: 200
+#| fig-height: 3.1
+#| fig-width: 6
+#| fig-cap: "Dodatna domaća proizvodnja od dogradnje, u tisućama eura. U tri kruga nastaje 140 od mogućih 160 uz nepromijenjene cijene i slobodne kapacitete."
+#| fig-alt: "Stupci kumulativnog iznosa rastu od 80 preko 120 i 140 do gotovo 160. Obojeni vrh svakog stupca pokazuje sve manji novi izdatak."
+d <- data.frame(k = 1:6, prirast = 80 * .5^(0:5))
+d$iznos <- cumsum(d$prirast)
+stopifnot(d$iznos[3] == 140)
+ggplot(d, aes(k, iznos)) +
+  geom_col(width = .63, fill = boja_oker) +
+  geom_col(aes(y = iznos - prirast), width = .63, fill = boja_modra) +
+  geom_hline(yintercept = 160, colour = tinta, linetype = "dashed") +
+  scale_x_continuous(breaks = 1:6) +
+  scale_y_continuous(breaks = (0:4)*40, expand = expansion(mult = c(0,.08))) +
+  labs(x = "Broj krugova", y = "Ukupno (tisuće eura)") + tema_knjige()
+```
+
+Na trećem stupcu donji dio prikazuje 120.000 eura iz prva dva kruga. Vrh je 20.000 novih. Nemojte zbrojiti visine triju stupaca. Svaki već uključuje prethodne.
+
+**Kada se narudžbe i proizvodnja izjednače?** Pretpostavimo da prodavači opaze kako se zalihe smanjuju brže od plana. Naručuju novu robu pa proizvođači povećaju proizvodnju. Kad planirani izdaci odgovaraju proizvodnji, nema više neočekivane promjene zaliha. U računovodstvenoj jednakosti iz 10.1 i neplanirane zalihe uvijek su uključene. Za predviđanje ponašanja važna je razlika između onoga što se planiralo i onoga što se dogodilo.
+
+::: {.callout-note collapse="true" title="Od računa do multiplikatora"}
+Označimo početni autonomni izdatak za domaću proizvodnju s $A$, a dodatni domaći izdatak iz svakog eura dohotka s $c$, pri čemu vrijedi $0 \leq c < 1$. Poreze, kamate i sve ostale samostalne izdatke držimo zadanima. Ukupna promjena ravnotežne proizvodnje mora pokriti početnu narudžbu i potrošnju koju sama potakne.
+
+$$
+\Delta Y=A+c\Delta Y,\qquad \Delta Y=\frac{A}{1-c}.
+$$
+
+Uz $c=0{,}5$ multiplikator iznosi dva. Od 80.000 eura početne domaće narudžbe dolazimo do 160.000. Omjer prema cijelom računu grada od 100.000 iznosi 1,6 jer je petina računa već u prvom koraku otišla na uvoz.
+:::
+
+**Provjerite.** Udvostručite iznos uvoza na 40.000 eura uz isti račun grada. U prvom krugu ostaje 60.000, u drugom 30.000, a ukupno se uz iste pretpostavke dobiva 120.000 eura. Ako se pri početnom uvozu od 20.000 u svakom novom krugu na domaća dobra troši samo petina dodatnog dohotka, ukupno nastaje 100.000 eura.
+
+::: {.content-visible when-format="html"}
+```{=html}
+<div data-racun="skola"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+:::
+
+**Što ako nema slobodne ekipe?** Ako izvođač zbog škole odustane od jednako vrijednog privatnog posla, prvi je neto učinak manji. Ako mora ponuditi veće nadnice da privuče radnike s drugih gradilišta, dio nominalnog rasta bit će rast cijena. A ako grad čeka dvije godine na dozvolu, današnja nezaposlenost slabo govori o slobodnim kapacitetima kad radovi počnu. Vijećnici zato uz račun treba i popis odbijenih narudžbi s datumima.
+
+## Bilješka za spis {.unnumbered}
+
+**Za koga i do kada.** Do srijede 9. prosinca pripremite pročelnici najviše jednu stranicu za raspravu o ponudi.
+
+**Što bilješka mora sadržavati.** U prvom odlomku pokažite iznos domaće proizvodnje u prva tri kruga uz obje cijene uvozne opreme. U drugom obrazložite kako se dogradnja razlikuje od tekućeg održavanja. U trećem objasnite što proizlazi iz računa, a što ovisi o pretpostavci da druga gradilišta neće ostati bez radnika. Zatražite jedan dokaz za tu pretpostavku.
+
+**Odakle crpite pravo.** Za razvrstavanje dogradnje otvorite Prilog A Uredbi (EU) br. 549/2013, točke 3.124. i 3.125. U [Dodatku D](../dodaci/D.qmd) pronađite i predmet *Humbel* te objasnite zašto sam po sebi ne određuje vrijednost učionice.
+
+**Što još ne znamo.** Držali smo kamatu stalnom. Poduzetnica koja bi istu ekipu angažirala za novi pogon sada pita po kojoj će cijeni moći dobiti kredit. S njom ulazimo u 11. poglavlje.
+
+**Izvori za ovo poglavlje.** Blanchard, poglavlje 3, Samuelson i Nordhaus, poglavlje 22, i [Eurostat, ESA 2010, poglavlje 3](https://ec.europa.eu/eurostat/esa2010/chapter/view/3). Škola, narudžbe i udjeli potrošnje su zamišljeni. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.

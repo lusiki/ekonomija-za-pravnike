@@ -1,13 +1,57 @@
 # Tko na kraju plaća carinu?
 
-Uvozniku ponovno stiže račun u dolarima. Ovaj put cijena na računu i tečaj ostaju isti, a mijenja se carina. Uvoznik može pokušati dio dodatnog troška prenijeti na kupce. Prije nego što procijenimo koliko će u tome uspjeti, pogledajmo zašto se ta roba uopće isplati uvoziti.
+Srijeda je, 16. prosinca 2026. Uvoznik ima račun za stotinu zaslona iz treće zemlje. Zadržimo trošak od 9.000 eura iz prethodnog poglavlja. Posrednik u poruci pita treba li robu razvrstati kao računalne monitore. Voditelj prodaje već je školama ponudio cijenu od 110 eura po komadu.
+
+Tko će dugovati carinu i koju stopu uopće treba primijeniti? Može li uvoznik taj trošak prenijeti na škole? Najprije ćemo vidjeti zašto se isplati trgovati i kad domaći proizvođač radi brže, zatim obračunati carinu i odvojiti zakonsku obvezu od raspodjele troška.
+
+**Što već znate.** U 1. poglavlju prava cijena škole bila je propuštena sudnica. U 2. poglavlju porezni teret ovisio je o tome tko se može lakše prilagoditi. Ovdje ćemo obje ideje primijeniti na pošiljku iz [18.1](18.qmd#tema-18-1).
+
+```{r}
+#| label: postavke-19
+#| include: false
+source("../dizajn/slike.R")
+```
 
 ## Zašto trgujemo i kad smo u svemu brži? {#tema-19-1}
 
-Jedna zemlja može proizvesti oba dobra s manje sati rada, a ipak imati koristi od trgovine. Za svaku zemlju izračunajte koliko se jednoga dobra odriče radi još jedne jedinice drugoga. Tako se određuje Ricardova **komparativna prednost**. Heckscher–Ohlinov model dodaje pitanje kojim proizvodnim čimbenicima zemlja obiluje.
+U zemlji A za sastavljanje zaslona treba dva sata, a za sastavljanje pisača četiri. U zemlji B za zaslon treba šest, a za pisač osam sati. Zemlja A troši manje rada za oba proizvoda. Ako radnici mogu prijeći s jednog proizvoda na drugi, koliko zaslona svaka zemlja žrtvuje za pisač?
+
+**Riješeni primjer.** U zemlji A za četiri sata mogu se napraviti dva zaslona ili jedan pisač. Cijena pisača u propuštenim zaslonima iznosi dva. U zemlji B osam sati dovoljno je za jedan pisač ili četiri trećine zaslona. Pisač ima niži oportunitetni trošak u B, a zaslon u A. Tu razliku zovemo **komparativnom prednošću**.
+
+Dogovore li razmjenu dva pisača za tri zaslona, zemlja A za ta tri zaslona radi šest sati. Dva bi pisača sama sastavljala osam sati. Zemlja B za dva pisača radi šesnaest sati. Tri bi zaslona sama sastavljala osamnaest. Svaka uštedi po dva sata. Zašto prije potpisa ugovora treba uračunati i prijevoz?
+
+Ricardov model naglašava razlike u proizvodnosti rada. Heckscher–Ohlinov model pita kojim čimbenicima zemlja razmjerno obiluje i koji se proizvod njima intenzivno koristi. Ako izvoz poveća potražnju za jednim tipom rada, a uvoz smanji za drugim, ukupna ušteda sati ne govori što se dogodilo s dohotkom svakog radnika.
 
 ## Carine i kvote na granici {#tema-19-2}
 
-Carina mijenja trošak uvoza, a kvota ograničava količinu koja smije ući. Usporedite što to znači domaćem proizvođaču, uvozniku i kupcu. Za primjer necarinske prepreke utvrdite koje se pravilo Svjetske trgovinske organizacije primjenjuje i kako bi članice mogle pokrenuti spor.
+Vratimo uvozniku njegovu pošiljku. Uzmimo za vježbu da je utvrđena carinska vrijednost 9.000 eura, da je zamišljena stopa 10 % i da nema drugih davanja ni troškova. Za stvarnu pošiljku stopu tek treba pronaći.
 
-Usporedite današnji obračun s [uvoznikovim računom pri promjeni tečaja](18.qmd#tema-18-1). Koja se stavka mijenja u svakome? U profilu EU-a pri Svjetskoj trgovinskoj organizaciji pronađite primijenjenu i obvezujuću carinsku stopu. Za račun konkretnom klijentu trebaju još tarifna oznaka robe, podrijetlo i datum uvoza. Zašto prosjek za cijelu skupinu proizvoda ne može zamijeniti taj podatak? [WTO, tarifni profil Europske unije](https://ttd.wto.org/en/profiles/european-union)
+**Riješeni primjer.** Carina je 900 eura, odnosno devet eura po zaslonu. Trošak po komadu raste s 90 na 99 eura. Ako škole imaju pravo na cijenu od 110 eura, razlika između prodajne cijene i troška uvoza pada s 20 na 11 eura. Ako se za sljedeću isporuku ugovori 115 eura, škole plaćaju pet eura više, a uvozniku ostaju četiri eura manje po komadu nego prije carine. Za ukupni učinak pitajte koliko će komada škole tada kupiti.
+
+Kupac koji može lako nabaviti zamjenski proizvod ograničava prijenos troška. Ako dobavljač želi zadržati kupca, možda će i on sniziti ponuđenu cijenu. Usporedite to s [rastom cijene dolara](18.qmd#tema-18-1). Oba su računa u ovom primjeru povećala izdatak uvoznika za 900 eura. Tko je primio razliku u pojedinom slučaju?
+
+**Što treba provjeriti u deklaraciji?** Prema članku 70. stavcima 1. i 3. Carinskog zakonika Unije polazište je uz propisane uvjete transakcijska vrijednost uz potrebne prilagodbe. Kod redovitoga puštanja robe koja nije roba Unije u slobodni promet članak 77. stavci 1. do 3. uređuju nastanak carinskog duga prihvaćanjem deklaracije i položaj deklaranta kao dužnika. U neizravnom zastupanju dužnik je i osoba za čiji se račun deklaracija podnosi. Zato u spisu treba i punomoć posrednika. [Uredba (EU) br. 952/2013 o Carinskom zakoniku Unije](https://eur-lex.europa.eu/eli/reg/2013/952/oj/hrv)
+
+::: {.callout-note title="Iz sudske prakse · Što sve može zaslon?"}
+U predmetu *Kamino International Logistics* monitori su imali više priključaka pa su mogli primati i signale iz drugih izvora osim računala. Sud EU-a u točki 31. polazi od objektivnih obilježja robe. Sama mogućnost prikaza drugih signala nije isključivala tadašnje razvrstavanje među jedinice računalnog sustava. Za ocjenu glavne uporabe trebalo je razmotriti tehnička svojstva i odgovarajuća objašnjenja.
+
+Za našeg uvoznika tražite tehnički list. Nemojte mu prepisati tarifnu oznaku iz starog predmeta. Otvorite nomenklaturu za datum njegove deklaracije.
+
+*[Sud EU-a, C-376/07, 19. veljače 2009., točka 31., točke 57. do 61. i izreka](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62007CJ0376). Tekst pregledan 14. prosinca 2026.*
+:::
+
+**Promijenite mjeru.** Umjesto carine dopustite uvoz samo 80 zaslona. Ako bi se inače uvezlo sto, kvota ograničava količinu. Tko dobiva razliku ako zbog nestašice naraste prodajna cijena? Potražite kako se dodjeljuju dozvole. Besplatna dodjela i javna dražba mogu uz istu količinu dati različit prihod državi.
+
+**Zadatak.** U [TARIC-u Europske komisije](https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=hr) unesite datum, podrijetlo i tarifnu oznaku tek kad ih utvrdite. U [profilu EU-a pri Svjetskoj trgovinskoj organizaciji](https://ttd.wto.org/en/profiles/european-union) usporedite primijenjenu i obvezujuću stopu. Obrazložite zašto prosjek skupine ne rješava ovaj spis. Za spornu necarinsku prepreku najprije pronađite mjeru i članice između kojih bi se vodio spor.
+
+## Bilješka za spis {.unnumbered}
+
+**Za koga i do kada.** Do četvrtka 17. prosinca predajte uvozniku jednu stranicu prije prihvata nove ponude škola.
+
+**Što bilješka mora sadržavati.** U prvom odlomku izračunajte iznos po zaslonu uz obje prodajne cijene. U drugom utvrdite tko može biti carinski dužnik. U trećem odvojite pretpostavljenu stopu od stvarne i navedite što još trebate za razvrstavanje robe i procjenu pada prodaje.
+
+**Odakle crpite pravo.** Otvorite članke 70. i 77. Carinskog zakonika Unije i predmet *Kamino* u [Dodatku D](../dodaci/D.qmd).
+
+**Što još ne znamo.** Uvoznik je dobio i ponudu iz Italije u eurima. Usporedit ćemo što duguje zajedničkoj valuti, a što pravilima unutarnjeg tržišta.
+
+**Izvori za ovo poglavlje.** Samuelson i Nordhaus, poglavlje 15, te Pindyck i Rubinfeld, poglavlje 16. Troškovi, sati rada, kvota i carinska stopa zamišljeni su isključivo za vježbu. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.

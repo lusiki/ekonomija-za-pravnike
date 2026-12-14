@@ -1,11 +1,115 @@
 # Kako kredit postane novac na računu
 
-Banka odobri kredit. Pratite što se nakon potpisa pojavljuje u poslovnim knjigama banke, a što na računu dužnika.
+Srijeda je, 9. prosinca 2026. U 9 sati banka knjižari iz 4. poglavlja isplaćuje kredit od 900 eura na račun. U 9.05 knjižara tim novcem plaća tiskaru koja ima račun u drugoj banci. U 9.10 na računu knjižare opet je nula. Direktorica pokazuje pravnici izvadak. „Ako novca više nema, kome sada dugujemo onih 900 eura?”
+
+Ugovorom se može utvrditi tko je preuzeo obvezu vraćanja kredita. Iz njega se teže vidi kako je tiskara dobila novac dok je kredit i dalje u knjigama prve banke. Najprije ćemo pogledati čime tiskara može platiti radnike. Zatim ćemo ista dva događaja zabilježiti u objema bankama i usporediti ih s računom koji počinje pologom gotovine.
+
+**Što već znate.** U 8. poglavlju ulagačica je pratila tko ima tražbinu prema izdavatelju obveznice. U 9. ste razlikovali stanje na računu od uplata tijekom mjeseca. U 13. ste vidjeli koliko se mijenja kupovna moć iste plaće. Ovdje će vam sve tri razlike trebati za čitanje jednog izvatka.
+
+```{r}
+#| label: postavke-14
+#| include: false
+source("../dizajn/slike.R")
+```
 
 ## Za što nam sve služi novac? {#tema-14-1}
 
-Trgovac u eurima ističe cijenu, kupac njima plaća, a dio novca može sačuvati za sutra. Na novčanici i novcu na računu prepoznajte kako novac služi kao obračunska jedinica, sredstvo razmjene i sredstvo očuvanja vrijednosti.
+U ponudi tiskare uz nakladu od sto primjeraka piše 900 eura. Isti bi se iznos mogao navesti i da trgovci ugovore plaćanje za trideset dana. Već sada imaju **obračunsku jedinicu**. Kad tiskara primi uplatu, novac služi kao **sredstvo razmjene**. Ako iznos ostavi na računu do isplate plaća, služi joj kao **sredstvo očuvanja vrijednosti**. Koliko će tada moći kupiti za 900 eura ovisit će o cijenama.
+
+Zašto ih zanima oblik u kojem čuvaju vrijednost? Vlasnica tiskare mogla bi kupiti stroj koji će za godinu dana vrijediti više. Na dan plaće morala bi naći kupca, dogovoriti cijenu i pričekati uplatu. Novac na računu može odmah prenijeti. Sjetite se [poduzetnice koja čuva novac za plaće](11.qmd#tema-11-1). Likvidnost vrijedi i kad na račun ne stiže kamata.
+
+**Što se prenosi karticom?** Knjižara može kupcu vratiti dvadeset eura novčanicom. Može mu ih i prenijeti na račun. U drugom slučaju kupcu se povećava tražbina prema poslovnoj banci. Kartica ili aplikacija daje mu način da raspolaže tom tražbinom. Kad izgubi karticu, dovoljno mu je pogledati stanje računa da vidi razliku između sredstva kojim daje nalog i samog novca.
+
+Na razini banaka pojavljuje se još jedna vrsta novca. Poslovna banka može držati sredstva na računu kod središnje banke. Ta sredstva zovemo **pričuvama**. Njima se banke međusobno namiruju. Tiskara ima depozit kod svoje banke, a njezina banka može imati pričuve kod središnje banke. Ne zbrajajte ih kao dva iznosa kojima tiskara može raspolagati. [ESB, Što je novac?](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_money.hr.html)
+
+**Mora li druga strana primiti gotovinu?** Članak 128. stavak 1. Ugovora o funkcioniranju Europske unije (UFEU) daje Europskoj središnjoj banci isključivo pravo odobriti izdavanje euronovčanica. Izdavati ih mogu i ona i nacionalne središnje banke. Ista odredba uređuje status tih novčanica kao zakonskog sredstva plaćanja. Što se događa kad dužnik nudi novčanicu, a primatelj zahtijeva uplatu preko računa? [UFEU, pročišćena inačica iz 2016.](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/hrv)
+
+::: {.callout-note title="Iz sudske prakse · Pristojba u gotovini"}
+Dvojica obveznika u Njemačkoj ponudila su platiti radiotelevizijsku pristojbu u gotovini. Javna radiotelevizija tražila je bezgotovinsku uplatu. Za službu koja naplaćuje milijune pristojbi svaka blagajna znači trošak. Za čovjeka bez pristupa računu ušteda službe može značiti da nema kako platiti.
+
+U spojenim predmetima *Dietrich i Häring* Sud EU-a prihvatio je da trošak naplate velikog broja obveza može opravdati ograničenje u javnom interesu. Nacionalni sud mora provjeriti razmjernost, osobito imaju li svi obveznici stvaran pristup drugim zakonitim načinima plaćanja. Usporedite osobu s računom i osobu koja bi za svaku uplatu morala putovati u drugi grad. Trošak iste odredbe za njih je različit.
+
+*[Sud EU-a, C-422/19 i C-423/19, 26. siječnja 2021., točke 72. do 78.](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0422) Tekst pregledan 14. prosinca 2026.*
+:::
 
 ## Što banka upisuje kad odobri kredit? {#tema-14-2}
 
-Kad banka odobri kredit i pripiše iznos na račun dužnika, u bilanci iskazuje potraživanje prema dužniku i obvezu po depozitu. Što se događa kad dužnik plati nekome u drugoj banci? Usporedite taj prijenos s pojednostavnjenim modelom djelomičnih rezervi i novčanog multiplikatora. Za stvarnu banku razmotrite ograničenja kapitala i likvidnosti u okviru Basela III i njegovih završnih reformi. [Bank of England, Money creation in the modern economy (2014)](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy)
+Vratimo se u 9 sati. Radi jednostavnosti pretpostavimo da je kredit odmah iskorišten, da nema naknada i da kamata još nije dospjela. Odobreni, a neiskorišteni limit dao bi drukčiji izvadak. U ovoj je priči banka već pripisala 900 eura knjižari.
+
+**Prvo pogledajte dužnika.** Knjižara ima novac na računu i jednaku obvezu prema banci. Neto imovina zbog same isplate ostaje ista. U banci su uloge obrnute. Ona ima pravo naplatiti glavnicu od knjižare. Istodobno mora izvršiti valjan nalog knjižare do visine raspoloživog iznosa. Zato kredit povećava aktivu banke, a depozit njezine obveze. Za tu knjižbu nikome drugome na računu nije trebalo oduzeti 900 eura.
+
+**Pet minuta poslije.** Pretpostavimo da obje banke imaju račune za namiru i da se nalog namiruje odmah, bez prijeboja s drugim nalozima. Prva banka ima dovoljno pričuva. U tablici svaka promjena vrijedi samo za navedeni trenutak. Zbrojite promjene na svakoj strani pojedine banke.
+
+| Vrijeme i banka | Promjena imovine u eurima | Promjena obveza u eurima |
+|:---|:---|:---|
+| 9.00 · A | Kredit +900 | Depozit knjižare +900 |
+| 9.05 · A | Pričuve −900 | Depozit knjižare −900 |
+| 9.05 · B | Pričuve +900 | Depozit tiskare +900 |
+
+Na kraju banka A ima 900 eura više kredita i 900 eura manje pričuva. U banci B obje su strane porasle za 900 eura. Za obje banke zajedno pričuve se nisu promijenile. Zbroj depozita klijenata veći je za 900 eura. Pravnica sada može direktorici pokazati zašto prazan račun i dalje prati dug. Knjižara je platila tiskari. Banci A tek treba vratiti glavnicu.
+
+**Riješeni primjer.** Za mjesec dana knjižara prodajom knjiga prikupi 300 eura na računu u banci A. Svih 300 uplati istoj banci za otplatu glavnice. Banka smanji tražbinu prema knjižari za 300 i za isti iznos smanji njezin depozit. Ostaje 600 eura glavnice. Usporedite to s plaćanjem tiskari. Tada se pojavio depozit drugog klijenta. Pri ovoj otplati glavnice takvog depozita nema. Kamata bi se knjižila zasebno kao prihod banke.
+
+**Zašto onda banka uopće traži štediše?** Pogledajte redak u 9.05. Prva banka ostala je bez dijela likvidne imovine. Za iduća plaćanja mora osigurati sredstva. Može privući depozite, posuditi novac ili prodati neku imovinu. Svaki izbor ima cijenu. Ako knjižara propadne, gubitak na kreditu tereti rezultat i u konačnici kapital banke. Odluka o novom kreditu zato ovisi i o očekivanoj otplati, trošku financiranja, raspoloživom kapitalu i zahtjevima likvidnosti. [Bank of England, *Money creation in the modern economy*, 2014., str. 14–20](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy) · [Bazelski odbor, Basel III](https://www.bis.org/bcbs/basel3.htm)
+
+{{< include ../ucenje/depoziti.md >}}
+
+**Koliko je nastalo do trećeg retka?** Depoziti iznose 1.000 + 900 + 810 = 2.710 eura. Pričuve su 271 euro, a krediti 2.439 eura. Razlika dvaju zbrojeva upravo su pričuve. Posljednjih 729 eura kredita pojavit će se kao novi depozit tek u četvrtom retku.
+
+Pogledajte kako se s brojem redaka mijenja zbroj depozita. Crta na visini od 10.000 eura označuje iznos kojem se zbroj približava ako se postupak ne zaustavi.
+
+```{r}
+#| label: fig-depoziti
+#| echo: false
+#| fig-cap: "Uz početnih 1.000 eura i pričuvu od 10 % zbroj depozita nakon deset krugova iznosi 6.513,22 eura. Svaki novi krug dodaje manji iznos."
+#| fig-alt: "Krivulja raste od 1.000 u prvom krugu do 6.513 u desetom i 9.576 u tridesetom krugu. Vodoravna crta označuje granicu od 10.000 eura."
+#| fig-width: 6
+#| fig-height: 3.35
+#| dev: png
+#| dpi: 200
+d <- data.frame(krug = 1:30, ukupno = 10000 * (1 - 0.9^(1:30)))
+stopifnot(round(d$ukupno[10], 2) == 6513.22)
+ggplot(d, aes(krug, ukupno)) +
+  geom_hline(yintercept = 10000, linetype = "dashed", colour = boja_oker) +
+  geom_line(linewidth = 1, colour = boja_modra) +
+  geom_point(data = d[c(1, 3, 10, 30), ], size = 2.6, colour = boja_crvena) +
+  scale_x_continuous(breaks = c(1, 3, 10, 20, 30)) +
+  scale_y_continuous(limits = c(0, 10500), breaks = (0:4)*2500,
+    labels = c("0", "2.500", "5.000", "7.500", "10.000")) +
+  labs(x = "Broj krugova", y = "Depoziti ukupno (eura)") + tema_knjige()
+```
+
+**Zašto baš deset tisuća?** Svaki euro pričuve u ovom primjeru ide uz deset eura depozita. Kad se svih početnih 1.000 eura rasporedi u pričuve, depoziti dosežu granični iznos od 10.000 eura. U tome je prvi polog već sadržan. Prirast iznad tog pologa iznosi 9.000 eura. Beskonačno mnogo puta ponavlja se račun. I dvije banke mogu jedna drugoj naizmjence slati uplate.
+
+::: {.callout-note collapse="true" title="Kako dobiti zbroj nakon bilo kojeg broja krugova"}
+Uz početni polog $D_0$, udio pričuve $r$ između nule i jedan te $n$ krugova, zbroj depozita iznosi
+
+$$
+S_n = D_0 \frac{1-(1-r)^n}{r}.
+$$
+
+Pomnožite zbroj prvih $n$ članova s $1-r$ i oduzmite rezultat od početnog zbroja. Svi se članovi između prvog i posljednjeg ponište. Kako $n$ raste, $(1-r)^n$ teži nuli. Ostaje $D_0/r$. Faktor $1/r$ zove se jednostavni novčani multiplikator.
+:::
+
+**Provjerite.** Uz 7 % drugi depozit iznosi 930 eura, pričuva 65,10 eura i kredit 864,90 eura. Granični zbroj uz puni povrat iznosi približno 14.285,71 eura. Vratite stopu na 10 % i neka prvi primatelj zadrži pola u gotovini. Drugi depozit sada je 450 eura. Jedna odluka klijenta promijenila je cijeli niz.
+
+::: {.content-visible when-format="html"}
+```{=html}
+<div data-racun="depoziti"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+:::
+
+Stope od 7 % i 10 % izabrali smo za račun. Iz njih se ne može prognozirati koliko će banka A stvarno odobriti kredita. Za to se vratite direktorici i pitajte koliko želi posuditi, iz čega će vraćati dug i pod kojim je uvjetima banka spremna odobriti kredit.
+
+## Bilješka za spis {.unnumbered}
+
+**Za koga i do kada.** Do četvrtka 10. prosinca na jednoj stranici odgovorite direktorici knjižare. Priložila je izvadak u 9.10 i potvrdu tiskare o primitku novca.
+
+**Što bilješka mora sadržavati.** U prvom odlomku pokažite tri knjižbe iz tablice i izračunajte preostalu glavnicu nakon kasnije uplate. U drugom objasnite što članak 128. stavak 1. UFEU-a govori o novčanicama i zašto vam za zaključak o vraćanju kredita treba i ugovor. U trećem objasnite zašto multiplikator iz vježbe ne određuje kreditni limit knjižare. Imenujte podatak koji biste tražili od banke.
+
+**Odakle crpite pravo.** Usporedite članak 128. stavak 1. UFEU-a i presudu *Dietrich i Häring* u [Dodatku D](../dodaci/D.qmd). Ograničenja gotovinske naplate javne pristojbe imaju drukčiji činjenični okvir od plaćanja tiskare.
+
+**Što još ne znamo.** Izdvojili smo glavnicu, a cijenu financiranja ostavili po strani. U 15. poglavlju direktorica donosi još dva ugovora. Samo se jedan od njih mijenja nakon rasta tržišne stope.
+
+**Izvori za ovo poglavlje.** Blanchard, poglavlje 4, Samuelson i Nordhaus, poglavlje 23, te navedeni rad Bank of England. Početni polog i dvije stope pričuve potječu iz nastavnog primjera. Knjižara, tiskara, vremena naloga i otplata su zamišljeni. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.

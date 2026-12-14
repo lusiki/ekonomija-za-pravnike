@@ -1,6 +1,14 @@
 # Mali rječnik ekonomije i prava
 
+**Bruto investicije** obuhvaćaju ulaganje u fiksni kapital, promjene zaliha i neto nabavu dragocjenosti. [Dogradnja škole](../poglavlja/10.qmd#tema-10-1).
+
 **Deflator BDP-a** (*GDP deflator*). Omjer nominalnog i realnog BDP-a pomnožen sa 100. Pokazuje kako su se promijenile cijene svega što je u zemlji proizvedeno. [Gospodarstvo sa sirom i biciklima](../poglavlja/09.qmd#tema-9-1).
+
+**Depozit** je za klijenta tražbina prema banci, a za banku obveza prema klijentu. [Plaćanje između banaka](../poglavlja/14.qmd#tema-14-2).
+
+**Eksternalija** je učinak na treću osobu koji donositelj odluke ne uzima u cijelosti u obzir. [Čađa na prozorima](../poglavlja/07.qmd#tema-7-1).
+
+**Eurosustav** čine Europska središnja banka i nacionalne središnje banke članica koje su uvele euro. [Tko odlučuje o kamatama](../poglavlja/15.qmd#tema-15-1).
 
 **Gornja granica cijene** (*price ceiling*). Najviša dopuštena cijena. U [primjeru najma](../poglavlja/02.qmd#tema-2-2) granica od 800 eura dopušta sklapanje ugovora po nižoj ravnotežnoj cijeni.
 
@@ -8,9 +16,27 @@
 
 **Indeksna klauzula** (*indexation clause*). Ugovorna odredba kojom se novčani iznos veže uz kretanje indeksa. U [primjeru naknade](../poglavlja/15.qmd#tema-15-3) omjer završnog i početnog indeksa određuje novi iznos.
 
+**Javno dobro** u čistom obliku može koristiti još jedna osoba bez smanjenja koristi drugih, a isključivanje je teško ili preskupo. [Rasvjeta na trgu](../poglavlja/07.qmd#tema-7-2).
+
+**Komparativna prednost** znači niži oportunitetni trošak proizvodnje dobra u odnosu na drugog proizvođača. [Razmjena zaslona i pisača](../poglavlja/19.qmd#tema-19-1).
+
+**Konsolidacija** uklanja međusobna potraživanja i obveze jedinica koje promatramo zajedno. [Dug opće države](../poglavlja/17.qmd#tema-17-2).
+
 **Mjerodavno tržište** (*relevant market*). U analizi tržišnog natjecanja određuje se koje proizvode i koje područje treba zajedno promatrati kako bi se ocijenio konkurentski pritisak. [Primjer s pekarnicama i trgovinama](../poglavlja/03.qmd#tema-3-2).
 
+**Multiplikator izdataka** pokazuje za koliko se mijenja ravnotežna proizvodnja kad se autonomni izdaci povećaju za jednu jedinicu. [Izdatak grada](../poglavlja/10.qmd#tema-10-2). U [modelu ponovnog polaganja](../poglavlja/14.qmd#tema-14-2) multiplikator povezuje druge veličine.
+
 **Postotni bod** (*percentage point*). Jedinica razlike između dviju stopa iskazanih u postocima. Porast stope s 3 % na 4 % iznosi jedan postotni bod. [Primjer s kamatama](../poglavlja/15.qmd#tema-15-1).
+
+**Primarni saldo** je razlika prihoda i rashoda bez kamata na dug. [Most i otplata](../poglavlja/16.qmd#tema-16-2).
+
+**Proizvodni jaz** je razlika stvarne i potencijalne proizvodnje, obično izražena u postotku potencijalne. [Dvije vrste šoka](../poglavlja/13.qmd#tema-13-2).
+
+**Realna kamatna stopa** mjeri promjenu kupovne moći uloženog iznosa. [Od 8 % do 4,85 %](../poglavlja/15.qmd#tema-15-3).
+
+**Sekuritizacija** u prikazanom primjeru dijeli rizik naplate skupa kredita na tranše koje različito snose gubitak. [Krediti i vrijednosni papiri](../poglavlja/08.qmd#tema-8-2).
+
+**Tečaj** je cijena jedne valute izražena u drugoj. [Dolarski račun](../poglavlja/18.qmd#tema-18-1).
 
 **Tok i stanje** (*flow and stock*). Tok mjeri iznos u nekom razdoblju, primjerice godišnji BDP ili proračunski manjak. Stanje mjeri iznos na određeni dan, primjerice dug opće države na kraju godine. [Manjak i dug](../poglavlja/09.qmd#tema-9-1).
 

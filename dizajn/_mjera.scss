@@ -637,7 +637,20 @@ main table tbody td, main table tbody th { border-bottom: 1px solid var(--m-rule
 main table tbody tr:last-child td { border-bottom: 0; }
 main table > :not(:first-child) { border-top: 0; }
 :root[data-izdanje="klasicno"] main table thead th { font-variant: small-caps; letter-spacing: .05em; font-size: .9rem; }
-main .table-responsive, main .quarto-float-tbl { overflow-x: auto; }
+main .table-responsive, main .quarto-float-tbl, .pomak-tablice { max-width: 100%; overflow-x: auto; }
+main, main section, main .quarto-float-tbl { min-width: 0; }
+.pomak-tablice:focus-visible { outline: 2px solid var(--m-link); outline-offset: 3px; }
+@media (max-width: 600px) {
+  main table > :not(caption) > * > * { padding: .5rem .38rem; }
+  main table thead th { hyphens: auto; }
+  .pomak-tablice[tabindex]::before {
+    content: "Pomaknite tablicu lijevo ili desno ↔";
+    display: block;
+    font: .9rem/1.5 var(--m-label);
+    color: var(--m-mute);
+  }
+}
+@media print { .pomak-tablice { overflow: visible; } .pomak-tablice::before { display: none !important; } }
 
 // --- slike i opisi ---------------------------------------------------------
 .quarto-figure .figure-img, .cell-output-display img, main figure img {
@@ -746,3 +759,5 @@ blockquote, .blockquote {
 @media (max-width: 767.98px) {
   .mjera-naslovnica .quarto-title:has(.subtitle) { padding-right: 0; }
 }
+
+@import "vjezbe";

@@ -1,0 +1,43 @@
+// Računi koriste paletu i pisma odabranog izdanja.
+.vjezba {
+  margin: 2rem 0 2.4rem;
+  padding: clamp(1rem, 3vw, 1.7rem);
+  border-block: 1px solid var(--m-rule);
+  border-top: 3px solid var(--m-link);
+  background: var(--m-sheet);
+  color: var(--m-text);
+  font: 1rem/1.5 var(--m-body);
+  text-align: left;
+  hyphens: none;
+  .vjezba-oznaka {
+    font: 500 .78rem/1.5 var(--m-label);
+    text-transform: uppercase;
+    letter-spacing: var(--m-label-track);
+    color: var(--m-link);
+  }
+  .vjezba-naslov { font: var(--m-head-weight) 1.42rem/1.3 var(--m-head); margin: .45rem 0; color: var(--m-ink); }
+  .vjezba-pitanje, .vjezba-ishod { font-size: .94rem; }
+  .vjezba-polje {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto;
+    margin-top: 1rem;
+    column-gap: .6rem;
+    font: 500 1rem/1.35 var(--m-head);
+    span { color: var(--m-link); font: 700 .94rem/1.4 var(--m-mono); }
+  }
+  input[type="range"] { width: 100%; height: 2rem; grid-column: 1/-1; margin: 0; accent-color: var(--m-link); cursor: pointer; }
+  dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(min(13rem,100%),1fr));
+    gap: .6rem 1rem;
+    background: var(--m-wash);
+    padding: .8rem 1rem;
+    margin: .75rem 0 1rem;
+    dt { color: var(--m-mute); font: 400 .94rem/1.4 var(--m-label); }
+    dd { color: var(--m-ink); font: 700 1rem/1.6 var(--m-mono); margin: 0; }
+  }
+  button { border: 1px solid var(--m-link); color: var(--m-link); background: transparent; padding: .52rem .9rem; margin-top: .9rem; font: 500 .93rem/1.5 var(--m-label); }
+  button:hover { color: var(--m-sheet); background: var(--m-link); }
+  :focus-visible { outline: 3px solid var(--m-link); outline-offset: 3px; }
+}
+@media print { .vjezba { display:none !important; } }

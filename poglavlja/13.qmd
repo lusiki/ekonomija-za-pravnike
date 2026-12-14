@@ -1,11 +1,94 @@
 # Ista plaća, skuplja košarica
 
-Kolektivni ugovor određuje plaću za sljedeću godinu. Obje strane danas moraju procijeniti kakve će tada biti cijene. Što se mijenja ako njihovo očekivanje promaši?
+Utorak je, 8. prosinca 2026. U pogonu za preradu voća pravnica sindikata stavlja na stol ponudu uprave iz 12. poglavlja. Umjesto 1.000 eura mjesečno radnica bi primala 1.040. Jedan član odbora predlaže da potpišu ako će cijene porasti 2 %. Drugi je upravo dobio ponudu dobavljača ambalaže s mnogo višom cijenom.
+
+Može li radnica na temelju ugovora tražiti dodatak ako cijene porastu više od očekivanoga? I što se događa s prodajom i zaposlenošću ako poskupljenje potječe od dobavljača? Najprije ćemo kupovnu moć plaće izračunati dvaput, a zatim utvrditi po čemu se pad narudžbi razlikuje od porasta troškova.
+
+**Što već znate.** U 9. poglavlju za zakupninu je bilo važno koji indeks piše u ugovoru. U 12. pregovarački je položaj radnice ovisio o tome koliko brzo može naći drugi posao. Sad obje strane pregovaraju o iznosu čiju buduću vrijednost još ne poznaju.
+
+```{r}
+#| label: postavke-13
+#| include: false
+source("../dizajn/slike.R")
+```
 
 ## Očekivana inflacija i Phillipsova krivulja {#tema-13-1}
 
-Ako cijene porastu više nego što su pregovarači očekivali, dogovorena plaća kupuje manje od planiranog. Pomoću **Phillipsove krivulje** usporedite vezu nezaposlenosti i inflacije u kratkom roku s onom nakon što se inflacijska očekivanja prilagode.
+**Riješeni primjer.** Uz rast cijena od 2 % ponuda od 1.040 eura vrijedi 1.040 / 1,02 = 1.019,61 eura po početnim cijenama. Ako cijene porastu 6 %, ista plaća vrijedi 1.040 / 1,06 = 981,13 eura. Radnica je očekivala dobitak od 19,61 eura. Ostvarila bi gubitak od 18,87 eura. Razlika između očekivane i ostvarene kupovne moći je 38,48 eura.
+
+U ugovoru provjerite stoji li samo iznos ili i obveza usklađivanja. Utvrdite indeks, razdoblje, datum promjene i što se događa ako cijene padnu. Članak 192. stavak 1. Zakona o radu dopušta da kolektivni ugovor sadržava pravna pravila koja uređuju prava i obveze iz radnog odnosa. Ako više primjenjivih izvora različito uređuje isto pravo, provjerite uvjete primjene najpovoljnijeg prava i moguće iznimke prema članku 9. stavku 3. Iz samog pada kupovne moći ne može se izračunati pravni zahtjev. [Zakon o radu, pročišćeni tekst](https://www.zakon.hr/z/307/zakon-o-radu)
+
+**Zašto je nezaposlenost u razgovoru o cijenama?** Ako sljedeći pogon traži radnike i nudi više, uprava će teže zadržati ljude. Veća plaća pri istoj proizvodnosti podiže trošak po jedinici proizvoda. Ako poduzeće dio troška prenese na kupce, rastu cijene. Kod idućih pregovora radnici se sjećaju iznenađenja iz ove godine pa mogu zahtijevati veće povećanje već pri potpisu.
+
+**Phillipsova krivulja** s očekivanjima sažima tu vezu. Uz nepromijenjena očekivanja i troškove ostalih inputa, kad je nezaposlenost niža od ravnotežne, inflacija može premašiti očekivanja. Kad se očekivanja prilagode, prethodna kombinacija stope nezaposlenosti i inflacije više ne mora biti dostupna. Zato iz jedne povoljne godine ne možete zaključiti koliko će trajno stajati smanjenje nezaposlenosti.
+
+::: {.callout-note collapse="true" title="Što se u jednadžbi smije mijenjati?"}
+Neka je $\pi$ ostvarena inflacija, $\pi^e$ očekivana, $u$ stopa nezaposlenosti, a $u^*$ njezina ravnotežna razina. Sve stope upisujemo u postocima. Parametar $a$ mjeri jakost reakcije, a $s$ dodatni troškovni pritisak u postotnim bodovima.
+
+$$
+\pi=\pi^e-a(u-u^*)+s.
+$$
+
+Ako su očekivanja 2 %, nezaposlenost 4 %, ravnotežna stopa 6 %, $a=0{,}5$ i $s=0$, rezultat je 3 %. Uz isti odnos na tržištu rada i troškovni šok od tri boda dobivate 6 %. Koji bi vam podatak nedostajao da iz opažene inflacije zaključite kolika je nezaposlenost?
+:::
 
 ## Kako se proizvodnja i cijene prilagođavaju? {#tema-13-2}
 
-Ako narudžbe iznenada porastu, poduzeće može povećati proizvodnju ili promijeniti cijene. U modelu agregatne ponude i potražnje (**AS–AD**) pratite prve reakcije te kasniju prilagodbu nadnica i cijena. Zapišite što držite nepromijenjenim u kratkom, a što se može promijeniti u srednjem roku.
+**Prvi telefonski poziv.** Hoteli otkažu narudžbe soka. Na skladištu je sve više robe. Uprava ukida subotnju smjenu i odgađa nabavu stroja. Ako se sličan pad izdataka događa posvuda, pada agregatna potražnja. U kratkom roku pri slabo prilagodljivim nadnicama proizvodnja pada, a pritisak na cijene slabi. U modelu agregatne ponude i potražnje (AS–AD) krivulju potražnje pomičete ulijevo.
+
+**Drugi poziv.** Zadržite sve narudžbe, ali zatvorite dobavni put za ambalažu. Za istu količinu soka sada treba skuplji prijevoz. Pri dotadašnjoj cijeni dio proizvodnje više se ne isplati. Kratkoročna agregatna ponuda pomiče se ulijevo. Pad proizvodnje prati pritisak na rast cijena. Kad slaba aktivnost potraje uz visoku inflaciju, govorimo o stagflaciji. Poticaj potražnji u drugom slučaju može dodatno podići cijene prije nego što se otvori dobavni put.
+
+```{r}
+#| label: fig-dva-poziva
+#| echo: false
+#| dev: png
+#| dpi: 200
+#| fig-height: 3.25
+#| fig-width: 6
+#| fig-cap: "U oba slučaja proizvodnja pada sa 100 na 96. Isprekidana crta pokazuje novi položaj krivulje koja se pomaknula. Lijevo pada razina cijena, desno raste."
+#| fig-alt: "Lijevo se agregatna potražnja pomiče ulijevo, a indeks cijena pada na 96. Desno se kratkoročna agregatna ponuda pomiče ulijevo, a indeks cijena raste na 104."
+pozivi <- c("Manje narudžbi", "Skuplja ambalaža")
+d <- expand.grid(iznos = 90:110, poziv = factor(pozivi, levels = pozivi))
+ravnoteza <- data.frame(poziv = factor(pozivi, levels = pozivi), iznos = 96, cijene = c(96,104))
+ggplot(d, aes(iznos)) +
+  geom_line(aes(y = iznos), colour = boja_ponude, linewidth = .85) +
+  geom_line(aes(y = 200-iznos), colour = boja_potraznje, linewidth = .85) +
+  geom_line(data = subset(d, poziv == pozivi[1]), aes(y = 192-iznos),
+            colour = boja_potraznje, linetype = "dashed", linewidth = .95) +
+  geom_line(data = subset(d, poziv == pozivi[2]), aes(y = iznos+8),
+            colour = boja_ponude, linetype = "dashed", linewidth = .95) +
+  annotate("point", x = 100, y = 100, shape = 21, size = 2.8, fill = "white", stroke = .9) +
+  geom_point(data = ravnoteza, aes(y = cijene), size = 2.8, colour = tinta) +
+  annotate("text", x = 105, y = 108, label = "AS", colour = boja_ponude, size = 3.5) +
+  annotate("text", x = 105, y = 92, label = "AD", colour = boja_potraznje, size = 3.5) +
+  facet_wrap(~poziv) +
+  scale_x_continuous(breaks = c(92,96,100,104,108)) +
+  scale_y_continuous(breaks = c(92,96,100,104,108)) +
+  coord_cartesian(xlim = c(90,110), ylim = c(90,110), expand = FALSE) +
+  labs(x = "Realna proizvodnja (početna vrijednost = 100)", y = "Indeks cijena") +
+  tema_knjige()
+```
+
+**Kako prepoznati koji je poziv stigao?** Prazan kružić označuje polazište, a puni novo sjecište. Pokrijte okomitu os. S podatkom da je proizvodnja pala na 96 još ne možete odabrati između dvaju objašnjenja. Sada očitajte indeks cijena. Ako je porastao na 104, koji ćete račun zatražiti od voditelja nabave? U stvarnom se pogonu oba poziva mogu dogoditi istoga dana.
+
+**Koliko je slobodnih kapaciteta?** Uzmite gospodarstvo čija je procijenjena održiva proizvodnja 100 milijardi eura u stalnim cijenama. Pri ostvarenih 96 milijardi proizvodni jaz iznosi −4 %. Pri 102 milijarde iznosi +2 %. Privremeni rad prekovremeno pokazuje zašto se potencijalna proizvodnja može premašiti. Ona se procjenjuje. Revizija same procjene promijenit će izračun jaza i bez novog podatka o stvarnoj proizvodnji.
+
+::: {.callout-note title="Dvije krize u starim novinama"}
+Za bankovnih panika početkom tridesetih godina prošlog stoljeća povlačenje depozita i propadanje banaka otežavali su pristup novcu i kreditima. U krizi hipotekarnih kredita iz [8. poglavlja](08.qmd#tema-8-1) gubitak se prenosio i kroz vrijednosne papire. U oba slučaja pronađite put do našeg pogona. Može li naručiti voće za cijelu sezonu ako mu banka uskrati obrtna sredstva? Može li prodati sok ako i kupci izgube pristup kreditu?
+
+[Federal Reserve History, bankovne panike 1930. i 1931.](https://www.federalreservehistory.org/essays/banking-panics-1930-31) · [Financijska kriza i recesija 2007.–2009.](https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath/)
+:::
+
+**Provjerite.** Nakon pada narudžbi grad ubrza javne radove, a središnja banka snizi stopu. U prvom slučaju pratite plaću radnika izvođača i njegovu potrošnju. U drugom pratite trošak kredita pogona. Kad se ugovori o nadnicama obnove, promijenit će se i očekivanja i troškovi. Ako je dio kapaciteta trajno nestao, nema jamstva da se gospodarstvo vraća na staru razinu proizvodnje.
+
+## Bilješka za spis {.unnumbered}
+
+**Za koga i do kada.** Do petka 11. prosinca napišite jednu stranicu za pregovarački odbor iz 12. poglavlja.
+
+**Što bilješka mora sadržavati.** U prvom odlomku usporedite realnu plaću pri rastu cijena od 2 % i 6 %. U drugom navedite što tražite u tekstu kolektivnog ugovora. U trećem objasnite koje biste podatke o narudžbama, zalihama i cijeni ambalaže trebali prije zaključka o uzroku poskupljenja.
+
+**Odakle crpite pravo.** Usporedite članak 9. stavak 3. i članak 192. stavak 1. Zakona o radu u [Dodatku D](../dodaci/D.qmd). Za okvir kolektivnih pregovora vratite se predmetu *Albany* u [12.1](12.qmd#tema-12-1).
+
+**Što još ne znamo.** Radnica svoju plaću vidi kao broj na računu. U knjižari iz 14. poglavlja na istom se mjestu iznenada pojavi iznos kredita. Što se tog jutra promijenilo u banci?
+
+**Izvori za ovo poglavlje.** Blanchard, poglavlja 7 do 9, i Samuelson i Nordhaus, poglavlje 30. Plaće, stope, iznosi i koeficijenti služe za vježbu. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.

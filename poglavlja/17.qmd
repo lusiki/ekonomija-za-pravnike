@@ -1,13 +1,76 @@
 # Koliko se država smije zadužiti?
 
-Račun za most možemo rasporediti između sadašnjih i budućih poreznih obveznika. Pravnica pred idućim spisom ima drukčiji zadatak. Pred njom je prijedlog državnog proračuna s novim zaduženjem. Mora utvrditi koja pravila vrijede za državu i na koju se proračunsku veličinu svako od njih odnosi.
+Ponedjeljak je, 14. prosinca 2026. Uz prijedlog gradskog zajma za most vijećnica šalje pravnici članak o dugu Hrvatske. Podcrtala je da je dug ispod 60 % BDP-a. Na poleđini je pitanje može li gradonačelnik zato sutra potpisati ugovor.
+
+Pravnica otvara tri mape. U prvoj je odluka grada, u drugoj državni proračun, u trećoj statistika opće države. U kojoj se od njih nalazi suglasnost potrebna za potpis? A iz koje bi se moglo saznati raste li teret duga? Krenut ćemo od dužnika i njegove godišnje obveze, zatim pratiti donošenje proračuna i na kraju usporediti hrvatski plan s podacima kojima raspolaže Vijeće Europske unije.
+
+**Što već znate.** U [16. poglavlju](16.qmd#tema-16-2) vijećnica je odvojila trošak mosta od novca posuđenog za njegovu gradnju. U [9. poglavlju](09.qmd#tema-9-1) naučili ste razlikovati godišnji manjak od duga na kraju godine. Prije izbora postotka sada valja odabrati i nazivnik.
+
+```{r}
+#| label: postavke-17
+#| include: false
+source("../dizajn/slike.R")
+```
 
 ## Hrvatska pravila zaduživanja {#tema-17-1}
 
-Prije ocjene novog zaduženja utvrdite tko se zadužuje i tko odobrava odluku. Potražite mjerodavne ustavne odredbe i odredbe hrvatskog Zakona o fiskalnoj odgovornosti te zabilježite verziju teksta koja vrijedi za promatranu godinu.
+**Tko piše na prvoj stranici ugovora?** Ako piše ime grada, izdvojite upravo zajam za most. Pretpostavimo da je riječ o ulaganju financiranom iz gradskog proračuna, bez europskog sufinanciranja i bez posebne iznimke. Suradnik želi priložiti samo proračunsku stavku od četiri milijuna eura. Koje isprave još nedostaju?
+
+Prema članku 120. stavcima 1. do 5. Zakona o proračunu najprije treba utvrditi pripada li projekt među dopuštene investicije. Gradsko vijeće odlučuje o dugoročnom zaduživanju prije zahtjeva za suglasnost. U opisanom slučaju suglasnost daje Vlada na prijedlog ministra financija. Prema članku 123. stavcima 1. i 2. gradonačelnik sklapa ugovor nakon dobivene suglasnosti i prilaže je ugovoru. Prije potpisa provjerite i ograničenja iz zakona o izvršavanju državnog proračuna za godinu u kojoj se grad zadužuje. [Zakon o proračunu, NN 144/2021](https://narodne-novine.nn.hr/clanci/sluzbeni/2021_12_144_2457.html)
+
+**Riješeni primjer.** Članak 121. stavci 1. do 4. traže usporedbu ukupne godišnje obveze s prethodno ostvarenim prihodima, uz propisana umanjenja. Grad je prošle godine ostvario 25 milijuna eura prihoda. U našem primjeru pet milijuna treba izuzeti po stavku 4. Preostaje 20 milijuna. Dvadeset posto od toga iznosi četiri milijuna eura.
+
+Pretpostavimo da sve obveze koje prema zakonu ulaze u račun prije mosta iznose 3,5 milijuna eura godišnje. Novi bi kredit dodao 600.000 eura prosječne godišnje otplate s kamatama. Zbroj je 4,1 milijun, odnosno 20,5 % prilagođenih prihoda. Iznos iznad granice je 100.000 eura. Da smo u nazivnik stavili svih 25 milijuna, dobili bismo 16,4 % i savjetovali pogrešan sljedeći korak.
+
+**Provjerite.** Kolika najviše smije biti nova godišnja obveza u ovom računu? Ako banka ponudi dulji rok uz godišnji iznos od 480.000 eura, ostaje 20.000 eura prostora. Usporedite i zbroj kamata tijekom oba roka. Dokaz da je zadovoljen jedan brojčani uvjet još ne sadrži odluku vijeća ni suglasnost Vlade.
+
+**Promijenite samo izvor sredstava.** Sada grad ima odluku o sufinanciranju iz fonda EU-a. Otvorite članak 121. stavak 5. i članak 122. stavke 1. do 3. Utvrdite ukupni prihvatljivi trošak projekta. Do tog iznosa vrijedi posebni režim sa suglasnošću ministra financija. Iznad njega suglasnost daje Vlada. Pratite i kako se moraju upotrijebiti primljena sredstva za otplatu zaduženja. Sam natpis „projekt EU-a” na naslovnici nije dovoljan za račun. [Zakon o proračunu, NN 144/2021](https://narodne-novine.nn.hr/clanci/sluzbeni/2021_12_144_2457.html)
+
+**Kad se zadužuje država.** Odložite gradski ugovor. U drugoj je mapi izdanje državnih obveznica. Članak 91. Ustava Republike Hrvatske propisuje da se državni prihodi i rashodi utvrđuju u državnom proračunu. Donosi ga Hrvatski sabor većinom glasova svih zastupnika. Za zakon koji traži financijska sredstva moraju se predvidjeti njihovi izvori. [Ustav Republike Hrvatske, pročišćeni tekst](https://www.zakon.hr/z/94/ustav-republike-hrvatske)
+
+Ministarstvo financija izrađuje nacrt, a Vlada utvrđuje prijedlog i prema članku 40. Zakona o proračunu podnosi ga Saboru do 15. studenoga tekuće godine. Članak 42. stavak 1. traži donošenje do kraja te godine tako da se proračun može primjenjivati od 1. siječnja. U istom dokumentu razlučite plan za jednu godinu i projekcije za sljedeće dvije prema članku 28. stavku 1. Za odluku o zaduživanju pogledajte i članak 105. stavke 1. i 2. Visinu i namjenu tražite u godišnjem proračunu i zakonu o njegovu izvršavanju. U tim granicama odluku donosi ministar financija. [Zakon o proračunu, NN 144/2021](https://narodne-novine.nn.hr/clanci/sluzbeni/2021_12_144_2457.html)
+
+**Što ako do Nove godine nema većine?** Odredbe članka 44. stavaka 1., 2. i 6. daju Saboru mogućnost da odlukom o privremenom financiranju omogući nastavak nužnog financiranja najdulje za prva tri mjeseca. Za novu narudžbu otvorite i ograničenja iz stavaka 7. i 8. Od ravnateljice škole tražite podatak postoji li već preuzeta obveza. Nastavak isplate po postojećem ugovoru i početak novog projekta otvaraju različita pitanja.
+
+**Plan, rebalans i izvršenje.** U siječnju je u planu za jednu stavku predviđeno 10 milijuna eura. U rujnu je izmjenama i dopunama taj iznos spušten na osam. U godišnjem izvještaju o izvršenju stoji 7,2 milijuna. Izvršeno je 72 % početnog i 90 % izmijenjenog plana. Članak 45. stavak 1. Zakona o proračunu vezuje izmjene i dopune uz plan tekuće godine. Uz svaki postotak izvršenja stoga zapišite datum plana s kojim uspoređujete isplatu.
+
+Za prethodnu godinu čelnik za svoje razdoblje odgovornosti sastavlja Izjavu o fiskalnoj odgovornosti. Članak 34. stavci 1. i 2. Zakona o fiskalnoj odgovornosti povezuju tu dužnost s korištenjem sredstava i unutarnjim kontrolama. Uz iznos od 7,2 milijuna zatražite dokaz što je za taj novac isporučeno. Iz samog postotka izvršenja nećete saznati je li škola dobila ugovorene radove. [Zakon o fiskalnoj odgovornosti, pročišćeni tekst](https://www.zakon.hr/z/425/zakon-o-fiskalnoj-odgovornosti)
 
 ## Kako EU čita državni proračun? {#tema-17-2}
 
-Pakt o stabilnosti i rastu povezuje praćenje javnih financija s postupanjem kada nastane prekomjerni deficit. U reformiranom okviru ekonomskog upravljanja razlikujte preventivni nadzor i korektivni postupak. U svakom koraku provjerite koju veličinu prati Komisija i kakvu odluku donosi Vijeće.
+U trećoj mapi država izgleda veća. Podaci za **opću državu** obuhvaćaju središnju i lokalnu državu te fondove socijalne sigurnosti. Ako jedna jedinica unutar tog sektora drži obveznicu druge, pri konsolidaciji duga uklanja se međusobna obveza. Obveznica u rukama kućanstva ostaje u dugu. Usporedite što bi se dogodilo kad bi kućanstvo prodalo tu obveznicu drugoj jedinici unutar opće države. [DZS, NR-2026-4-1/2, metodološka objašnjenja](https://podaci.dzs.hr/2026/hr/121047)
 
-**Što čitamo u proračunskom planu?** U članku 2. Uredbe (EU) 2024/1263 pronađite definiciju neto rashoda. Potom u tablici 1 hrvatskog Nacionalnog srednjoročnog fiskalno-strukturnog plana za 2025.–2028. odaberite jednu godinu. Prepišite naziv retka, jedinicu i stopu rasta. Bilježi li ta tablica ostvarenu potrošnju ili putanju koju je država navela u planu? Odredite koji biste kasniji izvještaj trebali za provjeru ostvarenja. [Uredba (EU) 2024/1263, čl. 2.](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:32024R1263) · [Ministarstvo financija, Nacionalni plan 2025.–2028., tablica 1](https://mfin.gov.hr/UserDocsImages/dokumenti/hr_i_eu/Nacionalni%20srednjoro%C4%8Dni%20fiskalno-strukturni%20plan%20Republike%20Hrvatske.pdf)
+**Kada se otvara pitanje prekomjernog deficita?** Za godišnji manjak i dug na kraju godine članak 1. Protokola br. 12 uz Ugovor o funkcioniranju Europske unije (UFEU) daje referentne vrijednosti od 3 % i 60 % BDP-a. Članak 2. definira obuhvat. Zatim otvorite članak 126. stavak 2. UFEU-a. Za dug iznad referentne vrijednosti važno je smanjuje li se dovoljno i približava li joj se zadovoljavajućom brzinom. Za manjak pročitajte uvjete o blizini granice, smanjenju te iznimnom i privremenom prekoračenju. [UFEU i Protokol br. 12, pročišćena inačica iz 2016.](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/hrv)
+
+Komisija u slučajevima iz stavka 3. priprema izvješće. Nakon daljnjih koraka Vijeće na prijedlog Komisije odlučuje postoji li prekomjerni deficit prema stavku 6. Ako ga utvrdi, upućuje preporuke prema stavku 7. To je korektivni postupak. Iz jedne zaokružene stope u priopćenju teško ćete utvrditi u kojoj je fazi postupak. Potražite akt i njegova adresata.
+
+::: {.callout-note title="Iz sudske prakse · Kad u Vijeću nema većine"}
+Komisija je osporila postupanje Vijeća prema Francuskoj i Njemačkoj. Nije bilo dovoljno glasova za predložene mjere. Vijeće je potom donijelo zaključke o mirovanju postupaka i izmijenilo ranije preporuke.
+
+Sud je razlikovao izostanak potrebne većine od donošenja akta s pravnim učincima. Poništio je zaključke u dijelu o mirovanju i izmjeni preporuka. Kad čitate zapisnik, odvojite rečenicu o ishodu glasovanja od one koja mijenja daljnji postupak. Presuda se odnosi na tadašnji članak 104. Ugovora o EZ-u.
+
+*[Sud EU-a, Komisija protiv Vijeća, C-27/04, 13. srpnja 2004., točke 85. do 95. i izreka](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62004CJ0027). Tekst pregledan 14. prosinca 2026.*
+:::
+
+**Što se prati prije korektivnog postupka?** U preventivnom nadzoru pratimo putanju neto rashoda. Uredba (EU) 2024/1263 u članku 2. točki 2. uređuje prilagodbe državnih rashoda, među ostalim za kamate, diskrecijske mjere na strani prihoda i određene rashode povezane s programima Unije. Prema članku 17. stavku 1. Vijeće na preporuku Komisije utvrđuje putanju preporukom. Za konkretan plan pogledajte tablicu 1 hrvatskog plana, zatim godišnji redak u Prilogu I. preporuci iz siječnja 2025. [Uredba (EU) 2024/1263](https://eur-lex.europa.eu/eli/reg/2024/1263/oj/hrv) · [Ministarstvo financija, plan 2025.–2028.](https://mfin.gov.hr/UserDocsImages/dokumenti/hr_i_eu/Nacionalni%20srednjoro%C4%8Dni%20fiskalno-strukturni%20plan%20Republike%20Hrvatske.pdf) · [Preporuka Vijeća od 21. siječnja 2025., SL C/2025/638](https://eur-lex.europa.eu/eli/C/2025/638/oj/hrv)
+
+| Godina | Preporučena najviša godišnja stopa | Naknadni podatak iz srpnja 2026. |
+|:---|---:|:---|
+| 2025. | 6,4 % | Rast 10,9 % |
+| 2026. | 4,9 % | Projekcija rasta 5,7 % |
+
+**Riješeni primjer.** U prvom retku razlika je 4,5 postotnih bodova godišnjeg rasta neto rashoda. U istom dokumentu odstupanje za tu godinu izraženo prema BDP-u iznosi 1,8 % BDP-a. U čemu je razlika? Prvi račun uspoređuje stope rasta rashoda, a drugi iznos odstupanja stavlja u odnos s vrijednošću proizvodnje. U drugom retku razlika od 0,8 postotnih bodova u trenutku objave bila je prognoza. Za ocjenu usklađenosti valja uzeti i kumulativni račun te dopuštena odstupanja za obranu. [Preporuka Vijeća od 10. srpnja 2026., SL C/2026/3924, uvodne izjave 6., 7., 15. i 16.](https://eur-lex.europa.eu/eli/C/2026/3924/oj/hrv)
+
+**Provjerite.** U koji biste redak stavili podatak „55,7 % BDP-a na kraju 2025.”? Ni u jedan. On pripada tablici duga u [21.4](21.qmd#tema-21-4). Vijećničin izrezak sada možete vratiti u pravu mapu.
+
+## Bilješka za spis {.unnumbered}
+
+**Za koga i do kada.** Do utorka 15. prosinca predajte pročelnici pravne službe jednu stranicu o predloženom potpisu gradonačelnika.
+
+**Što bilješka mora sadržavati.** U prvom odlomku pokažite oba izračuna godišnjeg opterećenja. U drugom navedite tko odlučuje, tko daje suglasnost i tko sklapa ugovor. U trećem objasnite čiji je dug u novinskom izresku i zatražite ispravu koja bi mogla promijeniti izbor primjenjivog pravila.
+
+**Odakle crpite pravo.** Za grad otvorite članke 120. do 123. Zakona o proračunu. Za usporedbu s državom pogledajte članak 91. Ustava i članak 105. Zakona o proračunu. Za izrezak o općoj državi služite se člankom 126. UFEU-a i Protokolom br. 12 u [Dodatku D](../dodaci/D.qmd).
+
+**Što još ne znamo.** Cijeli račun vodili smo u eurima. Uvozniku u idućem spisu obveza je iskazana u dolarima. Iznos na njegovu računu ostaje isti dok se trošak u eurima mijenja.
+
+**Izvori za ovo poglavlje.** Iznosi gradskog zajma, prihoda, obveza i izvršenja su zamišljeni. Stope neto rashoda preuzete su 14. prosinca 2026. iz navedenih preporuka Vijeća u inačicama iz siječnja 2025. i srpnja 2026. Isti je dan pregledan tekst pravnih izvora. Za konkretan potpis potrebni su važeći godišnji akti i stručna pravna provjera. Poglavlje čeka pravnu recenziju.
