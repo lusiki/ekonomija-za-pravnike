@@ -197,4 +197,4 @@ Vlasnice tiskare, od banke zatražite vrijednost pokazatelja na ugovoreni dan i 
 
 **Što još ne znamo.** Kad se grad zaduži za most, i njemu je važna kamata. Vijećnicu zanima nešto više. Tko će platiti gradnju ako grad sada odgodi naplatu poreza?
 
-**Izvori za ovo poglavlje.** Blanchard, poglavlja 22 i 23, te uz tekst navedeni dokumenti ESB-a. Ugovori, cijene obveznice i iznosi naknada su zamišljeni. Nominalna stopa od 8 % i inflacija od 3 % služe za vježbu. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.
+**Izvori za ovo poglavlje.** Blanchard, *Sažetak monetarne politike* (25. poglavlje u [sadržaju nakladnika](../dodaci/E.qmd#knjige)), te Blanchard, Amighini i Giavazzi, 4. izdanje, poglavlje 24. Odluke ESB-a navedene su uz tekst. Ugovori, cijene obveznice i iznosi naknada su zamišljeni. Nominalna stopa od 8 % i inflacija od 3 % služe za vježbu. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.

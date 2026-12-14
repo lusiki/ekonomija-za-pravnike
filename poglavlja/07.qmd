@@ -205,4 +205,4 @@ Stanarke, dogovorite mjerenje prije i poslije probnog rada filtra uz podatke o v
 
 **Što još ne znamo.** Kad poduzeće za filtar mora posuditi novac, moguća je i skrivena informacija o njegovoj sposobnosti otplate. U idućem poglavlju ulagačica odlučuje hoće li poduzeću posuditi novac ili postati dioničarka.
 
-**Izvori za ovo poglavlje.** Pindyck i Rubinfeld, poglavlje 18, Samuelson i Nordhaus, poglavlja 17 i 18, te navedeni radovi Coasea i Akerlofa. Iznosi, ponude i osobe u zadacima su zamišljeni. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.
+**Izvori za ovo poglavlje.** Pindyck i Rubinfeld, poglavlja 17 i 18 o informacijama i eksternalijama, Samuelson i Nordhaus, poglavlja 14 i 16 o okolišu i ulozi države, te navedeni radovi Coasea i Akerlofa. Iznosi, ponude i osobe u zadacima su zamišljeni. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.

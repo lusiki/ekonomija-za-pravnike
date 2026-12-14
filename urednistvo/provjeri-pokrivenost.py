@@ -32,6 +32,8 @@ chapters = {str(int(chapter.stem)) for chapter in (root / "poglavlja").glob("*.q
 with (editorial / "pravni-izvori.tsv").open(encoding="utf-8", newline="") as table:
     legal = list(csv.DictReader(table, delimiter="\t"))
 review_states = {"Čeka", "Provjereno", "Treba ispraviti"}
+by_section = {row["Odsjek"]: set(row["Javni izvori (oznake)"].split()) for row in rows}
+seen = set()
 for number, row in enumerate(legal, start=2):
     where = f"Popis pravnih izvora, redak {number}"
     if row["Oznaka"] not in source_keys:
@@ -42,6 +44,15 @@ for number, row in enumerate(legal, start=2):
     unknown = [s for s in row["Odsjeci"].split() if s not in sections and s not in chapters]
     if unknown:
         raise SystemExit(f"{where}: nepoznat odsjek {', '.join(unknown)}.")
+    for section in row["Odsjeci"].split():
+        if section in by_section and row["Oznaka"] not in by_section[section]:
+            raise SystemExit(f"{where}: dopunite oznake izvora u odsjeku {section}.")
+    key = row["Izvor"].strip(), row["Odredba"].strip()
+    if key in seen:
+        raise SystemExit(f"{where}: izvor i odredba već su navedeni.")
+    seen.add(key)
+    if not re.fullmatch(r"https://[^\s]+", row.get("Poveznica") or ""):
+        raise SystemExit(f"{where}: nedostaje valjana poveznica na izvor.")
     state = row["Pravna recenzija"]
     if state not in review_states:
         raise SystemExit(f"{where}: stanje recenzije mora biti {', '.join(sorted(review_states))}.")

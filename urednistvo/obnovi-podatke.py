@@ -80,15 +80,16 @@ def values(country, year):
     cpi = "3.0.0.0.ZCPIN" if country == "USA" else "1.0.0.0.ZCPIH"
     gdp = 100 * output(year) / output(2015)
     emp = 100 * jobs(year) / jobs(2015)
+    hours = 100 * series("1.0.0.0.NLHT") / series("1.0.0.0.NLHT", 2015)
     wage = 100 * earnings(year) / earnings(2015)
     cost = 100 * housing(year) / housing(2015)
     return [gdp, gdp / emp * 100, wage, 100 * (series(cpi) / series(cpi, year-1) - 1),
             emp, 100 * cost / wage, series("1.0.319.0.UDGG"), series("1.1.0.0.ILN"),
-            cost, wage * series(cpi, 2015) / series(cpi)]
+            cost, wage * series(cpi, 2015) / series(cpi), gdp * 100 / hours, hours]
 
 
 columns = ["godina", "podrucje", "bdp", "produktivnost", "place", "inflacija",
-           "zaposlenost", "stan_prema_placi", "dug", "kamata", "stan", "realne_place"]
+           "zaposlenost", "stan_prema_placi", "dug", "kamata", "stan", "realne_place", "bdp_po_satu", "sati_rada"]
 rows = []
 # Allow time for the spring AMECO update. Do not copy current-year forecasts.
 now = date.today()
@@ -102,8 +103,12 @@ for year in range(2015, last_year + 1):
         print("Incomplete year", year, str(error))
         break
     for row in block:
+        # Validate both productivity denominators independently on rounded output.
+        for quantity, ratio in [(6, 3), (13, 12), (4, 7)]:
+            target = row[10] if ratio == 7 else row[2]
+            assert abs(row[quantity] * row[ratio] / 100 - target) < .01, row
         assert all(math.isfinite(x) and abs(x) < 1000 for x in row[2:]), row
-        for i in [2, 3, 4, 6, 7, 10, 11]:
+        for i in [2, 3, 4, 6, 7, 10, 11, 12, 13]:
             assert row[i] > 0 and (year != 2015 or row[i] == 100), row
             if rows:
                 assert .55 < row[i] / rows[-4 + list(locations).index(row[1])][i] < 1.65, row

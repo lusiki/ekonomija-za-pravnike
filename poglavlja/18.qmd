@@ -89,7 +89,7 @@ Brojevi s otoka prikazuju jedan mogući veći pomak. Uvjet s elastičnostima slu
 
 Promijenite rok na godinu dana. Ako poduzetnik uloži 900 eura uz 3 %, dobit će 927 eura. Po današnjem tečaju od 0,90 eura za dolar može kupiti 1.000 dolara. Uz stopu od 5 % na kraju će imati 1.050 dolara. Po kojem će tečaju dvije isplate vrijediti jednako?
 
-Podijelite 927 s 1.050. Dobivate oko 0,8829 eura za dolar. Pri završnom tečaju od 0,85 dolarsko ulaganje vrijedi 892,50 eura. Viša je kamata više nego poništena padom cijene dolara. Ako će uvoznik ionako dugovati dolare, za njega je važno i koliko je buduće obveze već pokrio. Zato dvije osobe s istim početnim iznosom mogu različito procijeniti rizik.
+Podijelite 927 s 1.050. Dobivate oko 0,8829 eura za dolar. Provjerite i predznak. Uz početnih 0,90 eura za dolar granični je tečaj niži za približno 1,90 %. Razlika nominalnih godišnjih kamata iznosi dva postotna boda. Za točan izračun tečaj od 0,90 množite omjerom 1,03 i 1,05. Ako banka kotira broj dolara za euro, obrnite i tečaj i omjer faktora. Pri završnom tečaju od 0,85 dolarsko ulaganje vrijedi 892,50 eura. Viša je kamata više nego poništena padom cijene dolara. Ako će uvoznik ionako dugovati dolare, za njega je važno i koliko je buduće obveze već pokrio. Zato dvije osobe s istim početnim iznosom mogu različito procijeniti rizik.
 
 **Nepokriveni kamatni paritet** uspoređuje očekivane prinose u istoj valuti bez unaprijed ugovorenog završnog tečaja. Kad zanemarimo razlike u riziku, porezima i troškovima, očekivani tečaj pri kojem su prinosi jednaki upravo je broj koji smo izračunali. Stvarni tečaj može odstupiti. Promjena američke kamatne stope mijenja jednu stranu usporedbe. Za smjer današnje promjene tečaja treba znati i što je tržište očekivalo.
 

@@ -66,6 +66,10 @@ Zamislite 1.000 mladih s tim stopama. Oko 297 ih radi ili su nezaposleni prema a
 
 **Zadatak.** Prije usporedbe Hrvatske, EU-a i SAD-a provjerite jesu li dobne granice i kriteriji traženja posla jednaki. Zatim usporedite dva zamišljena pogona. U svakome deset ljudi proizvede tisuću jedinica na tjedan. U prvome svatko radi 40 sati, u drugome 25. Po zaposlenome oba proizvode sto jedinica. Po satu prvi proizvodi 2,5, a drugi četiri. Iz toga se još ne vidi koliko za razliku znače oprema, obrazovanje i sastav poslova.
 
+**Je li rast po zaposlenome isti kao rast po satu?** Uzmite podatke za Hrvatsku iz [godišnje usporedbe](#usporedba). Od 2015. do 2025. realni BDP porastao je za 41,8 %, broj zaposlenih za 11,7 %, a zbroj odrađenih sati za 10,0 %. Podijelite indeks proizvodnje 141,812 s indeksom sati 110,021 pa pomnožite sa sto. Za sat rada dobivate 128,9, a za zaposlenoga 127,0. Zašto se ta dva odgovora razlikuju? Ukupni sati rasli su sporije od broja ljudi, pa je prosječan broj sati po osobi pao. Omjer 110,021 prema 111,662 pokazuje pad od približno 1,47 %.
+
+U oba računa obuhvatite rad zaposlenih za plaću i samozaposlenih u domaćoj proizvodnji. Koristimo ukupne godišnje sate iz nacionalnih računa, a ne uobičajeno trajanje radnog tjedna iz ankete. [Eurostat, mjere proizvodnosti rada, pokazatelj RLPR_HW](https://ec.europa.eu/eurostat/cache/metadata/EN/nama_10_prod_esms.htm). Za usporedbu rasta s drugim zemljama polazimo od iste godine i definicije. Način procjene sati može se razlikovati među zemljama. Indeks sam ne pokazuje u kojoj zemlji sat rada stvara veću vrijednost u eurima.
+
 ## Kako pratiti javni dug i novac iz fondova EU-a? {#tema-21-4}
 
 Usporedite dvije završene godine iz iste statističke objave. Iznosi su u milijunima eura. BDP i saldo odnose se na cijelu godinu, a dug na 31. prosinca. Negativan saldo označava manjak.
@@ -95,6 +99,8 @@ Kako biste provjerili naslov o Hrvatskoj, stavite četiri područja na istu poč
 |:----------------------------|----:|----:|----:|----:|
 | Realni BDP | 141,8 | 115,7 | 117,4 | 126,9 |
 | BDP po zaposlenome | 127,0 | 103,2 | 105,6 | 114,9 |
+| BDP po satu | 128,9 | 104,9 | 107,4 | 116,9 |
+| Odrađeni sati | 110,0 | 110,4 | 109,3 | 108,5 |
 | Bruto plaća | 190,7 | 135,4 | 140,1 | 148,9 |
 | Realna bruto plaća | 138,3 | 105,1 | 105,4 | 109,6 |
 | Inflacija (%) | 4,4 | 2,1 | 2,5 | 2,6 |
@@ -114,7 +120,7 @@ Kako biste provjerili naslov o Hrvatskoj, stavite četiri područja na istu poč
 <script defer src="../dizajn/usporedba.js"></script>
 ```
 
-[Preuzmite godišnje nizove u CSV-u](../podaci/usporedba.csv). U datoteci je decimalni znak točka. Provjerite datum uz grafikon jer se noviji niz može razlikovati od tiskanog presjeka.
+[Preuzmite godišnje nizove u CSV-u](../podaci/usporedba.csv). U datoteci je decimalni znak točka. Za vježbe iz tiska možete preuzeti i [nepromijenjeni presjek za izdanje iz prosinca 2026.](https://github.com/lusiki/ekonomija-za-pravnike/blob/main/podaci/usporedba.csv) Provjerite datum uz grafikon jer se noviji niz može razlikovati od tiskanog presjeka.
 
 :::
 
@@ -124,9 +130,9 @@ Sad zamislite da je za stan u početku bilo potrebno 90 plaća. Uz dobiveni omje
 
 **Gdje je u računu banka?** Ana je uštedjela petinu cijene stana od 125.000 eura. Za kredit joj treba 100.000 eura. Ako prvog mjeseca nema otplate glavnice, uz jednostavan mjesečni obračun po godišnjoj stopi od 3 % kamate su 250 eura. Pri 5 % približno su 416,67 eura. Ponovite račun uz istu cijenu i plaću. Indeks cijene prema plaći ostao je na mjestu, a za same kamate treba gotovo 167 eura više. Dugoročna kamatna stopa u posljednjem retku tablice odnosi se na tržište državnog duga. Za ugovor zatražite ponudu banke i otplatni plan.
 
-**Koliko je narasla proizvodnja po zaposlenome?** Isti postupak vrijedi za pogon uvoznika. Ako mu proizvodnja naraste za 20 %, a broj zaposlenih za 10 %, količnik 120 kroz 110 daje rast od 9,09 %. Pogreška od gotovo jednog boda nastane već pri jednostavnom oduzimanju stopa. Za Hrvatsku podijelite 141,812 sa 111,662. Preračunato na osnovicu 100 dobivate približno 127. Kad promijenite broj radnih sati po zaposlenome, mijenja se i razmak između proizvodnosti po osobi i po satu. Za prijedlog skraćivanja smjene trebalo bi vam i drugo mjerilo.
+**Koliko je narasla proizvodnja po zaposlenome?** Isti postupak vrijedi za pogon uvoznika. Ako mu proizvodnja naraste za 20 %, a broj zaposlenih za 10 %, količnik 120 kroz 110 daje rast od 9,09 %. Pogreška od gotovo jednog boda nastane već pri jednostavnom oduzimanju stopa. Za Hrvatsku podijelite 141,812 sa 111,662. Preračunato na osnovicu 100 dobivate približno 127. Kad promijenite broj radnih sati po zaposlenome, mijenja se i razmak između proizvodnosti po osobi i po satu. Za prijedlog skraćivanja smjene usporedite oba mjerila iz [primjera s pogonima](#tema-21-3) i provjerite utjecaj stanki i prekovremenog rada.
 
-**Kako provjeriti račun.** U [bazi AMECO Europske komisije](https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/ameco-database_en) potražite realni BDP (OVGD), domaću zaposlenost u osobama (NETD), zaposlene za plaću (NWTD), konsolidirani bruto dug opće države prema BDP-u (UDGG) i dugoročnu nominalnu stopu (ILN). Broj zaposlenih uključuje i samozaposlene. U nazivnik plaće ulazi samo uža skupina zaposlenih za plaću. Za godišnju inflaciju usporedite prosječne indekse dviju uzastopnih godina. Rabimo europski HIPC (ZCPIH) i američki nacionalni indeks potrošačkih cijena (ZCPIN). Usporedite obuhvat stanovanja prije nego što razliku protumačite ponašanjem trgovaca.
+**Kako provjeriti račun.** U [bazi AMECO Europske komisije](https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/ameco-database_en) potražite realni BDP (OVGD), domaću zaposlenost u osobama (NETD), odrađene sate u cijelom gospodarstvu (NLHT), zaposlene za plaću (NWTD), konsolidirani bruto dug opće države prema BDP-u (UDGG) i dugoročnu nominalnu stopu (ILN). Broj zaposlenih uključuje i samozaposlene. U nazivnik plaće ulazi samo uža skupina zaposlenih za plaću. Za godišnju inflaciju usporedite prosječne indekse dviju uzastopnih godina. Rabimo europski HIPC (ZCPIH) i američki nacionalni indeks potrošačkih cijena (ZCPIN). Usporedite obuhvat stanovanja prije nego što razliku protumačite ponašanjem trgovaca.
 
 Bruto plaću približno računamo dijeljenjem iznosa plaća s brojem zaposlenih za plaću. U Europi preuzmite [Eurostat, nacionalni računi, D.11 u tekućim cijenama](https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=en), u SAD-u [BEA, plaće u nacionalnom dohotku, preko FRED-a](https://fred.stlouisfed.org/series/A034RC1A027NBEA). Američki brojnik slijedi nacionalni koncept, a broj zaposlenih domaći. Prekogranični rad može stoga utjecati na rezultat. Za realnu plaću podijelite indeks plaće indeksom potrošačkih cijena s jednakom bazom i pomnožite sa sto. Neto iznos za pojedinog zaposlenika ovisi i o porezima i doprinosima.
 

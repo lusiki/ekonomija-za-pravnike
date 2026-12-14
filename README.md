@@ -2,7 +2,7 @@
 
 Knjigu čitajte u [mrežnom izdanju](https://lusiki.github.io/ekonomija-za-pravnike/). To je glavno izdanje i obnavlja se pri svakoj promjeni na grani main. Isti tekst možete preuzeti kao [PDF za tisak](https://lusiki.github.io/ekonomija-za-pravnike/ekonomija-za-pravnike.pdf), a gumb za preuzimanje nalazi se i uz naslov knjige na svakoj stranici mrežnog izdanja. Najnoviji PDF priložen je i [radnom izdanju na GitHubu](https://github.com/lusiki/ekonomija-za-pravnike/releases/tag/radno-izdanje).
 
-Radno izdanje obuhvaća osam dijelova, 21 poglavlje, 62 odsjeka i šest dodataka. Svako poglavlje završava zadatkom za spis. [Karta po granama prava](https://lusiki.github.io/ekonomija-za-pravnike/pravo-i-ekonomija.html) vodi do konkretnih pitanja. U mrežnom izdanju možete mijenjati pretpostavke u 22 računa i pregledati deset godišnjih nizova za četiri gospodarstva. Svako poglavlje donosi tri stupnjevana računska zadatka, ogledni ispitni odgovor te bilješku za klijenta. U dodacima su rječnik, povezani pravni izvori, literatura i predmetno kazalo. U mapi [ucenje](ucenje) nalazi se osam vježbi i mentorska uputa. Stupanj stručne i pravne provjere prati se zasebno.
+Radno izdanje obuhvaća osam dijelova, 21 poglavlje, 62 odsjeka i šest dodataka. Svako poglavlje završava zadatkom za spis. [Karta po granama prava](https://lusiki.github.io/ekonomija-za-pravnike/pravo-i-ekonomija.html) vodi do konkretnih pitanja. U mrežnom izdanju možete mijenjati pretpostavke u 22 računa i pregledati dvanaest godišnjih nizova za četiri gospodarstva. Svako poglavlje donosi tri stupnjevana računska zadatka, ogledni ispitni odgovor te bilješku za klijenta. U dodacima su rječnik, povezani pravni izvori, literatura i predmetno kazalo. U mapi [ucenje](ucenje) nalazi se osam vježbi i mentorska uputa. Stupanj stručne i pravne provjere prati se zasebno.
 
 Za prvo ili sljedeće predavanje otvorite [postupak obrade s primjerom za 2.2](urednistvo/obrada-predavanja.md), [tablicu pokrivenosti](urednistvo/pokrivenost.tsv), [registar izvora uz izvornu literaturu](urednistvo/izvori.md), [popis pravnih izvora](urednistvo/pravni-izvori.tsv) i [uputu za pisanje poglavlja](urednistvo/stil.md).
 
@@ -24,7 +24,7 @@ Pri objavi i tromjesečno u siječnju, travnju, srpnju i listopadu GitHub Action
 
 ## Izgradnja
 
-Instalirajte Quarto 1.9.38, R i pakete navedene u [postupku izgradnje](.github/workflows/pages.yml). Pokrenite `python3 urednistvo/provjeri-pokrivenost.py` i `node urednistvo/provjeri-racune.cjs`. Za uređivanje koristite `quarto preview --to html`. Naredba `quarto render --to all` izgrađuje mrežno izdanje i B5 PDF u mapi _book. Push na main pokreće izgradnju i objavu na GitHub Pages. Konačnu naslovnicu s hrptom pripremite nakon utvrđivanja tiskare i broja stranica.
+Instalirajte Quarto 1.9.38, R i pakete navedene u [postupku izgradnje](.github/workflows/pages.yml). Pokrenite `python3 urednistvo/provjeri-pokrivenost.py`, `python3 urednistvo/provjeri-primjere.py` i `node urednistvo/provjeri-racune.cjs`. Druga provjera ponovno računa primjere iz devet poglavlja i uspoređuje tablicu za 2025. s godišnjim serijama u CSV-u i mrežnom prikazu. Pri preimenovanju stupaca provjerite može li pronaći tablice. Za uređivanje koristite `quarto preview --to html`. Naredba `quarto render --to all` izgrađuje mrežno izdanje i B5 PDF u mapi _book. Push na main pokreće izgradnju i objavu na GitHub Pages. Konačnu naslovnicu s hrptom pripremite nakon utvrđivanja tiskare i broja stranica.
 
 ## Oblikovanje
 

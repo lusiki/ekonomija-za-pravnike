@@ -7,7 +7,8 @@
   const styles = ["none", "9 3", "2 4", "10 4 2 4"];
   const metrics = ["Realni BDP", "Realni BDP po zaposlenome", "Nominalna bruto plaća",
     "Godišnja inflacija", "Broj zaposlenih", "Cijene stanova prema plaći",
-    "Dug opće države", "Dugoročna nominalna kamata", "Cijene stanova", "Realna bruto plaća"];
+    "Dug opće države", "Dugoročna nominalna kamata", "Cijene stanova", "Realna bruto plaća",
+    "Realni BDP po odrađenom satu", "Ukupno odrađeni sati"];
   const years = [...new Set(rows.map(r => r[0]))];
   const areas = [...new Set(rows.map(r => r[1]))];
   const num = n => n.toLocaleString("hr-HR", {maximumFractionDigits:2});

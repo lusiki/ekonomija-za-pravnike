@@ -91,7 +91,9 @@ Promijenite samo položaj tehničara. U prvom slučaju sklapa ugovor o radu s hr
 ::: {.callout-note title="Iz sudske prakse · Jedan savjet ili trajni ured?"}
 Njemački odvjetnik Reinhard Gebhard obavljao je djelatnost u Italiji. Za izbor pravila trebalo je utvrditi pruža li privremeno usluge ili trajno sudjeluje u gospodarskom životu druge države. Sud EU-a u točkama 25. do 28. traži da se uz trajanje razmotre redovitost, učestalost i kontinuitet. Pritom i pružatelju privremene usluge može trebati određena infrastruktura.
 
-Zamislite da je pravnica došla samo radi jednog ugovora, a zatim da iz stalnog ureda godinama prima domaće klijente. U drugom slučaju otvorite i članak 49. UFEU-a o poslovnom nastanu. Na izbor pravila više utječe način rada nego valuta odvjetničkog računa.
+U naslovu presude iz 1995. naići ćete na članke 52. i 59. tadašnjeg Ugovora o EZ-u. Ista pitanja danas tražite u [članku 49. UFEU-a o poslovnom nastanu](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:12016E049) i [članku 56. o uslugama](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:12016E056).
+
+Zamislite da je pravnica došla samo radi jednog ugovora, a zatim da iz stalnog ureda godinama prima domaće klijente. Koja obilježja drugog slučaja upućuju na poslovni nastan? Na izbor pravila više utječe način rada nego valuta odvjetničkog računa.
 
 *[Sud EU-a, Gebhard, C-55/94, 30. studenoga 1995., točke 25. do 28.](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61994CJ0055) · [UFEU, članak 49.](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/hrv) Tekstovi pregledani 14. prosinca 2026.*
 :::

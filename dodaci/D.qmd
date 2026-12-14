@@ -38,7 +38,9 @@ skupine <- c("Ustav" = "Ustav Republike Hrvatske",
              "Pravo EU" = "Ugovori i pravni akti Europske unije",
              "Međunarodni ugovor" = "Međunarodni ugovori",
              "Presuda" = "Presude",
-             "Odluka tijela" = "Odluke i obavijesti tijela")
+             "Odluka tijela" = "Odluke i obavijesti tijela",
+             "Prijedlog zakona" = "Zakonodavni prijedlozi")
+stopifnot(all(izvori$Vrsta %in% names(skupine)))
 for (vrsta in names(skupine)) {
   dio <- izvori[izvori$Vrsta == vrsta, ]
   if (nrow(dio) == 0) next

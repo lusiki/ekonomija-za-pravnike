@@ -4,11 +4,13 @@ Za objašnjenje modela potražite udžbenik. Ako vas zanima koliko se promijenil
 
 ## Udžbenici i knjige {#knjige .unnumbered}
 
-**Samuelson, P. A. i Nordhaus, W. D. (2011).** [*Ekonomija*](https://www.mate.hr/proizvod/ekonomija-19-izdanje/). 19. izdanje. Zagreb, MATE. Uz [izbor i oportunitetni trošak](../poglavlja/01.qmd#tema-1-1) i [komparativne prednosti](../poglavlja/19.qmd#tema-19-1).
+**Samuelson, P. A. i Nordhaus, W. D. (2011).** [*Ekonomija*](https://www.mate.hr/proizvod/ekonomija-19-izdanje/). 19. izdanje. Zagreb, MATE. [Sadržaj nakladnika](https://www.mate.hr/wp-content/uploads/Documents/EKONOMIJA--KRATKI-SADRZAJ.pdf). Uz [izbor i oportunitetni trošak](../poglavlja/01.qmd#tema-1-1) i [komparativne prednosti](../poglavlja/19.qmd#tema-19-1).
 
-**Pindyck, R. S. i Rubinfeld, D. L. (2018).** [*Microeconomics*](https://search.worldcat.org/title/1002640562). 9. izdanje, Global Edition. Harlow, Pearson. Za [elastičnost](../poglavlja/03.qmd#tema-3-1), [troškove proizvodnje](../poglavlja/05.qmd#tema-5-3) i [tržišnu moć](../poglavlja/06.qmd#tema-6-2).
+**Pindyck, R. S. i Rubinfeld, D. L. (2018).** [*Microeconomics*](https://search.worldcat.org/title/1002640562). 9. izdanje, Global Edition. Harlow, Pearson. Usporedite [sadržaj hrvatskog izdanja](https://www.mate.hr/wp-content/uploads/Documents/mikroekonomija-sadrzaj.pdf). Za [elastičnost](../poglavlja/03.qmd#tema-3-1), [troškove proizvodnje](../poglavlja/05.qmd#tema-5-3) i [tržišnu moć](../poglavlja/06.qmd#tema-6-2).
 
 **Blanchard, O. (2005).** [*Makroekonomija*](https://www.knjiznica-krizevci.hr/mkatalog/default.php?predmetnica=RA&str=14). 3. izdanje. Zagreb, MATE. ISBN 953-246-001-2. Za [sastav BDP-a](../poglavlja/09.qmd#tema-9-1) i [tržište dobara](../poglavlja/10.qmd#tema-10-1).
+
+**Kako pronaći poglavlje u svojem primjerku?** U [sadržaju koji objavljuje MATE](https://www.mate.hr/wp-content/uploads/Documents/MAKRO-KS.pdf) nađite najprije temu. U njemu je sažetak monetarne politike u 25. poglavlju, a fiskalne u 26. U sljedećoj knjizi s troje autora redoslijed i brojevi su drukčiji. Upute uz poglavlja ove knjige zato navode i naziv teme kada bi broj mogao zavesti čitatelja.
 
 **Blanchard, O., Amighini, A. i Giavazzi, F. (2021).** [*Macroeconomics: A European Perspective*](https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/economics/Blanchard-Macroeconomics-A-European-Perspective-4e.html). 4. izdanje. Pearson. Usporedite kako se u modelima određuje [kamatna stopa](../poglavlja/11.qmd#tema-11-2) i kako [očekivanja utječu na inflaciju](../poglavlja/13.qmd#tema-13-1).
 
@@ -29,6 +31,8 @@ Za objašnjenje modela potražite udžbenik. Ako vas zanima koliko se promijenil
 **Coase, R. H. (1960).** [The Problem of Social Cost](https://doi.org/10.1086/466560). *The Journal of Law and Economics*, 3, 1–44. Uz [spor tvornice i susjeda](../poglavlja/07.qmd#tema-7-1) promijenite broj pregovarača i procijenite trošak dogovora.
 
 **Akerlof, G. A. (1970).** [The Market for “Lemons”: Quality Uncertainty and the Market Mechanism](https://doi.org/10.2307/1879431). *The Quarterly Journal of Economics*, 84(3), 488–500. U [primjeru s rabljenim automobilima](../poglavlja/07.qmd#tema-7-3) provjerite koji prodavatelji prvi odustaju.
+
+**Jensen, R. T. i Miller, N. H. (2008).** [Giffen Behavior and Subsistence Consumption](https://doi.org/10.1257/aer.98.4.1553). *American Economic Review*, 98(4), 1553–1577. U [odsjeku 4.2](../poglavlja/04.qmd#tema-4-2) usporedite promjenu cijene i promjenu kupovne moći.
 
 **Diamond, R., McQuade, T. i Qian, F. (2019).** [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](https://doi.org/10.1257/aer.20181289). *American Economic Review*, 109(9), 3365–3394. U [odsjeku 2.2](../poglavlja/02.qmd#tema-2-2) razlikujte položaj postojećih stanara i broj stanova koji se nude u najam.
 
@@ -60,7 +64,7 @@ Pročitajte sljedeća tri rada uz [odsjek 2.2](../poglavlja/02.qmd#tema-2-2) i [
 
 ## Međunarodne serije i dokumenti {#medjunarodni-podaci .unnumbered}
 
-**Europska komisija.** [AMECO, godišnja makroekonomska baza](https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/ameco-database_en). U [usporedbi zemalja](../poglavlja/21.qmd#tema-21-4) serija `OVGD` daje realni BDP, `NETD` broj zaposlenih osoba, a `NWTD` užu skupinu zaposlenih za plaću. Za kamate pogledajte `ILN`, a za potrošačke cijene `ZCPIH` i `ZCPIN`. Uz broj upišite izdanje baze i označite eventualnu prognozu.
+**Europska komisija.** [AMECO, godišnja makroekonomska baza](https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/ameco-database_en). U [usporedbi zemalja](../poglavlja/21.qmd#tema-21-4) serija `OVGD` daje realni BDP, `NETD` broj zaposlenih osoba, `NWTD` užu skupinu zaposlenih za plaću, a `NLHT` ukupne sate rada za [usporedbu dvaju nazivnika](../poglavlja/21.qmd#tema-21-3). Za kamate pogledajte `ILN`, a za potrošačke cijene `ZCPIH` i `ZCPIN`. Uz broj upišite izdanje baze i označite eventualnu prognozu.
 
 **Eurostat.** [BDP i glavne sastavnice, `nama_10_gdp`](https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=en). Za [račun BDP-a](../poglavlja/09.qmd#tema-9-1) razlikujte tekuće cijene od ulančanih obujama. Za [bruto plaću](../poglavlja/21.qmd#tema-21-4) odaberite plaće u tekućim cijenama, stavku D.11.
 

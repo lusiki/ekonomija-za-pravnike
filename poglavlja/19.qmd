@@ -191,4 +191,4 @@ Za školsku ponudu priložite tehnički list zaslona i zatražite potvrdu razvrs
 
 **Što još ne znamo.** Uvoznik je dobio i ponudu iz Italije u eurima. Usporedit ćemo što duguje zajedničkoj valuti, a što pravilima unutarnjeg tržišta.
 
-**Izvori za ovo poglavlje.** Samuelson i Nordhaus, poglavlje 15, te Pindyck i Rubinfeld, poglavlje 16. Sati rada, cijene, troškovi, ponuda i potražnja, kvote i carinske stope zamišljeni su isključivo za vježbu. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.
+**Izvori za ovo poglavlje.** Samuelson i Nordhaus, 19. izdanje, poglavlje 18 o međunarodnoj trgovini, te Pindyck i Rubinfeld, poglavlje 16 o općoj ravnoteži i učinkovitosti. Sati rada, cijene, troškovi, ponuda i potražnja, kvote i carinske stope zamišljeni su isključivo za vježbu. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.

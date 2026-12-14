@@ -1,6 +1,6 @@
 # Ista plaća, skuplja košarica {#poglavlje-13}
 
-Utorak je, 8. prosinca 2026. U pogonu za preradu voća pravnica sindikata stavlja na stol ponudu uprave iz 12. poglavlja. Umjesto 1.000 eura mjesečno radnica bi primala 1.040. Jedan član odbora predlaže da potpišu ako će cijene porasti 2 %. Drugi je upravo dobio ponudu dobavljača ambalaže s mnogo višom cijenom.
+Utorak je, 8. prosinca 2026. U pogonu za preradu voća pravnica sindikata stavlja na stol ponudu uprave iz 12. poglavlja. Prema procjeni sindikata radnici bi za potrošnju umjesto 1.000 eura mjesečno ostalo 1.040. Jedan član odbora predlaže da potpišu ako će cijene porasti 2 %. Drugi je upravo dobio ponudu dobavljača ambalaže s mnogo višom cijenom.
 
 Može li radnica na temelju ugovora tražiti dodatak ako cijene porastu više od očekivanoga? I što se događa s prodajom i zaposlenošću ako poskupljenje potječe od dobavljača? Najprije ćemo kupovnu moć plaće izračunati dvaput, a zatim utvrditi po čemu se pad narudžbi razlikuje od porasta troškova.
 
@@ -16,7 +16,7 @@ source("../dizajn/slike.R")
 
 ## Očekivana inflacija i Phillipsova krivulja {#tema-13-1}
 
-Odbor zna da uprava nudi povećanje osnovne plaće od 4 %, a sindikat traži 8 %. Da bismo izdvojili utjecaj cijena, računajmo s iznosom koji radnici ostaje za potrošnju i pretpostavimo da se i on povećava u jednakom postotku. Uspoređujemo tako 1.040 i 1.080 eura sa sadašnjih 1.000. U stvarnom obračunu za prijelaz od osnovne plaće do iznosa na računu tražili biste još nekoliko stavki s obračunske liste.
+Odbor zna da uprava nudi povećanje osnovne plaće od 4 %, a sindikat traži 8 %. Da bismo izdvojili utjecaj cijena, računajmo s iznosom koji radnici ostaje za potrošnju i pretpostavimo da se i on povećava u jednakom postotku. Uspoređujemo tako 1.040 i 1.080 eura sa sadašnjih 1.000. Plaća se prema članku 90.b stavku 1. Zakona o radu ugovara, utvrđuje ili propisuje u brutoiznosu. U ugovoru biste provjerili bruto plaću, a na obračunskoj listi kako se došlo do iznosa za isplatu. [Izmjene Zakona o radu, NN 151/2022](https://narodne-novine.nn.hr/clanci/sluzbeni/2022_12_151_2343.html)
 
 Na dan potpisa znate iznos iz ponude, ali trgovci još mogu mijenjati cijene. Neka cijela mjesečna košarica sada stoji 1.000 eura. Ako u vrijeme isplate bude stajala 1.060, do starog opsega kupnje nedostajat će 20 eura. Koliko je to u današnjem novcu? Za odgovor i taj manjak podijelite s faktorom rasta cijena, 1,06.
 
@@ -38,11 +38,15 @@ Pogledajte sada treću godinu u kojoj baš ništa nije poskupjelo. U lipnju je m
 
 **Je li košarica opet jeftinija?** U srpnju treće godine za nju i dalje treba 1.060 eura. Pad stope inflacije zovemo **dezinflacijom**. Pad opće razine cijena značio bi **deflaciju**. Da bi košarica s 1.060 opet pojeftinila na 1.000 eura, cijene bi morale pasti za 60 / 1.060, približno 5,66 %. Kad se u novinskom naslovu pojavi glagol „pada”, dopišite uz njega što točno pada.
 
-U ugovoru provjerite stoji li samo iznos ili i obveza usklađivanja. Utvrdite indeks, razdoblje, datum promjene i što se događa ako cijene padnu. Članak 192. stavak 1. Zakona o radu dopušta da kolektivni ugovor sadržava pravna pravila koja uređuju prava i obveze iz radnog odnosa. Ako više primjenjivih izvora različito uređuje isto pravo, provjerite uvjete primjene najpovoljnijeg prava i moguće iznimke prema članku 9. stavku 3. Iz samog pada kupovne moći ne može se izračunati pravni zahtjev. [Zakon o radu, pročišćeni tekst](https://www.zakon.hr/z/307/zakon-o-radu)
+U ugovoru provjerite stoji li samo iznos ili i obveza usklađivanja. Utvrdite indeks, razdoblje, datum promjene i što se događa ako cijene padnu. Članak 192. stavak 1. Zakona o radu dopušta da kolektivni ugovor sadržava pravna pravila koja uređuju prava i obveze iz radnog odnosa. Ako više primjenjivih izvora različito uređuje isto pravo, provjerite uvjete primjene najpovoljnijeg prava i moguće iznimke prema članku 9. stavku 3. Iz samog pada kupovne moći ne može se izračunati pravni zahtjev. [Zakon o radu, NN 93/2014](https://narodne-novine.nn.hr/clanci/sluzbeni/2014_07_93_1872.html)
+
+**Koje izdanje zakona čitate?** Ako u [izmjenama iz NN 151/2022, članku 54.](https://narodne-novine.nn.hr/clanci/sluzbeni/2022_12_151_2343.html) pronađete mogućnost ugovaranja većih materijalnih prava za članove sindikata koji su pregovarali, provjerite i kasnije odluke. Ustavni sud ukinuo je stavke 4., 5. i 6. članka 192. Odluka je objavljena 14. lipnja 2023. Pravnica u našem spisu iz prosinca 2026. zato se ne može pozvati na te stavke. Odredba stavka 1. o sadržaju kolektivnog ugovora ostala je na snazi. [Ustavni sud, U-I-242/2023 i dr., točka I. izreke, NN 64/2023](https://narodne-novine.nn.hr/clanci/sluzbeni/2023_06_64_1077.html)
 
 **Dva teksta na pregovaračkom stolu.** Zamislite da se osnovica za usklađivanje od 1.000 eura 1. siječnja treće godine povećava točno za zabilježeni rast cijena. Jedna verzija prijedloga uspoređuje dva prosinca, a druga dva godišnja prosjeka. Prva daje 1.060 eura, druga 1.030. Razlika na sljedećih dvanaest jednakih isplata iznosi 360 eura. Isti indeks i isti datum isplate ostavili su dovoljno prostora za dvije različite raspodjele troška.
 
 Što ako radnica doista prima 1.000 sve do kraja druge godine pa od siječnja dobiva 1.060? Opet može kupiti cijelu košaricu. U prethodnih šest mjeseci za šest joj je takvih košarica već nedostajalo po 60 eura. Buduće usklađivanje i jednokratna isplata za proteklo razdoblje imaju različite učinke na kućni račun. Iz prijedloga još treba doznati što se isplaćuje u siječnju ako podatak za prosinac stigne poslije obračuna.
+
+**Što ako radnica otplaćuje dug ovrhom?** Uzmite zaseban primjer za 2026. i običnu tražbinu po kreditu. Od neto plaće od 1.000 eura izuzete su tri četvrtine, dakle 750 eura. Kod plaće od 1.300 eura tri bi četvrtine bile 975 eura, ali je zaštićeni iznos ograničen na dvije trećine referentne plaće od 1.434 eura, dakle 956 eura. Ako ovrha zahvati cijeli raspoloživi ostatak, od dodatnih 300 eura radnici za potrošnju ostaje 206. Za račun u 2027. referentna plaća raste na 1.542 eura, pa se granica pomiče na 1.028 eura. Koji bi tada iznos bio zaštićen pri istoj plaći od 1.300 eura? [Ovršni zakon, članak 173.](https://narodne-novine.nn.hr/clanci/sluzbeni/2012_10_112_2421.html), [izmjena stavka 2. iz NN 73/2017](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2017_07_73_1770.html) te podaci DZS-a [za primjenu u 2026.](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2025_10_133_1955.html) i [u 2027.](https://narodne-novine.nn.hr/clanci/sluzbeni/2026_11_136_1684.html)
 
 **Zašto je nezaposlenost u razgovoru o cijenama?** Ako sljedeći pogon traži radnike i nudi više, uprava će teže zadržati ljude. Veća plaća pri istoj proizvodnosti podiže trošak po jedinici proizvoda. Ako poduzeće dio troška prenese na kupce, rastu cijene. Kod idućih pregovora radnici se sjećaju iznenađenja iz ove godine pa mogu zahtijevati veće povećanje već pri potpisu.
 
@@ -221,7 +225,7 @@ Za odbor radnika pripremite dva obračuna iste plaće i navedite mjesec na koji 
 
 **Što bilješka mora sadržavati.** U prvom odlomku usporedite realnu plaću pri rastu cijena od 2 % i 6 %. U drugom navedite što tražite u tekstu kolektivnog ugovora. U trećem objasnite koje biste podatke o narudžbama, zalihama i cijeni ambalaže trebali prije zaključka o uzroku poskupljenja.
 
-**Odakle crpite pravo.** Usporedite članak 9. stavak 3. i članak 192. stavak 1. Zakona o radu u [Dodatku D](../dodaci/D.qmd#pravni-izvori). Za okvir kolektivnih pregovora vratite se predmetu *Albany* u [12.1](12.qmd#tema-12-1).
+**Odakle crpite pravo.** Usporedite članak 9. stavak 3., članak 90.b stavak 1. i članak 192. stavak 1. Zakona o radu te članak 173. Ovršnog zakona u [Dodatku D](../dodaci/D.qmd#pravni-izvori). Za okvir kolektivnih pregovora vratite se predmetu *Albany* u [12.1](12.qmd#tema-12-1).
 
 **Što još ne znamo.** Radnica svoju plaću vidi kao broj na računu. U knjižari iz 14. poglavlja na istom se mjestu iznenada pojavi iznos kredita. Što se tog jutra promijenilo u banci?
 
