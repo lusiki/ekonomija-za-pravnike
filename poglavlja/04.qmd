@@ -368,7 +368,9 @@ Ako se haljina prodaje za 800 eura, šivaju prve tri. Prva zarađuje 300 eura iz
 
 **Probitak knjižare.** Vratimo se udžbeniku. Na tržištu rabljenih i novih primjeraka prodavatelja je mnogo, a spremnost na prodaju raste s količinom, jer se uz višu cijenu isplati prodati i primjerke koji bi inače ostali na polici. Neka ponuda prati pravac $P = 10 + Q/20$. Izjednačite je s potražnjom $P = 40 - Q/10$ i dobit ćete ravnotežu od 200 primjeraka po 20 eura, upravo cijenu koju je platila Petra. Na slici je potrošačev probitak trokut iznad cijene, a proizvođačev trokut ispod nje (@fig-ukupni).
 
-$$\text{potrošačev probitak} = \tfrac{1}{2} \cdot 200 \cdot (40 - 20) = 2.000 \text{ €}, \qquad \text{proizvođačev probitak} = \tfrac{1}{2} \cdot 200 \cdot (20 - 10) = 1.000 \text{ €}$$
+$$\text{potrošačev probitak} = \tfrac{1}{2} \cdot 200 \cdot (40 - 20) = 2.000 \text{ €}.$$
+
+$$\text{proizvođačev probitak} = \tfrac{1}{2} \cdot 200 \cdot (20 - 10) = 1.000 \text{ €}.$$
 
 ```{r}
 #| label: fig-ukupni
