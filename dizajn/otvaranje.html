@@ -97,6 +97,17 @@
     okvir.removeAttribute("title");
   }
 
+  // Potpis iz podnožja ostaje dostupan i bez JavaScripta. Quarto gradi
+  // ispravne relativne poveznice i u poglavljima i u dodacima.
+  document.addEventListener("DOMContentLoaded", () => {
+    const autori = document.querySelectorAll(".nav-footer-center a");
+    if (autori.length !== 2) return;
+    const potpis = element("div", "potpis-autora");
+    potpis.append(autori[0].cloneNode(true), element("span", "", "·"), autori[1].cloneNode(true));
+    if (naslovnica) naslovnica.after(potpis);
+    else document.querySelector(".sidebar-title > a")?.after(potpis);
+  });
+
   // Na predavanju isti se pokus može otvoriti preko cijelog zaslona.
   // Premještamo postojeće kontrole da se ne udvostruče identifikatori ni izgube vrijednosti.
   document.addEventListener("DOMContentLoaded", () => {

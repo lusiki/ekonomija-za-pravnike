@@ -2,6 +2,8 @@
 import json
 import re
 import sys
+import shutil
+import subprocess
 import xml.etree.ElementTree as ET
 from html import unescape
 from pathlib import Path
@@ -54,6 +56,34 @@ for p in poglavlja:
              f"Neispravan uvodni spis {k} u mrežnom izdanju.")
     for oznaka, broj in d["rows"]:
         provjeri(f"<dt>{oznaka}</dt><dd>{broj}</dd>" in html, f"Spis {k}, redak {oznaka}.")
+# Redoslijed izdanja razlikuje se od redoslijeda na izvornim životopisima.
+autori = ["Petra Palić", "Luka Šikić"]
+sidra = ["petra-palic", "luka-sikic"]
+profili = (izlaz / "autori.html").read_text(encoding="utf-8")
+for sidro, ime in zip(sidra, autori):
+    portret = dizajn / "autori" / f"{sidro}.jpg"
+    provjeri(f'id="{sidro}"' in profili and f'src="{portret}"' in profili
+             and (izlaz / portret).read_bytes() == portret.read_bytes(),
+             f"Provjerite životopis i portret za ime {ime}.")
+provjeri(profili.index('id="petra-palic"') < profili.index('id="luka-sikic"'), "Redoslijed životopisa.")
+for stranica in izlaz.rglob("*.html"):
+    html = stranica.read_text(encoding="utf-8")
+    provjeri(re.findall(r'<meta name="author" content="([^"]+)"', html) == autori,
+             f"{stranica} nema oba autora u ispravnom redoslijedu.")
+    podnozje = html.partition('class="nav-footer-center"')[2].partition('</div>')[0]
+    veze = re.findall(r'<a href="([^"]+)">([^<]+)</a>', podnozje)
+    provjeri([ime for _, ime in veze] == autori and all(
+        (stranica.parent / veza.split("#")[0]).resolve() == (izlaz / "autori.html").resolve()
+        and veza.endswith("#" + sidro) for (veza, _), sidro in zip(veze, sidra)),
+        f"Neispravne poveznice na autore u podnožju stranice {stranica}.")
 if len(sys.argv) > 1:
-    bez_upozorenja(Path(sys.argv[1]))
+    tekst = bez_upozorenja(Path(sys.argv[1]))
+    for i, t in enumerate(tekst.split("\f"), 1):
+        if t.strip():
+            provjeri(0 <= t.find(autori[0]) < t.find(autori[1]), f"Provjerite potpis na stranici {i}.")
+    provjeri(all(adresa in tekst for adresa in ("petra.palic@unicath.hr", "luka.sikic@unicath.hr")),
+             "Provjerite adrese na stranici o autorima.")
+    if alat := shutil.which("pdfinfo"):
+        podaci = subprocess.check_output([alat, str(izlaz / "ekonomija-za-pravnike.pdf")], encoding="utf-8")
+        provjeri(", ".join(autori) in podaci, "Provjerite imena autora u metapodacima PDF-a.")
 print(f"Provjereni su omot, {len(dijelovi)} razdjelnika i {len(atlas)} uvodni spis.")

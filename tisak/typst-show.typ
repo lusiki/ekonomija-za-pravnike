@@ -18,7 +18,28 @@
 #let kosa(s, vel, boja: modra) = text(font: serif, style: "italic", fill: boja, size: vel, weight: "regular", hyphenate: false, s)
 #let naslov(s, vel, boja: tinta) = text(font: geom, size: vel, weight: "regular", fill: boja, hyphenate: false, s)
 #let nadpis(s) = block(below: 9pt, sticky: true, oznaka(s, boja: modra))
-#set document(title: [$title$])
+#let imena-autora = ("Petra Palić", "Luka Šikić")
+#set document(title: [$title$], author: imena-autora)
+#let potpis(boja: siva, vel: 8.6pt) = text(font: geom, size: vel, fill: boja, hyphenate: false, imena-autora.join("  ·  "))
+#let profil(id, ime, zvanje, ustanova, zivotopis, poveznice) = block(
+  width: 100%, breakable: false, above: 15pt, below: 19pt,
+  stroke: (top: .65pt + modra), inset: (top: 12pt), {
+    set par(justify: false, leading: 5.4pt, spacing: 12pt)
+    grid(columns: (91pt, 1fr), column-gutter: 17pt, align: horizon,
+      image("dizajn/autori/" + id + ".jpg", width: 91pt, alt: ime),
+      {
+        oznaka(zvanje, boja: crvena, vel: 8.1pt)
+        v(6pt)
+        naslov(ime, 24pt)
+        v(7pt)
+        text(font: geom, size: 10.4pt, hyphenate: false, fill: modra, ustanova)
+      })
+    v(11pt)
+    set text(size: 10.5pt, hyphenate: false)
+    zivotopis
+    v(8pt)
+    text(font: geom, size: 10pt, fill: siva, poveznice)
+  })
 #set text(font: serif, size: 10.5pt, lang: "hr", hyphenate: true, fill: rgb("#25292e"))
 #set par(justify: true, leading: 6.35pt, spacing: 10.6pt)
 #show figure: set block(above: 17pt, below: 17pt)
@@ -93,6 +114,8 @@
     }
     v(1fr)
     link(label("poglavlje-" + k), oznaka([Otvori spis #k  →], boja: modra))
+    h(1fr)
+    potpis()
   }
 }
 #let part(body) = {
@@ -132,6 +155,7 @@
     }))
     place(bottom + left, dy: -54pt, image("dizajn/dijelovi/" + sifra(n) + ".svg", width: 100%))
     place(bottom + left, dx: 46pt, dy: -28pt, oznaka([$title$], boja: papir))
+    place(bottom + left, dx: 270pt, dy: -28pt, potpis(boja: papir, vel: 9pt))
     place(bottom + right, dx: -46pt, dy: -28pt, oznaka([Dio  #numbering("I", n)], boja: papir))
   }
   heading(level: 1, numbering: none, body)
@@ -170,7 +194,7 @@
   let tip = oznaka(dio, vel: 7.2pt)
   line(length: 100%, stroke: 0.45pt + crta)
   v(6pt)
-  if calc.even(here().page()) { [#znak #h(4pt) #broj #h(1fr) #tip] } else { [#tip #h(1fr) #broj #h(4pt) #znak] }
+  if calc.even(here().page()) { [#znak #h(4pt) #broj #h(10pt) #potpis() #h(1fr) #tip] } else { [#tip #h(1fr) #potpis() #h(10pt) #broj #h(4pt) #znak] }
 }
 #let rub = context {
   let d = if appendix-mode.get() {9} else {part-count.get().first()}
@@ -310,8 +334,11 @@
   #place(top + left, dx: 40pt, dy: 88pt, text(font: geom, size: 62pt, tracking: -1.7pt, weight: "medium", fill: tinta, [Osnove]))
   #place(top + left, dx: 40pt, dy: 146pt, text(font: geom, size: 62pt, tracking: -1.7pt, weight: "medium", fill: tinta, [ekonomije]))
   #place(top + left, dx: 41pt, dy: 211pt, text(font: serif, style: "italic", size: 55pt, fill: modra, tracking: -1.7pt, [za pravnike]))
-  #place(top + left, dx: 45pt, dy: 290pt, naslov([$subtitle$], 16pt))
-  #place(top + left, dy: 319pt, image("dizajn/gravura.svg", width: 100%))
+  #place(top + left, dx: 45pt, dy: 281pt, naslov([$subtitle$], 15pt))
+  #place(top + left, dx: 45pt, dy: 310pt, text(font: geom, size: 15pt, weight: "medium")[
+    #link(<petra-palic>, imena-autora.first()) #h(3pt) #text(fill: crvena)[·] #h(3pt) #link(<luka-sikic>, imena-autora.last())
+  ])
+  #place(top + left, dy: 341pt, image("dizajn/gravura.svg", width: 100%))
 ]
 
 // Na početku knjige vidi se put kroz dijelove i poglavlja. Odsjeci ostaju

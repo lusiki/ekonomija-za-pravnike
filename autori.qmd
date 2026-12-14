@@ -1,0 +1,21 @@
+# O autorima {#autori .unnumbered}
+
+::: {#petra-palic .profil-autora ime="Petra Palić" zvanje="Izv. prof. dr. sc."}
+Izvanredna profesorica na Sveučilišnom odjelu za sociologiju Hrvatskoga katoličkog sveučilišta.
+
+Predaje *Osnove ekonomije za pravnike*. Istražuje kako se poremećaji prenose među financijskim tržištima te se bavi monetarnom, fiskalnom i socijalnom politikom. Na Ekonomskom institutu u Zagrebu istraživala je tržišta državnih obveznica.
+
+Doktorirala je na Ekonomskom fakultetu Sveučilišta u Zagrebu. Na Pravnom fakultetu istog sveučilišta stekla je naziv magistrice socijalne politike.
+
+[petra.palic@unicath.hr](mailto:petra.palic@unicath.hr) · [Profil na Sveučilištu](https://www.unicath.hr/odjeli-i-fakultet/nastavnici/petra-palic) · [Životopis](https://lusiki.github.io/statistika-knjiga/cv-petra.html)
+:::
+
+::: {#luka-sikic .profil-autora ime="Luka Šikić" zvanje="Doc. dr. sc."}
+Docent na Sveučilišnom odjelu za komunikologiju Hrvatskoga katoličkog sveučilišta.
+
+Predaje statistiku, obradu podataka i kvantitativne metode u društvenim znanostima. U istraživanjima makroekonomije, financijskih tržišta i digitalnih medija primjenjuje ekonometriju, strojno učenje i računalnu obradu teksta.
+
+Doktorirao je ekonomiju na Ekonomskom fakultetu Sveučilišta u Zagrebu. Poslijediplomski studij međunarodne ekonomije završio je u Kielu, a usavršavao se u Beču.
+
+[luka.sikic@unicath.hr](mailto:luka.sikic@unicath.hr) · [Osobna stranica](https://www.lukasikic.info/) · [Životopis](https://lusiki.github.io/statistika-knjiga/cv-luka.html)
+:::

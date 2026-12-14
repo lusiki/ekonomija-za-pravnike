@@ -1,5 +1,9 @@
 # Osnove ekonomije za pravnike
 
+[Izv. prof. dr. sc. Petra Palić](https://lusiki.github.io/ekonomija-za-pravnike/autori.html#petra-palic) i [doc. dr. sc. Luka Šikić](https://lusiki.github.io/ekonomija-za-pravnike/autori.html#luka-sikic)
+
+Hrvatsko katoličko sveučilište
+
 Knjigu čitajte u [mrežnom izdanju](https://lusiki.github.io/ekonomija-za-pravnike/). To je glavno izdanje i obnavlja se pri svakoj promjeni na grani main. Isti tekst možete preuzeti kao [PDF za tisak](https://lusiki.github.io/ekonomija-za-pravnike/ekonomija-za-pravnike.pdf), a gumb za preuzimanje nalazi se i uz naslov knjige na svakoj stranici mrežnog izdanja. Najnoviji PDF priložen je i [radnom izdanju na GitHubu](https://github.com/lusiki/ekonomija-za-pravnike/releases/tag/radno-izdanje).
 
 Radno izdanje obuhvaća osam dijelova, 21 poglavlje, 62 odsjeka i šest dodataka. Svako poglavlje završava zadatkom za spis. [Karta po granama prava](https://lusiki.github.io/ekonomija-za-pravnike/pravo-i-ekonomija.html) vodi do konkretnih pitanja. U mrežnom izdanju možete mijenjati pretpostavke u 22 računa i pregledati dvanaest godišnjih nizova za četiri gospodarstva. Svako poglavlje donosi tri stupnjevana računska zadatka, ogledni ispitni odgovor te bilješku za klijenta. U dodacima su rječnik, povezani pravni izvori, literatura i predmetno kazalo. U mapi [ucenje](ucenje) nalazi se osam vježbi i mentorska uputa. Stupanj stručne i pravne provjere prati se zasebno.

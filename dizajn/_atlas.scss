@@ -87,7 +87,7 @@ main figure.ulaz-spis {
   background: if($mjera-tamno, var(--m-panel), #f7f2e6);
   margin: 1.4rem 0 2.5rem;
   overflow: hidden;
-  .quarto-title-meta { display: none; }
+  &:has(.potpis-autora) .quarto-title-meta { display: none !important; }
   .mjera-vrh {
     margin: 0 8%;
     padding: 5.2% 0 3%;
@@ -250,3 +250,87 @@ html:has(.prikaz-pokusa[open]) { overflow: hidden; }
 }
 @media (max-width: 640px) { .prikaz-traka span { display: none; } }
 @media print { .povecaj-pokus { display: none; } }
+// Potpis na naslovnici i u unutrašnjosti. Oba imena vode do životopisa.
+.potpis-autora, .nav-footer-center {
+  color: var(--m-mark);
+  font-family: var(--m-label);
+  a { color: var(--m-link); text-decoration: none; white-space: nowrap; }
+  a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
+}
+.potpis-autora {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15em .52em;
+  align-items: baseline;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.mjera-naslovnica #title-block-header .potpis-autora {
+  margin: 0 8% 2%;
+  font-size: clamp(1rem, 3.45cqi, 1.45rem);
+}
+.sidebar-title .potpis-autora {
+  font-size: .92rem;
+  margin-top: .5rem;
+  a { display: inline; font: inherit; color: var(--m-link); }
+}
+footer.footer { border-top: 1px solid var(--m-rule); background: var(--m-paper); }
+.nav-footer .nav-footer-center {
+  color: var(--m-mark);
+  font-size: 1.04rem;
+  a { color: var(--m-link); padding: .5rem .3rem; }
+}
+main .profil-autora {
+  display: flow-root;
+  border-top: 1px solid var(--m-link);
+  margin: 2rem 0 3rem;
+  padding-top: 1.5rem;
+  scroll-margin-top: 5rem;
+  .portret {
+    float: left;
+    width: 25%;
+    max-width: 10.4rem;
+    height: auto;
+    aspect-ratio: .947;
+    margin: 0 1.65rem 1.35rem 0;
+  }
+  .autor-zvanje {
+    font: 500 .81rem/1.45 #{$m-geom};
+    color: var(--m-mark);
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    padding-top: .28rem;
+  }
+  h2.autor-ime {
+    background: none;
+    border: 0;
+    padding: 0;
+    font: 400 clamp(1.95rem, 3.2vw, 2.85rem)/1.15 var(--m-head);
+    letter-spacing: -.025em;
+    margin: .45rem 0 .6rem;
+  }
+  p { text-align: left; }
+  p:first-of-type {
+    font: 1.1rem/1.42 var(--m-label);
+    color: var(--m-link);
+    margin-bottom: 1.25rem;
+  }
+  p:nth-of-type(2) { clear: both; }
+  p:last-child {
+    border-top: 1px solid var(--m-rule);
+    padding-top: 1rem;
+    font: 1rem/1.95 var(--m-label);
+    margin-bottom: 0;
+    color: var(--m-mark);
+    a { white-space: nowrap; }
+  }
+}
+@media (max-width: 570px) {
+  main .profil-autora {
+    .portret { width: 28%; margin: 0 1.1rem 1rem 0; }
+    .autor-zvanje { font-size: .71rem; padding-top: .6rem; }
+    h2.autor-ime { font-size: clamp(1.45rem, 7.3vw, 2.2rem); }
+    p:first-of-type { clear: both; padding-top: .18rem; }
+    p:last-child { font-size: 0; a { display: block; font-size: 1.03rem; padding: .35rem 0; } }
+  }
+}

@@ -4,6 +4,7 @@ project:
   resources:
     - ucenje/*.md
     - dizajn/fontovi/*
+    - dizajn/autori/*.jpg
     - dizajn/dijelovi/*.svg
     - dizajn/predmeti/*.svg
     - dizajn/gravura.svg
@@ -15,6 +16,7 @@ filters:
   - dizajn/atlas.lua
 lang: hr
 language:
+  title-block-author-plural: "Autori"
   toc-title-document: "U ovom poglavlju"
   toggle-section: "Otvori ili zatvori dio knjige"
   toggle-sidebar: "Otvori ili zatvori sadržaj"
@@ -27,6 +29,11 @@ language:
 book:
   title: Osnove ekonomije za pravnike
   subtitle: Od najamnine do javnog duga
+  author:
+    - Petra Palić
+    - Luka Šikić
+  page-footer:
+    center: "[Petra Palić](/autori.qmd#petra-palic)  ·  [Luka Šikić](/autori.qmd#luka-sikic)"
   output-file: ekonomija-za-pravnike
   downloads: [pdf]
   repo-url: https://github.com/lusiki/ekonomija-za-pravnike
@@ -34,6 +41,7 @@ book:
     collapse-level: 1
   chapters:
     - index.qmd
+    - autori.qmd
     - pravo-i-ekonomija.qmd
     - part: "Kako biramo"
       chapters:
