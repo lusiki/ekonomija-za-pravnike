@@ -2,7 +2,7 @@
 
 Subota je, 5. prosinca 2026. Ana je prije mjesec dana dobila prvi posao, kao pravnica u jednom zagrebačkom uredu, i još spava na kauču kod prijateljice. Otvara oglasnik s jednostavnim pitanjem. Može li za 400 eura mjesečno pronaći stan? Dok lista oglase, vidi samo cijene i stanove koji se nude. Druge ljude koji upravo traže isto što i ona ne vidi. Ne vidi ni vlasnike koji važu hoće li stan iznajmiti na godinu dana, izdavati ga turistima ili ga ostaviti praznim.
 
-Brojke joj ne idu u prilog. Prema Pregledu tržišta nekretnina Republike Hrvatske, medijalna najamnina stana u Zagrebu 2025. iznosila je 12,80 eura po četvornome metru mjesečno. [tportal, 30. travnja 2026.](https://www.tportal.hr/biznis/clanak/ovako-je-izgledalo-trziste-nekretnina-lani-u-ovim-gradovima-se-ne-isplati-kupiti-stan-20260430) Stan od 47 četvornih metara po toj cijeni stoji oko 600 eura. Ani nedostaje 200 eura.
+Brojke joj ne idu u prilog. Prema Pregledu tržišta nekretnina Republike Hrvatske, medijalna najamnina stana u Zagrebu 2025. iznosila je 12,80 eura po četvornome metru mjesečno. [tportal, 30. travnja 2026.](https://www.tportal.hr/biznis/clanak/ovako-je-izgledalo-trziste-nekretnina-lani-u-ovim-gradovima-se-ne-isplati-kupiti-stan-20260430) Za stan od 47 četvornih metara po toj cijeni Ana bi plaćala 601,60 eura. U modelu ćemo taj iznos zaokružiti na 600 eura.
 
 U gradu u kojem ćemo pratiti Anu jedna vijećnica zato predlaže jednostavno rješenje. Neka gradsko vijeće svojom odlukom propiše da ni jedan privatni vlasnik za stan koji nudi u najam ne smije tražiti više od 400 eura mjesečno. Prijedlog stiže na stol pravne službe s dva pitanja. Smije li se to propisati? I što će se dogoditi ako se propiše? Na prvo pitanje odgovara pravo. Na drugo ne možete odgovoriti čitanjem propisa, koliko god ga pažljivo čitali. Morate znati kako će na novu cijenu reagirati vlasnici i kućanstva. Alat za to zove se model ponude i potražnje. Ovo ga poglavlje sastavlja dio po dio, na brojevima s kojima se može računati napamet.
 
@@ -53,20 +53,21 @@ Svaki redak zbraja pojedinačne odluke. Tržišna potražnja pri 600 eura iznosi
 #| dpi: 200
 #| fig-alt: "Graf s rastućom krivuljom ponude i padajućom krivuljom potražnje koje se sijeku pri 60 stanova i 600 eura. Pri 800 eura označen je višak ponude od 40 stanova, a pri 400 eura manjak od 40 stanova."
 ggplot() +
-  annotate("segment", x = 0, xend = 120, y = 1200, yend = 0, linewidth = 0.9, colour = boja_potraznje) +
-  annotate("segment", x = 0, xend = 120, y = 0, yend = 1200, linewidth = 0.9, colour = boja_ponude) +
-  annotate("segment", x = 60, xend = 60, y = 0, yend = 600, linetype = "dotted", colour = tinta) +
-  annotate("segment", x = 0, xend = 60, y = 600, yend = 600, linetype = "dotted", colour = tinta) +
+  annotate("segment", x = 0, xend = 120, y = 1200, yend = 0, linewidth = 0.87, colour = boja_potraznje) +
+  annotate("segment", x = 0, xend = 120, y = 0, yend = 1200, linewidth = 0.87, colour = boja_ponude) +
+  annotate("segment", x = 60, xend = 60, y = c(0, 360), yend = c(235, 600), linetype = "22", linewidth = .32, colour = boja_siva) +
+  annotate("segment", x = 0, xend = 60, y = 600, yend = 600, linetype = "22", linewidth = .32, colour = boja_siva) +
   annotate("segment", x = 41, xend = 79, y = 800, yend = 800, arrow = strelica, colour = tinta) +
   annotate("segment", x = 41, xend = 79, y = 400, yend = 400, arrow = strelica, colour = tinta) +
-  annotate("point", x = 60, y = 600, size = 2.4, colour = tinta) +
-  annotate("text", x = 60, y = 850, label = "višak ponude 40", size = 3.3, colour = tinta) +
-  annotate("text", x = 70, y = 350, label = "manjak 40", size = 3.3, colour = tinta) +
+  annotate("point", x = 60, y = 600, size = 2.7, shape = 21, fill = "white", stroke = .9, colour = tinta) +
+  annotate("text", x = 60, y = 875, label = "Višak od 40 stanova", size = 3.3, colour = tinta) +
+  annotate("text", x = 60, y = 300, label = "Manjak od 40 stanova", size = 3.3, colour = tinta) +
   annotate("text", x = 66, y = 600, label = "ravnoteža\n60 stanova po 600 €", hjust = 0, size = 3.2, lineheight = 0.95, colour = tinta) +
-  annotate("text", x = 106, y = 1150, label = "Ponuda", hjust = 1, size = 3.5, fontface = "bold", colour = boja_ponude) +
-  annotate("text", x = 106, y = 50, label = "Potražnja", hjust = 1, size = 3.5, fontface = "bold", colour = boja_potraznje) +
-  scale_x_continuous("Stanovi (broj)", limits = c(0, 120), breaks = seq(0, 120, 20), expand = c(0, 0)) +
-  scale_y_continuous("Mjesečna najamnina (€)", limits = c(0, 1200), breaks = seq(0, 1200, 200), expand = c(0, 0)) +
+  annotate("text", x = 106, y = 1120, label = "Ponuda", hjust = 1, size = 3.5, fontface = "bold", colour = boja_ponude) +
+  annotate("text", x = 14, y = 1120, label = "Potražnja", hjust = 0, size = 3.5, fontface = "bold", colour = boja_potraznje) +
+  scale_x_continuous("Broj stanova", limits = c(0, 120), breaks = seq(0, 120, 20), expand = c(0, 0)) +
+  labs(title = "Mjesečna najamnina (€)") +
+  scale_y_continuous(NULL, labels = broj_osi, limits = c(0, 1200), breaks = seq(0, 1200, 200), expand = c(0, 0)) +
   tema_knjige()
 ```
 
@@ -137,8 +138,9 @@ ggplot() +
   facet_wrap(~ploca) +
   scale_colour_identity() + scale_linetype_identity() +
   scale_shape_manual(values = c(`FALSE` = 21, `TRUE` = 19)) +
-  scale_x_continuous("Stanovi (broj)", limits = c(0, 120), breaks = seq(0, 120, 20), expand = c(0, 0)) +
-  scale_y_continuous("Mjesečna najamnina (€)", limits = c(0, 1200), breaks = seq(0, 1200, 200), expand = c(0, 0)) +
+  scale_x_continuous("Broj stanova", limits = c(0, 120), breaks = seq(0, 120, 20), expand = c(0, 0)) +
+  labs(title = "Mjesečna najamnina (€)") +
+  scale_y_continuous(NULL, labels = broj_osi, limits = c(0, 1200), breaks = seq(0, 1200, 200), expand = c(0, 0)) +
   tema_knjige() + theme(panel.spacing = unit(1.4, "lines"))
 ```
 
@@ -200,23 +202,25 @@ Država na cijenu može utjecati na dva načina. Može je propisati. To je **izr
 #| fig-alt: "Graf ponude i potražnje s vodoravnom crtom najviše dopuštene najamnine na 400 eura. Na toj se crti nudi 40, a traži 80 stanova. Isprekidana crta na 800 eura leži iznad ravnoteže od 600 eura."
 ggplot() +
   annotate("rect", xmin = 0, xmax = 40, ymin = 400, ymax = 600, fill = boja_potraznje, alpha = 0.25) +
-  annotate("segment", x = 0, xend = 120, y = 1200, yend = 0, linewidth = 0.9, colour = boja_potraznje) +
-  annotate("segment", x = 0, xend = 120, y = 0, yend = 1200, linewidth = 0.9, colour = boja_ponude) +
+  annotate("segment", x = 0, xend = 120, y = 1200, yend = 0, linewidth = 0.87, colour = boja_potraznje) +
+  annotate("segment", x = 0, xend = 120, y = 0, yend = 1200, linewidth = 0.87, colour = boja_ponude) +
   annotate("segment", x = 0, xend = 120, y = 800, yend = 800, linetype = "dashed", colour = "grey45") +
-  annotate("segment", x = 0, xend = 120, y = 400, yend = 400, linewidth = 0.9, colour = boja_propisa) +
-  annotate("segment", x = c(40, 60, 80), xend = c(40, 60, 80), y = 0, yend = c(400, 600, 400), linetype = "dotted", colour = tinta) +
-  annotate("segment", x = 41.5, xend = 78.5, y = 330, yend = 330, arrow = strelica, colour = tinta) +
-  annotate("point", x = c(40, 80), y = c(400, 400), size = 2.4, colour = tinta) +
-  annotate("point", x = 60, y = 600, size = 2.4, shape = 21, fill = "white", colour = tinta) +
-  annotate("text", x = 70, y = 285, label = "manjak 40", size = 3.3, colour = tinta) +
+  annotate("segment", x = 0, xend = 120, y = 400, yend = 400, linewidth = .58, linetype = "53", colour = boja_propisa) +
+  annotate("segment", x = 40, xend = 80, y = 400, yend = 400, linewidth = 1.22, colour = boja_propisa) +
+  annotate("segment", x = c(40, 60, 80, 60), xend = c(40, 60, 80, 60), y = c(0, 0, 0, 215), yend = c(400, 90, 400, 600), linetype = "22", linewidth = .32, colour = boja_siva) +
+  annotate("segment", x = 41.5, xend = 78.5, y = 270, yend = 270, arrow = strelica, colour = boja_propisa, linewidth = .35) +
+  annotate("point", x = c(40, 80), y = c(400, 400), size = 2.8, shape = 21, stroke = .65, colour = "white", fill = boja_propisa) +
+  annotate("point", x = 60, y = 600, size = 2.9, stroke = .9, shape = 21, fill = "white", colour = tinta) +
+  annotate("text", x = 60, y = 150, label = "Manjak od 40 stanova", fontface = "bold", size = 3.45, colour = boja_propisa) +
   annotate("text", x = 20, y = 500, label = "8.000 €\nmjesečno", size = 3.1, lineheight = 0.95, colour = tinta) +
-  annotate("text", x = 118, y = 440, label = "granica 400 €", hjust = 1, size = 3.3, fontface = "bold", colour = boja_propisa) +
-  annotate("text", x = 118, y = 760, label = "granica 800 € ne veže", hjust = 1, size = 3.1, colour = "grey35") +
-  annotate("text", x = 66, y = 600, label = "ravnoteža bez granice", hjust = 0, size = 3.1, colour = tinta) +
-  annotate("text", x = 106, y = 1150, label = "Ponuda", hjust = 1, size = 3.5, fontface = "bold", colour = boja_ponude) +
-  annotate("text", x = 106, y = 50, label = "Potražnja", hjust = 1, size = 3.5, fontface = "bold", colour = boja_potraznje) +
-  scale_x_continuous("Stanovi (broj)", limits = c(0, 120), breaks = seq(0, 120, 20), expand = c(0, 0)) +
-  scale_y_continuous("Mjesečna najamnina (€)", limits = c(0, 1200), breaks = seq(0, 1200, 200), expand = c(0, 0)) +
+  annotate("text", x = 118, y = 454, label = "Granica 400 €", hjust = 1, size = 3.3, fontface = "bold", colour = boja_propisa) +
+  annotate("text", x = 118, y = 744, label = "Granica 800 € ne veže", hjust = 1, size = 3.1, colour = "grey35") +
+  annotate("text", x = 72, y = 555, label = "Ravnoteža bez granice", hjust = 0, size = 3.1, colour = tinta) +
+  annotate("text", x = 106, y = 1120, label = "Ponuda", hjust = 1, size = 3.5, fontface = "bold", colour = boja_ponude) +
+  annotate("text", x = 14, y = 1120, label = "Potražnja", hjust = 0, size = 3.5, fontface = "bold", colour = boja_potraznje) +
+  scale_x_continuous("Broj stanova", limits = c(0, 120), breaks = seq(0, 120, 20), expand = c(0, 0)) +
+  labs(title = "Mjesečna najamnina (€)") +
+  scale_y_continuous(NULL, labels = broj_osi, limits = c(0, 1200), breaks = seq(0, 1200, 200), expand = c(0, 0)) +
   tema_knjige()
 ```
 
@@ -224,7 +228,31 @@ Iz slike čitamo tri posljedice. Prva je ona koju je vijećnica željela. Četrd
 
 **Tko dobiva stan kad cijena više ne odlučuje.** Sjetite se tri posla koja cijena obavlja. Granica je ugasila signal, jer najamnina od 400 eura više nikome ne govori da stanova nedostaje. Oslabila je poticaj, jer se vlasniku manje isplati stan nuditi i održavati. A raspodjelu je ostavila bez pravila. Stanova je 40, zainteresiranih 80, i netko mora odlučiti tko ulazi. Ako to ne čini cijena, činit će nešto drugo. Može odlučiti red, pa stan dobiva onaj tko je prvi nazvao. Može odlučiti poznanstvo. Može odlučiti vlasnik, koji među osamdeset kandidata bira one bez djece, bez psa i sa stalnim ugovorom o radu. Može odlučiti plaćanje sa strane, ugovor na 400 eura i još 150 na ruke. Svaki od tih načina pravniku otvara novi spis, o diskriminaciji, o prividnom ugovoru ili o neprijavljenom dohotku. Zato u vježbi niste mogli reći hoće li Ana dobiti stan. Model daje manjak. Ne daje popis stanara.
 
-Dva izvora iz vježbe pokazuju iste posljedice izvan modela. Presuda *Statileo* pokazuje prvu, i to očima vlasnika, kojemu propisana najamnina nije pokrivala ni pričuvu. Istraživanje iz San Francisca pokazuje drugu. Stanari koje je propis zaštitio doista su češće ostajali u svojim stanovima, ali su vlasnici smanjili ponudu, pa su oni koji su stan tražili poslije naišli na manje tržište. Zaštitu onih koji su već unutra platili su oni koji su ostali vani.
+Usporedite taj rezultat s dvama izvorima iz vježbe. U San Franciscu stanari koje je propis zaštitio doista su češće ostajali u svojim stanovima. Vlasnici su, međutim, smanjili ponudu, pa su oni koji su stan tražili poslije naišli na manje tržište. Drugi izvor pokazuje što je propisana najamnina značila za jednog vlasnika stana u Hrvatskoj.
+
+::: {.callout-note title="Iz sudske prakse · Statileo protiv Hrvatske"}
+
+[Europski sud za ljudska prava, zahtjev br. 12027/10, 10. srpnja 2014.](https://hudoc.echr.coe.int/eng?i=001-145360)
+
+::: {.red-presude oznaka="Činjenice" odlomci="19.–21."}
+Stan je bio u privatnom vlasništvu. Visinu zaštićene najamnine određivao je propis. Vlasnik je svakog mjeseca morao uplatiti svoj dio zajedničke pričuve. Bi li za to bila dovoljna puna najamnina?
+:::
+
+| Siječanj 1998. | Kune |
+|:--------------------------------|---------:|
+| Mjesečna zaštićena najamnina | 102,14 |
+| Obveza za zajedničku pričuvu | 102,81 |
+| Razlika uz punu uplatu | −0,67 |
+
+::: {.red-presude oznaka="Ocjena Suda" odlomci="135.–144."}
+Sud je ocijenio da je vlasnik u okolnostima ovog predmeta snosio prekomjeran pojedinačni teret. Koje je još obilježje režima zaštićenog najma, osim visine najamnine, utjecalo na tu ocjenu?
+:::
+
+::: {.red-presude oznaka="Za raspravu"}
+*Izračun pokazuje što bi se dogodilo uz punu uplatu. Kojom biste ispravom dokazali koliko je vlasnik doista primio?*
+:::
+
+:::
 
 **Kako čitati odluku o najvišoj cijeni.** Hrvatsko pravo poznaje najviše cijene i izvan stanovanja. Zakon o iznimnim mjerama kontrole cijena (NN 40/2025) ovlašćuje Vladu da za pojedine proizvode odredi najvišu cijenu. Zakon te mjere u članku 5. naziva iznimnima, a prema članku 16. one traju dok se ne otklone razlozi zbog kojih su uvedene. [Zakon o iznimnim mjerama kontrole cijena](https://www.zakon.hr/z/842/Zakon-o-iznimnim-mjerama-kontrole-cijena-) Odluka koja se primjenjuje od 1. prosinca 2025. razlikuje pojedinačne proizvode od kategorija. Za miješani kruh, primjerice, trgovac koji nudi tu kategoriju mora nuditi barem jednu vrstu po cijeni do 1,70 eura za kilogram. Smije li na istoj polici imati i drugi miješani kruh po 2,10 eura? Smije, ako je ispunio obvezu za najmanje jednu vrstu. [Odluka Vlade, NN 142/2025, točka III. podtočka 41. i točka VI. stavak 3.](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2025_11_142_2107.html) Popis i cijene mijenjaju se novim odlukama. Prije svake primjene provjerite inačicu koja je vrijedila na dan koji vas zanima.
 
@@ -264,22 +292,23 @@ Provjerite na gradu iz tablice. Grad uvede porez od 100 eura mjesečno na svaki 
 ggplot() +
   annotate("rect", xmin = 30, xmax = 55, ymin = 600, ymax = 650, fill = boja_potraznje, alpha = 0.3) +
   annotate("rect", xmin = 30, xmax = 55, ymin = 550, ymax = 600, fill = boja_ponude, alpha = 0.3) +
-  annotate("segment", x = 30, xend = 90, y = 900, yend = 300, linewidth = 0.9, colour = boja_potraznje) +
-  annotate("segment", x = 30, xend = 90, y = 300, yend = 900, linewidth = 0.9, colour = boja_ponude, linetype = "dashed") +
-  annotate("segment", x = 30, xend = 80, y = 400, yend = 900, linewidth = 0.9, colour = boja_ponude) +
-  annotate("segment", x = 55, xend = 55, y = 350, yend = 650, linetype = "dotted", colour = tinta) +
+  annotate("segment", x = 30, xend = 90, y = 900, yend = 300, linewidth = 0.87, colour = boja_potraznje) +
+  annotate("segment", x = 30, xend = 90, y = 300, yend = 900, linewidth = 0.87, colour = boja_ponude, linetype = "dashed") +
+  annotate("segment", x = 30, xend = 80, y = 400, yend = 900, linewidth = 0.87, colour = boja_ponude) +
+  annotate("segment", x = 55, xend = 55, y = 350, yend = 650, linetype = "22", linewidth = .32, colour = boja_siva) +
   annotate("point", x = 60, y = 600, size = 2.4, shape = 21, fill = "white", colour = tinta) +
   annotate("point", x = c(55, 55), y = c(650, 550), size = 2.4, colour = tinta) +
   annotate("text", x = 31, y = 625, label = "snosi stanar, 50 €", hjust = 0, size = 3.1, colour = tinta) +
   annotate("text", x = 31, y = 575, label = "snosi vlasnik, 50 €", hjust = 0, size = 3.1, colour = tinta) +
   annotate("text", x = 31, y = 672, label = "stanar plaća 650 €", hjust = 0, size = 3.1, colour = tinta) +
-  annotate("text", x = 57, y = 516, label = "vlasniku ostaje\n550 €", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 57, y = 483, label = "vlasniku ostaje\n550 €", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
   annotate("text", x = 62.5, y = 600, label = "bez poreza\n60 stanova po 600 €", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
   annotate("text", x = 68.5, y = 830, label = "Ponuda s porezom", hjust = 1, size = 3.3, fontface = "bold", colour = boja_ponude) +
   annotate("text", x = 83.5, y = 800, label = "Ponuda", hjust = 0, size = 3.3, fontface = "bold", colour = boja_ponude) +
   annotate("text", x = 79, y = 385, label = "Potražnja", hjust = 1, size = 3.3, fontface = "bold", colour = boja_potraznje) +
-  scale_x_continuous("Stanovi (broj)", breaks = seq(30, 90, 10)) +
-  scale_y_continuous("Mjesečna najamnina (€)", breaks = seq(400, 800, 100)) +
+  scale_x_continuous("Broj stanova", breaks = seq(30, 90, 10)) +
+  labs(title = "Mjesečna najamnina (€)") +
+  scale_y_continuous(NULL, labels = broj_osi, breaks = seq(400, 800, 100)) +
   coord_cartesian(xlim = c(30, 90), ylim = c(350, 850), expand = FALSE) +
   tema_knjige()
 ```

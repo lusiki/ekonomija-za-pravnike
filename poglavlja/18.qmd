@@ -54,8 +54,8 @@ ggplot(trosak, aes(tecaj, iznos, colour = ugovor, linetype = ugovor)) +
   scale_colour_manual(values = c(boja_modra, boja_oker, boja_crvena)) +
   scale_linetype_manual(values = c("solid", "longdash", "dotted")) +
   scale_x_continuous(breaks = seq(.82,1.02,.04), labels = function(x) formatC(x, format="f", digits=2, decimal.mark=",")) +
-  scale_y_continuous(labels = function(x) format(x, big.mark=".", trim=TRUE)) +
-  labs(x = "Eura za dolar na dan plaćanja", y = "Ukupni izdatak u eurima") +
+  scale_y_continuous(labels = broj_osi) +
+  labs(x = "Eura za dolar na dan plaćanja", y = NULL, title = "Ukupni izdatak u eurima") +
   tema_mjere("bottom")
 ```
 

@@ -148,7 +148,7 @@
       ishod:x=>[["Novi iznos",eur(x.najam)],["Po starim cijenama",eur(x.realno)],["Realna promjena",format(x.posto,2)+" %"]],
       tumaci:x=>Math.abs(x.posto)<1e-6?"Kupovna moć ostaje ista.":x.posto>0?"Zakupodavac može kupiti veću košaricu.":"Za isti broj košarica zakupodavcu bi trebalo više novca."
     },
-islm: {
+    islm: {
       naslov:"Dvije ravnoteže i jedan pogon",
       pitanje:"IS daje Y = A − 5i, a LM daje Y = B + 5i. Hoće li projekt od 100.000 € uz primitak od 105.000 € preživjeti pomak A na 140?",
       polja:[["Početni član IS (A)",100,160,5,120,""],["Početni član LM (B)",60,100,5,80,""]],
@@ -259,49 +259,115 @@ islm: {
     roditelj.append(element);
     return element;
   }
+  // Zajedničko mjerilo obaju redaka ostaje isto pri pomicanju klizača.
+  // Prva dva broja određuju krajeve osi, zatim slijede jedinica i broj decimala.
+  const usporedbe = {
+    paviljoni:x=>[0,30,"",0,["Preostale učionice",x.skola],["Žrtvovane učionice",30-x.skola]],
+    kruh:x=>[0,600,"€",2,["Prihod prije promjene",400],["Novi prihod",x.prihod]],
+    knjige:x=>[0,200,"",0,["Studenti koji kupuju",x.q],["Studenti koji odustaju",200-x.q]],
+    mreza:(x,[q,n])=>[0,12.5,"€/m³",2,["Jedna mreža",modeli.mreza(q,1).prosjek,n===1],["Dvije mreže",modeli.mreza(q,2).prosjek,n===2]],
+    lijek:(x,[q])=>[0,10,"tis.",1,["Odabrana prodaja",q],["Prodaja za najveći doprinos pokriću",x.optimum],["Prodaja za najveći društveni višak",2*x.optimum]],
+    ugljik:x=>[0,3,"t",0,["Uklonjeno",3-x.ostaje],["Oporezovano",x.ostaje]],
+    svjetlo:x=>[0,42,"€",2,["Ukupna korist",x.korist],["Ukupni trošak",x.trosak]],
+    obveznica:x=>[0,10000,"€",2,["Današnja cijena",x.cijena],["Isplata na dospijeću",10000]],
+    kosarica:x=>[0,1000,"€",2,["Stara zakupnina",800],["Nova po starim cijenama",x.realno]],
+    skola:x=>[0,100000,"€",2,["Prvi krug",x.prvi],["Drugi krug",x.drugi],["Treći krug",x.treci]],
+    islm:x=>[0,10000,"€",2,["Primitak iznad glavnice",5000],["Kamate",1000*x.i]],
+    rad:(x,[n])=>[0,1000,"",0,["Aktivni",n],["Izvan radne snage",1000-n]],
+    phillips:(x,[e])=>[-7,18,"%",2,["Očekivana inflacija",e],["Ostvarena inflacija",x.inflacija]],
+    depoziti:x=>[0,20000,"€",2,["Zbroj dosad",x.ukupno],["Granični zbroj",x.granica]],
+    kamata:x=>[-25,27,"%",2,["Točna realna stopa",x.stopa],["Približna stopa",x.procjena]],
+    dug:x=>[0,70,"mil. €",0,["Dug 1. siječnja",60],["Dug 31. prosinca",x.dug]],
+    grad:x=>[0,35,"%",2,["Opterećenje",x.udio],["Prag",20]],
+    dolar:x=>[0,12000,"€",2,["Po tržišnom tečaju",x.danas],["Po ugovorenom tečaju",x.fiksno]],
+    trgovina:x=>[-42,64,"h",0,["Ušteda zemlje A",x.a],["Ušteda zemlje B",x.b]],
+    carina:(x,[t,p])=>[-40,25,"€",2,["Promjena cijene za kupca",p-110],["Promjena marže uvoznika",x.ostaje-20]],
+    euro:x=>[-3.5,5,"bod.",1,["Inflacija do granice od 4,9 %",x.cijene],["Kamata do granice od 2,6 %",x.kamata]]
+  };
+  function mjerilo(roditelj, [min,max,jed,d,...retci]) {
+    const polozaj = n => (n-min)/(max-min)*100 + "%";
+    const prikaz = dodaj(roditelj,"div",undefined,"vjezba-usporedba");
+    prikaz.style.setProperty("--nula",polozaj(0));
+    const mjere = retci.map(([naziv])=>{
+      const red = dodaj(prikaz,"div",undefined,"vjezba-mjera");
+      dodaj(red,"span",naziv);
+      const iznos = dodaj(red,"span");
+      const os = dodaj(red,"div",undefined,"vjezba-os");
+      os.setAttribute("aria-hidden","true");
+      const crta = dodaj(os,"div");
+      return {red,iznos,crta};
+    });
+    const skala = dodaj(prikaz,"div",undefined,"vjezba-skala");
+    skala.setAttribute("aria-hidden","true");
+    dodaj(skala,"span",format(min,Number.isInteger(min)?0:1));
+    if(min<0) dodaj(skala,"span","0").style.left=polozaj(0);
+    dodaj(skala,"span",format(max,Number.isInteger(max)?0:1));
+    return ([,,,,...novi])=>novi.forEach(([,v,odabrano],i)=>{
+      const {red,iznos,crta}=mjere[i];
+      red.classList.toggle("odabrano",Boolean(odabrano));
+      iznos.textContent=(format(v,d)+" "+jed).trim();
+      crta.style.left=polozaj(Math.min(0,v));
+      crta.style.width=100*Math.abs(v)/(max-min)+"%";
+      crta.classList.toggle("negativno",v<0);
+    });
+  }
   document.querySelectorAll("[data-racun]:empty").forEach(okvir => {
     const id = okvir.dataset.racun, opis = opisi[id];
     if (!opis) return;
     okvir.classList.add("vjezba");
     okvir.setAttribute("role","group");
     okvir.setAttribute("aria-label",opis.naslov);
-    dodaj(okvir,"div","Isprobajte sami","vjezba-oznaka");
-    dodaj(okvir,"div",opis.naslov,"vjezba-naslov");
-    dodaj(okvir,"div",opis.pitanje,"vjezba-pitanje");
-    dodaj(okvir,"div","Prije pomicanja klizača predvidite smjer promjene. Provjerite ga mijenjajući po jedan uvjet.","vjezba-predvidi");
+    const raspored = dodaj(okvir,"div",undefined,"vjezba-raspored");
+    const lijevo = dodaj(raspored,"div");
+    dodaj(lijevo,"div","Isprobajte sami","vjezba-oznaka");
+    dodaj(lijevo,"div",opis.naslov,"vjezba-naslov");
+    dodaj(lijevo,"div",opis.pitanje,"vjezba-pitanje");
+    const uputa=dodaj(lijevo,"div","Prije pomicanja klizača predvidite smjer promjene. Provjerite ga mijenjajući po jedan uvjet.","vjezba-predvidi");
+    uputa.id=id+"-uputa";
+    const polja = dodaj(lijevo,"div",undefined,"vjezba-unos");
     const unos = opis.polja.map(([ime,min,max,step,v,jed],i) => {
-      const red = dodaj(okvir,"div",undefined,"vjezba-polje");
+      const red = dodaj(polja,"div",undefined,"vjezba-polje");
       const label = dodaj(red,"label",ime);
       const broj = dodaj(red,"span");
       broj.setAttribute("aria-hidden","true");
       const el = dodaj(red,"input");
       Object.assign(el,{id:id+"-"+i,type:"range",min,max,step,value:v});
       label.htmlFor = el.id;
+      if (!i) el.setAttribute("aria-describedby",uputa.id);
+      const d=(el.step.split(".")[1]||"").length;
+      const skala=dodaj(red,"div",undefined,"vjezba-skala");
+      skala.setAttribute("aria-hidden","true");
+      dodaj(skala,"span",format(min,d));
+      dodaj(skala,"span",format(max,d));
       el.addEventListener("input", osvjezi);
-      return {el,broj,jed,v};
+      return {el,broj,jed,v,d};
     });
-    const rezultat = dodaj(okvir,"div",undefined,"vjezba-ishod");
-    rezultat.setAttribute("aria-live","polite");
-    rezultat.setAttribute("aria-atomic","true");
-    const parovi = dodaj(rezultat,"dl");
-    const opisRezultata = dodaj(rezultat,"div");
-    const reset = dodaj(okvir,"button","Vrati početne vrijednosti");
+    const reset = dodaj(lijevo,"button","Vrati početne vrijednosti");
     reset.type = "button";
     reset.addEventListener("click",()=>{unos.forEach(({el,v})=>el.value=v); osvjezi();});
+    const rezultat = dodaj(raspored,"div",undefined,"vjezba-ishod");
+    rezultat.setAttribute("aria-live","polite");
+    rezultat.setAttribute("aria-atomic","true");
+    const pocetno=unos.map(x=>x.v);
+    const racun=modeli[id](...pocetno);
+    const usporedi=mjerilo(rezultat,usporedbe[id](racun,pocetno));
+    const parovi = dodaj(rezultat,"dl",undefined,"vjezba-brojevi");
+    const iznosi = opis.ishod(racun).map(([naziv])=>{
+      const red = dodaj(parovi,"div");
+      dodaj(red,"dt",naziv);
+      return dodaj(red,"dd");
+    });
+    const opisRezultata = dodaj(rezultat,"div");
     function osvjezi() {
-      const podaci = unos.map(({el,broj,jed})=>{
+      const podaci = unos.map(({el,broj,jed,d})=>{
         const vrijednost = Number(el.value);
-        broj.textContent = (format(vrijednost,(el.step.split(".")[1]||"").length) + " " + jed).trim();
+        broj.textContent = (format(vrijednost,d) + " " + jed).trim();
         el.setAttribute("aria-valuetext",broj.textContent);
         return vrijednost;
       });
       const racun = modeli[id](...podaci);
-      parovi.replaceChildren();
-      for (const [naziv,iznos] of opis.ishod(racun)) {
-        const red = dodaj(parovi,"div");
-        dodaj(red,"dt",naziv);
-        dodaj(red,"dd",iznos);
-      }
+      usporedi(usporedbe[id](racun,podaci));
+      opis.ishod(racun).forEach(([,iznos],i)=>{iznosi[i].textContent=iznos;});
       opisRezultata.textContent = opis.tumaci(racun,podaci);
     }
     osvjezi();

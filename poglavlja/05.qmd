@@ -67,7 +67,7 @@ ukupni <- c(0, 10, 30, 60, 80, 95, 108, 112, 112, 108, 100)
 granicni <- c(NA, diff(ukupni))
 prosjecni <- c(NA, ukupni[-1] / radnici[-1])
 lijevo <- "Ukupni proizvod (metri)"
-desno <- "Granični i prosječni proizvod (metri po radniku)"
+desno <- "Granični i prosječni proizvod (m po radniku)"
 podaci <- rbind(
   data.frame(L = radnici, vrijednost = ukupni, mjera = "ukupni", ploca = lijevo),
   data.frame(L = radnici, vrijednost = granicni, mjera = "granični", ploca = desno),
@@ -81,13 +81,13 @@ ggplot(podaci, aes(L, vrijednost, colour = mjera, linetype = mjera)) +
   geom_hline(data = nula, aes(yintercept = y), colour = "grey60", linewidth = 0.4) +
   geom_segment(data = zraka, aes(x = x, xend = xend, y = y, yend = yend), inherit.aes = FALSE,
                linetype = "dashed", colour = "grey45") +
-  geom_line(linewidth = 0.9) +
+  geom_line(linewidth = 0.87) +
   geom_point(size = 1.6) +
   facet_wrap(~ploca, scales = "free_y") +
   scale_colour_manual(NULL, values = c("ukupni" = boja_proizvoda, "granični" = boja_troska, "prosječni" = tinta)) +
   scale_linetype_manual(NULL, values = c("ukupni" = "solid", "granični" = "solid", "prosječni" = "longdash")) +
   scale_x_continuous("Broj radnika uz dva bagera", breaks = 0:10) +
-  scale_y_continuous(NULL) +
+  scale_y_continuous(NULL, labels = broj_osi) +
   tema_knjige()
 ```
 
@@ -139,15 +139,18 @@ pravci <- do.call(rbind, lapply(c(400, 480, 520), function(c0) {
   data.frame(L = l, K = (c0 - 120 * l) / 80, trosak = paste(c0, "€"))
 }))
 ggplot() +
-  geom_line(data = izokvante, aes(L, K, group = razina), colour = boja_proizvoda, linewidth = 0.9) +
+  geom_line(data = izokvante, aes(L, K, group = razina), colour = boja_proizvoda, linewidth = 0.87) +
   geom_line(data = pravci, aes(L, K, group = trosak, linetype = trosak), colour = boja_troska, linewidth = 0.7) +
   annotate("point", x = c(2, 3), y = c(3, 2), size = 2.3, colour = tinta) +
-  annotate("text", x = 2.1, y = 3.2, label = "2 radnika, 3 stroja\n480 €", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
-  annotate("text", x = 3.1, y = 2.25, label = "3 radnika, 2 stroja\n520 €", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 2.48, y = 4.33, label = "2 radnika, 3 stroja\n480 €", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
+  annotate("text", x = 3.58, y = 3.18, label = "3 radnika, 2 stroja\n520 €", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
   annotate("text", x = 5.85, y = c(0.74, 1.26, 1.78), label = c("55", "75", "90"), hjust = 1, size = 3.2, fontface = "bold", colour = boja_proizvoda) +
+  annotate("segment", x = c(2.07, 3.07), xend = c(2.43, 3.55), y = c(3.1, 2.12), yend = c(4.13, 3.0), colour = tinta, linewidth = .29) +
   scale_linetype_manual("Izotroškovni pravac", values = c("400 €" = "dotted", "480 €" = "solid", "520 €" = "dashed")) +
   scale_x_continuous("Radnici (L)", limits = c(0, 6), breaks = 0:6, expand = c(0, 0)) +
-  scale_y_continuous("Strojevi (K)", limits = c(0, 6.2), breaks = 0:6, expand = c(0, 0)) +
+  labs(title = "Strojevi (K)") +
+  scale_y_continuous(NULL, labels = broj_osi, breaks = 0:6, expand = c(0, 0)) +
+  coord_cartesian(ylim = c(0, 6.2), expand = FALSE) +
   tema_knjige()
 ```
 
@@ -242,12 +245,13 @@ troskovi <- rbind(
   data.frame(Q = Q - 0.5, iznos = diff(c(2500, TC)), krivulja = "MC")
 )
 ggplot(troskovi, aes(Q, iznos, colour = krivulja, linetype = krivulja)) +
-  geom_line(linewidth = 0.9) +
+  geom_line(linewidth = 0.87) +
   geom_point(size = 1.5) +
-  scale_colour_manual(NULL, values = c("ATC" = tinta, "AVC" = boja_proizvoda, "AFC" = "grey55", "MC" = boja_troska)) +
+  scale_colour_manual(NULL, values = c("ATC" = tinta, "AVC" = boja_proizvoda, "AFC" = boja_siva, "MC" = boja_troska)) +
   scale_linetype_manual(NULL, values = c("ATC" = "solid", "AVC" = "longdash", "AFC" = "dotted", "MC" = "solid")) +
   scale_x_continuous("Predmeti mjesečno", limits = c(0.5, 8.2), breaks = 1:8) +
-  scale_y_continuous("Eura po predmetu", limits = c(0, 3200), breaks = seq(0, 3000, 500)) +
+  labs(title = "Eura po predmetu") +
+  scale_y_continuous(NULL, labels = broj_osi, limits = c(0, 3200), breaks = seq(0, 3000, 500)) +
   tema_knjige()
 ```
 
@@ -303,18 +307,19 @@ krivulje <- rbind(
   data.frame(Q = q[q <= 8], P = 4 - q[q <= 8] / 2, krivulja = "Potražnja")
 )
 ggplot(krivulje, aes(Q, P, linetype = krivulja, colour = krivulja)) +
-  geom_line(linewidth = 0.9) +
-  annotate("segment", x = 4, xend = 4, y = 0, yend = 2, linetype = "dotted", colour = tinta) +
-  annotate("segment", x = 2, xend = 2, y = 0, yend = 3.5, linetype = "dotted", colour = tinta) +
-  annotate("segment", x = 7, xend = 7, y = 0, yend = 0.5, linetype = "dotted", colour = tinta) +
+  geom_line(linewidth = 0.87) +
+  annotate("segment", x = 4, xend = 4, y = 0, yend = 2, linetype = "22", linewidth = .32, colour = boja_siva) +
+  annotate("segment", x = 2, xend = 2, y = 0, yend = 3.5, linetype = "22", linewidth = .32, colour = boja_siva) +
+  annotate("segment", x = 7, xend = 7, y = 0, yend = 0.5, linetype = "22", linewidth = .32, colour = boja_siva) +
   annotate("point", x = c(4, 2, 7), y = c(2, 3.5, 0.5), size = 2.3, colour = tinta) +
   annotate("text", x = 4.15, y = 2.2, label = "jedna mreža\n2,00 € po kubiku", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
   annotate("text", x = 2.15, y = 3.75, label = "svaka od dviju mreža\n3,50 € po kubiku", hjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
-  annotate("text", x = 7.15, y = 0.8, label = "cijena = granični trošak", hjust = 0, size = 3.1, colour = tinta) +
+  annotate("text", x = 7.12, y = 0.8, label = "cijena = granični trošak", hjust = 0, size = 3.1, colour = tinta) +
   scale_colour_manual(NULL, values = c("Prosječni trošak" = boja_mreze, "Granični trošak" = boja_troska, "Potražnja" = tinta)) +
   scale_linetype_manual(NULL, values = c("Prosječni trošak" = "solid", "Granični trošak" = "longdash", "Potražnja" = "solid")) +
   scale_x_continuous("Voda (milijuni kubičnih metara godišnje)", limits = c(0, 9.6), breaks = 0:9, expand = c(0, 0)) +
-  scale_y_continuous("Eura po kubičnom metru", limits = c(0, 5.5), breaks = seq(0, 5.5, 0.5), expand = c(0, 0)) +
+  labs(title = "Eura po kubičnom metru") +
+  scale_y_continuous(NULL, labels = broj_osi, limits = c(0, 5.5), breaks = seq(0, 5.5, 0.5), expand = c(0, 0)) +
   tema_knjige()
 ```
 

@@ -1,0 +1,552 @@
+{
+  "01": {
+    "title": "Sudnica ili škola?",
+    "accent": "škola?",
+    "caption": "Paviljoni stare vojarne",
+    "rows": [
+      [
+        "Broj paviljona",
+        "5"
+      ],
+      [
+        "Sudnica po paviljonu",
+        "4"
+      ],
+      [
+        "Svih pet za školu",
+        "30 učionica"
+      ],
+      [
+        "Obnova za školu",
+        "3,2 mil. €"
+      ]
+    ],
+    "question": "Kako biste rasporedili osam sudnica da škola izgubi što manje učionica?",
+    "alt": "Situacijski nacrt pet paviljona stare vojarne oko zajedničkog dvorišta.",
+    "datum": "3. prosinca 2026."
+  },
+  "02": {
+    "title": "Stan za 400 eura",
+    "accent": "400 eura",
+    "caption": "Anin mjesečni račun",
+    "rows": [
+      [
+        "Površina",
+        "47 m²"
+      ],
+      [
+        "Najamnina po m²",
+        "12,80 €"
+      ],
+      [
+        "Ukupno",
+        "601,60 €"
+      ],
+      [
+        "Na raspolaganju",
+        "400,00 €"
+      ],
+      [
+        "Nedostaje",
+        "201,60 €"
+      ]
+    ],
+    "question": "Hoće li Ana lakše pronaći stan ako grad ograniči najamninu?",
+    "alt": "Zamišljeni tlocrt stana od 47 četvornih metara.",
+    "datum": "Zagreb · 5. prosinca 2026."
+  },
+  "03": {
+    "title": "Kad kruh poskupi u jednoj pekarnici",
+    "accent": "jednoj pekarnici",
+    "caption": "Kruh u pekarnici A",
+    "rows": [
+      [
+        "Cijena prije",
+        "2,00 €"
+      ],
+      [
+        "Cijena poslije",
+        "2,20 €"
+      ],
+      [
+        "Poskupljenje",
+        "10 %"
+      ],
+      [
+        "Kruhova na dan",
+        "200 pa 160"
+      ]
+    ],
+    "question": "Kako biste provjerili koliko je kupaca nakon poskupljenja prešlo u pekarnicu B?",
+    "alt": "Pročelja dviju pekarnica na trgu i put kupca između njih.",
+    "datum": "7. prosinca 2026."
+  },
+  "04": {
+    "title": "Knjiga za koju bismo platili više",
+    "accent": "platili više",
+    "caption": "Petrin udžbenik",
+    "rows": [
+      [
+        "Prodavač traži",
+        "20 €"
+      ],
+      [
+        "Petra bi dala najviše",
+        "30 €"
+      ],
+      [
+        "Petra plaća",
+        "20 €"
+      ],
+      [
+        "Petrin probitak",
+        "10 €"
+      ]
+    ],
+    "question": "Može li i prodavatelj biti na dobitku?",
+    "alt": "Otvoreni udžbenik s crvenom vrpcom za označavanje stranice.",
+    "datum": "8. prosinca 2026."
+  },
+  "05": {
+    "title": "Jedan grad, dva vodovoda?",
+    "accent": "dva vodovoda?",
+    "caption": "Prosječni trošak vode",
+    "rows": [
+      [
+        "Godišnja potrošnja",
+        "4 mil. m³"
+      ],
+      [
+        "Jedna mreža",
+        "2,00 €/m³"
+      ],
+      [
+        "Dvije mreže po 50 %",
+        "3,50 €/m³"
+      ],
+      [
+        "Razlika",
+        "1,50 €/m³"
+      ]
+    ],
+    "question": "Kako se mijenja trošak po kubiku u svakoj mreži ako jedna isporuči više vode od druge?",
+    "alt": "Presjek zasuna na vodovodnoj cijevi s vretenom, prirubnicama i ručnim kolom.",
+    "datum": "Gradsko vijeće · vodoopskrba"
+  },
+  "06": {
+    "title": "Ista cijena na dvije benzinske postaje",
+    "accent": "benzinske postaje",
+    "caption": "Benzin na raskrižju",
+    "rows": [
+      [
+        "Datum",
+        "27. 10. 2026."
+      ],
+      [
+        "Prva postaja",
+        "1,69 €/l"
+      ],
+      [
+        "Druga postaja",
+        "1,69 €/l"
+      ],
+      [
+        "Razlika po litri",
+        "0,00 €"
+      ]
+    ],
+    "question": "Kako biste provjerili zašto obje postaje naplaćuju isti iznos po litri?",
+    "alt": "Dvije crpke za gorivo spojene na zasebne spremnike pokazuju istu cijenu.",
+    "datum": "27. listopada 2026."
+  },
+  "07": {
+    "title": "Tko plaća tvornički dim?",
+    "accent": "tvornički dim?",
+    "caption": "Troškovi jedne sezone",
+    "rows": [
+      [
+        "Šteta bez filtra",
+        "900 €"
+      ],
+      [
+        "Ugradnja filtra",
+        "600 €"
+      ],
+      [
+        "Šteta s filtrom",
+        "0 €"
+      ],
+      [
+        "Zajednička ušteda",
+        "300 €"
+      ]
+    ],
+    "question": "Tko bi platio filtar kad bi stanarke mogle zahtijevati prestanak onečišćenja?",
+    "alt": "Tvornički dim prelazi ulicu i dopire do prozora susjedne stambene zgrade.",
+    "datum": "10. prosinca 2026."
+  },
+  "08": {
+    "title": "Dionica ili obveznica?",
+    "accent": "obveznica?",
+    "caption": "Obveznica bez kupona",
+    "rows": [
+      [
+        "Kupovna cijena",
+        "9.500 €"
+      ],
+      [
+        "Do dospijeća",
+        "1 godina"
+      ],
+      [
+        "Ugovorena isplata",
+        "10.000 €"
+      ],
+      [
+        "Razlika uz punu isplatu",
+        "500 €"
+      ]
+    ],
+    "question": "O čemu ovisi cijena obveznice ako je ulagačica mora prodati prije dospijeća?",
+    "alt": "Obveznica s graviranim obrubom, pečatom i potpisima.",
+    "datum": "4. prosinca 2025."
+  },
+  "09": {
+    "title": "Je li zemlja bogatija ako sve poskupi?",
+    "accent": "sve poskupi?",
+    "caption": "Rast BDP-a Hrvatske",
+    "rows": [
+      [
+        "Razdoblje",
+        "III. tromj. 2026."
+      ],
+      [
+        "Usporedba",
+        "III. tromj. 2025."
+      ],
+      [
+        "Nominalni rast",
+        "7,7 %"
+      ],
+      [
+        "Realni rast",
+        "2,9 %"
+      ]
+    ],
+    "question": "Koliko je porasla proizvodnja, a koliko su porasle cijene?",
+    "alt": "Bicikl s kruhom u košari, dva proizvoda čije se tržišne vrijednosti zbrajaju.",
+    "datum": "4. prosinca 2026."
+  },
+  "10": {
+    "title": "Kamo stiže novac za obnovu škole?",
+    "accent": "obnovu škole?",
+    "caption": "Troškovnik učionice",
+    "rows": [
+      [
+        "Vrijednost radova",
+        "100.000 €"
+      ],
+      [
+        "Uvezena oprema",
+        "20.000 €"
+      ],
+      [
+        "Domaći prozori",
+        "35.000 €"
+      ],
+      [
+        "Izvođač dodaje",
+        "45.000 €"
+      ]
+    ],
+    "question": "Kako izbjeći da vrijednost prozora uračunamo dvaput?",
+    "alt": "Tlocrt nove učionice s klupama za dvoje, pločom, katedrom i vratima prema hodniku.",
+    "datum": "7. prosinca 2026."
+  },
+  "11": {
+    "title": "Kad novi pogon može pričekati",
+    "accent": "može pričekati",
+    "caption": "Kredit za novi pogon",
+    "rows": [
+      [
+        "Glavnica danas",
+        "100.000 €"
+      ],
+      [
+        "Primitak za godinu",
+        "105.000 €"
+      ],
+      [
+        "Otplata uz 4 %",
+        "104.000 €"
+      ],
+      [
+        "Otplata uz 6 %",
+        "106.000 €"
+      ]
+    ],
+    "question": "Pri kojoj kamatnoj stopi cijeli primitak nakon godinu dana odlazi na otplatu kredita?",
+    "alt": "Prozorska krila i uvećani presjek okvira s brtvama i izolacijskim staklom.",
+    "datum": "8. prosinca 2026."
+  },
+  "12": {
+    "title": "Pregovori o sljedećoj plaći",
+    "accent": "sljedećoj plaći",
+    "caption": "Rast osnovne plaće",
+    "rows": [
+      [
+        "Zaposlenih u pogonu",
+        "300"
+      ],
+      [
+        "Zahtjev sindikata",
+        "+8 %"
+      ],
+      [
+        "Ponuda uprave",
+        "+4 %"
+      ],
+      [
+        "Razlika",
+        "4 postotna boda"
+      ]
+    ],
+    "question": "Što sindikat i uprava mogu učiniti ako do kraja godine ne postignu dogovor?",
+    "alt": "Traka s bocama i punilica voćnog soka u pogonu za preradu voća.",
+    "datum": "Početak prosinca 2026."
+  },
+  "13": {
+    "title": "Ista plaća, skuplja košarica",
+    "accent": "skuplja košarica",
+    "caption": "Mjesečna košarica",
+    "rows": [
+      [
+        "Za kupnju danas",
+        "1.000 €"
+      ],
+      [
+        "Uz povišicu od 4 %",
+        "1.040 €"
+      ],
+      [
+        "Košarica uz rast od 6 %",
+        "1.060 €"
+      ],
+      [
+        "Nedostaje",
+        "20 €"
+      ]
+    ],
+    "question": "Koliku bi povišicu radnica trebala da može kupiti istu košaricu kao prije?",
+    "alt": "Žičana košarica za kupnju s kruhom, voćem i mlijekom.",
+    "datum": "8. prosinca 2026."
+  },
+  "14": {
+    "title": "Kako kredit postane novac na računu",
+    "accent": "novac na računu",
+    "caption": "Izvadak knjižare",
+    "rows": [
+      [
+        "9.00  Isplata kredita",
+        "+900 €"
+      ],
+      [
+        "9.05  Uplata tiskari",
+        "−900 €"
+      ],
+      [
+        "9.10  Stanje računa",
+        "0 €"
+      ],
+      [
+        "Preostali dug banci",
+        "900 €"
+      ]
+    ],
+    "question": "Zašto knjižara i dalje duguje banci 900 eura ako je na računu opet nula?",
+    "alt": "Bočni presjek tiskarskog stroja u tiskari koja prima uplatu knjižare.",
+    "datum": "9. prosinca 2026."
+  },
+  "15": {
+    "title": "Jedna odluka o kamatama, dva kredita",
+    "accent": "dva kredita",
+    "caption": "Prvo polugodište",
+    "rows": [
+      [
+        "Dug po ugovoru",
+        "10.000 €"
+      ],
+      [
+        "Fiksna stopa knjižare",
+        "3 % godišnje"
+      ],
+      [
+        "Očitanje za tiskaru",
+        "1. siječnja"
+      ],
+      [
+        "Rast referentne stope",
+        "2. siječnja"
+      ]
+    ],
+    "question": "Bi li obje dužnice platile više kamata da je referentna stopa porasla dan ranije?",
+    "alt": "Dva ugovora o kreditu i nalivpero. U jednom je ugovoru podcrtana odredba o kamati.",
+    "datum": "10. prosinca 2026."
+  },
+  "16": {
+    "title": "Most danas, porezi sutra?",
+    "accent": "porezi sutra?",
+    "caption": "Gradnja mosta",
+    "rows": [
+      [
+        "Cijena gradnje",
+        "4 mil. €"
+      ],
+      [
+        "Rok otplate",
+        "10 godina"
+      ],
+      [
+        "Prvi prijedlog",
+        "porezi"
+      ],
+      [
+        "Drugi prijedlog",
+        "zajam"
+      ]
+    ],
+    "question": "Ako se zajam otplaćuje deset godina, kada su za most potrebni radnici i materijal?",
+    "alt": "Nacrt pješačkog mosta preko potoka u blizini škole, prikazan odozgo i sa strane.",
+    "datum": "11. prosinca 2026."
+  },
+  "17": {
+    "title": "Koliko se država smije zadužiti?",
+    "accent": "smije zadužiti?",
+    "caption": "Godišnja granica za grad",
+    "rows": [
+      [
+        "Prihodi lani",
+        "25 mil. €"
+      ],
+      [
+        "Propisana izuzeća",
+        "5 mil. €"
+      ],
+      [
+        "Osnovica",
+        "20 mil. €"
+      ],
+      [
+        "20 % osnovice",
+        "4 mil. €"
+      ]
+    ],
+    "question": "Je li godišnja granica od četiri milijuna eura ujedno i iznos koji grad može posuditi?",
+    "alt": "Tri mape s gradskom odlukom, državnim proračunom i statistikom opće države.",
+    "datum": "14. prosinca 2026."
+  },
+  "18": {
+    "title": "Račun u dolarima, prihod u eurima",
+    "accent": "prihod u eurima",
+    "caption": "Na dan narudžbe",
+    "rows": [
+      [
+        "Broj zaslona",
+        "100"
+      ],
+      [
+        "Iznos računa",
+        "10.000 USD"
+      ],
+      [
+        "Cijena za 1 USD",
+        "0,90 €"
+      ],
+      [
+        "Izdvojeno za kupnju",
+        "9.000 €"
+      ]
+    ],
+    "question": "Koliko će eura uvozniku nedostajati ako do plaćanja dolar poskupi na 0,99 eura?",
+    "alt": "Računalni monitor iz narudžbe za škole, prikazan sprijeda i sa strane.",
+    "datum": "15. prosinca 2026."
+  },
+  "19": {
+    "title": "Tko na kraju plaća carinu?",
+    "accent": "plaća carinu?",
+    "caption": "Carina na 100 zaslona",
+    "rows": [
+      [
+        "Carinska vrijednost",
+        "9.000 €"
+      ],
+      [
+        "Zamišljena stopa",
+        "10 %"
+      ],
+      [
+        "Ukupna carina",
+        "900 €"
+      ],
+      [
+        "Carina po zaslonu",
+        "9 €"
+      ]
+    ],
+    "question": "Ako škola plati pet eura više po zaslonu, tko snosi preostala četiri eura carine?",
+    "alt": "Teretni kontejner s valovitim bočnim stranicama i plombom na vratima.",
+    "datum": "16. prosinca 2026."
+  },
+  "20": {
+    "title": "Jedan euro, različita gospodarstva",
+    "accent": "različita gospodarstva",
+    "caption": "Dvije ponude",
+    "rows": [
+      [
+        "Talijanski dobavljač",
+        "9.000 €"
+      ],
+      [
+        "Drugi dobavljač",
+        "10.000 USD"
+      ],
+      [
+        "Plaćanje u USD",
+        "za mjesec dana"
+      ],
+      [
+        "Jednak trošak",
+        "1 USD = 0,90 €"
+      ]
+    ],
+    "question": "Koji rizik uvoznik izbjegava ako i nabavu i prodaju ugovori u eurima?",
+    "alt": "Stilizirana kovanica sa znakom eura, dvanaest zvijezda i prikazom ruba.",
+    "datum": "17. prosinca 2026."
+  },
+  "21": {
+    "title": "Hrvatska, EU i SAD u brojkama",
+    "accent": "u brojkama",
+    "caption": "Dug opće države u BDP-u",
+    "rows": [
+      [
+        "Hrvatska 2024.",
+        "56,5 %"
+      ],
+      [
+        "Hrvatska 2025.",
+        "55,7 %"
+      ],
+      [
+        "Promjena",
+        "−0,8 postotnih bodova"
+      ],
+      [
+        "Rast duga",
+        "3.086 mil. €"
+      ]
+    ],
+    "question": "Kako dug može rasti dok njegov udio u BDP-u pada?",
+    "alt": "Povećalo iznad dvaju cjenika i novinskih izrezaka za provjeru podataka.",
+    "datum": "18. prosinca 2026."
+  }
+}

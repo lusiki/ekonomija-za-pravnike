@@ -28,7 +28,11 @@ Instalirajte Quarto 1.9.38, R i pakete navedene u [postupku izgradnje](.github/w
 
 ## Oblikovanje
 
-Izgled knjige zove se Mjera i nalazi se u mapi `dizajn` i u datoteci `tisak/typst-show.typ`. Mrežno izdanje ima dva izgleda koje čitatelj bira u bočnom izborniku, moderni i klasični, a oba imaju svijetlu i tamnu temu. Boje i pisma zadani su u `dizajn/_tokens.scss`, pravila u `dizajn/_mjera.scss`, a otvaranje poglavlja i prekidač izdanja u `dizajn/otvaranje.html`. Slike iz R-a uzimaju boje i temu iz `dizajn/slike.R`. Novo poglavlje ne treba ništa od toga dirati. Izgled se može otvoriti i izravno, dodavanjem `?izdanje=klasicno` ili `?izdanje=moderno` adresi stranice.
+Izgled knjige zove se Mjera i nalazi se u mapi `dizajn` i u datoteci `tisak/typst-show.typ`. Mrežno izdanje ima dva izgleda koje čitatelj bira u bočnom izborniku, moderni i klasični, a oba imaju svijetlu i tamnu temu. Boje i pisma zadani su u `dizajn/_tokens.scss`, pravila u `dizajn/_mjera.scss`, a otvaranje poglavlja i prekidač izdanja u `dizajn/otvaranje.html`. Slike iz R-a uzimaju boje i temu iz `dizajn/slike.R`. Izgled se može otvoriti i izravno, dodavanjem `?izdanje=klasicno` ili `?izdanje=moderno` adresi stranice.
+
+Uvodni račun, pitanje, datum i opis crteža svakog poglavlja uređuju se na jednom mjestu u `dizajn/atlas.json`. Datoteka `dizajn/atlas.lua` umeće ih iza prvog odlomka. Crteži predmeta nalaze se u `dizajn/predmeti`, a ilustracije dijelova knjige u `dizajn/dijelovi`. Brojevi u nazivima datoteka prate redoslijed u knjizi. Nakon izmjene naslova ili rasporeda usporedite `_quarto.yml`, atlas i raspored u prijelomu. Nakon izgradnje pokrenite `python3 urednistvo/provjeri-oblikovanje.py`.
+
+U PDF-u odaberite prikaz dviju stranica s izdvojenom naslovnicom. Na lijevoj stranici svakog novog dijela nalazi se slikovni sadržaj s poveznicama, a na desnoj prvi spis. Na mreži tipka *Povećaj prikaz* otvara pokus za predavanje. Tipkom Escape vraćate se u poglavlje sa sačuvanim vrijednostima.
 
 ## Urednički uzor
 

@@ -37,9 +37,10 @@ ggplot(d, aes(godina, indeks)) +
   geom_line(colour = boja_modra, linewidth = 1) +
   geom_point(colour = boja_modra, size = 2.4) +
   geom_point(data = d[2,], colour = boja_crvena, size = 3) +
+  geom_text(aes(label = formatC(indeks, format = "f", digits = 1, decimal.mark = ",")), nudge_y = 2.9, size = 3.3, colour = tinta) +
   scale_x_continuous(breaks = d$godina) +
-  scale_y_continuous(breaks = seq(90,130,10), limits = c(87,130)) +
-  labs(x = NULL, y = "Realni BDP (2019. = 100)") + tema_knjige()
+  scale_y_continuous(labels = broj_osi, breaks = seq(90,130,10), limits = c(87,130)) +
+  labs(x = NULL, y = NULL, title = "Realni BDP (2019. = 100)") + tema_knjige()
 ```
 
 Presjek s crtom 100 pokazuje kada je godišnja proizvodnja nadmašila razinu prije pada. Iz njega ne možete odrediti tromjesečje u kojem je oporavak počeo. Za taj zadatak usporedite uzastopna desezonirana tromjesečja, a zatim isto tromjesečje s prethodnom godinom. Ni oznaka „2008. = 100” na starijem grafikonu o financijskoj krizi sama ne govori jesu li promjene cijena uklonjene.
@@ -158,11 +159,15 @@ ggplot(podaci, aes(godina, stan_prema_placi, colour = zemlja, linetype = zemlja)
   geom_hline(yintercept = 100, colour = boja_siva, linewidth = .4) +
   geom_line(linewidth = .95) +
   geom_point(data = hr, size = 1.9) +
-  scale_x_continuous(breaks = seq(2015,2025,2)) +
+  geom_text(data = subset(podaci, godina == 2025), inherit.aes = FALSE,
+            aes(x = godina + .18, y = stan_prema_placi + c(.3, -1.5, .45, 0)[zemlja],
+                label = paste(zemlja, formatC(stan_prema_placi, format = "f", digits = 1, decimal.mark = ",")),
+                colour = zemlja), hjust = 0, size = 3.3, fontface = "bold") +
+  scale_x_continuous(breaks = seq(2015,2025,2), limits = c(2015, 2028.7)) +
   scale_colour_manual(values = c(boja_modra,boja_crvena,boja_zelena,boja_oker)) +
   scale_linetype_manual(values = c("solid","dashed","dotted","dotdash")) +
-  labs(x = NULL, y = "Omjer indeksa", colour = NULL, linetype = NULL) +
-  tema_mjere(legenda = "bottom")
+  labs(x = NULL, y = NULL, title = "Omjer indeksa", colour = NULL, linetype = NULL) +
+  tema_knjige()
 ```
 
 ```{=typst}

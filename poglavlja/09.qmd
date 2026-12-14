@@ -118,15 +118,16 @@ bdp <- rbind(
 )
 ggplot(bdp, aes(godina, indeks, colour = mjera)) +
   geom_hline(yintercept = 100, colour = "grey75", linewidth = 0.4) +
-  geom_line(linewidth = 0.9) +
+  geom_line(linewidth = 0.87) +
   geom_point(data = subset(bdp, godina == 2025), size = 2) +
-  annotate("text", x = 2025.6, y = 207, label = "207", hjust = 0, size = 3.3, colour = boja_nominalno) +
-  annotate("text", x = 2025.6, y = 142, label = "142", hjust = 0, size = 3.3, colour = boja_realno) +
+  annotate("text", x = 2025.6, y = 207, label = "Nominalni  207", hjust = 0, size = 3.3, colour = boja_nominalno) +
+  annotate("text", x = 2025.6, y = 142, label = "Realni  142", hjust = 0, size = 3.3, colour = boja_realno) +
   scale_colour_manual(NULL, values = c("BDP po tekućim cijenama (nominalni)" = boja_nominalno,
                                        "Realni BDP" = boja_realno)) +
-  scale_x_continuous(NULL, breaks = seq(2000, 2025, 5), limits = c(2000, 2027.5)) +
-  scale_y_continuous("Indeks, 2015. = 100", limits = c(40, 215), breaks = seq(50, 200, 25)) +
-  tema_knjige()
+  scale_x_continuous(NULL, breaks = seq(2000, 2025, 5), limits = c(2000, 2031.5)) +
+  labs(title = "Indeks, 2015. = 100") +
+  scale_y_continuous(NULL, labels = broj_osi, limits = c(40, 215), breaks = seq(50, 200, 25)) +
+  tema_mjere()
 ```
 
 @fig-nominalni-realni pokazuje istu razliku na hrvatskim podacima za četvrt stoljeća. Nominalni BDP 2025. iznosio je 94,0 milijarde eura, nešto više nego dvostruko u odnosu na 2015. Realni BDP porastao je u istom razdoblju za približno 42 %. Kako sa slike pročitati promjenu cijena? Uz brojke prije zaokruživanja indeks nominalnog BDP-a iznosi oko 207,20, a realnoga 141,812. Podijelite 207,20 sa 141,812 i pomnožite sa sto. Deflator je približno 146,1. To znači da su cijene domaće proizvodnje od 2015. do 2025. porasle za oko 46,1 %. Oduzimanjem visina dviju crta dobili biste oko 65,4 indeksna boda, što ne mjeri tu stopu rasta.
@@ -202,10 +203,12 @@ ggplot(hipc, aes(mjesec, stopa, colour = podrucje)) +
   geom_hline(yintercept = 0, colour = "grey60", linewidth = 0.4) +
   geom_hline(yintercept = 2, colour = "grey60", linewidth = 0.4, linetype = "dashed") +
   annotate("text", x = as.Date("2019-03-01"), y = 2.6, label = "cilj ESB-a, 2 %", hjust = 0, size = 3, colour = "grey40") +
-  geom_line(linewidth = 0.8) +
+  geom_line(aes(linetype = podrucje), linewidth = .85) +
+  scale_linetype_manual(NULL, values = c("Hrvatska" = "solid", "Europodručje" = "42")) +
   scale_colour_manual(NULL, values = c("Hrvatska" = boja_isticanje, "Europodručje" = boja_ea)) +
   scale_x_date(NULL, breaks = seq(as.Date("2019-01-01"), as.Date("2026-01-01"), by = "year"), date_labels = "%Y") +
-  scale_y_continuous("Godišnja stopa (%)", breaks = seq(-2, 14, 2)) +
+  labs(title = "Godišnja stopa (%)") +
+  scale_y_continuous(NULL, labels = broj_osi, breaks = seq(-2, 14, 2)) +
   tema_knjige()
 ```
 
@@ -288,10 +291,12 @@ usporedba$hr <- usporedba$drzava == "Hrvatska"
 dugo <- rbind(data.frame(drzava = usporedba$drzava, vrijednost = usporedba$bdp, mjera = "BDP po stanovniku"),
               data.frame(drzava = usporedba$drzava, vrijednost = usporedba$sip, mjera = "Stvarna individualna potrošnja po stanovniku"))
 ggplot() +
+  geom_hline(yintercept = which(levels(usporedba$drzava) == "Hrvatska"), colour = "#F5E3C5", linewidth = 4) +
   geom_vline(xintercept = 100, colour = "grey60", linewidth = 0.4, linetype = "dashed") +
   geom_segment(data = usporedba, aes(x = bdp, xend = sip, y = drzava, yend = drzava),
                colour = "grey70", linewidth = 0.6) +
   geom_point(data = dugo, aes(vrijednost, drzava, colour = mjera, shape = mjera), size = 2.2) +
+  annotate("text", x = 120, y = "Hrvatska", label = "77 i 78", hjust = 0, colour = tinta, size = 3.25) +
   scale_colour_manual(NULL, values = c("BDP po stanovniku" = boja_nominalno,
                                        "Stvarna individualna potrošnja po stanovniku" = boja_realno)) +
   scale_shape_manual(NULL, values = c("BDP po stanovniku" = 16,
@@ -300,8 +305,7 @@ ggplot() +
   scale_y_discrete(NULL) +
   guides(colour = guide_legend(nrow = 2), shape = guide_legend(nrow = 2)) +
   tema_knjige() +
-  theme(axis.text.y = element_text(colour = ifelse(levels(usporedba$drzava) == "Hrvatska", boja_isticanje, tinta),
-                                   face = ifelse(levels(usporedba$drzava) == "Hrvatska", "bold", "plain")))
+  vodoravne_oznake()
 ```
 
 **Proizvodnja ili potrošnja.** Kad želimo usporediti životni standard u različitim zemljama, dvije stvari treba ispraviti. Prvo, BDP treba podijeliti brojem stanovnika. Hrvatska je 2025. proizvela 94,0 milijarde eura, a imala je oko 3,87 milijuna stanovnika, pa BDP po stanovniku iznosi oko 24.300 eura. Drugo, isti euro ne kupuje svugdje isto. Frizer u Zagrebu jeftiniji je od frizera u Beču. Eurostat zato iznose preračunava u **standard kupovne moći**, umjetnu valutu u kojoj jedna jedinica svugdje kupuje istu košaricu. Tako se uklanja razlika u razini cijena među zemljama.

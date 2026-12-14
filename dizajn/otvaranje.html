@@ -1,73 +1,146 @@
 <script>
 (() => {
-  // Crtež ponude, potražnje i vage. Krivulje se sijeku u (170,7; 119,8),
-  // gdje stoji uteg, a ispod je oslonac. Boje dolaze iz CSS varijabli.
-  const crtez = (klasa) => {
-    let mreza = "";
-    for (let x = 30; x <= 310; x += 20) mreza += `M${x} 8V180`;
-    for (let y = 20; y <= 180; y += 20) mreza += `M30 ${y}H310`;
-    return `<svg class="mjera-crtez ${klasa || ""}" viewBox="0 0 320 200" aria-hidden="true" focusable="false">
-      <path class="mreza" fill="none" d="${mreza}"/>
-      <path class="os" fill="none" d="M30 8V180H310"/>
-      <path class="greda" d="M30 119.8H310"/>
-      <path class="krivulja" d="M52 28Q130 128 292 156"/>
-      <path class="krivulja" d="M52 166Q176 138 292 30"/>
-      <path class="greda" d="M170.75 119.8V172"/>
-      <path class="oslonac" d="M170.75 168l8 12h-16z"/>
-      <circle class="uteg" cx="170.75" cy="119.8" r="6"/>
-    </svg>`;
+  const element = (tag, cls, value) => {
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (value) el.textContent = value;
+    return el;
   };
-  const rimski = (n) => {
-    const t = [[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]];
-    let s = ""; for (const [v, z] of t) while (n >= v) { s += z; n -= v; }
-    return s;
+  const slika = (src, cls) => {
+    const img = element("img", cls);
+    img.alt = "";
+    img.src = src;
+    return img;
   };
-
   const header = document.querySelector("#title-block-header");
-  // Dodatak dolazi kao „Dodatak A — Naslov”, pa ga pretvaramo u oblik poglavlja.
   const h1 = header?.querySelector("h1.title");
-  const dod = h1 && !h1.querySelector(".chapter-number") && h1.textContent.trim().match(/^Dodatak ([A-Z]) — (.+)$/);
+  const naslov = h1?.querySelector(".quarto-section-identifier") || h1;
+  const dod = naslov?.textContent.trim().match(/^Dodatak ([A-Z]) — (.+)$/);
   if (dod) {
-    // Sačuvaj sidro za poveznice iz poglavlja i karte prava.
-    const naslov = h1.querySelector(".quarto-section-identifier") || h1;
-    naslov.innerHTML = `<span class="chapter-number">${dod[1]}</span>&nbsp; <span class="chapter-title">${dod[2]}</span>`;
+    naslov.replaceChildren(element("span", "chapter-number", dod[1]), element("span", "chapter-title", dod[2]));
   }
-  const broj = header?.querySelector("h1 .chapter-number")?.textContent.trim();
+  const broj = naslov?.querySelector(".chapter-number")?.textContent.trim();
+  const spis = document.querySelector(".ulaz-spis");
+  const naslovnica = header?.querySelector(".quarto-title .subtitle");
+  const put = naslovnica ? "dizajn/" : "../dizajn/";
+  const dva = n => String(n).padStart(2, "0");
+  const dijelovi = [...document.querySelectorAll("#quarto-sidebar .sidebar-item-section")]
+    .map(li => ({
+      ime: li.querySelector(".menu-text")?.textContent.trim(),
+      veze: [...li.querySelectorAll('a.sidebar-link[href*="poglavlja/"]')]
+    })).filter(d => d.veze.length > 0);
+  const rimski = ["I","II","III","IV","V","VI","VII","VIII"];
 
-  // Otvaranje poglavlja (broj) ili dodatka (slovo).
-  if (header && /^(\d+|[A-Z])$/.test(broj || "")) {
-    const dodatak = /^[A-Z]$/.test(broj);
-    const dio = header.querySelector(".breadcrumb-item")?.textContent.trim();
-    const title = header.querySelector(".quarto-title");
-    const natpis = document.createElement("p");
-    natpis.className = "mjera-natpis";
-    const oznaka = document.createElement("span");
-    oznaka.className = "mjera-broj";
-    oznaka.setAttribute("aria-hidden", "true");
-    oznaka.innerHTML = `<span class="arapski">${dodatak ? broj : broj.padStart(2, "0")}</span>` +
-      `<span class="rimski">${dodatak ? "Dodatak " + broj : "Poglavlje " + rimski(Number(broj))}</span>`;
-    const tekst = document.createElement("span");
-    tekst.className = "mjera-dio";
-    const dioTekst = dio && dio !== "Dodaci" && !dodatak ? dio : "";
-    tekst.innerHTML = `<span class="mjera-dio-broj">${dodatak ? "Dodatak " + broj : "Poglavlje " + broj}${dioTekst ? " · " : ""}</span>`;
-    tekst.append(dioTekst);
-    natpis.append(oznaka, tekst);
-    const razmak = header.querySelector("h1 .chapter-number").nextSibling;
+  // Na naslovnici je slikovni sadržaj. Ispod poglavlja su poveznice unutar istog dijela.
+  function dio(d, i, cijeli) {
+    const kutija = element(cijeli ? "nav" : "a", "mjera-dio");
+    const oznaka = "Dio " + rimski[i];
+    if (cijeli) kutija.setAttribute("aria-label", oznaka + " · " + d.ime);
+    else kutija.href = d.veze[0].href;
+    kutija.append(element("span", "mjera-redni", oznaka), element("span", "mjera-ime", d.ime));
+    if (cijeli) {
+      for (const a of d.veze) {
+        const veza = element("a");
+        veza.href = a.href;
+        veza.append(element("span", "", dva(a.querySelector(".chapter-number").textContent.trim())),
+          element("span", "", a.querySelector(".chapter-title").textContent.trim()));
+        if (a.classList.contains("active")) veza.setAttribute("aria-current", "page");
+        kutija.append(veza);
+      }
+    }
+    const crtez = slika(put + "dijelovi/" + dva(i + 1) + ".svg");
+    crtez.loading = "lazy";
+    crtez.width = 500;
+    crtez.height = 248;
+    kutija.append(crtez);
+    return kutija;
+  }
+
+  if (/^(\d+|[A-Z])$/.test(broj || "")) {
+    const sub = element("div", "mjera-natpis");
+    sub.append(element("span","mjera-broj", dod ? "Dodatak " + broj : "Spis " + dva(broj)));
+    if (spis?.dataset.datum) sub.append(element("span", "", spis.dataset.datum));
+    const razmak = naslov.querySelector(".chapter-number").nextSibling;
     if (razmak?.nodeType === Node.TEXT_NODE) razmak.textContent = razmak.textContent.trimStart();
-    title.prepend(natpis);
-    header.insertAdjacentHTML("afterbegin", crtez());
+    header.querySelector(".quarto-title").prepend(sub);
     header.classList.add("mjera-otvaranje");
+    const naslovTekst = naslov.querySelector(".chapter-title");
+    const istakni = spis?.dataset.naglasak;
+    if (istakni && naslovTekst?.textContent.endsWith(istakni)) {
+      naslovTekst.replaceChildren(naslovTekst.textContent.slice(0, -istakni.length), element("em", "", istakni));
+    }
+    const i = dijelovi.findIndex(d => d.veze.some(a => a.classList.contains("active")));
+    if (i >= 0) document.querySelector("main").append(dio(dijelovi[i], i, true));
   }
-
-  // Naslovnica knjige.
-  const naslovnica = document.querySelector("#title-block-header .quarto-title .subtitle")?.closest(".quarto-title");
   if (naslovnica) {
-    naslovnica.insertAdjacentHTML("afterbegin", crtez());
     document.body.classList.add("mjera-naslovnica");
+    const vrh = element("div", "mjera-vrh");
+    vrh.append(slika(put + "znak.svg"), "Udžbenik", element("span", "", "Radno izdanje"));
+    h1.before(vrh);
+    if (h1.textContent.trim() === "Osnove ekonomije za pravnike") {
+      h1.replaceChildren("Osnove ", element("br"), "ekonomije ", element("br"), element("em", "", "za pravnike"));
+    }
+    naslovnica.after(slika(put + "gravura.svg", "mjera-gravura"));
+    if (dijelovi.length) {
+      const pregled = element("nav", "mjera-sadrzaj");
+      pregled.setAttribute("aria-label", "Dijelovi knjige");
+      dijelovi.forEach((d, i) => pregled.append(dio(d, i, false)));
+      const uvod = document.querySelector("#o-knjizi > p");
+      uvod?.after(pregled);
+    }
+  }
+  for (const okvir of document.querySelectorAll('.callout[title^="Iz sudske prakse · "]')) {
+    const naslovOdluke = okvir.querySelector(".callout-title-container");
+    if (!naslovOdluke) continue;
+    okvir.classList.add("presuda");
+    naslovOdluke.replaceChildren(element("span", "mjera-sud", "Iz sudske prakse"), okvir.title.slice("Iz sudske prakse · ".length));
+    okvir.removeAttribute("title");
   }
 
-  // Tihi crtež ispod izbornika na širokom zaslonu.
-  document.body.insertAdjacentHTML("beforeend", crtez("mjera-pozadina"));
+  // Na predavanju isti se pokus može otvoriti preko cijelog zaslona.
+  // Premještamo postojeće kontrole da se ne udvostruče identifikatori ni izgube vrijednosti.
+  document.addEventListener("DOMContentLoaded", () => {
+    if (!window.HTMLDialogElement || !HTMLDialogElement.prototype.showModal) return;
+    for (const pokus of document.querySelectorAll("main .vjezba")) {
+      const naslovPokusa = pokus.querySelector(".vjezba-naslov")?.textContent.trim() || "Pokus";
+      const otvori = element("button", "povecaj-pokus", "Povećaj prikaz ↗");
+      otvori.type = "button";
+      otvori.setAttribute("aria-haspopup", "dialog");
+      otvori.setAttribute("aria-label", "Povećaj prikaz · " + naslovPokusa);
+      pokus.before(otvori);
+      otvori.addEventListener("click", () => {
+        const okvir = element("dialog", "prikaz-pokusa");
+        okvir.setAttribute("aria-label", naslovPokusa);
+        const zatvori = element("button", "", "Natrag u poglavlje ×");
+        zatvori.type = "button";
+        zatvori.addEventListener("click", () => okvir.close());
+        const traka = element("div", "prikaz-traka");
+        traka.append(slika(put + "znak.svg"), element("span", "", "Osnove ekonomije za pravnike"), zatvori);
+        const mjesto = element("div");
+        mjesto.style.height = pokus.offsetHeight + "px";
+        pokus.before(mjesto);
+        okvir.append(traka, pokus);
+        const i = dijelovi.findIndex(d => d.veze.some(a => a.classList.contains("active")));
+        if (i >= 0) {
+          const trakaSlike = element("div", "prikaz-slika");
+          const crtez = slika(put + "dijelovi/" + dva(i + 1) + ".svg");
+          trakaSlike.append(crtez);
+          if (i === 1) {
+            crtez.before(crtez.cloneNode());
+            crtez.after(crtez.cloneNode());
+          }
+          okvir.append(trakaSlike);
+        }
+        okvir.addEventListener("close", () => {
+          mjesto.replaceWith(pokus);
+          okvir.remove();
+          otvori.focus({preventScroll: true});
+        });
+        document.body.append(okvir);
+        okvir.showModal();
+      });
+    }
+  });
 
   // Prekidač izdanja u bočnom izborniku.
   const postavi = (izdanje) => {

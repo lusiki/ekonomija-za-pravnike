@@ -96,9 +96,10 @@ ggplot(d, aes(k, iznos)) +
   geom_col(width = .63, fill = boja_oker) +
   geom_col(aes(y = iznos - prirast), width = .63, fill = boja_modra) +
   geom_hline(yintercept = 160, colour = tinta, linetype = "dashed") +
+  geom_text(aes(label = broj_osi(iznos), y = ifelse(k == 1, iznos / 2, iznos - prirast - 15)), colour = "white", size = 3.6, fontface = "bold") +
   scale_x_continuous(breaks = 1:6) +
-  scale_y_continuous(breaks = (0:4)*40, expand = expansion(mult = c(0,.08))) +
-  labs(x = "Broj krugova", y = "Ukupno (tisuće eura)") + tema_knjige()
+  scale_y_continuous(labels = broj_osi, breaks = (0:4)*40, expand = expansion(mult = c(0,.08))) +
+  labs(x = "Broj krugova", y = NULL, title = "Ukupno (tisuće eura)") + tema_knjige()
 ```
 
 Na trećem stupcu donji dio prikazuje 120.000 eura iz prva dva kruga. Vrh je 20.000 novih. Nemojte zbrojiti visine triju stupaca. Svaki već uključuje prethodne.

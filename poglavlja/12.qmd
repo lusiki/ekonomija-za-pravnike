@@ -90,21 +90,23 @@ krivulje <- rbind(
 ggplot() +
   geom_line(data = krivulje, aes(L, w, linetype = krivulja), linewidth = 0.8, colour = tinta) +
   geom_hline(yintercept = 1130, colour = boja_propisa, linewidth = 0.7) +
-  geom_segment(aes(x = 40, xend = 40, y = 800, yend = 1500), linetype = "dotted", colour = tinta) +
-  geom_segment(aes(x = 0, xend = 40, y = 1100, yend = 1100), linetype = "dotted", colour = tinta) +
-  geom_segment(aes(x = 60, xend = 60, y = 800, yend = 1300), linetype = "dotted", colour = tinta) +
+  geom_segment(aes(x = 40, xend = 40, y = 800, yend = 1500), linetype = "22", linewidth = .32, colour = boja_siva) +
+  geom_segment(aes(x = 0, xend = 40, y = 1100, yend = 1100), linetype = "22", linewidth = .32, colour = boja_siva) +
+  geom_segment(aes(x = 60, xend = 60, y = 800, yend = 1300), linetype = "22", linewidth = .32, colour = boja_siva) +
   annotate("point", x = c(40, 60, 40, 43), y = c(1100, 1300, 1500, 1130), size = 2.2,
            colour = c(tinta, tinta, tinta, boja_propisa)) +
   annotate("text", x = 1, y = 1350, label = "monopson:\n40 radnika, 1.100 €", hjust = 0, size = 3.2, colour = tinta) +
   annotate("text", x = 61, y = 900, label = "konkurencija:\n60 radnika, 1.300 €", hjust = 0, size = 3.2, colour = tinta) +
   annotate("text", x = 1, y = 1165, label = "minimalna plaća", hjust = 0, size = 3.2, colour = boja_propisa) +
   scale_x_continuous("Broj radnika", limits = c(0, 90), breaks = seq(0, 90, 10), expand = c(0, 0)) +
-  scale_y_continuous("Eura bruto mjesečno", limits = c(800, 2200), breaks = seq(800, 2200, 200),
+  labs(title = "Eura bruto mjesečno") +
+  scale_y_continuous(NULL, breaks = seq(800, 2200, 200),
                      labels = function(x) format(x, big.mark = ".", decimal.mark = ","), expand = c(0, 0)) +
   scale_linetype_manual(NULL, values = c("Plaća koju radnici traže" = "solid",
                                          "Trošak dodatnog radnika" = "dashed",
                                          "Granični prihod rada" = "longdash")) +
   guides(linetype = guide_legend(nrow = 2)) +
+  coord_cartesian(ylim = c(800, 2200), expand = FALSE) +
   tema_knjige()
 ```
 
@@ -137,14 +139,15 @@ ws <- rbind(
 ggplot() +
   geom_line(data = ws, aes(u, w, linetype = krivulja), linewidth = 0.8, colour = boja_rada) +
   geom_hline(yintercept = 0.80, colour = boja_troska, linewidth = 0.8) +
-  geom_segment(aes(x = c(7.5, 8.5), xend = c(7.5, 8.5), y = 0.5, yend = 0.80), linetype = "dotted", colour = tinta) +
+  geom_segment(aes(x = c(7.5, 8.5), xend = c(7.5, 8.5), y = 0.5, yend = 0.80), linetype = "22", linewidth = .32, colour = boja_siva) +
   annotate("point", x = c(7.5, 8.5), y = 0.80, size = 2.2, colour = tinta) +
   annotate("text", x = 14.8, y = 0.825, label = "PS: realna plaća uz maržu od 25 %", hjust = 1, size = 3.2, colour = boja_troska) +
   annotate("text", x = 7.4, y = 0.53, label = "7,5 %", hjust = 1, size = 3.2, colour = tinta) +
   annotate("text", x = 8.6, y = 0.53, label = "8,5 %", hjust = 0, size = 3.2, colour = tinta) +
   scale_x_continuous("Stopa nezaposlenosti (%)", limits = c(0, 15), breaks = seq(0, 15, 2.5),
                      labels = function(x) format(x, decimal.mark = ","), expand = c(0, 0)) +
-  scale_y_continuous("Realna plaća (indeks)", limits = c(0.5, 1.2), breaks = seq(0.5, 1.2, 0.1),
+  labs(title = "Realna plaća (indeks)") +
+  scale_y_continuous(NULL, limits = c(0.5, 1.2), breaks = seq(0.5, 1.2, 0.1),
                      labels = function(x) format(x, decimal.mark = ","), expand = c(0, 0)) +
   scale_linetype_manual(NULL, values = c("WS, polazno" = "solid", "WS, viša naknada" = "dashed")) +
   tema_knjige()
@@ -231,14 +234,16 @@ stope <- rbind(
                                          7.4, 6.8, 7.2, 7.1, 6.2, 6.1, 6.0, 6.0), podrucje = "EU 27")
 )
 ggplot(stope, aes(godina, stopa, colour = podrucje)) +
-  geom_line(linewidth = 0.9) +
+  geom_line(linewidth = 0.87) +
   geom_point(size = 1.4) +
   annotate("text", x = 2013.5, y = 18.2, label = "17,3 %", size = 3.2, colour = boja_rada) +
-  annotate("text", x = 2025, y = 3.9, label = "4,9 %", size = 3.2, colour = boja_rada) +
+  annotate("text", x = 2025.25, y = 4.65, hjust = 0, label = "Hrvatska  4,9 %", size = 3.2, colour = boja_rada) +
+  annotate("text", x = 2025.25, y = 6.35, label = "EU 27  6,0 %", size = 3.2, colour = boja_eu, hjust = 0) +
   scale_colour_manual(NULL, values = c("Hrvatska" = boja_rada, "EU 27" = boja_eu)) +
-  scale_x_continuous(NULL, breaks = seq(2009, 2025, 2)) +
-  scale_y_continuous("Stopa nezaposlenosti (%)", limits = c(0, 19), breaks = seq(0, 18, 3)) +
-  tema_knjige()
+  scale_x_continuous(NULL, limits = c(2009, 2029), breaks = seq(2009, 2025, 2)) +
+  labs(title = "Stopa nezaposlenosti (%)") +
+  scale_y_continuous(NULL, labels = broj_osi, limits = c(0, 19), breaks = seq(0, 18, 3)) +
+  tema_mjere()
 ```
 
 @fig-nezaposlenost pokazuje put koji je Hrvatska prošla. Nakon krize 2008. anketna stopa narasla je na 17,3 % u 2013. i 2014., gotovo dvostruko više od prosjeka Unije. Od 2015. brzo pada, uz kratak porast 2020., i 2024. spušta se ispod prosjeka Unije. Dio tog pada nije posljedica novih poslova. Nakon ulaska u Europsku uniju 2013. mnogi su otišli raditi u druge države članice, a tko radi u Irskoj ili Njemačkoj, više nije dio hrvatske radne snage.
@@ -276,10 +281,12 @@ sezona <- rbind(
   data.frame(mjesec = mjeseci, stopa = desezonirana, niz = "Desezonirani podaci")
 )
 ggplot(sezona, aes(mjesec, stopa, linetype = niz)) +
-  geom_line(linewidth = 0.8, colour = boja_rada) +
+  geom_line(aes(colour = niz), linewidth = 0.85) +
+  scale_colour_manual(NULL, values = c("Izvorni podaci" = boja_rada, "Desezonirani podaci" = boja_oker)) +
   scale_linetype_manual(NULL, values = c("Izvorni podaci" = "solid", "Desezonirani podaci" = "dashed")) +
   scale_x_date(NULL, date_breaks = "6 months", date_labels = "%m/%Y") +
-  scale_y_continuous("Stopa nezaposlenosti (%)", limits = c(3, 8), breaks = 3:8) +
+  labs(title = "Stopa nezaposlenosti (%)") +
+  scale_y_continuous(NULL, labels = broj_osi, limits = c(3, 8), breaks = 3:8) +
   tema_knjige()
 ```
 

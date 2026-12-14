@@ -85,12 +85,13 @@ ggplot(d, aes(u, inflacija, colour = oznaka, linetype = oznaka)) +
   geom_line(linewidth = .95) +
   geom_point(data = subset(d, u == 4), size = 2.8) +
   geom_point(data = subset(d, u == 6), shape = 21, size = 2.8, fill = "white", stroke = .85) +
+  geom_text(data = subset(d, u == 9), aes(label = oznaka), hjust = 1, nudge_y = 1.06, size = 3.5, fontface = "bold") +
   scale_colour_manual(values = c(boja_modra, boja_oker)) +
   scale_linetype_manual(values = c("solid", "dashed")) +
   scale_x_continuous(breaks = 3:9) +
-  scale_y_continuous(breaks = 0:7, limits = c(0, 7)) +
-  labs(x = "Nezaposlenost (%)", y = "Inflacija (%)") +
-  tema_mjere("bottom")
+  scale_y_continuous(labels = broj_osi, breaks = 0:7, limits = c(0, 7)) +
+  labs(x = "Nezaposlenost (%)", y = NULL, title = "Inflacija (%)") +
+  tema_knjige()
 ```
 
 U sredini svakog pravca, pri nezaposlenosti od 6 %, ostvaruje se upravo očekivana stopa inflacije. Pri nezaposlenosti od 4 % na donjem pravcu očitavate 3 % inflacije. Pomaknite prst okomito do gornjeg pravca. Uz istu nezaposlenost sada čitate 6 %. Razliku od tri boda u ovoj smo slici pripisali očekivanjima. U modelu se istih 6 % može dobiti i od početnog očekivanja od 2 % uz dodatno poskupljenje ulaznih dobara. Tek s podacima o očekivanjima i troškovima možete razlučiti dva objašnjenja.
@@ -136,10 +137,10 @@ ggplot(d, aes(iznos)) +
   annotate("text", x = 105, y = 92, label = "AD", colour = boja_potraznje, size = 3.5) +
   facet_wrap(~poziv) +
   scale_x_continuous(breaks = c(92,96,100,104,108)) +
-  scale_y_continuous(breaks = c(92,96,100,104,108)) +
+  scale_y_continuous(labels = broj_osi, breaks = c(92,96,100,104,108)) +
   coord_cartesian(xlim = c(90,110), ylim = c(90,110), expand = FALSE) +
-  labs(x = "Realna proizvodnja (početna vrijednost = 100)", y = "Indeks cijena") +
-  tema_knjige()
+  labs(x = "Realna proizvodnja (početna vrijednost = 100)", y = NULL, title = "Indeks cijena") +
+  tema_knjige() + theme(panel.spacing = unit(1.3, "lines"))
 ```
 
 **Kako prepoznati koji je poziv stigao?** Prazan kružić označuje polazište, a puni novo sjecište. Pokrijte okomitu os. S podatkom da je proizvodnja pala na 96 još ne možete odabrati između dvaju objašnjenja. Sada očitajte indeks cijena. Ako je porastao na 104, koji ćete račun zatražiti od voditelja nabave? U stvarnom se pogonu oba poziva mogu dogoditi istoga dana.

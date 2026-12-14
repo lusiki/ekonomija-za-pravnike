@@ -4,9 +4,15 @@ project:
   resources:
     - ucenje/*.md
     - dizajn/fontovi/*
+    - dizajn/dijelovi/*.svg
+    - dizajn/predmeti/*.svg
+    - dizajn/gravura.svg
+    - dizajn/znak.svg
     - dizajn/racuni.js
     - dizajn/usporedba.js
     - podaci/*
+filters:
+  - dizajn/atlas.lua
 lang: hr
 language:
   toc-title-document: "U ovom poglavlju"

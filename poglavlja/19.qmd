@@ -100,15 +100,15 @@ ggplot() +
   geom_polygon(data = gubitak, aes(x, y, group = strana), fill = boja_crvena, alpha = .55) +
   geom_hline(yintercept = c(90,99), colour = tinta, linewidth = .45) +
   annotate("segment", x = c(20,29,111,120), xend = c(20,29,111,120),
-           y = 81, yend = c(90,99,99,90), linetype = "dotted", colour = tinta) +
+           y = 81, yend = c(90,99,99,90), linetype = "22", linewidth = .32, colour = boja_siva) +
   annotate("segment", x=11, y=81, xend=42, yend=112, colour=boja_ponude, linewidth=.95) +
   annotate("segment", x=98, y=112, xend=129, yend=81, colour=boja_potraznje, linewidth=.95) +
   annotate("text", x=46, y=108, label="Ponuda", hjust=0, colour=boja_ponude, size=3.4) +
   annotate("text", x=94, y=108, label="Potražnja", hjust=1, colour=boja_potraznje, size=3.4) +
   annotate("text", x=70, y=94.5, label="82 × 9 = 738 eura", colour=tinta, size=3.5) +
   scale_x_continuous(breaks=c(20,29,111,120), limits=c(4,136)) +
-  scale_y_continuous(breaks=c(81,90,99,108), expand = expansion(mult=c(0,.05))) +
-  labs(x="Broj zaslona", y="Cijena u eurima") + tema_knjige()
+  scale_y_continuous(labels = broj_osi, breaks=c(81,90,99,108), expand = expansion(mult=c(0,.05))) +
+  labs(x="Broj zaslona", y = NULL, title = "Cijena u eurima") + tema_knjige()
 ```
 
 **Kamo je otišao novac kupaca?** Kupci koji još kupuju 111 zaslona za njih plaćaju ukupno 999 eura više. Od toga 738 odlazi državi, a $29 \times 9 = 261$ euro više plaćaju za domaće zaslone u odnosu na cijenu po kojoj su ih prije mogli uvesti. Dio tih 261 euro potreban je da se pokriju veći troškovi proizvodnje dodatnih devet domaćih zaslona.

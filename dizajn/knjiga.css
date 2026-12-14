@@ -7,22 +7,102 @@
 @font-face {font-family:"Literata";src:url(fontovi/Literata-BoldItalic.ttf) format("truetype");font-weight:700;font-style:italic;font-display:swap;}
 @font-face {font-family:"Literata";src:url(fontovi/Literata-Italic.ttf) format("truetype");font-weight:400;font-style:italic;font-display:swap;}
 @font-face {font-family:"Literata";src:url(fontovi/Literata-Regular.ttf) format("truetype");font-weight:400;font-style:normal;font-display:swap;}
-#usporedi { margin: 1.8rem 0; padding: 1rem; border-block: 2px solid currentColor; }
-#usporedi strong { display: block; font-size: 1.3rem; }
-#usporedi label { display: inline-block; margin: .8rem 1rem 1rem 0; max-width: 100%; }
-#usporedi select { display: block; margin-top: .2rem; padding: .35rem; border: 1px solid currentColor; background: var(--bs-body-bg); color: inherit; max-width: 100%; }
-#usporedi svg { display: block; width: 100%; }
-#usporedi text { fill: currentColor; font: 20px system-ui, sans-serif; }
-#usporedi details { overflow: auto; margin: .5rem 0; }
+
+/* Omjeri ovise o širini stupca za čitanje, čak i kad je otvoreno kazalo. */
+.vjezba .vjezba-naslov { font-size: clamp(1.7rem, 5.7cqi, 2.45rem); }
+.najam .vjezba-naslov { font-size: clamp(2.1rem, 7cqi, 3.8rem); }
+.najam .vjezba-naslov em { white-space: nowrap; }
+.vjezba-brojevi:has(> div:nth-child(4)), .vjezba-brojevi:has(> div:nth-child(2):last-child) {
+  grid-template-columns: repeat(2, minmax(0,1fr));
+}
+.vjezba-brojevi:has(> div:nth-child(4)) > div:nth-child(3) { border-left: none; padding-left: 0; }
+@container (min-width: 52rem) {
+  .vjezba-raspored { grid-template-columns: minmax(0, 37fr) minmax(0, 56fr); gap: 7%; align-items: center; }
+  .najam .vjezba-naslov em { display: block; }
+  .vjezba-pitanje { font-size: 1.09rem; }
+}
+@container (min-width: 35rem) and (max-width: 51.99rem) {
+  .vjezba-unos:has(> div:nth-child(2):last-child) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    column-gap: 1.8rem;
+  }
+  .vjezba-unos:has(> div:nth-child(2):last-child) .vjezba-polje {
+    grid-template-rows: 1fr auto auto;
+    font-size: .96rem;
+  }
+  .vjezba-unos:has(> div:nth-child(2):last-child) .vjezba-polje > span { font-size: 1rem; }
+}
+@container (max-width: 34rem) {
+  .vjezba-polje > span { font-size: 1.08rem; }
+  .vjezba[data-racun] .vjezba-brojevi { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+  .vjezba[data-racun] .vjezba-brojevi > div {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: baseline;
+    gap: .7rem;
+    border-left: 0;
+    padding: 0;
+  }
+  .vjezba[data-racun] .vjezba-brojevi dd { font-size: .96rem; }
+  .najam .vjezba-brojevi dd { font-size: 2.4rem; }
+  .najam .vjezba-brojevi dt { font: 400 .9rem/1.3 "Jost",sans-serif; text-transform: none; letter-spacing: 0; }
+  .najam .vjezba-brojevi > div + div { padding-left: 2.5cqi; }
+  .najam svg { font-size: 21px; }
+  .najam #stan-skala { font-size: 20px; }
+  .najam .vjezba-naslov em { display: block; }
+}
+@container (max-width: 21rem) {
+  .najam .vjezba-brojevi dt { font-size: .84rem; }
+  .najam .vjezba-brojevi > div { padding-right: 0; }
+  .vjezba .vjezba-mjera, .vjezba .vjezba-polje { font-size: .9rem; }
+  .vjezba-polje > span { font-size: .98rem; }
+  .vjezba-mjera span + span, .vjezba[data-racun] .vjezba-brojevi dd { font-size: .88rem; }
+}
+
+/* Četiri gospodarstva. Izravne oznake na kraju serija prate boje i uzorke crta. */
+#usporedi .odabir { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .8rem 1.35rem; margin: 1.2rem 0 1.4rem; }
+#usporedi label { font: 400 .96rem/1.3 var(--m-label); }
+#usporedi select {
+  display: block;
+  width: 100%;
+  margin-top: .35rem;
+  padding: .5rem .3rem;
+  border: 1px solid var(--m-mute);
+  background: var(--m-paper);
+  color: var(--m-ink);
+  font: inherit;
+  min-height: 44px;
+}
+#usporedi .mjerilo { font: 400 1rem/1.4 var(--m-label); }
+#usporedi svg { margin: .4rem 0; cursor: crosshair; }
+#usporedi .os { fill: var(--m-mute); font: 400 13px var(--m-mono); }
+#usporedi .oznaka { font: 500 15px "Jost",sans-serif; }
+#usporedi p {
+  margin: .5rem 0 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--v-plava);
+  border-bottom: 1px solid var(--m-rule);
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: .8rem;
+  font: 400 1rem/1.45 var(--m-label);
+  text-align: left;
+}
+#usporedi p > span:first-child { grid-column: 1/-1; }
+#usporedi p > span > span { display: block; margin-top: .2rem; font: 400 1.38rem/1.2 var(--m-mono); }
+#usporedi summary { color: var(--v-plava); font: 400 1rem/1.5 var(--m-label); padding: .55rem 0; }
+#usporedi details { margin: 0 0 .4rem; overflow-x: auto; }
+#usporedi details summary:focus-visible { outline-offset: -2px; }
 #usporedi td, #usporedi th { text-align: right; white-space: nowrap; padding: .35rem; font-variant-numeric: tabular-nums; }
-#usporedi small { opacity: .9; }
-.vjezba-predvidi { font-size: .9em; margin: .4rem 0 1rem; font-style: italic; }
-#usporedi { container-type: inline-size; }
-#usporedi p { text-align: left; }
-#usporedi table { width: 100%; font-size: .9rem; font-family: system-ui, sans-serif; }
+#usporedi small { color: var(--m-mute); font: 400 .82rem/1.4 var(--m-label); }
+#usporedi table { width: 100%; font: 400 .9rem/1.45 var(--m-mono); }
+#usporedi tr[aria-current="true"] > * { background: var(--m-wash); font-weight: 700; }
 #usporedi table caption { white-space: normal; }
-@container (max-width: 425px) {
-  #usporedi td, #usporedi th { padding: .3rem .07rem; font-size: clamp(11px, 4.25cqi, 14px); }
-  #usporedi svg { width: 108%; margin-left: -4%; }
-  #usporedi text { font-size: 22px; }
+@container (max-width: 32rem) {
+  #usporedi .odabir { grid-template-columns: minmax(0,1fr); }
+  #usporedi p { grid-template-columns: repeat(2,1fr); }
+  #usporedi td, #usporedi th { padding: .3rem .07rem; font-size: clamp(10px, 3.9cqi, 14px); }
+  #usporedi .os { font-size: 12px; }
+  #usporedi .oznaka { font-size: 14px; }
 }

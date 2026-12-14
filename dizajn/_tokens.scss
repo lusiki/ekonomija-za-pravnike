@@ -16,16 +16,16 @@ $mjera-tamno: false !default;
 
 // --- izdanja: svijetla tema ---------------------------------------------
 $moderno-svijetlo: (
-  paper:   #f8f7f4,   // podloga stranice
+  paper:   #fcfbf7,   // podloga stranice
   panel:   #efede7,   // bočni izbornik
   sheet:   #ffffff,   // okviri i tablice
-  ink:     #121417,   // naslovi
+  ink:     #172b3b,   // naslovi
   text:    #24272c,   // tijelo teksta, 14,0 : 1 na podlozi
   mute:    #575c64,   // opisi i natpisi, 6,3 : 1
   rule:    #d6d3cb,
   rule2:   #e6e3dc,
-  link:    #1c4f8f,   // modra, 7,6 : 1
-  mark:    #c23b22,   // crvena oznaka, samo za geometriju i brojeve
+  link:    #154a83,   // modra, 7,6 : 1
+  mark:    #b8301c,   // crvena oznaka, samo za geometriju i brojeve
   mark2:   #d99a1e,   // oker, samo za sitne oblike
   wash:    #e7eef7,   // oznaka odabira i pozadina koda
   orn:     rgba(18, 20, 23, .085),  // linije ornamenta

@@ -73,6 +73,12 @@ $$MR = MC$$
 Cijenu zatim očitava s krivulje potražnje. Pri 4 tisuće kutija kupci su spremni platiti 7 eura. Cijena je dakle 7 eura, a granični trošak 3 eura. U prikazanom unutarnjem optimumu uz jedinstvenu cijenu vrijedi $P > MC$. Dobit iznosi $(P - ATC) \cdot Q$, a uz stalan granični trošak i bez fiksnih troškova to je $(7 - 3) \cdot 4 = 16$ tisuća eura mjesečno.
 
 ```{r}
+#| label: postavke-06
+#| include: false
+source("../dizajn/slike.R")
+```
+
+```{r}
 #| label: fig-monopol
 #| echo: false
 #| fig-cap: "Monopolist bira količinu pri kojoj je $MR = MC$ (4 tisuće kutija) i cijenu očitava s potražnje (7 €). Plavo je dobit monopolista, a crveni trokut mrtvi teret, razmjene koje bi se uz cijenu jednaku graničnom trošku ostvarile, a ovako izostaju."
@@ -81,7 +87,6 @@ Cijenu zatim očitava s krivulje potražnje. Pri 4 tisuće kutija kupci su sprem
 #| dev: png
 #| dpi: 200
 #| fig-alt: "Graf s padajućom krivuljom potražnje, strmijom krivuljom graničnog prihoda i vodoravnim graničnim troškom na 3 eura. Monopolska točka je 4 tisuće kutija po 7 eura, konkurentska 8 tisuća po 3 eura."
-source("../dizajn/slike.R")
 q <- seq(0, 11, by = 0.05)
 krivulje <- rbind(
   data.frame(Q = q, P = 11 - q, krivulja = "Potražnja"),
@@ -94,16 +99,17 @@ ggplot() +
   geom_polygon(data = dobit, aes(x, y), fill = boja_modra, alpha = 0.3) +
   geom_polygon(data = mrtvi, aes(x, y), fill = boja_crvena, alpha = 0.4) +
   geom_line(data = krivulje, aes(Q, P, linetype = krivulja), linewidth = 0.8, colour = tinta) +
-  geom_segment(aes(x = 4, xend = 4, y = 0, yend = 7), linetype = "dotted", colour = tinta) +
-  geom_segment(aes(x = 0, xend = 4, y = 7, yend = 7), linetype = "dotted", colour = tinta) +
-  geom_segment(aes(x = 8, xend = 8, y = 0, yend = 3), linetype = "dotted", colour = tinta) +
+  geom_segment(aes(x = 4, xend = 4, y = 0, yend = 7), linetype = "22", linewidth = .32, colour = boja_siva) +
+  geom_segment(aes(x = 0, xend = 4, y = 7, yend = 7), linetype = "22", linewidth = .32, colour = boja_siva) +
+  geom_segment(aes(x = 8, xend = 8, y = 0, yend = 3), linetype = "22", linewidth = .32, colour = boja_siva) +
   annotate("point", x = c(4, 8), y = c(7, 3), size = 2.2, colour = tinta) +
   annotate("text", x = 4.2, y = 7.5, label = "monopol: 4 tisuće po 7 €", hjust = 0, size = 3.4, colour = tinta) +
-  annotate("text", x = 7.85, y = 1.2, label = "konkurencija:\n8 tisuća po 3 €", hjust = 1, size = 3.2, colour = tinta) +
-  annotate("text", x = 2, y = 5, label = "dobit\n16", size = 3.4, colour = tinta) +
+  annotate("text", x = 7.85, y = 1.42, label = "konkurencija:\n8 tisuća po 3 €", hjust = 1, size = 3.2, colour = tinta) +
+  annotate("text", x = 1.25, y = 5, label = "dobit\n16", size = 3.4, colour = tinta) +
   annotate("text", x = 5.2, y = 4.1, label = "mrtvi\nteret 8", size = 3.2, colour = tinta) +
   scale_x_continuous("Količina (tisuće kutija mjesečno)", limits = c(0, 11.5), breaks = 0:11, expand = c(0, 0)) +
-  scale_y_continuous("Cijena (€ po kutiji)", limits = c(0, 11.5), breaks = seq(0, 11, 1), expand = c(0, 0)) +
+  labs(title = "Cijena (€ po kutiji)") +
+  scale_y_continuous(NULL, labels = broj_osi, limits = c(0, 11.5), breaks = seq(0, 11, 1), expand = c(0, 0)) +
   scale_linetype_manual(NULL, values = c("Potražnja" = "solid", "Granični prihod (MR)" = "dashed", "Granični trošak (MC)" = "longdash")) +
   tema_mjere("bottom") +
   guides(linetype = guide_legend(nrow = 2))

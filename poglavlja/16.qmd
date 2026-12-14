@@ -81,7 +81,7 @@ ggplot(svrhe, aes(iznos, reorder(stavka, iznos))) +
   geom_col(width = .55, fill = boja_modra) +
   geom_text(aes(label = iznos), hjust = -.55, colour = tinta) +
   scale_x_continuous(breaks = 0:4, limits = c(0,4.4), expand = c(0,0)) +
-  labs(y = NULL, x = "Namjena novog zaduženja (milijuni eura)") + tema_knjige()
+  labs(y = NULL, x = "Namjena novog zaduženja (milijuni eura)") + tema_knjige() + vodoravne_oznake()
 ```
 
 Smanjite izdanje na sedam milijuna. Nestaje posljednji stupac, novčani se saldo ne mijenja, dug završava na 63 milijuna, a godišnji manjak ostaje tri. U računu pratimo samo novčane tokove. Dopuštene namjene gradskog zaduživanja, uključujući mogućnost refinanciranja, moraju se zasebno ispitati. Stupci prikazuju računsku vezu među iznosima, bez tvrdnje da grad smije posuditi sav taj novac jednim poslom.

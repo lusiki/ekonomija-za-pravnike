@@ -60,11 +60,12 @@ natpisi <- data.frame(
   hjust = c(0, 0, 1, 0.5)
 )
 ggplot() +
-  geom_segment(data = crte, aes(x = x, xend = xend, y = y, yend = yend), linewidth = 0.9, colour = boja_potraznje) +
+  geom_segment(data = crte, aes(x = x, xend = xend, y = y, yend = yend), linewidth = 0.87, colour = boja_potraznje) +
   geom_text(data = natpisi, aes(x, y, label = tekst, hjust = hjust), size = 3, lineheight = 0.95, colour = tinta) +
   facet_wrap(~ploca) +
   scale_x_continuous("Količina", limits = c(0, 100), breaks = NULL, expand = c(0, 0)) +
-  scale_y_continuous("Cijena", limits = c(0, 10), breaks = NULL, expand = c(0, 0)) +
+  labs(title = "Cijena") +
+  scale_y_continuous(NULL, labels = broj_osi, limits = c(0, 10), breaks = NULL, expand = c(0, 0)) +
   tema_knjige() + theme(panel.spacing = unit(1.2, "lines"), panel.border = element_rect(fill = NA, colour = "grey80"))
 ```
 
@@ -94,14 +95,15 @@ Ekonomisti potražnju razvrstavaju prema tome je li elastičnost manja ili veća
 tocke <- data.frame(x = c(40, 60, 80), y = c(800, 600, 400),
                     tekst = c("800 €, 40 stanova\nelastičnost 2", "600 €, 60 stanova\nelastičnost 1", "400 €, 80 stanova\nelastičnost 0,5"))
 ggplot() +
-  annotate("segment", x = 0, xend = 120, y = 1200, yend = 0, linewidth = 0.9, colour = boja_potraznje) +
+  annotate("segment", x = 0, xend = 120, y = 1200, yend = 0, linewidth = 0.87, colour = boja_potraznje) +
   geom_point(data = tocke, aes(x, y), size = 2.4, colour = tinta) +
   geom_text(data = tocke, aes(x + 4, y + 20, label = tekst), hjust = 0, vjust = 0, size = 3.1, lineheight = 0.95, colour = tinta) +
   annotate("text", x = 14, y = 1160, label = "elastični dio", hjust = 0, size = 3.3, fontface = "italic", colour = tinta) +
   annotate("text", x = 55, y = 250, label = "neelastični dio", hjust = 0, size = 3.3, fontface = "italic", colour = tinta) +
   annotate("text", x = 106, y = 50, label = "Potražnja", hjust = 1, size = 3.5, fontface = "bold", colour = boja_potraznje) +
-  scale_x_continuous("Stanovi (broj)", limits = c(0, 120), breaks = seq(0, 120, 20), expand = c(0, 0)) +
-  scale_y_continuous("Mjesečna najamnina (€)", limits = c(0, 1200), breaks = seq(0, 1200, 200), expand = c(0, 0)) +
+  scale_x_continuous("Broj stanova", limits = c(0, 120), breaks = seq(0, 120, 20), expand = c(0, 0)) +
+  labs(title = "Mjesečna najamnina (€)") +
+  scale_y_continuous(NULL, labels = broj_osi, limits = c(0, 1200), breaks = seq(0, 1200, 200), expand = c(0, 0)) +
   tema_knjige()
 ```
 
@@ -131,17 +133,18 @@ pravokutnici <- data.frame(
 )
 natpisi <- data.frame(
   ploca = factor(rep(ploce, each = 3), levels = ploce),
-  x = c(450, 450, 1000, 250, 250, 750), y = c(1, 2.25, 2.72, 1, 2.25, 1),
+  x = c(450, 450, 945, 250, 250, 750), y = c(1, 2.25, 2.72, 1, 2.25, 1),
   tekst = c("ostaje\n1.800 €", "+450 €", "−200 €", "ostaje\n1.000 €", "+250 €", "−1.000 €"),
   boja = c(tinta, "white", boja_propisa, tinta, "white", "white")
 )
 ggplot() +
-  geom_rect(data = pravokutnici, aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax, fill = boja), alpha = 0.85) +
+  geom_rect(data = pravokutnici, aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax, fill = boja), alpha = 1) +
   geom_text(data = natpisi, aes(x, y, label = tekst, colour = boja), size = 3, lineheight = 0.95) +
   facet_wrap(~ploca) +
   scale_fill_identity() + scale_colour_identity() +
-  scale_x_continuous("Plaćeni sati parkiranja na dan", limits = c(0, 1100), breaks = c(0, 500, 1000), expand = c(0, 0)) +
-  scale_y_continuous("Cijena po satu (€)", limits = c(0, 3), breaks = c(0, 1, 2, 2.5, 3), labels = c("0", "1", "2", "2,5", "3"), expand = c(0, 0)) +
+  scale_x_continuous("Plaćeni sati parkiranja na dan", limits = c(0, 1100), breaks = c(0, 500, 1000), labels = broj_osi, expand = c(0, 0)) +
+  labs(title = "Cijena po satu (€)") +
+  scale_y_continuous(NULL, limits = c(0, 3), breaks = c(0, 1, 2, 2.5, 3), labels = c("0", "1", "2", "2,5", "3"), expand = c(0, 0)) +
   tema_knjige() + theme(panel.spacing = unit(1.4, "lines"))
 ```
 
@@ -167,17 +170,18 @@ Savršeno elastična ponuda znači da se pri nekoj cijeni može nabaviti koliko 
 #| dpi: 200
 #| fig-alt: "Graf s okomitom krivuljom ponude na 10 tisuća četvornih metara i dvjema padajućim krivuljama potražnje. Starija siječe ponudu pri 20 eura, novija pri 35 eura."
 ggplot() +
-  annotate("segment", x = 10, xend = 10, y = 0, yend = 50, linewidth = 0.9, colour = boja_ponude) +
-  annotate("segment", x = 0, xend = 20, y = 40, yend = 0, linewidth = 0.9, colour = boja_potraznje, linetype = "dashed") +
-  annotate("segment", x = 2.5, xend = 20, y = 50, yend = 15, linewidth = 0.9, colour = boja_potraznje) +
-  annotate("segment", x = 0, xend = 10, y = c(20, 35), yend = c(20, 35), linetype = "dotted", colour = tinta) +
+  annotate("segment", x = 10, xend = 10, y = 0, yend = 50, linewidth = 0.87, colour = boja_ponude) +
+  annotate("segment", x = 0, xend = 20, y = 40, yend = 0, linewidth = 0.87, colour = boja_potraznje, linetype = "dashed") +
+  annotate("segment", x = 2.5, xend = 20, y = 50, yend = 15, linewidth = 0.87, colour = boja_potraznje) +
+  annotate("segment", x = 0, xend = 10, y = c(20, 35), yend = c(20, 35), linetype = "22", linewidth = .32, colour = boja_siva) +
   annotate("point", x = c(10, 10), y = c(20, 35), size = 2.4, colour = tinta) +
-  annotate("text", x = 0.4, y = c(22, 37), label = c("20 €", "35 €"), hjust = 0, size = 3.2, colour = tinta) +
+  annotate("text", x = 3.5, y = c(22, 37), label = c("20 €", "35 €"), hjust = 0, size = 3.2, colour = tinta) +
   annotate("text", x = 10.5, y = 48, label = "Ponuda plaže", hjust = 0, size = 3.4, fontface = "bold", colour = boja_ponude) +
   annotate("text", x = 15.8, y = 11.5, label = "Potražnja prije", hjust = 0, size = 3.2, colour = boja_potraznje) +
   annotate("text", x = 19.5, y = 30, label = "Potražnja poslije", hjust = 1, size = 3.2, fontface = "bold", colour = boja_potraznje) +
   scale_x_continuous("Površina plaže (tisuće m²)", limits = c(0, 20), breaks = seq(0, 20, 5), expand = c(0, 0)) +
-  scale_y_continuous("Godišnja vrijednost korištenja (€ po m²)", limits = c(0, 50), breaks = seq(0, 50, 10), expand = c(0, 0)) +
+  labs(title = "Godišnja vrijednost korištenja (€ po m²)") +
+  scale_y_continuous(NULL, labels = broj_osi, limits = c(0, 50), breaks = seq(0, 50, 10), expand = c(0, 0)) +
   tema_knjige()
 ```
 

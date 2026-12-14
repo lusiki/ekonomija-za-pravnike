@@ -3,30 +3,94 @@
 **Provjera modela.** Usporedite količine pri objema granicama. Koliko bi se stanova nudilo i tražilo pri granici od 500 eura? Obje početne vrijednosti i pravilo promjene nalaze se u tablici i tekstu vježbe.
 
 ::: {.content-visible when-format="html"}
-::: {.widget-frame data-naslov="Ograničenje najamnine" data-oznaka="02.1 · interaktivno"}
-::: {.econ-controls}
-<label for="granica">Gornja granica mjesečne najamnine (€)</label>
-<input id="granica" type="range" min="200" max="900" step="50" value="400">
-<output id="ishod" for="granica" aria-live="polite"></output>
-<svg viewBox="0 0 360 110" style="max-width:32rem;width:100%" role="img" aria-label="Usporedba ponuđene i tražene količine stanova"><text x="5" y="32">Ponuđeno</text><rect id="ponuda" x="100" y="15" height="23" fill="#226657"/><text x="5" y="76">Traženo</text><rect id="potraznja" x="100" y="59" height="23" fill="#94521e"/></svg>
-
 ```{=html}
+<div class="vjezba najam" role="group" aria-labelledby="stan-naslov">
+  <div class="vjezba-raspored">
+    <div>
+      <div class="vjezba-oznaka">2.2 &nbsp; / &nbsp; Gornja granica najamnine</div>
+      <div class="vjezba-naslov" id="stan-naslov">Hoće li Ana <em>dobiti stan?</em></div>
+      <div class="vjezba-pitanje">Ana može izdvojiti 400 eura mjesečno. Za 600 eura nudi se i traži 60 stanova. Pomaknite granicu. Koliko će stanova vlasnici ponuditi, a koliko će ih kućanstva tražiti?</div>
+      <div class="vjezba-polje">
+        <label for="granica">Najviša dopuštena najamnina</label>
+        <span id="granica-iznos" aria-hidden="true">400 €</span>
+        <input id="granica" type="range" min="200" max="900" step="50" value="400">
+        <div class="vjezba-skala" aria-hidden="true"><span>200 €</span><span style="left:57.14%">600 €</span><span>900 €</span></div>
+      </div>
+      <button type="button" id="stan-vrati">Vrati na 400 €</button>
+    </div>
+    <div class="vjezba-ishod">
+      <svg viewBox="0 0 574 370" role="img" aria-labelledby="stan-graf stan-opis">
+        <title id="stan-graf">Učinak gornje granice najamnine</title>
+        <desc id="stan-opis">Ponuda i potražnja sijeku se pri 60 stanova i najamnini od 600 eura. Crtkana vodoravna crta označava granicu, a puna crvena dužina manjak stanova.</desc>
+        <g id="stan-skala"></g>
+        <text x="69" y="19">Mjesečna najamnina (€)</text>
+        <text x="550" y="362" text-anchor="end">Broj stanova</text>
+        <path d="M70 307L550 43" stroke="var(--v-plava)" stroke-width="2.6"/>
+        <path d="M70 43L550 307" stroke="var(--v-oker)" stroke-width="2.6"/>
+        <text x="126" y="65" fill="var(--v-oker)">Potražnja</text>
+        <text x="494" y="65" text-anchor="end" fill="var(--v-plava)">Ponuda</text>
+        <path d="M310 175V307" stroke="var(--m-mute)" stroke-dasharray="3 4"/>
+        <path id="stan-crta" stroke="var(--v-crvena)" stroke-width="2" stroke-dasharray="8 5"/>
+        <g id="stan-razmak" stroke="var(--v-crvena)">
+          <path id="stan-spojnice" fill="none" stroke-width="1.25" stroke-dasharray="3 4"/>
+          <path id="stan-manjak" stroke-width="4"/>
+          <g fill="var(--v-crvena)" stroke="var(--m-paper)" stroke-width="1.5">
+            <circle id="stan-p" r="5.6"/><circle id="stan-t" r="5.6"/>
+          </g>
+        </g>
+        <circle cx="310" cy="175" r="5.6" stroke="var(--m-ink)" fill="var(--m-paper)" stroke-width="2"/>
+        <text id="stan-cijena" text-anchor="middle" fill="var(--v-crvena)"></text>
+      </svg>
+      <dl class="vjezba-brojevi">
+        <div><dt>Ponuđeno</dt><dd id="ponuda">40</dd></div>
+        <div><dt>Traženo</dt><dd id="potraznja">80</dd></div>
+        <div><dt>Nedostaje</dt><dd id="manjak">40</dd></div>
+      </dl>
+      <output id="ishod" for="granica" aria-live="polite" aria-atomic="true"></output>
+    </div>
+  </div>
+</div>
 <script>
-const cap = document.getElementById('granica');
-function prikazi() {
-  const cijena = Math.min(Number(cap.value), 600);
-  const ponuda = cijena / 10;
-  const potraznja = 120 - ponuda;
-  document.getElementById('ponuda').setAttribute('width', 2.4 * ponuda);
-  document.getElementById('potraznja').setAttribute('width', 2.4 * potraznja);
-  document.getElementById('ishod').textContent = 'Granica ' + cap.value + ' €, najamnina ' + cijena + ' €, ponuđeno ' + ponuda + ', traženo ' + potraznja + ', manjak ' + (potraznja - ponuda) + '.';
-}
-cap.addEventListener('input', prikazi);
-prikazi();
+(() => {
+  const el = id => document.getElementById(id);
+  const granica = el("granica");
+  const postavi = (id, vrijednosti) => {
+    for (const [k,v] of Object.entries(vrijednosti)) el(id).setAttribute(k,v);
+  };
+  let mreza = "";
+  for (let n=0; n<=120; n+=20) {
+    const x=70+4*n, y=307-2.2*n;
+    mreza += '<path stroke="var(--m-rule)" d="M70 '+y+'H550"/>';
+    mreza += '<text x="60" y="'+(y+5)+'" text-anchor="end">'+(10*n).toLocaleString("hr-HR",{useGrouping:"always"})+'</text>';
+    mreza += '<text x="'+x+'" y="332" text-anchor="middle">'+n+'</text>';
+  }
+  el("stan-skala").innerHTML = mreza + '<path d="M70 43V307H550" stroke="var(--m-mute)" fill="none"/>';
+  function prikazi() {
+    const g=Number(granica.value), cijena=Math.min(g,600), p=cijena/10, t=120-p;
+    const x=70+4*p, u=70+4*t, y=307-.22*g;
+    granica.setAttribute("aria-valuetext", g+" eura mjesečno");
+    el("granica-iznos").textContent=el("stan-cijena").textContent=g+" €";
+    el("ponuda").textContent=p;
+    el("potraznja").textContent=t;
+    el("manjak").textContent=t-p;
+    postavi("stan-crta",{d:"M70 "+y+"H550"});
+    postavi("stan-manjak",{d:"M"+x+" "+y+"H"+u});
+    postavi("stan-spojnice",{d:"M"+x+" "+y+"V307M"+u+" "+y+"V307"});
+    postavi("stan-p",{cx:x,cy:y});
+    postavi("stan-t",{cx:u,cy:y});
+    el("stan-razmak").style.display=p===t?"none":"";
+    postavi("stan-cijena",{x:g>=800?310:506, y:y-10});
+    const zakljucak=p===t
+      ? (g===600?"Granica je na razini ravnoteže. ":"Granica je iznad ravnoteže pa ne mijenja cijenu. ")+"Ani i dalje nedostaje 200 € mjesečno."
+      : cijena>400?"Ani nedostaje još "+(cijena-400)+" € mjesečno.":"Ana može platiti najamninu. Tko odlučuje koja će kućanstva dobiti stan?";
+    el("ishod").textContent="Najamnina iznosi "+cijena+" €. Ponuđeno je "+p+" stanova, traženo "+t+", manjak "+(t-p)+". "+zakljucak;
+  }
+  granica.addEventListener("input",prikazi);
+  el("stan-vrati").addEventListener("click",()=>{granica.value=400;prikazi();});
+  prikazi();
+})();
 </script>
 ```
-:::
-:::
 :::
 
 ::: {.content-visible when-format="typst"}

@@ -32,7 +32,7 @@ Sada se vratite bilješci na margini proračuna. Zgrade grad doista ne stoje ni 
 
 Za zakup provjerite odgovara li paviljon zakonskom pojmu poslovnog prostora i tko sklapa ugovor. Kad ga grad i Republika Hrvatska sklapaju međusobno za takav prostor i ispunjen je uvjet napretka građana iz članka 6. stavka 6., ugovor se sklapa bez javnog natječaja. Za zakupninu vrijede lokalni kriteriji prema mjestu nekretnine i djelatnosti. [Zakon o zakupu i kupoprodaji poslovnoga prostora, izmjene iz NN 123/2024, članak 2.](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2024_10_123_2051.html) Čak i ako bi se grad odrekao tržišne naknade, vrijednost propuštene uporabe i dalje ulazi u njegov račun.
 
-**Granica proizvodnih mogućnosti.** Pogledajmo sada pet paviljona izbliza. Nisu jednaki. Prvi ima velike dvorane s visokim stropom, a malo prozora. U njemu stanu četiri sudnice, ali samo dvije učionice po propisanim mjerilima. Posljednji je podijeljen na mnogo svijetlih soba srednje veličine, idealnih za razrede, a nijedna nije dovoljno velika za raspravu s više stranaka. U svakom paviljonu možete urediti ili sudnice ili učionice.
+**Granica proizvodnih mogućnosti.** Pogledajmo sada pet paviljona izbliza. Nisu jednaki. Prvi ima velike dvorane s visokim stropom, a malo prozora. U njemu stanu četiri sudnice, ali samo dvije učionice po propisanim mjerilima. Posljednji je podijeljen na mnogo svijetlih soba srednje veličine, idealnih za razrede, a za raspravu s više stranaka trebalo bi spojiti nekoliko soba. U svakom paviljonu možete urediti ili sudnice ili učionice.
 
 | Paviljon | Sudnica ako ide sudu | Učionica ako ide školi | Učionica izgubljenih po sudnici |
 |:---|---:|---:|---:|
@@ -61,10 +61,10 @@ Nanesite te kombinacije na sliku i spojite ih. Dobit ćete crtu koju ekonomisti 
 granica <- data.frame(sudnice = c(0, 4, 8, 12, 16, 20), ucionice = c(30, 28, 24, 18, 10, 0))
 ggplot(granica, aes(sudnice, ucionice)) +
   geom_area(fill = boja_granice, alpha = 0.10) +
-  geom_line(linewidth = 0.9, colour = boja_granice) +
+  geom_line(linewidth = 0.87, colour = boja_granice) +
   geom_point(size = 1.8, colour = boja_granice) +
   annotate("segment", x = c(12, 16), xend = c(16, 16), y = c(18, 18), yend = c(18, 10),
-           linetype = "dotted", colour = tinta) +
+           linetype = "22", linewidth = .32, colour = boja_siva) +
   annotate("text", x = 16.4, y = 14.5, label = "4 sudnice više\nstoje 8 učionica", hjust = 0,
            size = 3, lineheight = 0.95, colour = tinta) +
   annotate("point", x = 8, y = 24, size = 2.6, colour = tinta) +
@@ -78,7 +78,8 @@ ggplot(granica, aes(sudnice, ucionice)) +
   annotate("text", x = 3, y = 6, label = "dostižne\nkombinacije", size = 3.2, lineheight = 0.95,
            colour = boja_granice, fontface = "bold") +
   scale_x_continuous("Sudnice (broj)", limits = c(0, 22), breaks = seq(0, 20, 4), expand = c(0, 0)) +
-  scale_y_continuous("Učionice (broj)", limits = c(0, 32), breaks = seq(0, 30, 6), expand = c(0, 0)) +
+  labs(title = "Učionice (broj)") +
+  scale_y_continuous(NULL, labels = broj_osi, limits = c(0, 32), breaks = seq(0, 30, 6), expand = c(0, 0)) +
   tema_knjige()
 ```
 
@@ -213,7 +214,7 @@ ggplot(cekanje, aes(t, mjeseci, colour = grad)) +
   annotate("segment", x = 4.5, xend = 4.5, y = 6, yend = 16.4, linetype = "dashed", colour = "grey45") +
   annotate("text", x = 4.6, y = 16.4, label = "nove sudnice, siječanj 2023.", hjust = 0, vjust = 1,
            size = 3, colour = "grey30") +
-  geom_line(linewidth = 0.9) +
+  geom_line(linewidth = 0.87) +
   geom_point(size = 1.8) +
   annotate("text", x = 8.15, y = 9, label = "s novim\nsudnicama", hjust = 0, size = 3.1, lineheight = 0.95,
            fontface = "bold", colour = boja_granice) +
@@ -221,7 +222,8 @@ ggplot(cekanje, aes(t, mjeseci, colour = grad)) +
            fontface = "bold", colour = boja_naglaska) +
   scale_colour_manual(values = c("s novim sudnicama" = boja_granice, "bez novih sudnica" = boja_naglaska)) +
   scale_x_continuous(NULL, breaks = 1:8, labels = razdoblja, limits = c(0.8, 9.4), expand = c(0, 0)) +
-  scale_y_continuous("Čekanje na prvo ročište (mjeseci)", limits = c(6, 16.6), breaks = seq(6, 16, 2),
+  labs(title = "Čekanje na prvo ročište (mjeseci)") +
+  scale_y_continuous(NULL, labels = broj_osi, limits = c(6, 16.6), breaks = seq(6, 16, 2),
                      expand = c(0, 0)) +
   tema_knjige() +
   theme(axis.text.x = element_text(size = 8))

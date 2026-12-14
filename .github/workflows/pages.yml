@@ -33,7 +33,7 @@ jobs:
       - uses: r-lib/actions/setup-r@v2
         with:
           use-public-rspm: true
-      - run: Rscript -e 'install.packages(c("ggplot2", "knitr", "rmarkdown"))'
+      - run: Rscript -e 'install.packages(c("ggplot2", "knitr", "rmarkdown", "ragg", "systemfonts"))'
       - run: quarto render --to all
       - name: Osvježi godišnje serije u mrežnom izdanju
         run: |
@@ -57,6 +57,7 @@ jobs:
           command -v pdftotext >/dev/null || sudo apt-get install -y poppler-utils
           pdftotext -enc UTF-8 _book/ekonomija-za-pravnike.pdf "$RUNNER_TEMP/knjiga.txt"
           python3 urednistvo/provjeri-kodiranje.py "$RUNNER_TEMP/knjiga.txt"
+          python3 urednistvo/provjeri-oblikovanje.py "$RUNNER_TEMP/knjiga.txt"
       - uses: actions/upload-artifact@v4
         with:
           name: knjiga-pdf
