@@ -7,3 +7,22 @@
 @font-face {font-family:"Literata";src:url(fontovi/Literata-BoldItalic.ttf) format("truetype");font-weight:700;font-style:italic;font-display:swap;}
 @font-face {font-family:"Literata";src:url(fontovi/Literata-Italic.ttf) format("truetype");font-weight:400;font-style:italic;font-display:swap;}
 @font-face {font-family:"Literata";src:url(fontovi/Literata-Regular.ttf) format("truetype");font-weight:400;font-style:normal;font-display:swap;}
+#usporedi { margin: 1.8rem 0; padding: 1rem; border-block: 2px solid currentColor; }
+#usporedi strong { display: block; font-size: 1.3rem; }
+#usporedi label { display: inline-block; margin: .8rem 1rem 1rem 0; max-width: 100%; }
+#usporedi select { display: block; margin-top: .2rem; padding: .35rem; border: 1px solid currentColor; background: var(--bs-body-bg); color: inherit; max-width: 100%; }
+#usporedi svg { display: block; width: 100%; }
+#usporedi text { fill: currentColor; font: 20px system-ui, sans-serif; }
+#usporedi details { overflow: auto; margin: .5rem 0; }
+#usporedi td, #usporedi th { text-align: right; white-space: nowrap; padding: .35rem; font-variant-numeric: tabular-nums; }
+#usporedi small { opacity: .9; }
+.vjezba-predvidi { font-size: .9em; margin: .4rem 0 1rem; font-style: italic; }
+#usporedi { container-type: inline-size; }
+#usporedi p { text-align: left; }
+#usporedi table { width: 100%; font-size: .9rem; font-family: system-ui, sans-serif; }
+#usporedi table caption { white-space: normal; }
+@container (max-width: 425px) {
+  #usporedi td, #usporedi th { padding: .3rem .07rem; font-size: clamp(11px, 4.25cqi, 14px); }
+  #usporedi svg { width: 108%; margin-left: -4%; }
+  #usporedi text { font-size: 22px; }
+}

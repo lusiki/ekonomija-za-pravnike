@@ -12,11 +12,17 @@ Ugovor određuje koji se broj uzima i kada. Zašto se uopće promijenila cijena 
 source("../dizajn/slike.R")
 ```
 
+**Nakon poglavlja moći ćete** usporediti dva datuma promjene kamate i preračunati isplatu u početnu kupovnu moć.
+
 ## Kako odluka središnje banke stiže do dužnika {#tema-15-1}
 
 Kad joj treba još 900 eura, direktorica odlazi u poslovnu banku. Kada njezinoj banci trebaju sredstva za namiru, ona može posuditi od druge banke ili se pod određenim uvjetima obratiti središnjoj banci. Zato se priča o promjeni kamate može početi pričati dan ranije, kad je tiskara primila uplatu.
 
 **Što će učiniti banka B s viškom?** Može ostaviti novac preko noći kod središnje banke uz stopu na novčani depozit. Za posudbu drugoj banci na isti rok usporedit će prinos i rizik s tom mogućnošću. Promjena stope koju dobiva kod središnje banke pomiče njezinu polaznu točku u pregovorima. S druge strane stola banka A može, ako zadovoljava uvjete, dobiti prekonoćni kredit uz prihvatljiv kolateral. Redovite operacije refinanciranja omogućuju bankama da pribave likvidnost na rok uz osiguranje. Obvezna pričuva stvara potrebu za držanjem određenog prosječnog iznosa na računima u razdoblju održavanja. [ESB, operacije monetarne politike](https://www.ecb.europa.eu/mopo/implement/html/index.en.html)
+
+**Koliko bi banka prihvatila za jednu noć?** Zamislite da banka B na milijun eura kod središnje banke za jednu noć može dobiti 50 eura. Banka A nudi joj 45 eura za jednako dugo korištenje. Bez dodatnih koristi takav posao za banku B nema smisla. Poveća li banka A ponudu na 55 eura, banci B preostaje odvagnuti pokriva li dodatnih pet eura troškove i rizik posudbe. Padne li u međuvremenu zarada kod središnje banke s 50 na 35 eura, razmotrit će i prvu ponudu. Za banku B promijenio se oportunitetni trošak posudbe.
+
+Što bi o tome čula direktorica? Uzmimo da njezina banka na godinu dana može pribaviti dodatna sredstva uz kamatu od 2 %. Još dva postotna boda traži za troškove poslovanja, rizik i zaradu. Na novi kredit od 10.000 eura nudi joj 4 %. Ako pribavljanje tih sredstava poskupi za jedan bod, a sve ostalo ostane isto, ponudit će joj 5 %. Poslije loše sezone prodaje knjiga može još povećati iznos koji traži za rizik. Ako pak u istoj ulici druga banka ponudi jeftiniji kredit, prva bi se mogla odreći dijela zarade. Ni za novi kredit odnos tržišne i ponuđene stope nije unaprijed zadan.
 
 **Tko o tome odlučuje?** Europska središnja banka (ESB) jedna je institucija. Nju i nacionalne središnje banke država koje su uvele euro zovemo **Eurosustav**. U Europski sustav središnjih banaka (ESSB) ulaze i središnje banke ostalih članica Unije. Guverner Hrvatske narodne banke (HNB) sudjeluje u Upravnom vijeću ESB-a koje odlučuje o zajedničkoj monetarnoj politici. HNB sudjeluje u njezinoj provedbi. U spisu iz razdoblja kune odluku HNB-a o kupnji deviza treba čitati u tadašnjem tečajnom režimu. [ESB, sastav sustava](https://www.ecb.europa.eu/ecb/orga/escb/html/index.en.html) · [Upravno vijeće ESB-a](https://www.ecb.europa.eu/ecb/decisions/govc/html/index.hr.html)
 
@@ -28,7 +34,55 @@ Kad joj treba još 900 eura, direktorica odlazi u poslovnu banku. Kada njezinoj 
 
 **Riješeni primjer.** Označite 1. siječnja kao dan očitanja, a 2. siječnja kao dan promjene referentne stope. Obje dužnice duguju po 150 eura za prvo polugodište. Ako viša stopa ostane do 1. srpnja, tada će se promijeniti obračun za tiskaru. Odvojite datum odluke ESB-a, promjenu ugovorenog pokazatelja i trenutak kad se taj pokazatelj primjenjuje. U anuitetnom kreditu za mjesečnu uplatu trebali biste još preostali rok i raspored otplate glavnice.
 
+**Koliko vrijedi jedan dan?** U sva tri retka na slici držite glavnicu na 10.000 eura do kraja godine. Usporedite najprije dvije moguće godine za tiskaru. U objema će od 2. siječnja do kraja godine referentna stopa biti 2 %. Razlikuju se jedino u očitanju prvoga dana.
+
+```{r}
+#| label: fig-dan-ocitanja
+#| echo: false
+#| dev: png
+#| dpi: 200
+#| fig-height: 3.2
+#| fig-width: 6
+#| fig-cap: "Tiskara plaća 400 eura godišnje kamate ako stopa poraste na dan očitanja, a 350 eura ako poraste dan kasnije. Knjižara uz fiksnu stopu plaća 300 eura u oba slučaja."
+#| fig-alt: "Knjižara u oba polugodišta plaća po 150 eura. Tiskara pri promjeni 2. siječnja plaća 150 pa 200 eura, a pri promjeni 1. siječnja dvaput po 200 eura."
+red <- c("Knjižara\nfiksna stopa", "Tiskara\npromjena 2. 1.", "Tiskara\npromjena 1. 1.")
+d <- data.frame(ugovor = factor(rep(red, 2), levels = red),
+                dio = factor(rep(c("Prvo polugodište", "Drugo polugodište"), each = 3),
+                             levels = c("Drugo polugodište", "Prvo polugodište")),
+                iznos = c(150, 150, 200, 150, 200, 200))
+ggplot(d, aes(iznos, ugovor, fill = dio)) +
+  geom_col(width = .65, orientation = "y") +
+  geom_text(aes(label = iznos), colour = "white", size = 3.6,
+            position = position_stack(vjust = .5)) +
+  scale_fill_manual(values = c("Prvo polugodište" = boja_modra, "Drugo polugodište" = boja_oker),
+                    breaks = c("Prvo polugodište", "Drugo polugodište")) +
+  scale_x_continuous(breaks = seq(0, 400, 100)) +
+  labs(x = "Godišnja kamata (euri)", y = NULL) +
+  tema_mjere("bottom")
+```
+
+Razlika od 50 eura nije kamata obračunana za jedan dan. Riječ je o jednom postotnom bodu na 10.000 eura za cijelo prvo polugodište. U oba slučaja u srpnju vrijedi ista viša stopa. Pretpostavimo, međutim, da se nakon kratkog skoka u veljači stopa do lipnja vrati na 1 %. Ako je i prvog siječnja bila 1 %, skok između dva očitanja ne bi ušao ni u jedan polugodišnji obračun.
+
+Podcrtajte još jednu razliku u ugovoru. Kamata za prvo polugodište može biti poznata već prvoga dana, ali tek iz odredbe o dospijeću saznajete kad iznos mora biti na računu. Ako su dužnice 50 eura rezervirale u siječnju, to može biti plan štednje za kasniji datum, a da banci u siječnju ne duguju nikakvu dodatnu uplatu.
+
 **Zašto je to važno u krizi?** Ako istodobno padne prodaja knjiga, direktorica s nepromijenjenom kamatom može imati više teškoća s otplatom od tiskare kojoj je kamata porasla. [U 8. poglavlju](08.qmd#tema-8-1) vidjeli ste kako se kašnjenje dužnika odražava na banku. Produljenje roka može smanjiti današnju uplatu, ali i povećati ukupnu kamatu. Usporedite otplatne planove prije nego što zaključite koliko je dužnica uštedjela.
+
+::: {.callout-note collapse="true" title="Korak dalje · Dulji rok, manja godišnja uplata"}
+Odvojite ovaj primjer od dvaju ugovora sa slike. Neka se 10.000 eura glavnice vraća u jednakim godišnjim dijelovima. Svake se godine na početni ostatak duga računa 4 % kamate. Prva uplata slijedi za godinu dana.
+
+| Rok | Dio glavnice svake godine (€) | Kamata redom po godinama (€) | Prva uplata (€) | Sve kamate (€) |
+|:--|--:|:--|--:|--:|
+| Dvije godine | 5.000 | 400, 200 | 5.400 | 600 |
+| Četiri godine | 2.500 | 400, 300, 200, 100 | 2.900 | 1.000 |
+
+Prve godine kamata je u oba plana 400 eura. Što se mijenja od druge godine? U kraćem planu tada ostaje 5.000 eura neotplaćene glavnice, u duljem 7.500. Tiskara s duljim rokom mora za prvu uplatu prikupiti 2.500 eura manje, a zbroj svih kamata veći je za 400 eura. Za usporedbu vrijednosti tih različito raspoređenih uplata svedite ih na isti datum postupkom [iz 8. poglavlja](08.qmd#tema-8-3).
+:::
+
+**Od jednog ugovora do cijena u gradu.** Između odluke o ključnim kamatnim stopama i promjene inflacije stoji niz odluka građana, banaka i poduzeća. Njihovu vezu nazivamo **prijenosom monetarne politike**. Najlakše ćete ga prepoznati u ponudi koju nitko nije prihvatio. Zamislite obitelj koja odluči pričekati s kupnjom prvog stana jer joj je izračun mjesečne otplate previsok. Nema novog ugovora kojem biste mogli izmjeriti kamatu. U knjigama građevinskog poduzeća ipak nedostaje jedna narudžba.
+
+Ako odustane više obitelji, investitor može odgoditi gradnju iduće zgrade. Stolari primaju manje narudžbi za prozore, a tiskara gubi posao tiskanja prodajnih kataloga. Ako zbog slabije potražnje padnu i cijene stanova, dotadašnji zalog sada vrijedi manje. Za jednaki iznos kredita banka može zatražiti više vlastitih sredstava. Time se smanjuje broj kupaca koji mogu zaključiti posao iako bi mjesečnu uplatu mogli podnijeti.
+
+Pratite koliko je vremena prošlo između tih odluka. Ponuda kredita može se promijeniti dok su stolari još mjesecima zauzeti starim narudžbama. Cijene drva mogu se utvrđivati tek na sljedećim pregovorima s dobavljačima. Usporedba inflacije u mjesecu prije odluke s inflacijom mjesec dana poslije lako propušta veći dio učinka. Usto se središnja banka možda odlučila na višu stopu upravo zato što je već očekivala snažnije poskupljenje. Za ocjenu učinka treba procijeniti što bi se s cijenama dogodilo da stope nisu porasle.
 
 ## Što središnja banka još može učiniti? {#tema-15-2}
 
@@ -39,6 +93,20 @@ Druga je mogućnost sniziti stopu na depozit banaka ispod nule. Tada držanje di
 **Riješeni primjer.** Obveznica za godinu dana isplaćuje samo 1.050 eura. Po cijeni od 1.000 eura prinos je 5 %. Ako porast potražnje cijenu podigne na 1.020 eura, novi kupac do dospijeća zaradi 30 eura na uloženih 1.020, oko 2,94 %. Izdavatelj i dalje duguje 1.050 eura. Kad se prinosi na tržištu smanje, ulagači mogu potražiti druge obveznice, a poduzeća pokušati izdati novi dug uz nižu kamatu.
 
 ESB je 22. siječnja 2015. najavio proširenje programa kupnje vrijednosnih papira na obveznice javnog sektora na sekundarnom tržištu. Pri takvoj kupnji od ulagačice preko njezine banke ulagačica zamijeni obveznicu depozitom, banka dobije pričuve, a središnja banka obveznicu. Kupnje većeg opsega zovu se **kvantitativno popuštanje**. Novac za obveznicu u tom poslu prima dotadašnja vlasnica. Država je novac od izdavanja primila ranije. [ESB, odluka od 22. siječnja 2015.](https://www.ecb.europa.eu/press/pr/date/2015/html/pr150122_1.en.html)
+
+**Pročitajte staru najavu broj po broj.** U objavi iz siječnja 2015. Upravno vijeće upozoravalo je na opasnost od predugog razdoblja vrlo niske inflacije. Za prošireni skup programa najavljene su zajedničke kupnje od 60 milijardi eura mjesečno. Uz tadašnju naznaku trajanja barem do rujna 2016. u istom je odlomku navedeno kakav bi se pomak u kretanju inflacije trebao vidjeti. Ako podcrtate samo iznos i datum, propustit ćete podatak koji je ulagačima pomagao procijeniti koliko bi kupnje mogle potrajati. Mjesečni iznos govori o tempu kupnje, a za vrijednost cijelog portfelja na određeni dan trebate i podatak o tome što je u međuvremenu dospjelo ili prodano.
+
+**Dva prodavatelja istog papira.** Vratite se obveznici iz računa i pretpostavite da je ulagačica proda središnjoj banci za 1.020 eura. Promotrite promjenu u tri bilance pri toj tržišnoj cijeni. Zanemarimo naknade.
+
+| Čija bilanca? | Promjena imovine (€) | Promjena obveza (€) |
+|:--|:--|:--|
+| Ulagačica | Obveznica −1.020, depozit +1.020 | Bez promjene |
+| Poslovna banka | Pričuve +1.020 | Depozit ulagačice +1.020 |
+| Središnja banka | Obveznica +1.020 | Pričuve poslovne banke +1.020 |
+
+Zamislite zatim da je obveznica prije kupnje pripadala poslovnoj banci. Prvi redak izostavite. U drugom retku banka među svojom imovinom zamjenjuje obveznicu pričuvama, dok joj se depoziti klijenata ne mijenjaju. Treći je redak isti. Iz podatka da su pričuve narasle za 1.020 eura još ne možete zaključiti koliko su novi depoziti građana i poduzeća porasli na dan kupnje.
+
+Što ulagačica u prvom slučaju može učiniti s depozitom? Ako kupi već izdanu obveznicu drugog poduzeća, depozit će prijeći prodavatelju, a potražnja za tim papirom može mu podići cijenu. Ako istim iznosom otplati dio glavnice kredita svojoj banci, pripadajući depozit nestaje kao u [14. poglavlju](14.qmd#tema-14-2). Ako naruči radove u poslovnom prostoru, posao dobiva izvođač. Tek u tom trećem slučaju možete izravno pokazati novu narudžbu dobara i usluga.
 
 ::: {.callout-note title="Iz sudske prakse · Tko prvi kupuje obveznicu?"}
 Članak 123. stavak 1. UFEU-a zabranjuje ESB-u i nacionalnim središnjim bankama izravnu kupnju dužničkih instrumenata od javnih tijela navedenih u toj odredbi. U predmetu *Weiss i dr.* postavilo se pitanje bi li prvi kupac mogao biti tek posrednik koji već pri izdavanju zna da će papir odmah preprodati Eurosustavu.
@@ -67,9 +135,57 @@ Nominalnu stopu označili smo s $i$, inflaciju s $\pi$, a ostvarenu realnu stopu
 ```
 :::
 
+**Kome je inflacija bila iznenađenje?** Neka su i dužnik i vjerovnica pri potpisu očekivali rast cijena od 3 %. Ugovorenih 8 % tada je obećavalo oko 4,85 % realnog prinosa ako se očekivanje ostvari. Zamislite da zbog iznenadnog poskupljenja košarica na kraju zapravo stoji 110 eura. Vjerovnica će s uredno isplaćenih 1.080 eura kupiti 9,82 košarice. U odnosu na početnih deset izgubila je približno 1,82 % kupovne moći.
+
+Gledano u košaricama i dužnik je za otplatu dao manje nego što je očekivao. To još ne govori koliko mu je bilo lako podmiriti račun. Ako mu je prihod ostao jednak u eurima, a stanarina i hrana poskupjele, mogao je imati manje novca za uplatu nego što je planirao. Odvojite promjenu realne vrijednosti duga od promjene sposobnosti otplate. Za prvo je dovoljan odgovarajući indeks, a za drugo tražite prihode, ostale izdatke i datume dospijeća.
+
+**Što ako obje strane unaprijed znaju za poskupljenje?** Za očekivanih 3 % inflacije i željeni realni prinos od 5 % treba spojiti dva faktora rasta. Umnožak 1,03 i 1,05 iznosi 1,0815. Na 1.000 eura to daje isplatu od 1.081,50 eura, odnosno nominalnu stopu od 8,15 %. Dodatnih 1,50 eura u odnosu na jednostavno zbrajanje stopa potrebno je da i sama zarada zadrži željenu kupovnu moć. Ta veza između nominalne stope, realne stope i očekivane inflacije poznata je kao **Fisherova jednadžba**.
+
 **Što piše u ugovoru?** Dva poduzeća ugovorila su naknadu od 1.000 eura. U prvom ugovoru iznos je fiksan. U drugome se iznos množi omjerom završne i početne vrijednosti ugovorenog indeksa cijena. Ako indeks poraste sa 100 na 104, prvi vjerovnik prima 1.000 eura, odnosno 961,54 eura početne kupovne moći. Drugi prima 1.040 eura i zadržava početnu kupovnu moć mjerenu tim indeksom.
 
 Prema članku 21. Zakona o obveznim odnosima dužnik duguje ugovoreni broj novčanih jedinica osim kad zakon određuje drukčije. To je **monetarni nominalizam**. Članak 23. dopušta vezanje iznosa obveze u domaćem novcu uz propisno utvrđen indeks cijena. Pronađite u ugovoru naziv indeksa, izdavača i oba razdoblja. Ako je dužnik zakasnio s ispunjenjem novčane obveze, članak 29. stavak 1. otvara zasebno pitanje zateznih kamata. Za valutnu klauzulu trebali biste pročitati ugovoreno pravilo preračunavanja i tečaj, kao [u 18. poglavlju](18.qmd#tema-18-1). [Zakon o obveznim odnosima, NN 35/2005](https://narodne-novine.nn.hr/clanci/sluzbeni/2005_03_35_707.html) · [Pročišćeni tekst s izmjenama](https://www.zakon.hr/z/75/zakon-o-obveznim-odnosima)
+
+**Zašto tiskara i dalje može biti na gubitku?** Prema pravilu o usklađivanju iz našeg primjera naplatila je 1.040 eura. Opći je indeks porastao 4 %, ali je papir koji kupuje poskupio 12 %. Ako je prije za 1.000 eura mogla kupiti sto paketa papira po deset eura, sada po cijeni od 11,20 eura može kupiti samo 92 cijela paketa i ostaje joj 9,60 eura. Za istih sto paketa nedostaje joj 80 eura. I savršeno proveden obračun prema dogovorenom indeksu tako može ostaviti znatan dio poslovnog rizika na prodavatelju.
+
+U bilješci razdvojite tri datuma. Na datum očitanja podatka utvrđujete koji indeks ulazi u račun. Na datum dospijeća provjeravate koliko treba platiti. Iz stvarnog datuma plaćanja tek ćete ustanoviti postoji li razmak koji treba istražiti zbog mogućeg zakašnjenja. Takav raspored pomaže i kad je dužnik grad koji naručuje most. U idućem poglavlju trebat će razlikovati kada je rad izveden, kada je plaćen i kada će građani platiti porez iz kojeg se vraća zajam.
+
+## Provjera znanja {#provjera-15 .unnumbered}
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Ekonomist prati prijenos tržišne kamate. Pravnica stavlja pokraj kalendara ugovor i nalazi dan kad novi podatak ulazi u obračun. Jedan dan može vrijediti cijelo polugodište.
+:::
+
+**Ključni pojmovi i račun.** Fiksna i promjenjiva stopa, nominalizam i realni prinos. Realni faktor dobiva se dijeljenjem faktora nominalne isplate faktorom rasta cijena.
+
+::: {.callout-warning title="Česta pogreška"}
+Za dug s fiksnom stopom povećavate iznos kamate čim se promijeni tržišni pokazatelj. Potražite ugovorenu poveznicu.
+:::
+
+**Provjerite razumijevanje.** Može li vjerovnik primiti sve što piše u ugovoru i svejedno kupiti manje?
+
+**A · Polazište.** Kolika je isplata na 1.000 eura uz godišnju kamatu od 8 % nakon godine dana?
+
+**B · Promjena uvjeta.** Cijene porastu 3 %. Kolika je realna stopa?
+
+**C · Primjena.** Uz iste cijene odredite nominalnu stopu potrebnu za točno 5 % realno.
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Može ako je rast cijena veći od ugovorene nominalne stope i nema dodatne zaštite.
+
+**A.** Vraća se 1.080 eura.
+
+**B.** Isplata vrijedi 1.048,54 početnih eura, pa je realna stopa približno 4,85 %.
+:::
+
+**Ispitno pitanje.** Bi li ista promjena pokazatelja 1. i 2. siječnja dala isti godišnji trošak?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Ako se pokazatelj čita 1. siječnja i 1. srpnja, promjena vidljiva na prvom očitanju vrijedi oba polugodišta. Promjena dan poslije ulazi tek u srpnju ako potraje. Na 10.000 eura i jedan bod razlike to je 50 eura.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Vlasnice tiskare, od banke zatražite vrijednost pokazatelja na ugovoreni dan i pravilo koje vrijedi kad se toga dana vrijednost ne objavljuje. Provjerite i je li se promijenila marža.
+:::
 
 ## Bilješka za spis {.unnumbered}
 

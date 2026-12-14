@@ -1,0 +1,385 @@
+# Predmetno kazalo {#kazalo}
+
+Brojevi označuju poglavlje i odsjek. Uz isti pojam mogu stajati različita pitanja, primjerice tko snosi teret poreza i kako porez mijenja javne prihode. Sudske predmete tražite prema nazivu, a odluke Ustavnog suda pod slovom U. Za kratka objašnjenja otvorite [rječnik](C.qmd#rjecnik), a za odredbe i presude [popis pravnih izvora](D.qmd#pravni-izvori).
+
+## A – C {#kazalo-a-c .unnumbered}
+
+**Agencija za zaštitu tržišnog natjecanja (AZTN)** — [3.2 · koncentracija trgovaca](../poglavlja/03.qmd#tema-3-2), [6.5 · istraživanje sporazuma](../poglavlja/06.qmd#tema-6-5)\
+**Agregatna potražnja** — [13.2 · otkazivanje narudžbi](../poglavlja/13.qmd#tema-13-2), [15.1 · učinak kamatnih stopa](../poglavlja/15.qmd#tema-15-1)\
+*Ahlström i dr.* (Wood Pulp, C-89/85) — [6.4 · usporedno ponašanje suparnika](../poglavlja/06.qmd#tema-6-4)\
+**Akt o digitalnim tržištima** — [6.7 · nadzor platformi](../poglavlja/06.qmd#tema-6-7)\
+*AKZO* (C-62/86) — [5.3 · troškovi](../poglavlja/05.qmd#tema-5-3), [6.5 · predatorske cijene](../poglavlja/06.qmd#tema-6-5)
+
+*Albany International* (C-67/96) — [12.1 · kolektivno pregovaranje](../poglavlja/12.qmd#tema-12-1), [13.1 · usklađivanje plaća](../poglavlja/13.qmd#tema-13-1)\
+*Altmark Trans* (C-280/00) — [5.4 · naknada za javnu uslugu](../poglavlja/05.qmd#tema-5-4), [6.6 · državne potpore](../poglavlja/06.qmd#tema-6-6)\
+**Analiza troškova i koristi** — [1.2 · procjena mjere](../poglavlja/01.qmd#tema-1-2), [7.1 · trošak za susjede](../poglavlja/07.qmd#tema-7-1)\
+**Anketna nezaposlenost** — [12.2 · registri i anketa](../poglavlja/12.qmd#tema-12-2), [21.3 · radna snaga mladih](../poglavlja/21.qmd#tema-21-3)\
+**Apple i Meta, odluke Europske komisije** — [6.7 · digitalne platforme](../poglavlja/06.qmd#tema-6-7)
+
+**Apsolutna prednost** — [19.1 · zasloni i pisači](../poglavlja/19.qmd#tema-19-1)\
+**Arbitraža na financijskom tržištu** — [18.2 · ulaganja u dvjema valutama](../poglavlja/18.qmd#tema-18-2)\
+**AS–AD** — [13.2 · poremećaji ponude i potražnje](../poglavlja/13.qmd#tema-13-2)\
+**Asimetrični šok** — [20.1 · prilagodba u zajedničkoj valuti](../poglavlja/20.qmd#tema-20-1)\
+**Automatski stabilizatori** — [16.1 · porezi i rashodi u recesiji](../poglavlja/16.qmd#tema-16-1)
+
+**Autonomni izdaci** — [10.2 · krugovi izdataka](../poglavlja/10.qmd#tema-10-2)\
+**AZTN, kućne telefonske centrale** — [6.5 · dokazi o sporazumu](../poglavlja/06.qmd#tema-6-5)\
+**Bankovne panike** — [8.1 · prekid financiranja](../poglavlja/08.qmd#tema-8-1), [13.2 · SAD 1930. i 1931.](../poglavlja/13.qmd#tema-13-2), [15.1 · hitna likvidnost](../poglavlja/15.qmd#tema-15-1)\
+**BDP po stanovniku** — [9.3 · granice pokazatelja](../poglavlja/09.qmd#tema-9-3), [21.1 · razine i stope rasta](../poglavlja/21.qmd#tema-21-1)\
+**Bertrandov model** — [6.4 · izbor cijena](../poglavlja/06.qmd#tema-6-4)
+
+**Bilanca banke** — [14.2 · kredit, depozit i pričuve](../poglavlja/14.qmd#tema-14-2), [15.2 · kupnja papira](../poglavlja/15.qmd#tema-15-2)\
+**Bruto domaći proizvod (BDP)** — [9.1 · tri pristupa mjerenju](../poglavlja/09.qmd#tema-9-1), [10.1 · rashodne sastavnice](../poglavlja/10.qmd#tema-10-1), [21.1 · usporedba zemalja](../poglavlja/21.qmd#tema-21-1)\
+**Bruto investicije** — [10.1 · dogradnja škole](../poglavlja/10.qmd#tema-10-1), [16.1 · javni radovi](../poglavlja/16.qmd#tema-16-1)\
+**Carina** — [19.2 · razvrstavanje zaslona](../poglavlja/19.qmd#tema-19-2)\
+**Carinska vrijednost** — [19.2 · prijava uvoza](../poglavlja/19.qmd#tema-19-2)
+
+**Celofanska zabluda** — [3.2 · početna cijena u testu](../poglavlja/03.qmd#tema-3-2)\
+**Ceteris paribus** — [1.3 · pretpostavke modela](../poglavlja/01.qmd#tema-1-3), [2.1 · krivulja potražnje](../poglavlja/02.qmd#tema-2-1)\
+**Cijene stanova** — [8.1 · hipotekarna kriza](../poglavlja/08.qmd#tema-8-1), [15.1 · vrijednost zaloga](../poglavlja/15.qmd#tema-15-1), [21.4 · dostupnost stanovanja](../poglavlja/21.qmd#tema-21-4)\
+**Ciklička nezaposlenost** — [12.2 · razlozi gubitka posla](../poglavlja/12.qmd#tema-12-2), [13.2 · pad narudžbi](../poglavlja/13.qmd#tema-13-2)\
+**Cjenovna diskriminacija** — [6.2 · različite cijene](../poglavlja/06.qmd#tema-6-2)
+
+**Cjenovna elastičnost ponude** — [3.1 · rok prilagodbe](../poglavlja/03.qmd#tema-3-1)\
+**Cjenovna elastičnost potražnje** — [3.1 · kruh i prihod](../poglavlja/03.qmd#tema-3-1)\
+**Coaseov teorem** — [7.1 · ugradnja filtra](../poglavlja/07.qmd#tema-7-1)\
+**Cournotov model** — [6.4 · izbor količina](../poglavlja/06.qmd#tema-6-4)
+
+## Č – E {#kazalo-c-e .unnumbered}
+
+**Četiri slobode** — [20.3 · tržište Unije](../poglavlja/20.qmd#tema-20-3)\
+*ČEZ* (C-115/08) — [7.1 · dopuštenje preko granice](../poglavlja/07.qmd#tema-7-1)\
+*Danska protiv Parlamenta i Vijeća* (C-19/23) — [2.2 · minimalne plaće](../poglavlja/02.qmd#tema-2-2)\
+**Deflacija** — [13.1 · cijena košarice](../poglavlja/13.qmd#tema-13-1)\
+**Deflator BDP-a** — [9.1 · sir i bicikli](../poglavlja/09.qmd#tema-9-1), [9.2 · usporedba indeksa](../poglavlja/09.qmd#tema-9-2)
+
+**Depozit** — [14.1 · sredstva na računu](../poglavlja/14.qmd#tema-14-1), [14.2 · knjiženje kredita](../poglavlja/14.qmd#tema-14-2)\
+**Devizna intervencija** — [18.3 · kupnja i prodaja deviza](../poglavlja/18.qmd#tema-18-3), [20.2 · prijenos devizne imovine](../poglavlja/20.qmd#tema-20-2)\
+**Dezinflacija** — [13.1 · rast i razina cijena](../poglavlja/13.qmd#tema-13-1)\
+*Dietrich i Häring* (C-422/19 i C-423/19) — [14.1 · plaćanje pristojbe gotovinom](../poglavlja/14.qmd#tema-14-1)\
+**Dionica** — [8.2 · prava dioničarke](../poglavlja/08.qmd#tema-8-2)
+
+**Diskontiranje** — [8.3 · cijena obveznice](../poglavlja/08.qmd#tema-8-3), [15.1 · usporedba otplata](../poglavlja/15.qmd#tema-15-1)\
+**Diversifikacija** — [8.2 · krediti u istom gradu](../poglavlja/08.qmd#tema-8-2)\
+**Dobit, računovodstvena i ekonomska** — [3.1 · dobit i prihod](../poglavlja/03.qmd#tema-3-1), [5.3 · uključivanje vlastitih sredstava](../poglavlja/05.qmd#tema-5-3)\
+**Dodana vrijednost** — [9.1 · proizvodni pristup](../poglavlja/09.qmd#tema-9-1)\
+**Dohodovna elastičnost potražnje** — [3.1 · dohodak i kupnja](../poglavlja/03.qmd#tema-3-1)
+
+**Dominantna strategija** — [6.4 · izbor poteza](../poglavlja/06.qmd#tema-6-4)\
+**Donja granica cijene** — [2.2 · minimalna plaća](../poglavlja/02.qmd#tema-2-2), [12.1 · monopson](../poglavlja/12.qmd#tema-12-1)\
+**Doprinos rastu BDP-a** — [21.1 · udio i stopa rasta](../poglavlja/21.qmd#tema-21-1)\
+**Državna potpora** — [5.4 · naknada za javnu uslugu](../poglavlja/05.qmd#tema-5-4), [6.6 · potpora poduzeću](../poglavlja/06.qmd#tema-6-6)\
+**Dug, vanjski i javni** — [1.3 · razlika prema vjerovniku](../poglavlja/01.qmd#tema-1-3), [21.4 · tko drži dug](../poglavlja/21.qmd#tema-21-4)
+
+**Dugoročne kamatne stope** — [15.2 · očekivanja](../poglavlja/15.qmd#tema-15-2), [20.2 · uvjeti za euro](../poglavlja/20.qmd#tema-20-2)\
+**Dugoročno zaduživanje grada** — [16.2 · proračunski učinak](../poglavlja/16.qmd#tema-16-2), [17.1 · odluka i suglasnost](../poglavlja/17.qmd#tema-17-1)\
+**Dvodijelna tarifa** — [5.4 · račun za vodu](../poglavlja/05.qmd#tema-5-4)\
+**Dvostruko računanje** — [9.1 · međupotrošnja](../poglavlja/09.qmd#tema-9-1), [10.1 · investicije i zalihe](../poglavlja/10.qmd#tema-10-1), [17.2 · konsolidacija](../poglavlja/17.qmd#tema-17-2)\
+**Ekonometrija** — [1.3 · provjera tvrdnji](../poglavlja/01.qmd#tema-1-3)
+
+**Ekonomija** — [1.1 · izbor grada](../poglavlja/01.qmd#tema-1-1)\
+**Ekonomija opsega** — [5.2 · zajednička proizvodnja](../poglavlja/05.qmd#tema-5-2)\
+**Ekonomija razmjera** — [5.2 · trošak po jedinici](../poglavlja/05.qmd#tema-5-2), [5.4 · jedna mreža](../poglavlja/05.qmd#tema-5-4)\
+**Ekonomska analiza prava** — [1.2 · učinak pravila](../poglavlja/01.qmd#tema-1-2), [7.1 · pravo i pregovori](../poglavlja/07.qmd#tema-7-1)\
+**Ekonomska dobit** — [5.3 · ured u vlastitom prostoru](../poglavlja/05.qmd#tema-5-3), [6.1 · ulazak na tržište](../poglavlja/06.qmd#tema-6-1)
+
+**Eksplicitni i implicitni troškovi** — [5.3 · rad i prostor vlasnika](../poglavlja/05.qmd#tema-5-3)\
+**Eksternalija** — [7.1 · tvornica i stanarke](../poglavlja/07.qmd#tema-7-1)\
+**ERM II** — [20.2 · tečajni kriterij](../poglavlja/20.qmd#tema-20-2)\
+**Euro u Hrvatskoj** — [20.2 · odluka i konverzija](../poglavlja/20.qmd#tema-20-2), [21.2 · procjena poskupljenja](../poglavlja/21.qmd#tema-21-2)\
+**Europska komisija** — [3.2 · obavijest o utvrđivanju tržišta](../poglavlja/03.qmd#tema-3-2), [6.6 · ocjena potpore](../poglavlja/06.qmd#tema-6-6), [17.2 · proračunski nadzor](../poglavlja/17.qmd#tema-17-2)
+
+**Europska središnja banka (ESB)** — [11.2 · odluka o kamatama](../poglavlja/11.qmd#tema-11-2), [14.1 · izdavanje novčanica](../poglavlja/14.qmd#tema-14-1), [15.1 · Upravno vijeće](../poglavlja/15.qmd#tema-15-1), [15.2 · kupnje obveznica](../poglavlja/15.qmd#tema-15-2)\
+**Europski fondovi** — [17.1 · financiranje projekta](../poglavlja/17.qmd#tema-17-1), [21.4 · provedba i isplate](../poglavlja/21.qmd#tema-21-4)\
+**Eurostat** — [9.3 · kupovna moć](../poglavlja/09.qmd#tema-9-3), [12.2 · tržište rada](../poglavlja/12.qmd#tema-12-2), [21.1 · međunarodne usporedbe](../poglavlja/21.qmd#tema-21-1)\
+**Eurosustav** — [15.1 · zajednička politika](../poglavlja/15.qmd#tema-15-1), [20.2 · uvođenje eura](../poglavlja/20.qmd#tema-20-2)
+
+## F – I {#kazalo-f-i .unnumbered}
+
+**Fiksna kamatna stopa** — [15.1 · otplatni plan](../poglavlja/15.qmd#tema-15-1)\
+**Fiksni trošak** — [5.3 · ugovor i trajanje troška](../poglavlja/05.qmd#tema-5-3)\
+**Financijska kriza 2007.–2009.** — [8.1 · naplata kredita](../poglavlja/08.qmd#tema-8-1), [8.2 · tranše](../poglavlja/08.qmd#tema-8-2), [13.2 · prijenos na proizvodnju](../poglavlja/13.qmd#tema-13-2)\
+**Fisherova jednadžba** — [15.3 · očekivani i ostvareni prinos](../poglavlja/15.qmd#tema-15-3)\
+**Fiskalna politika** — [10.2 · učinak narudžbe](../poglavlja/10.qmd#tema-10-2), [11.2 · istiskivanje](../poglavlja/11.qmd#tema-11-2), [16.1 · porezi i rashodi](../poglavlja/16.qmd#tema-16-1), [17.2 · europska pravila](../poglavlja/17.qmd#tema-17-2)
+
+**Frikcijska nezaposlenost** — [12.2 · potraga za poslom](../poglavlja/12.qmd#tema-12-2)\
+*Gebhard* (C-55/94) — [20.3 · pravo poslovnog nastana](../poglavlja/20.qmd#tema-20-3)\
+*Geltl protiv Daimlera* (C-19/11) — [8.4 · međukoraci prije objave](../poglavlja/08.qmd#tema-8-4)\
+**Godišnja stopa inflacije** — [9.2 · izbor razdoblja](../poglavlja/09.qmd#tema-9-2), [13.1 · usporedba dvaju prosinaca](../poglavlja/13.qmd#tema-13-1)\
+**Gornja granica cijene** — [2.2 · najamnina](../poglavlja/02.qmd#tema-2-2)
+
+**Granica proizvodnih mogućnosti** — [1.1 · izbor dviju namjena](../poglavlja/01.qmd#tema-1-1)\
+**Granična korisnost** — [4.1 · još jedna knjiga](../poglavlja/04.qmd#tema-4-1)\
+**Granična porezna stopa** — [16.1 · porezni račun](../poglavlja/16.qmd#tema-16-1)\
+**Granična sklonost potrošnji** — [10.2 · trošenje dodatnog eura](../poglavlja/10.qmd#tema-10-2)\
+**Granična stopa supstitucije** — [4.1 · nagib krivulje indiferencije](../poglavlja/04.qmd#tema-4-1)
+
+**Granični društveni trošak** — [7.1 · posljednji sat proizvodnje](../poglavlja/07.qmd#tema-7-1)\
+**Granični prihod** — [6.1 · konkurencija](../poglavlja/06.qmd#tema-6-1), [6.2 · monopol](../poglavlja/06.qmd#tema-6-2)\
+**Granični proizvod rada** — [5.1 · još jedan radnik](../poglavlja/05.qmd#tema-5-1), [12.1 · potražnja za radom](../poglavlja/12.qmd#tema-12-1)\
+**Granični trošak** — [5.3 · izračun troška](../poglavlja/05.qmd#tema-5-3), [6.1 · ponuda](../poglavlja/06.qmd#tema-6-1), [6.2 · količina monopolista](../poglavlja/06.qmd#tema-6-2)\
+*Gut Springenheide* (C-210/96) — [4.1 · prosječni potrošač](../poglavlja/04.qmd#tema-4-1)
+
+**Harmonizirani indeks potrošačkih cijena (HIPC)** — [9.2 · izbor indeksa](../poglavlja/09.qmd#tema-9-2), [20.2 · stabilnost cijena](../poglavlja/20.qmd#tema-20-2), [21.2 · učinak promjene valute](../poglavlja/21.qmd#tema-21-2)\
+**HIPC** — [9.2 · usporedivost indeksa](../poglavlja/09.qmd#tema-9-2), [20.2 · konvergencija](../poglavlja/20.qmd#tema-20-2), [21.2 · učinak konverzije](../poglavlja/21.qmd#tema-21-2)\
+**Hipotekarni krediti** — [8.1 · pad cijena kuća](../poglavlja/08.qmd#tema-8-1), [8.2 · prijenos rizika](../poglavlja/08.qmd#tema-8-2), [15.1 · vrijednost zaloga](../poglavlja/15.qmd#tema-15-1)\
+**Hrvatska narodna banka (HNB)** — [15.1 · uloga u Eurosustavu](../poglavlja/15.qmd#tema-15-1), [18.3 · aukcija deviza](../poglavlja/18.qmd#tema-18-3), [20.2 · prelazak na euro](../poglavlja/20.qmd#tema-20-2)\
+*Humbel* (263/86) — [10.1 · školarina i netržišna usluga](../poglavlja/10.qmd#tema-10-1)
+
+**Indeks potrošačkih cijena (IPC)** — [9.2 · od računa do indeksa](../poglavlja/09.qmd#tema-9-2), [13.1 · obračun plaće](../poglavlja/13.qmd#tema-13-1), [15.3 · ugovorena naknada](../poglavlja/15.qmd#tema-15-3)\
+**Indeksacija** — [9.2 · zakupnina i mirovine](../poglavlja/09.qmd#tema-9-2), [13.1 · obračunska razdoblja](../poglavlja/13.qmd#tema-13-1), [15.3 · ugovorna klauzula](../poglavlja/15.qmd#tema-15-3)\
+**Indeksna klauzula** — [9.2 · zakupnina](../poglavlja/09.qmd#tema-9-2), [13.1 · plaća](../poglavlja/13.qmd#tema-13-1), [15.3 · naknada](../poglavlja/15.qmd#tema-15-3)\
+**Inflacija** — [9.2 · mjerenje](../poglavlja/09.qmd#tema-9-2), [13.1 · očekivanja i plaće](../poglavlja/13.qmd#tema-13-1), [21.2 · promjena valute](../poglavlja/21.qmd#tema-21-2)\
+**Inflacija i nezaposlenost** — [12.1 · ravnoteža na tržištu rada](../poglavlja/12.qmd#tema-12-1), [13.1 · Phillipsova krivulja](../poglavlja/13.qmd#tema-13-1)
+
+**Informacijska asimetrija** — [7.3 · kvaliteta vozila](../poglavlja/07.qmd#tema-7-3), [8.2 · provjera kredita](../poglavlja/08.qmd#tema-8-2), [8.4 · trgovanje dionicama](../poglavlja/08.qmd#tema-8-4)\
+**IS–LM** — [11.2 · odluka o ulaganju](../poglavlja/11.qmd#tema-11-2), [18.3 · otvoreno gospodarstvo](../poglavlja/18.qmd#tema-18-3)\
+**Iskaz BDP-a prema rashodima** — [9.1 · pristupi mjerenju](../poglavlja/09.qmd#tema-9-1), [10.1 · uvoz i ulaganje](../poglavlja/10.qmd#tema-10-1)\
+**Istiskivanje privatnih izdataka** — [11.2 · kamata i ulaganje](../poglavlja/11.qmd#tema-11-2), [13.2 · slobodni kapaciteti](../poglavlja/13.qmd#tema-13-2)\
+**Izokvanta** — [5.2 · rad i kapital](../poglavlja/05.qmd#tema-5-2)
+
+**Izokvanta i izotroškovni pravac** — [5.2 · najjeftinija kombinacija čimbenika](../poglavlja/05.qmd#tema-5-2)\
+**Izvedeni financijski instrumenti** — [8.2 · ugovori](../poglavlja/08.qmd#tema-8-2), [18.1 · tečajna zaštita](../poglavlja/18.qmd#tema-18-1)
+
+## J – L {#kazalo-j-l .unnumbered}
+
+**J-krivulja** — [18.1 · promjena trgovinske bilance](../poglavlja/18.qmd#tema-18-1)\
+**Jamstva i gradske obveze** — [17.1 · godišnje opterećenje](../poglavlja/17.qmd#tema-17-1)\
+**Javna rasvjeta** — [7.2 · okomito zbrajanje koristi](../poglavlja/07.qmd#tema-7-2)\
+**Javni dug** — [16.2 · godišnja promjena](../poglavlja/16.qmd#tema-16-2), [17.2 · dug opće države](../poglavlja/17.qmd#tema-17-2), [21.4 · Hrvatska](../poglavlja/21.qmd#tema-21-4)\
+**Javno dobro** — [7.2 · rasvjeta na trgu](../poglavlja/07.qmd#tema-7-2)
+
+**Kamatni paritet** — [18.2 · usporedba uloga](../poglavlja/18.qmd#tema-18-2), [18.3 · fiksni tečaj](../poglavlja/18.qmd#tema-18-3)\
+*Kamino International Logistics* (C-376/07) — [19.2 · tarifno razvrstavanje zaslona](../poglavlja/19.qmd#tema-19-2)\
+**Kapital banke** — [14.2 · gubitak na kreditu](../poglavlja/14.qmd#tema-14-2), [15.1 · likvidnosna pomoć](../poglavlja/15.qmd#tema-15-1)\
+**Kartel** — [6.4 · dogovor suparnika](../poglavlja/06.qmd#tema-6-4), [6.5 · nalazi istrage](../poglavlja/06.qmd#tema-6-5)\
+*Kásler i Káslerné Rábai* (C-26/13) — [18.1 · tečajne liste](../poglavlja/18.qmd#tema-18-1)
+
+**Kolektivni ugovor** — [12.1 · rok i pregovarački položaj](../poglavlja/12.qmd#tema-12-1), [13.1 · naknadno usklađivanje](../poglavlja/13.qmd#tema-13-1)\
+*Komisija protiv Vijeća* (C-27/04) — [17.2 · postupak zbog prekomjernog deficita](../poglavlja/17.qmd#tema-17-2)\
+**Komparativna prednost** — [19.1 · cijena izražena drugim dobrom](../poglavlja/19.qmd#tema-19-1)\
+**Komplementi** — [2.1 · pomak potražnje](../poglavlja/02.qmd#tema-2-1), [4.1 · izbor košarice](../poglavlja/04.qmd#tema-4-1)\
+**Koncentracije poduzetnika** — [3.2 · određivanje tržišta](../poglavlja/03.qmd#tema-3-2), [6.5 · vrste koncentracija](../poglavlja/06.qmd#tema-6-5)
+
+**Koncesija** — [3.1 · prihod i naknada](../poglavlja/03.qmd#tema-3-1)\
+**Konsolidacija** — [17.2 · dug opće države](../poglavlja/17.qmd#tema-17-2)\
+**Konvergencija** — [20.2 · uvjeti za euro](../poglavlja/20.qmd#tema-20-2), [21.1 · razine dohotka](../poglavlja/21.qmd#tema-21-1)\
+**Kratki i dugi rok** — [3.1 · elastičnost](../poglavlja/03.qmd#tema-3-1), [5.1 · proizvodni čimbenici](../poglavlja/05.qmd#tema-5-1), [6.1 · ulazak i izlazak](../poglavlja/06.qmd#tema-6-1)\
+**Kratkoročna agregatna ponuda** — [13.2 · skuplja ambalaža](../poglavlja/13.qmd#tema-13-2)
+
+**Kritični gubitak** — [3.2 · prag isplativosti](../poglavlja/03.qmd#tema-3-2)\
+**Krivulja indiferencije** — [4.1 · izbor potrošača](../poglavlja/04.qmd#tema-4-1), [4.2 · dostupne košarice](../poglavlja/04.qmd#tema-4-2)\
+**Kupon obveznice** — [8.2 · pravo na isplatu](../poglavlja/08.qmd#tema-8-2), [8.3 · sadašnja vrijednost](../poglavlja/08.qmd#tema-8-3)\
+**Kupovna moć** — [9.3 · usporedba zemalja](../poglavlja/09.qmd#tema-9-3), [13.1 · plaće](../poglavlja/13.qmd#tema-13-1), [15.3 · vrijednost isplate](../poglavlja/15.qmd#tema-15-3), [21.1 · životni standard](../poglavlja/21.qmd#tema-21-1)\
+**Kupovna opcija** — [8.2 · izvedeni instrumenti](../poglavlja/08.qmd#tema-8-2), [18.1 · izbor tečaja](../poglavlja/18.qmd#tema-18-1)
+
+**Kvantitativno popuštanje** — [15.2 · kupnje obveznica](../poglavlja/15.qmd#tema-15-2)\
+**Likvidnosna pomoć** — [14.2 · manjak pričuva](../poglavlja/14.qmd#tema-14-2), [15.1 · uloga središnje banke](../poglavlja/15.qmd#tema-15-1)\
+**Likvidnost** — [8.1 · prodaja papira](../poglavlja/08.qmd#tema-8-1), [11.1 · plaće u petak](../poglavlja/11.qmd#tema-11-1), [14.2 · namira](../poglavlja/14.qmd#tema-14-2)\
+*Lundbeck* (C-591/16 P) — [6.2 · ulazak na tržište](../poglavlja/06.qmd#tema-6-2)
+
+## M – N {#kazalo-m-n .unnumbered}
+
+*Manfredi i dr.* (C-295/04 do C-298/04) — [4.3 · naknada štete](../poglavlja/04.qmd#tema-4-3)\
+**Marža** — [3.2 · izračun kritičnog gubitka](../poglavlja/03.qmd#tema-3-2), [12.1 · određivanje cijena](../poglavlja/12.qmd#tema-12-1)\
+**Minimalna plaća** — [2.2 · donja granica](../poglavlja/02.qmd#tema-2-2), [12.1 · pregovarački položaj](../poglavlja/12.qmd#tema-12-1), [12.2 · naknada za nezaposlene](../poglavlja/12.qmd#tema-12-2)\
+**Mirovine** — [9.2 · izbor indeksa za usklađivanje](../poglavlja/09.qmd#tema-9-2)\
+**Mjerodavno tržište** — [3.2 · pekarnice i trgovine](../poglavlja/03.qmd#tema-3-2), [6.5 · vladajući položaj](../poglavlja/06.qmd#tema-6-5)
+
+**Monetarna politika** — [11.2 · kamatna stopa](../poglavlja/11.qmd#tema-11-2), [15.1 · prijenos](../poglavlja/15.qmd#tema-15-1), [15.2 · kupnje papira](../poglavlja/15.qmd#tema-15-2), [18.3 · tečajni režim](../poglavlja/18.qmd#tema-18-3)\
+**Monetarna trilema** — [18.3 · izbor tečajnog režima](../poglavlja/18.qmd#tema-18-3)\
+**Monetarni agregati** — [14.1 · M1 i M3](../poglavlja/14.qmd#tema-14-1)\
+**Monetarni nominalizam** — [15.3 · nominalni iznos obveze](../poglavlja/15.qmd#tema-15-3)\
+**Monopol** — [6.2 · izbor cijene i količine](../poglavlja/06.qmd#tema-6-2), [5.4 · trošak mreže](../poglavlja/05.qmd#tema-5-4)
+
+**Monopolistička konkurencija** — [6.3 · izbor marke](../poglavlja/06.qmd#tema-6-3)\
+**Monopson** — [6.2 · tržišna moć kupca](../poglavlja/06.qmd#tema-6-2), [12.1 · pogon u malom gradu](../poglavlja/12.qmd#tema-12-1)\
+**Moralni hazard** — [7.3 · ponašanje nakon potpisa](../poglavlja/07.qmd#tema-7-3), [8.2 · provjera dužnika](../poglavlja/08.qmd#tema-8-2)\
+**Most do škole** — [16.1 · porezi ili zajam](../poglavlja/16.qmd#tema-16-1), [16.2 · saldo i dug](../poglavlja/16.qmd#tema-16-2), [16.3 · buduće kućanstvo](../poglavlja/16.qmd#tema-16-3), [17.1 · ovlast za potpis](../poglavlja/17.qmd#tema-17-1)\
+**Mrežni učinak** — [6.7 · digitalne platforme](../poglavlja/06.qmd#tema-6-7)
+
+**Mrtvi teret** — [6.2 · ograničenje količine](../poglavlja/06.qmd#tema-6-2), [19.2 · carina](../poglavlja/19.qmd#tema-19-2)\
+**Multiplikator izdataka** — [10.2 · gradska narudžba](../poglavlja/10.qmd#tema-10-2), [11.2 · reakcija kamate](../poglavlja/11.qmd#tema-11-2)\
+**Najamnina** — [2.1 · tržišna cijena](../poglavlja/02.qmd#tema-2-1), [2.2 · ograničenje i zaštita stanara](../poglavlja/02.qmd#tema-2-2)\
+**Naknada štete** — [4.3 · prekomjerna cijena](../poglavlja/04.qmd#tema-4-3), [7.1 · onečišćenje](../poglavlja/07.qmd#tema-7-1)\
+**Naknada za nezaposlene** — [12.1 · mogućnost izlaska](../poglavlja/12.qmd#tema-12-1), [12.2 · uvjeti i trajanje](../poglavlja/12.qmd#tema-12-2), [16.1 · stabilizacija](../poglavlja/16.qmd#tema-16-1)
+
+**Namira između banaka** — [14.2 · prijenos pričuva](../poglavlja/14.qmd#tema-14-2), [15.1 · cijena novca](../poglavlja/15.qmd#tema-15-1)\
+**Nashova ravnoteža** — [6.4 · usporedba isplata](../poglavlja/06.qmd#tema-6-4)\
+**Nepovoljan izbor** — [7.3 · rabljena vozila](../poglavlja/07.qmd#tema-7-3), [8.1 · rizik naplate](../poglavlja/08.qmd#tema-8-1)\
+**Nepovratni trošak** — [5.3 · nastavak poslovanja](../poglavlja/05.qmd#tema-5-3)\
+**Neto izvoz** — [10.1 · uvezena oprema](../poglavlja/10.qmd#tema-10-1), [18.1 · tečaj i trgovina](../poglavlja/18.qmd#tema-18-1), [21.1 · turizam](../poglavlja/21.qmd#tema-21-1)
+
+**Neto rashodi** — [17.2 · preporučena i ostvarena stopa](../poglavlja/17.qmd#tema-17-2)\
+**Neto sadašnja vrijednost** — [8.3 · ulaganje 9.500 eura](../poglavlja/08.qmd#tema-8-3), [11.2 · odluka o pogonu](../poglavlja/11.qmd#tema-11-2)\
+**Nominalni BDP** — [9.1 · tekuće cijene](../poglavlja/09.qmd#tema-9-1), [21.4 · nazivnik omjera duga](../poglavlja/21.qmd#tema-21-4)\
+**Normativna ekonomija** — [1.3 · ciljevi propisa](../poglavlja/01.qmd#tema-1-3)\
+**Novac** — [14.1 · tri funkcije](../poglavlja/14.qmd#tema-14-1), [15.3 · vrijednost isplate](../poglavlja/15.qmd#tema-15-3)
+
+**Novčani multiplikator** — [14.2 · račun po krugovima](../poglavlja/14.qmd#tema-14-2)\
+**Novčanice** — [14.1 · izdavanje i prihvat gotovine](../poglavlja/14.qmd#tema-14-1)
+
+## O – P {#kazalo-o-p .unnumbered}
+
+**Obrtna sredstva** — [8.1 · obnova zajma](../poglavlja/08.qmd#tema-8-1), [13.2 · nabava u sezoni](../poglavlja/13.qmd#tema-13-2)\
+**Obveznica** — [8.2 · dug izdavatelja](../poglavlja/08.qmd#tema-8-2), [8.3 · prinos](../poglavlja/08.qmd#tema-8-3), [15.2 · kupnja obveznica](../poglavlja/15.qmd#tema-15-2)\
+**Očekivana inflacija** — [13.1 · ugovor o plaći](../poglavlja/13.qmd#tema-13-1), [15.3 · realni prinos](../poglavlja/15.qmd#tema-15-3)\
+**Očekivanja** — [8.3 · cijena dionice](../poglavlja/08.qmd#tema-8-3), [13.1 · plaće](../poglavlja/13.qmd#tema-13-1), [15.2 · najava središnje banke](../poglavlja/15.qmd#tema-15-2), [18.2 · budući tečaj](../poglavlja/18.qmd#tema-18-2)\
+**Odvjetnički ured** — [5.3 · troškovi poslovanja](../poglavlja/05.qmd#tema-5-3), [20.3 · poslovni nastan](../poglavlja/20.qmd#tema-20-3)
+
+**Oligopol** — [6.4 · strateške odluke](../poglavlja/06.qmd#tema-6-4)\
+**Omjer preusmjeravanja** — [3.2 · kupci koji prelaze u drugu pekarnicu](../poglavlja/03.qmd#tema-3-2)\
+**Opća država** — [17.2 · statističke granice](../poglavlja/17.qmd#tema-17-2), [21.4 · hrvatski dug](../poglavlja/21.qmd#tema-21-4)\
+**Oportunitetni trošak** — [1.1 · gradska parcela](../poglavlja/01.qmd#tema-1-1), [5.3 · odvjetnički ured](../poglavlja/05.qmd#tema-5-3), [19.1 · cijena specijalizacije](../poglavlja/19.qmd#tema-19-1)\
+**Optimalno valutno područje** — [20.1 · koristi i troškovi zajedničke valute](../poglavlja/20.qmd#tema-20-1)
+
+**Oskudnost** — [1.1 · namjena zemljišta](../poglavlja/01.qmd#tema-1-1)\
+**Otplata glavnice** — [14.2 · smanjenje depozita](../poglavlja/14.qmd#tema-14-2), [15.1 · plan otplate](../poglavlja/15.qmd#tema-15-1), [16.2 · račun financiranja](../poglavlja/16.qmd#tema-16-2)\
+**Paretova učinkovitost** — [1.1 · raspodjela i učinkovitost](../poglavlja/01.qmd#tema-1-1)\
+**Paretovo poboljšanje** — [1.1 · vrednovanje izbora](../poglavlja/01.qmd#tema-1-1), [7.2 · plaćanje rasvjete](../poglavlja/07.qmd#tema-7-2)\
+**Pekarnice** — [3.1 · osjetljivost kupaca](../poglavlja/03.qmd#tema-3-1), [3.2 · granice tržišta](../poglavlja/03.qmd#tema-3-2)
+
+**Phillipsova krivulja** — [13.1 · dvije godine pregovora](../poglavlja/13.qmd#tema-13-1)\
+**Pigouov porez** — [7.1 · uključivanje vanjske štete](../poglavlja/07.qmd#tema-7-1)\
+**Pokajnički program** — [6.5 · otkrivanje kartela](../poglavlja/06.qmd#tema-6-5)\
+**Ponuda** — [2.1 · ponuda stanova](../poglavlja/02.qmd#tema-2-1), [6.1 · trošak i odluka o proizvodnji](../poglavlja/06.qmd#tema-6-1)\
+**Porezi, izravni i neizravni** — [1.2 · preraspodjela](../poglavlja/01.qmd#tema-1-2), [2.2 · teret na tržištu](../poglavlja/02.qmd#tema-2-2), [16.1 · prosječna i granična stopa](../poglavlja/16.qmd#tema-16-1)
+
+**Porezna incidencija** — [2.2 · teret poreza](../poglavlja/02.qmd#tema-2-2), [3.1 · osjetljivost na cijenu](../poglavlja/03.qmd#tema-3-1)\
+**Poslovni ciklus** — [9.1 · ekspanzija i recesija](../poglavlja/09.qmd#tema-9-1), [21.1 · pad i oporavak](../poglavlja/21.qmd#tema-21-1)\
+**Postotni bod** — [15.1 · promjena kamate](../poglavlja/15.qmd#tema-15-1), [21.1 · doprinos rastu](../poglavlja/21.qmd#tema-21-1)\
+**Potražnja** — [2.1 · tržište stanova](../poglavlja/02.qmd#tema-2-1), [3.1 · promjena količine](../poglavlja/03.qmd#tema-3-1)\
+**Potražnja za novcem** — [11.1 · novac za plaće](../poglavlja/11.qmd#tema-11-1), [14.1 · likvidnost](../poglavlja/14.qmd#tema-14-1)
+
+**Potrošačev probitak** — [4.3 · kupac u knjižari](../poglavlja/04.qmd#tema-4-3), [19.2 · učinak carine](../poglavlja/19.qmd#tema-19-2)\
+**Povjerenje i novac** — [14.1 · fiducijarni novac](../poglavlja/14.qmd#tema-14-1)\
+**Povlaštena informacija** — [8.4 · odlazak direktora](../poglavlja/08.qmd#tema-8-4)\
+**Pozitivna ekonomija** — [1.3 · provjerljiva tvrdnja](../poglavlja/01.qmd#tema-1-3), [2.2 · ponuda stanova](../poglavlja/02.qmd#tema-2-2)\
+**Predatorske cijene** — [5.3 · mjerila troška](../poglavlja/05.qmd#tema-5-3), [6.5 · istiskivanje suparnika](../poglavlja/06.qmd#tema-6-5)
+
+**Prekomjerni deficit** — [17.2 · Komisija i Vijeće](../poglavlja/17.qmd#tema-17-2), [20.2 · ocjena javnih financija](../poglavlja/20.qmd#tema-20-2)\
+**Preprodaja vrijednosnih papira** — [8.1 · primatelj novca](../poglavlja/08.qmd#tema-8-1), [15.2 · kupac na sekundarnom tržištu](../poglavlja/15.qmd#tema-15-2)\
+**Pričuve banaka** — [14.1 · vrste novca](../poglavlja/14.qmd#tema-14-1), [14.2 · dvije banke](../poglavlja/14.qmd#tema-14-2), [15.1 · prekonoćna posudba](../poglavlja/15.qmd#tema-15-1)\
+**Prijenos monetarne politike** — [15.1 · dvije dužnice](../poglavlja/15.qmd#tema-15-1), [11.2 · ulaganje](../poglavlja/11.qmd#tema-11-2)\
+**Primarni saldo** — [16.2 · kamate i proračun](../poglavlja/16.qmd#tema-16-2)
+
+**Primarno tržište** — [8.1 · novo izdanje](../poglavlja/08.qmd#tema-8-1), [16.2 · financiranje manjka](../poglavlja/16.qmd#tema-16-2)\
+*Pringle* (C-370/12) — [16.2 · odgovornost za obveze](../poglavlja/16.qmd#tema-16-2)\
+**Prinosi na opseg** — [5.2 · promjena razmjera proizvodnje](../poglavlja/05.qmd#tema-5-2)\
+**Prirodna stopa nezaposlenosti** — [12.1 · određivanje plaća i cijena](../poglavlja/12.qmd#tema-12-1), [13.1 · inflacija i nezaposlenost](../poglavlja/13.qmd#tema-13-1)\
+**Prirodni monopol** — [5.4 · gradski vodovod](../poglavlja/05.qmd#tema-5-4), [6.2 · moć prodavatelja](../poglavlja/06.qmd#tema-6-2)
+
+**Proizvodna funkcija** — [5.1 · gradilište](../poglavlja/05.qmd#tema-5-1), [5.2 · promjena svih ulaganja](../poglavlja/05.qmd#tema-5-2)\
+**Proizvodni jaz** — [13.2 · slobodni kapaciteti](../poglavlja/13.qmd#tema-13-2), [16.1 · ciklus i proračun](../poglavlja/16.qmd#tema-16-1)\
+**Proizvodni potencijal** — [9.1 · potencijalni BDP](../poglavlja/09.qmd#tema-9-1), [13.2 · procjena proizvodnog jaza](../poglavlja/13.qmd#tema-13-2)\
+**Proizvodnost rada** — [5.1 · prosječni proizvod](../poglavlja/05.qmd#tema-5-1), [13.1 · trošak rada po boci](../poglavlja/13.qmd#tema-13-1), [21.4 · račun po zaposlenome](../poglavlja/21.qmd#tema-21-4)\
+**Proizvođačev probitak** — [4.4 · prodaja knjiga](../poglavlja/04.qmd#tema-4-4), [5.3 · troškovi](../poglavlja/05.qmd#tema-5-3), [19.2 · dobitak proizvođača](../poglavlja/19.qmd#tema-19-2)
+
+**Promjenjiva kamatna stopa** — [15.1 · datum očitanja](../poglavlja/15.qmd#tema-15-1)\
+**Proračun lokalne jedinice** — [16.2 · financiranje mosta](../poglavlja/16.qmd#tema-16-2), [17.1 · donošenje i izvršenje](../poglavlja/17.qmd#tema-17-1)\
+**Proračunski manjak** — [9.1 · godišnji tok](../poglavlja/09.qmd#tema-9-1), [16.2 · gradnja mosta](../poglavlja/16.qmd#tema-16-2), [17.2 · europski nadzor](../poglavlja/17.qmd#tema-17-2)\
+**Proračunsko izvršenje** — [17.1 · gradski plan i rebalans](../poglavlja/17.qmd#tema-17-1), [21.4 · novac za projekte](../poglavlja/21.qmd#tema-21-4)\
+**Proračunsko ograničenje** — [4.2 · kućni proračun](../poglavlja/04.qmd#tema-4-2)
+
+**Prosječni troškovi** — [5.3 · krivulje troškova](../poglavlja/05.qmd#tema-5-3), [6.1 · prag zatvaranja](../poglavlja/06.qmd#tema-6-1)\
+**Protučinjenični ishod** — [1.2 · učinak promjene pravila](../poglavlja/01.qmd#tema-1-2), [21.2 · cijene nakon konverzije](../poglavlja/21.qmd#tema-21-2)
+
+## R – S {#kazalo-r-s .unnumbered}
+
+**Računi za namiru** — [14.2 · prijenos pričuva između banaka](../poglavlja/14.qmd#tema-14-2)\
+**Računovodstvena dobit** — [5.3 · usporedba s ekonomskom dobiti](../poglavlja/05.qmd#tema-5-3)\
+**Radna snaga** — [12.2 · anketna mjerila](../poglavlja/12.qmd#tema-12-2), [21.3 · mladi na tržištu rada](../poglavlja/21.qmd#tema-21-3)\
+**Radnici iz trećih zemalja** — [12.1 · test tržišta rada](../poglavlja/12.qmd#tema-12-1)\
+**Raspoloživi dohodak** — [10.2 · krugovi izdataka](../poglavlja/10.qmd#tema-10-2), [16.1 · naknade i porezi](../poglavlja/16.qmd#tema-16-1)
+
+**Ravnotežna cijena** — [2.1 · sjecište krivulja](../poglavlja/02.qmd#tema-2-1), [2.2 · dopuštena najamnina](../poglavlja/02.qmd#tema-2-2)\
+**Realna kamatna stopa** — [15.3 · obračun prinosa](../poglavlja/15.qmd#tema-15-3)\
+**Realna plaća** — [12.1 · pregovori o nadnicama](../poglavlja/12.qmd#tema-12-1), [13.1 · ponuda uprave](../poglavlja/13.qmd#tema-13-1), [21.4 · dostupnost stana](../poglavlja/21.qmd#tema-21-4)\
+**Realni BDP** — [9.1 · stalne cijene](../poglavlja/09.qmd#tema-9-1), [21.1 · oporavak proizvodnje](../poglavlja/21.qmd#tema-21-1)\
+**Recesija** — [8.1 · stambeno tržište](../poglavlja/08.qmd#tema-8-1), [9.1 · poslovni ciklus](../poglavlja/09.qmd#tema-9-1), [13.2 · pad narudžbi](../poglavlja/13.qmd#tema-13-2), [16.1 · stabilizatori](../poglavlja/16.qmd#tema-16-1)
+
+**Referentna stopa** — [15.1 · dan očitanja](../poglavlja/15.qmd#tema-15-1), [20.2 · kriterij dugoročnih kamata](../poglavlja/20.qmd#tema-20-2)\
+**Ricardijanska jednakost** — [16.3 · današnja štednja i budući porez](../poglavlja/16.qmd#tema-16-3)\
+**Rizik promjene tečaja** — [18.1 · dolarski račun](../poglavlja/18.qmd#tema-18-1), [18.2 · ulog u stranoj valuti](../poglavlja/18.qmd#tema-18-2), [20.1 · zajednička valuta](../poglavlja/20.qmd#tema-20-1)\
+**Rizik refinanciranja** — [8.2 · zamjena kredita](../poglavlja/08.qmd#tema-8-2), [16.2 · dospijeće javnog duga](../poglavlja/16.qmd#tema-16-2)\
+**Savršena konkurencija** — [6.1 · odluka malog proizvođača](../poglavlja/06.qmd#tema-6-1)
+
+**Sekundarno tržište** — [8.1 · prodaja prije dospijeća](../poglavlja/08.qmd#tema-8-1), [15.2 · kupnje Eurosustava](../poglavlja/15.qmd#tema-15-2)\
+**Sekuritizacija** — [8.2 · hipotekarni krediti](../poglavlja/08.qmd#tema-8-2)\
+*Seydaland* (C-239/09) — [1.1 · vrijednost zemljišta](../poglavlja/01.qmd#tema-1-1)\
+**Sloboda pružanja usluga** — [10.1 · slučaj škole](../poglavlja/10.qmd#tema-10-1), [20.3 · povremeni rad ili trajni ured](../poglavlja/20.qmd#tema-20-3)\
+**Slobodni jahač** — [7.2 · financiranje rasvjete](../poglavlja/07.qmd#tema-7-2)
+
+**Složeno ukamaćivanje** — [8.3 · usporedba rokova](../poglavlja/08.qmd#tema-8-3), [17.2 · rast kroz dvije godine](../poglavlja/17.qmd#tema-17-2)\
+**Solventnost** — [14.2 · gubitak na kreditu](../poglavlja/14.qmd#tema-14-2), [15.1 · privremeni manjak sredstava](../poglavlja/15.qmd#tema-15-1)\
+**Sporazumi konkurenata** — [6.4 · dogovor i samostalna odluka](../poglavlja/06.qmd#tema-6-4), [6.5 · istraga](../poglavlja/06.qmd#tema-6-5)\
+**Spremnost na plaćanje** — [4.3 · kupnja knjige](../poglavlja/04.qmd#tema-4-3), [7.2 · još jedan sat rasvjete](../poglavlja/07.qmd#tema-7-2)\
+**SSNIP** — [3.2 · test hipotetskog monopolista](../poglavlja/03.qmd#tema-3-2)
+
+**Stackelbergov model** — [6.4 · redoslijed poteza](../poglavlja/06.qmd#tema-6-4)\
+**Stagflacija** — [13.2 · šok ponude](../poglavlja/13.qmd#tema-13-2)\
+**Standard kupovne moći** — [9.3 · usporedba blagostanja](../poglavlja/09.qmd#tema-9-3), [21.1 · BDP po stanovniku](../poglavlja/21.qmd#tema-21-1)\
+**Stanovanje** — [2.2 · regulacija najamnine](../poglavlja/02.qmd#tema-2-2), [8.1 · hipotekarni krediti](../poglavlja/08.qmd#tema-8-1), [21.4 · plaća i cijena stana](../poglavlja/21.qmd#tema-21-4)\
+*Statileo protiv Hrvatske* (12027/10) — [2.2 · najamnina i vlasništvo](../poglavlja/02.qmd#tema-2-2)
+
+**Sterilizacija devizne intervencije** — [18.3 · devizna aukcija](../poglavlja/18.qmd#tema-18-3)\
+**Stopa aktivnosti** — [12.2 · stanovništvo i rad](../poglavlja/12.qmd#tema-12-2), [21.3 · primjer mladih](../poglavlja/21.qmd#tema-21-3)\
+**Stopa nezaposlenosti** — [12.2 · brojnik i nazivnik](../poglavlja/12.qmd#tema-12-2), [21.3 · stopa i udio mladih](../poglavlja/21.qmd#tema-21-3)\
+**Strukturna nezaposlenost** — [12.2 · prekvalifikacija](../poglavlja/12.qmd#tema-12-2)\
+**Studenac i Pemo, koncentracija** — [3.2 · granice tržišta](../poglavlja/03.qmd#tema-3-2), [6.5 · nadzor koncentracija](../poglavlja/06.qmd#tema-6-5)
+
+**Stvarna individualna potrošnja** — [9.3 · životni standard](../poglavlja/09.qmd#tema-9-3), [21.1 · potrošnja po stanovniku](../poglavlja/21.qmd#tema-21-1)\
+**Supstituti** — [2.1 · zamjena proizvoda](../poglavlja/02.qmd#tema-2-1), [3.2 · dvije pekarnice](../poglavlja/03.qmd#tema-3-2)
+
+## Š – T {#kazalo-s-t .unnumbered}
+
+**Škola** — [1.1 · namjena parcele](../poglavlja/01.qmd#tema-1-1), [10.1 · dogradnja i nastava](../poglavlja/10.qmd#tema-10-1), [16.1 · pristup školi](../poglavlja/16.qmd#tema-16-1), [21.4 · dovršenost projekta](../poglavlja/21.qmd#tema-21-4)\
+**Štednja** — [8.1 · put novca do poduzeća](../poglavlja/08.qmd#tema-8-1), [11.1 · oročenje](../poglavlja/11.qmd#tema-11-1), [16.3 · očekivani porezi](../poglavlja/16.qmd#tema-16-3)\
+**Tečaj** — [18.1 · dolarski račun](../poglavlja/18.qmd#tema-18-1), [20.2 · konverzija](../poglavlja/20.qmd#tema-20-2)\
+**Terminska kupnja valute** — [8.2 · izvedeni instrumenti](../poglavlja/08.qmd#tema-8-2), [18.1 · zaštita uvoznika](../poglavlja/18.qmd#tema-18-1)\
+**Test hipotetskog monopolista** — [3.2 · pokus s cijenom kruha](../poglavlja/03.qmd#tema-3-2)
+
+**Tiskara i knjižara** — [14.2 · međubankovna namira](../poglavlja/14.qmd#tema-14-2), [15.1 · dvije vrste kamate](../poglavlja/15.qmd#tema-15-1), [15.3 · cijena papira](../poglavlja/15.qmd#tema-15-3)\
+**Tok i stanje** — [9.1 · dva načina mjerenja](../poglavlja/09.qmd#tema-9-1), [14.1 · promet i saldo](../poglavlja/14.qmd#tema-14-1), [16.2 · proračun i dug](../poglavlja/16.qmd#tema-16-2)\
+**Transakcijski troškovi** — [1.2 · ugovaranje](../poglavlja/01.qmd#tema-1-2), [7.1 · tvornica i susjedi](../poglavlja/07.qmd#tema-7-1)\
+**Transfer** — [16.1 · naknade i državne kupnje](../poglavlja/16.qmd#tema-16-1)\
+**Tranša** — [8.2 · red naplate](../poglavlja/08.qmd#tema-8-2)
+
+**Trgovanje na temelju povlaštenih informacija** — [8.4 · nalog i objava](../poglavlja/08.qmd#tema-8-4)\
+**Tržišna moć** — [3.2 · mjerodavno tržište](../poglavlja/03.qmd#tema-3-2), [6.2 · odabir cijene](../poglavlja/06.qmd#tema-6-2), [6.5 · zlouporaba](../poglavlja/06.qmd#tema-6-5), [12.1 · pregovori o plaći](../poglavlja/12.qmd#tema-12-1)\
+**Tvorničke emisije** — [7.1 · filtar, pregovori i dozvole](../poglavlja/07.qmd#tema-7-1)
+
+## U – Ž {#kazalo-u-z .unnumbered}
+
+**Učinak osnovice** — [13.1 · mjesečni i godišnji indeksi](../poglavlja/13.qmd#tema-13-1), [21.1 · oporavak nakon pada](../poglavlja/21.qmd#tema-21-1)\
+**Ugovor o funkcioniranju Europske unije (UFEU)** — [6.4 · sporazumi](../poglavlja/06.qmd#tema-6-4), [6.5 · zlouporaba](../poglavlja/06.qmd#tema-6-5), [6.6 · potpore](../poglavlja/06.qmd#tema-6-6), [15.1 · središnje banke](../poglavlja/15.qmd#tema-15-1), [17.2 · javne financije](../poglavlja/17.qmd#tema-17-2), [20.3 · tržišne slobode](../poglavlja/20.qmd#tema-20-3)\
+**Ugovor o kreditu** — [8.1 · rizik naplate](../poglavlja/08.qmd#tema-8-1), [14.2 · glavnica](../poglavlja/14.qmd#tema-14-2), [15.1 · promjena stope](../poglavlja/15.qmd#tema-15-1), [18.1 · tečajna lista](../poglavlja/18.qmd#tema-18-1)\
+**Ugovor o radu** — [5.3 · prilagodba troškova](../poglavlja/05.qmd#tema-5-3), [12.1 · otkaz i pregovori](../poglavlja/12.qmd#tema-12-1), [12.2 · statistika rada](../poglavlja/12.qmd#tema-12-2)\
+**Uljanik, potpora za sanaciju** — [6.6 · ocjena potpore](../poglavlja/06.qmd#tema-6-6)
+
+**Unakrsna cjenovna elastičnost potražnje** — [3.2 · zamjenjivost kruha](../poglavlja/03.qmd#tema-3-2)\
+*United Brands* (27/76) — [3.2 · tržište banana](../poglavlja/03.qmd#tema-3-2), [6.5 · vladajući položaj](../poglavlja/06.qmd#tema-6-5)\
+*United States v. E. I. du Pont de Nemours & Co.* (351 U.S. 377) — [3.2 · celofanska zabluda](../poglavlja/03.qmd#tema-3-2)\
+**Unutarnje tržište EU-a** — [20.3 · četiri slobode](../poglavlja/20.qmd#tema-20-3)\
+**Ustavni sud RH, U-I-283/1997** — [9.2 · usklađivanje mirovina](../poglavlja/09.qmd#tema-9-2)
+
+**Ustavni sud RH, U-I-3242/2018 i dr.** — [2.2 · zaštićena najamnina](../poglavlja/02.qmd#tema-2-2)\
+**Uvozna kvota** — [19.2 · renta od kvote](../poglavlja/19.qmd#tema-19-2)\
+**Uvozni zasloni** — [18.1 · tečaj](../poglavlja/18.qmd#tema-18-1), [19.1 · specijalizacija](../poglavlja/19.qmd#tema-19-1), [19.2 · carina](../poglavlja/19.qmd#tema-19-2), [20.3 · kretanje robe](../poglavlja/20.qmd#tema-20-3)\
+**Valutna klauzula** — [15.3 · novčana obveza](../poglavlja/15.qmd#tema-15-3), [18.1 · tečaj i ugovor](../poglavlja/18.qmd#tema-18-1)\
+**Varijabilni trošak** — [5.3 · sastav ukupnog troška](../poglavlja/05.qmd#tema-5-3), [6.1 · odluka o nastavku rada](../poglavlja/06.qmd#tema-6-1)
+
+**Vladajući položaj** — [3.2 · granice tržišta](../poglavlja/03.qmd#tema-3-2), [6.5 · utvrđivanje i zlouporaba](../poglavlja/06.qmd#tema-6-5)\
+**Vodovod** — [5.4 · usporedne mreže i tarifa](../poglavlja/05.qmd#tema-5-4)\
+*Weiss i dr.* (C-493/17) — [15.2 · kupnje obveznica](../poglavlja/15.qmd#tema-15-2)\
+*Wood Pulp* (C-89/85), vidi i *Ahlström i dr.* — [6.4 · isto kretanje cijena](../poglavlja/06.qmd#tema-6-4)\
+**Zaduživanje države** — [16.2 · izdanje obveznica](../poglavlja/16.qmd#tema-16-2), [17.1 · postupak](../poglavlja/17.qmd#tema-17-1), [17.2 · statistički obuhvat](../poglavlja/17.qmd#tema-17-2)
+
+**Zakupnina** — [5.3 · trošak prostora](../poglavlja/05.qmd#tema-5-3), [9.2 · ugovoreni indeks](../poglavlja/09.qmd#tema-9-2), [15.3 · vrijednost naknade](../poglavlja/15.qmd#tema-15-3)\
+**Zalihe** — [9.1 · obračun proizvodnje](../poglavlja/09.qmd#tema-9-1), [10.1 · prodaja u idućoj godini](../poglavlja/10.qmd#tema-10-1), [13.2 · otkazane narudžbe](../poglavlja/13.qmd#tema-13-2)\
+**Zaštićena najamnina** — [2.2 · predmeti Statileo i U-I-3242/2018](../poglavlja/02.qmd#tema-2-2)\
+**Zatezne kamate** — [15.3 · kašnjenje dužnika](../poglavlja/15.qmd#tema-15-3)\
+**Zatvorenikova dilema** — [6.4 · isplate i strategije](../poglavlja/06.qmd#tema-6-4)
+
+**Zlouporaba tržišta** — [8.4 · povlaštena informacija i manipuliranje](../poglavlja/08.qmd#tema-8-4)\
+**Životni standard** — [9.3 · granice BDP-a](../poglavlja/09.qmd#tema-9-3), [21.1 · usporedba proizvodnje i potrošnje](../poglavlja/21.qmd#tema-21-1)

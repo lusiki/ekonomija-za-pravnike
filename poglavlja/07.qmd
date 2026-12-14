@@ -12,17 +12,43 @@
 source("../dizajn/slike.R")
 ```
 
+**Nakon poglavlja moći ćete** odrediti koliko vrijedi uklanjanje štete i predvidjeti koliko će tona pogon i dalje ispuštati uz porez.
+
 ## Mogu li se tvornica i susjedi dogovoriti? {#tema-7-1}
 
 U knjigama tvornice naći ćete račun za gorivo, ali račun za pranje prozora plaćaju stanarke. Ako tvornica odlučuje koliko sati raditi prema vlastitim prihodima i troškovima, može joj se isplatiti sat proizvodnje koji susjedima nanosi veću štetu nego što tvornici donosi koristi. Učinak na treću osobu koji izmiče računu donositelja odluke zovemo **eksternalijom**.
 
 Uzmite zadnji sat smjene. Prihod je 100 eura, dodatni trošak pogona 80, a dodatna šteta susjedima 30 eura. Pogonu ostaje 20. Zajedno s gubitkom susjeda rezultat je −10 eura. Za tu usporedbu pretpostavljamo da je tržišna cijena dobra mjera koristi kupcima i da nema drugih učinaka. Pogledajte sada suprotan slučaj. Prolaznik je na povratku kući zastao slušati zbor. Njegovo zadovoljstvo može biti pozitivna eksternalija probe. Stanarka koja u isto vrijeme pokušava uspavati dijete mogla bi isti zvuk drukčije ocijeniti.
 
+**Tko bi radio posljednji sat?** Voditelj pogona kaže da je obiteljima radnika tog pogona važno da smjena potraje. Na zboru stanara netko se dosjeti da bi se čađu moglo izbjeći zatvaranjem tvornice. Vratite oboma isti list papira. Na njemu neka za svaki dodatni sat napišu čega se netko odriče ako se pogon zaustavi. U prvom satu kupaca ima napretek, a strojevi su tek očišćeni. Tek potkraj smjene filtri u pogonu popuštaju. Situacija iz posljednjeg sata može se bitno razlikovati od one u prvome.
+
+Uzmimo tri sata na kraju iste smjene. U trošku pogona već je uračunata vrijednost rada i goriva u najboljoj drugoj uporabi. Svaki je redak ono što se mijenja odradi li se baš taj sat. Sve su svote u eurima.
+
+| Sat rada | Prihod | Trošak pogona | Šteta susjedima |
+|:---|---:|---:|---:|
+| Šesti | 100 | 60 | 10 |
+| Sedmi | 100 | 70 | 20 |
+| Osmi | 100 | 80 | 30 |
+
+Nastavak rada u šestom satu svima zajedno vrijedi 100 − 60 − 10 = 30 eura. U sedmom ostaje deset eura, a u osmom gubimo deset. Odustanete li i od sedmog i od osmog sata, uštedjeli ste deset na zadnjem satu, ali ste se odrekli deset na pretposljednjem. Za ove tri odluke najbolji rezultat dobivamo kad se radi do kraja sedmog sata. Račun za prva dva retka daje 40 eura. Sva tri zajedno daju 30. Tvornica bi, prepuštena sebi, izabrala sva tri i ostvarila 40 + 30 + 20 = 90 eura.
+
+**Granični društveni trošak** u osmom satu iznosi 110 eura. Čine ga granični privatni trošak od 80 eura i granični vanjski trošak od 30 eura. Pitate li za naknadu dosad nastale štete, zbrojit ćete zadnji stupac za sve odrađene sate. Pitate li treba li sutra produljiti smjenu sa sedam sati na osam, zanima vas samo zadnji redak.
+
+Pravnica ovdje podcrtava riječ *dodatna*. Bi li stanarke prozore prale dvaput tjedno i da tvornica miruje? Ako ih uobičajeno peru jednom tjedno, a tijekom rada pogona dvaput, cijena drugog pranja može poslužiti kao početna procjena. Za usporedbu bi bilo dobro pronaći tjedan u kojem je pogon zbog redovitog servisa stajao. Usporedite vjetar, oborine i druge izvore čađe u ta dva tjedna. Izdaci za pranje pritom teško mogu obuhvatiti svu neugodu zbog držanja prozora zatvorenima.
+
+Za vlasnice sada postoji i treća mogućnost. Ako tehnički zahvat može zaustaviti dim bez skraćivanja smjene, usporedbu valja ponoviti za cijeli vijek tog zahvata. Neka traje jednu sezonu.
+
 **Riješeni primjer.** Za cijelu sezonu pranje i ostala šteta stoje 900 eura. Filtar bi svu štetu uklonio za 600. Ako ga postave, stanarkama i tvornici zajedno ostaje 300 eura više. Zamislite najprije jednog susjeda i dvije moguće raspodjele prava. Za potrebe računa pravu je moguće odrediti cijenu, obje ga strane mogu prenijeti i njegovo provođenje ništa ne stoji.
 
 Ako susjed može zaustaviti onečišćenje, tvornica bi za pristanak na dim platila najviše 600 eura jer za toliko može ugraditi filtar. Susjed bi za pristanak tražio barem 900. Do trgovine neće doći. Tvornica postavlja filtar. Dajte sada tvornici pravo nastaviti proizvodnju bez filtra. Susjedu se isplati ponuditi 750 eura za njegovu ugradnju. Njemu ostaje 150 eura ušteđene štete, a tvornici 150 nakon troška filtra.
 
 Oba puta zrak je čišći, ali pogledajte izvode računa. U drugom slučaju novac je prešao od susjeda tvornici. **Coaseov teorem** pomaže razlučiti djelotvornost dogovora od raspodjele koristi kad su prava jasna, dogovaranje besplatno i procjene koristi ne ovise o početnom bogatstvu. Što se događa kad se pojavi devedeset susjeda sa štetom od po deset eura? Ako sastanci, mjerenje i provedba dogovora stoje 350 eura, nestaje cijeli prostor za uzajamni dobitak. [Ronald Coase, *The Problem of Social Cost*, 1960.](https://doi.org/10.1086/466560)
+
+**Kome pripada ušteda?** Čujete prigovor da je dogovor uz uplatu 750 eura preskup jer pogon troši 600, a susjed još 750. Krenite od uplatnice. Prvih 750 eura izlazi s jednog računa i ulazi na drugi. Od 750 koje je primila tvornica plaća dobavljaču 600 za rad, materijal i ugradnju. U cijelom se pothvatu upravo tih 600 eura vrijednih resursa više ne može upotrijebiti drugdje. Prijenos od 750 eura određuje koliko kojoj strani ostaje od zajedničke uštede.
+
+Pustite sada da tehničar promijeni procjenu. Filtar će smanjiti štetu samo za dvije trećine. Za stanarke se godišnji račun spušta s 900 na 300 eura. Najviše što bi dale za ugradnju točno pokriva cijenu filtra. Čim za sklapanje posla treba platiti dodatnih 20 eura, stranke više nemaju zajedničku uštedu. U nalazu stoga vrijedi tražiti procjenu koliko će se prati poslije zahvata. Sama informacija o tome koliko čestica filtar zadržava traži još jedan korak do iznosa u eurima.
+
+Ako se dim podjednako taloži na sva tri prozora, a samo jedna stanarka pristane platiti trećinu troška, dobavljač nema razloga započeti radove. Pravnica može pokušati uskladiti tri pristanka ponudom koja vrijedi samo ako je prihvate sve tri. Čak i kada bi sve tri potpisale, treba još odrediti tko mjeri učinak zahvata i koje će posljedice imati izostanak obećanog učinka. Sve su to troškovi dogovaranja i provedbe o kojima smo u 1. poglavlju govorili uz zakup paviljona.
 
 **Koje pravo doista postoji?** Prema članku 110. stavcima 1. i 2. Zakona o vlasništvu i drugim stvarnim pravima za posredne imisije valja ispitati, među ostalim, mjesne i vremenske okolnosti, namjenu nekretnine, štetu i posebne propise. Ako prekomjerne posredne imisije potječu od djelatnosti za koju postoji dopuštenje nadležne vlasti, stavak 3. ograničava zahtjev za prestanak obavljanja djelatnosti dok dopuštenje traje. Ostaju zahtjevi za naknadu štete i za prikladne mjere koje bi ubuduće spriječile ili smanjile prekomjerne imisije. Zatražite tekst dopuštenja i nalaz o izvoru čađe. Fotografija sama ne utvrđuje ni jedno ni drugo. [Zakon o vlasništvu i drugim stvarnim pravima, pročišćeni tekst](https://www.zakon.hr/z/241/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima)
 
@@ -36,6 +62,14 @@ Sud EU-a u predmetu *ČEZ* utvrdio je da se u području primjene Ugovora o Eurat
 
 **Ako pregovori zapnu.** Propis može izravno odrediti dopuštenu razinu emisije. Pigouov porez nastoji uključiti dodatnu vanjsku štetu u odluku o dodatnoj jedinici onečišćenja. U primjeru sa zadnjim satom namet od 30 eura za emisiju iz tog sata preokrenuo bi odluku pogona. Potpora za filtar smanjila bi njegov privatni trošak, a zahtijevala bi novac od drugih. Kod trgovanja emisijskim jedinicama postavlja se ukupno ograničenje, a poduzeća uspoređuju trošak smanjenja emisija s cijenom jedinice. Prije primjene na tvornicu utvrdite koju tvar sustav obuhvaća. Čađa na prozoru sama ne govori potpada li pogon pod sustav EU-a. [Europska komisija, sustav trgovanja emisijama](https://climate.ec.europa.eu/eu-action/eu-emissions-trading-system-eu-ets/about-eu-ets_en)
 
+**Što se može uštedjeti razmjenom emisijskih jedinica?** Dva pogona, stari i novi, svaki ispuštaju po tri jedinice iste tvari. Šteta od svake jedinice jednaka je bez obzira na mjesto ispuštanja. Grad u zamišljenom primjeru želi sa šest jedinica doći na četiri. Smanjenje za prvu jedinicu stoji stari pogon 50 eura, a novi deset. Smanjenje za još jednu stari bi platio 80, a novi 30 eura. Treću u ovom primjeru ne mogu ukloniti.
+
+Ako svaki mora smanjiti emisiju za po jednu jedinicu, ukupan trošak iznosi 60 eura. Ako obje ukloni novi pogon, cilj postižemo za 40 eura. Sada svakom dodijelite pravo da ispusti dvije jedinice i dopustite im da trguju. Stari pogon može novome ponuditi 40 eura za jednu jedinicu prava. Time izbjegava izdatak od 50 i štedi deset. Novi pogon za dodatno smanjenje troši 30, naplaćuje 40 i njemu također ostaje deset. Nakon trgovanja stari smije ispustiti tri jedinice, a novi jednu.
+
+Zašto se taj rezultat ne može odmah primijeniti na prozore? Ako je stari pogon nasuprot trgu, a novi daleko izvan grada, isti ukupan iznos emisija može donijeti više čađe upravo našim stanarkama. Usporedba troškova postizanja zadanog cilja pomaže tek kad precizirate cilj. Je li određen ukupnom količinom tvari ili izloženošću pojedinog naselja?
+
+Dok se oko filtra pokušava dogovoriti nekoliko susjeda, isti se zbor stanara sprema raspravljati o rasvjeti cijelog trga.
+
 ## Tko čuva ono što svi koristimo? {#tema-7-2}
 
 Kad zbor završi probu, stanarke moraju prijeći neosvijetljen trg. Jedna bi platila rasvjetu, ali joj smeta što će se drugi njome služiti besplatno. Druga predlaže da grad kupi još jednu klupu. Rješavaju li obje isti problem?
@@ -44,6 +78,10 @@ Postavite dva pitanja. Može li se uz razuman trošak spriječiti korištenje on
 
 Pogledajte preostala dva slučaja. U dvoranu se ulazi s iskaznicom, a dok ima mnogo mjesta dodatni član gotovo nikome ne smeta. To je primjer klupskog dobra. Kad se popune sva sjedala, nastaje suparništvo za mjesto. Riba u jezeru otvorenog pristupa zajednički je resurs. Teško je isključiti ribara, ali ribu koju on ulovi drugi više ne može uloviti. Na trgu jednaku razliku vidite između svjetla i zadnjeg slobodnog mjesta na klupi.
 
+**Gdje je u toj podjeli zbor?** Na otvorenom trgu sto i prvi slušatelj čuje istu pjesmu koju je već čulo njih stotinu. Teško biste baš njemu uskratili zvuk. U kazalištu ga možete zaustaviti na ulazu. Dok je gledalište poluprazno, za još jednog posjetitelja ne morate ponovno okupljati zbor. Ali dva posjetitelja ne mogu istodobno zauzeti posljednje mjesto u prvom redu. Ponuda snimke koncerta uz pretplatu opet mijenja odgovor. Prije razvrstavanja utvrdite kupuje li se sjedalo, ulaz u dvoranu ili pristup snimci.
+
+Ni kad ulaz ostane besplatan pitanje zajedničkog troška nije riješeno. Na otvorenom jezeru još jedan ribar očekuje ulov vrijedan 25 eura. Put i vrijeme stoje ga 15 eura. Ako zbog njegova dolaska ostali zajedno ulove ribe za 18 eura manje, njemu ostaje deset, a skupini osam eura manje nego bez njega. Vidite li vezu s posljednjim satom tvornice? U oba slučaja dio troška vlastite odluke snosi netko drugi. Za jezero sada treba utvrditi tko može ograničiti pristup, pratiti ulov ili dogovoriti pravilo koje će ribari poštovati.
+
 **Tko plaća školu?** Grad može školovanje financirati iz poreza. Za određeni razred ipak postoje uvjeti upisa, ograničen broj mjesta i vrijeme nastavnice. Javno financiranje može se obrazlagati dostupnošću obrazovanja i koristima za druge. Da biste razvrstali dobro, navedite što promatrate, primjerice mjesto u učionici ili javno dostupan prijenos predavanja.
 
 {{< include ../ucenje/rasvjeta.md >}}
@@ -51,6 +89,34 @@ Pogledajte preostala dva slučaja. U dvoranu se ulazi s iskaznicom, a dok ima mn
 **Riješeni primjer.** Prvi sat svima zajedno vrijedi 12 eura, drugi devet, treći tri. Za prva dva sata koristi iznose 21, a trošak 16 eura. Treći bi sat poništio svih pet eura neto koristi. Za prvi sat Ana može dati četiri, Marta tri, a Petra jedan euro. Svakoj nešto ostaje. Ipak, ako očekuje da će druge prikupiti osam eura, svakoj bi bilo još povoljnije prešutjeti koliko joj svjetlo vrijedi. To je poticaj **slobodnog jahača**.
 
 Za isti dodatni sat zbrojili smo tri spremnosti na plaćanje. Kod boca vode po zadanoj cijeni zbrajamo količine koje kupuje svaka osoba. Različite cijene studentskog i redovnog pokaza za istu tramvajsku liniju govore o tarifi. Iz njih ne možete očitati zbroj koristi za sve putnike.
+
+Pokušajte oba računa napraviti na istim osima kao u 2. poglavlju. Na vodoravnoj osi mjerite količinu, na okomitoj iznos u eurima. Pri cijeni boce od dva eura Ana traži dvije boce, Marta jednu, a Petra nijednu. Da biste došli do tri boce pri istoj cijeni, pribrajate udaljenosti po vodoravnoj osi. To je **vodoravno zbrajanje**. Za drugi sat rasvjete fiksirate količinu. Nijedna stanarka tim satom ne može raspolagati odvojeno od ostalih dviju. Ana bi dala četiri, Marta tri, a Petra dva eura. Zbroj na okomitoj osi iznosi devet eura. To je **okomito zbrajanje**.
+
+```{r}
+#| label: fig-korist-rasvjete
+#| echo: false
+#| dev: png
+#| dpi: 200
+#| fig-height: 3.2
+#| fig-width: 6
+#| fig-cap: "Svaki stupac prikazuje jedan dodatni sat rasvjete. Spremnosti na plaćanje triju stanarki zbrajaju se za taj isti sat. Isprekidana crta pokazuje trošak od osam eura."
+#| fig-alt: "Za prvi sat stanarke bi zajedno dale 12 eura, za drugi 9, a za treći 3. Samo prva dva zbroja premašuju osam eura."
+d <- data.frame(sat = rep(1:3, 3),
+                osoba = factor(rep(c("Ana", "Marta", "Petra"), each = 3),
+                               levels = c("Ana", "Marta", "Petra")),
+                iznos = c(6,4,2, 4,3,1, 2,2,0))
+ggplot(d, aes(sat, iznos, fill = osoba)) +
+  geom_col(width = .53, position = position_stack(reverse = TRUE)) +
+  geom_hline(yintercept = 8, linetype = "dashed", linewidth = .85, colour = tinta) +
+  annotate("text", x = 1:3, y = c(12,9,3) + .75, label = c("12","9","3"), colour = tinta, size = 3.8) +
+  scale_fill_manual(values = c(boja_modra, boja_oker, boja_siva)) +
+  scale_x_continuous(breaks = 1:3, labels = c("Prvi sat","Drugi sat","Treći sat")) +
+  scale_y_continuous(breaks = seq(0,12,2), limits = c(0,13.4)) +
+  labs(x = NULL, y = "Spremnost na plaćanje (euri)") +
+  tema_mjere("bottom")
+```
+
+Razmak između vrha drugog stupca i crte troška vrijedi jedan euro. Taj je višak malen. Kad bi se nakon drugog sata zatvorila obližnja trgovina i njezin bi vlasnik za osvijetljeni put kući bio spreman dati šest eura za treći sat, ukupna bi korist trećeg sata porasla s tri eura na devet. Uvrštavanje još jednog korisnika mijenja i odgovor na pitanje koliko dugo treba držati svjetlo upaljeno.
 
 ::: {.content-visible when-format="html"}
 ```{=html}
@@ -61,15 +127,73 @@ Za isti dodatni sat zbrojili smo tri spremnosti na plaćanje. Kod boca vode po z
 
 **Tko odlučuje umjesto stanarki?** Pretpostavite da vijeće uvodi obvezni doprinos u jednakim dijelovima. Za drugi sat svaka bi platila oko 2,67 eura. Petra ga cijeni na dva pa bi glasovala protiv. Druge dvije glasovale bi za. Izglasani sat nosi veću ukupnu korist od troška, ali Petri je lošije. Promjena bi bila **Paretovo poboljšanje** kada bi barem jednoj bilo bolje i nijednoj lošije. Pronađite drukčiju podjelu osam eura koja to postiže.
 
+Za drugi sat Ana može dati 3,50 eura, Marta 2,75, a Petra 1,75. Zbrojite ponovno. Dobitak od jednog eura sada su podijelile tako da je svaka na dobitku. Usporedite to s pravilom po kojem se u drugom glasovanju sve tri izjašnjavaju o trećem satu, ali cijeli ga plaća samo Ana. Marta dobiva euro, a Petra ništa ne dobiva niti plaća. Za odluku sad može biti presudno kako glasa onaj kome je svejedno.
+
 Teorija javnog izbora pita kako pravilo glasovanja, raspodjela troška i poticaji donositelja odluke utječu na ishod. Vijećnica koja traži glasove može htjeti još jedan sat rasvjete prije izbora, čak i kad korist pada. Za ozbiljnu ocjenu zatražite zapisnik, podatke o prolaznicima i ponudu dobavljača. Sljedeća poteškoća krije se u toj ponudi. Tko zna koliko će dugo svjetiljke trajati?
 
 ## Kad prodavatelj zna više od kupca {#tema-7-3}
 
 Prodavatelj zna koje je kvarove imao automobil koji prodaje. U našem primjeru polovica vozila kupcu vrijedi 6.000 eura, a polovica 2.000. Ako kupac ne razlikuje dvije skupine i spreman je platiti očekivanu vrijednost, ponudit će 4.000 eura. Vlasnici dobrih vozila traže najmanje 5.000. Kad oni odu, prvotna prosječna cijena više nema uporišta. Taj odlazak bolje kvalitete zbog skrivene informacije prije ugovora zovemo **nepovoljnim izborom**. [George Akerlof, *The Market for “Lemons”*, 1970.](https://doi.org/10.2307/1879431)
 
+**Zašto bi im kupac povjerovao?** U poslovnici još stoje oba automobila i na oba oglasa piše da su izvrsno održavani. Zamislite da za potvrdu o stanju vozila neovisni servis naplaćuje 100 eura i da pregled bez pogreške otkriva kvalitetu. Dobar se automobil uz potvrdu prodaje za 5.500 eura. Nakon pregleda vlasniku ostaje 5.400, odnosno 400 više od najmanjeg iznosa na koji pristaje. Kupac dobiva vozilo koje mu vrijedi 6.000 i štedi 500 u odnosu na tu vrijednost. Zajedno su podijelili 900 eura. Preostalih sto od mogućih tisuću otišlo je na pribavljanje informacije.
+
+Ako vlasnik slabijeg vozila može jednako lako pribaviti istu potvrdu, kupac se opet pita što ona vrijedi. U stvarnom spisu zato pogledajte što je servis pregledao. Ocjena stanja kočnica neće riješiti spor o vraćenoj kilometraži. Za korisnost dokumenta bitno je i tko snosi posljedice netočnog nalaza.
+
+Zamislite drukčiju ponudu. Prodavatelj spreman preuzeti trošak kvarova tijekom prve godine za automobil može dobiti 300 eura više. Vlasnik dobro održavanog vozila očekuje trošak popravaka od 100, a drugi od 700 eura. Prvome se obećanje isplati, drugome ne. Takvu radnju koja lakše pada onome tko doista nudi višu kvalitetu zovemo **signalom**. Kad bi prodavatelj nakon prodaje nestao, obećanje bi malo stajalo i jednoga i drugoga. Kupac bi s razlogom ponovno zatražio pregled.
+
 **Promijenite trenutak.** Kupac nakon kupnje ugovori pokriće svih kvarova pa počne preskakati održavanje koje osiguratelj teško prati. Povećani rizik zbog promjene ponašanja nakon sklapanja ugovora primjer je **moralnog hazarda**. Prije kupnje neovisni pregled i provjerljivo jamstvo mogu otkriti kvalitetu. Nakon kupnje sudjelovanje u trošku kvara može promijeniti poticaj na održavanje. Obvezno osiguranje proširilo bi krug osiguranika, ali bi pitanje održavanja ostalo.
 
+**Koliki dio štete ostaviti osiguraniku?** Pregled za 30 eura smanjuje vjerojatnost kvara s deset na dva posto. Popravak stoji 500 eura. Bez pregleda očekivani je trošak 50 eura, a s pregledom deset za kvar i 30 za pregled. Vlasniku koji sve plaća iz svojega džepa pregled štedi prosječno deset eura. Pokrije li osiguratelj cijeli popravak, a premija je ugovorena unaprijed, vlasnik u našem računu pregledom više ne štedi ništa. Ako mu u slučaju kvara ostaje samo 100 eura troška, pregled mu smanjuje očekivani vlastiti izdatak s deset na dva eura. Ni to još ne pokriva cijenu pregleda.
+
+Veće sudjelovanje vlasnika u šteti ojačalo bi poticaj, ali bi mu ostavilo veći rizik upravo kad nastane skup kvar. Zatražite stoga i ponudu servisa za potvrdu o redovitom održavanju. Ako osiguratelj može njezin sadržaj lako provjeriti, stranke bi mogle dogovoriti nižu premiju uz uredno održavanje. Sličnu odluku sada ima grad.
+
 **Zadatak.** Dobavljač rasvjete obećava da će ugrađene svjetiljke svijetliti deset godina. Predložite dokaz koji biste tražili prije narudžbe i obvezu koju biste ugovorili za slučaj kvara. Tko bi morao moći provjeriti je li kvar posljedica proizvodnje ili održavanja?
+
+## Provjera znanja {#provjera-07 .unnumbered}
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Stanarke žele čist prozor. Ekonomist pita koliko stoji sprječavanje štete na dimnjaku, a pravnica tko ima pravo zahtijevati koju mjeru ako pogon radi uz dopuštenje.
+:::
+
+**Ključni pojmovi i račun.** Eksternalija, trošak pregovora i javno dobro. Zajednička korist jednaka je izbjegnutoj šteti umanjenoj za stvarni trošak mjere i dogovora.
+
+::: {.callout-warning title="Česta pogreška"}
+U društveni trošak ubrajate i naknadu susjedi i istu štetu. Isplata mijenja raspodjelu, dok oštećeni prozor i dalje treba oprati.
+:::
+
+**Provjerite razumijevanje.** Zašto bi se razgovor mogao prekinuti i uz djelotvoran filtar?
+
+**A · Polazište.** Pogon ispušta tri tone. Uklanjanje stoji redom 20, 45 i 80 eura. Koliko stoji uklanjanje prve dvije?
+
+**B · Promjena uvjeta.** Porez je 50 eura po preostaloj toni. Odaberite najjeftiniju odluku za pogon.
+
+**C · Primjena.** Svaka tona pravi štetu od 60 eura. Koliki je društveni trošak izabrane odluke i što bi se promijenilo uklanjanjem treće?
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Traženje svih oštećenih, procjena i provedba dogovora mogu pojesti korist od ugradnje.
+
+**A.** Zbroj je 65 eura.
+
+**B.** Uklonit će dvije i platiti 50 za treću. Ukupno izdvaja 115 eura.
+:::
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div data-racun="ugljik"></div>
+```
+
+:::
+
+**Ispitno pitanje.** Treba li prihod od poreza pribrojiti koristi od čistijeg zraka?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+U primjeru pogon plaća državi 50 eura. Toliko državi pristiže i pogonu odlazi. Dobitak od čišćenja mjerim izbjegnutom štetom od 120 umanjenom za 65 eura utrošenih na uklanjanje. Preostaje 55 eura prije troškova provedbe.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Stanarke, dogovorite mjerenje prije i poslije probnog rada filtra uz podatke o vjetru. Računi pranja pomažu procijeniti iznos, a za podrijetlo naslaga treba nam i stručni nalaz.
+:::
 
 ## Bilješka za spis {.unnumbered}
 

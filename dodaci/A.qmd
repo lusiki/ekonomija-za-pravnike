@@ -11,3 +11,45 @@ Pri granici od 400 eura očitajte 40 ponuđenih i 80 traženih stanova. Razlika 
 **Što se u modelu promijenilo?** Na [slici s pogonom](../poglavlja/11.qmd#tema-11-2) usporedite dvije točke na istoj novoj krivulji IS. Zatim na [slikama narudžbi i ambalaže](../poglavlja/13.qmd#tema-13-2) provjerite koja se krivulja pomiče. Na vodoravnoj je osi svaki put proizvodnja. Što mjerite na okomitoj osi u prvom, a što u drugom poglavlju?
 
 **Što označuje crta na 100?** Na [slici o oporavku](../poglavlja/21.qmd#tema-21-1) riječ je o razini realnog BDP-a u 2019. Prijelaz s 91,4 na 103,56 iznosi 12,16 indeksnih bodova. Podijelite tih 12,16 s početnih 91,4 pa ćete dobiti stopu rasta od približno 13,3 %.
+
+## Pokusi za samostalan rad {#pokusi .unnumbered}
+
+Za svaki pokus nacrtajte dvije točke. Uz prvu napišite početni iznos, a uz drugu predviđanje. Tek onda u mrežnom izdanju pomaknite klizač ili na papiru ponovite račun iz poglavlja. Ako se rezultat razlikuje od predviđanja, podcrtajte pretpostavku koju ste previdjeli. U trećem stupcu potražite što bi moglo izostati iz isprave koju imate pred sobom.
+
+| Otvorite pokus | Promijenite jedan uvjet | Provjerite u spisu |
+|:------------------|:-----------------------|:---------------------|
+| [1 · Paviljoni](../poglavlja/01.qmd#provjera-01) | Četiri dodatne sudnice | Zahtjev o ulazu |
+| [2 · Najam](../poglavlja/02.qmd#tema-2-2) | Granica od 500 eura | Tko je prvi na redu |
+| [3 · Kruh](../poglavlja/03.qmd#provjera-03) | Prodaja od 185 komada | Ostali prodavatelji |
+| [4 · Knjige](../poglavlja/04.qmd#provjera-04) | Cijena od 30 eura | Kupci koji su odustali |
+| [5 · Vodovod](../poglavlja/05.qmd#provjera-05) | Druga mreža | Učestalost prekida |
+| [6 · Lijek](../poglavlja/06.qmd#provjera-06) | Osam tisuća kutija | Stalni troškovi |
+| [7 · Emisije](../poglavlja/07.qmd#provjera-07) | Porez od 45 eura | Šteta po toni |
+| [7 · Rasvjeta](../poglavlja/07.qmd#tema-7-2) | Treći sat rasvjete | Tko snosi račun |
+| [8 · Obveznica](../poglavlja/08.qmd#provjera-08) | Prinos od 8 % | Dospijeće predujma |
+| [9 · Zakup](../poglavlja/09.qmd#provjera-09) | Rast cijena od 4 % | Odabrani indeks |
+| [10 · Škola](../poglavlja/10.qmd#tema-10-2) | Dvostruki uvoz | Druga gradilišta |
+
+**Gdje prestaje korist od promjene?** Uzmite rasvjetu. U prvoj točki označite dva sata, u drugoj tri. Sada držite broj sati na tri i povećavajte cijenu sata. Zašto neka cijena može dati pozitivan ukupan rezultat i istodobno biti previsoka za posljednji sat? Usporedite taj posljednji sat s [trećom tonom emisije](../poglavlja/07.qmd#provjera-07). U oba pokusa možete točno odrediti cijenu pri kojoj je donositelju odluke svejedno.
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+| Otvorite pokus | Promijenite jedan uvjet | Provjerite u spisu |
+|:------------------|:-----------------------|:---------------------|
+| [11 · Pogon](../poglavlja/11.qmd#provjera-11) | Pomak IS na A = 140 | Rok ponude |
+| [12 · Rad](../poglavlja/12.qmd#provjera-12) | Aktivnih je 400 | Tko traži posao |
+| [13 · Inflacija](../poglavlja/13.qmd#provjera-13) | Šok od tri boda | Cijena ambalaže |
+| [14 · Polog](../poglavlja/14.qmd#tema-14-2) | Pričuva od 7 % | Stvarni uvjeti zajma |
+| [15 · Kamata](../poglavlja/15.qmd#tema-15-3) | Inflacija od 8 % | Datum očitanja |
+| [16 · Dug](../poglavlja/16.qmd#tema-16-2) | Izdanje od šest milijuna | Novac na početku |
+| [17 · Most](../poglavlja/17.qmd#provjera-17) | Obveza od 480.000 eura | Posebna suglasnost |
+| [18 · Dolar](../poglavlja/18.qmd#provjera-18) | Tečaj od 0,85 eura | Otkaz narudžbe |
+| [19 · Razmjena](../poglavlja/19.qmd#provjera-19) | Četiri zaslona | Trošak prijevoza |
+| [19 · Carina](../poglavlja/19.qmd#provjera-19) | Cijena od 115 eura | Količina prodaje |
+| [20 · Euro](../poglavlja/20.qmd#provjera-20) | Inflacija od 4,9 % | Promatrana godina |
+
+**Usporedite dvije granice.** U računu grada i u ocjeni konvergencije približite se granici odozdo. Zapišite što se događa pri jednakosti. Zatim otvorite pravni izvor i pronađite uvjet koji se uopće ne pojavljuje na klizaču. Zašto broj koji je dovoljan za usporedbu s pragom još ne daje potpun pravni odgovor?
+
+**Od pokusa do stvarne usporedbe.** U [godišnjem pregledu](../poglavlja/21.qmd#usporedba) mijenjate godinu koju čitate. Time birate i druge cijene, sastav zaposlenih i količine proizvodnje. Kad iz jedne godine prijeđete u drugu, više ne vrijedi dogovor da sve ostalo ostaje isto. Zapišite jednu rečenicu o tome što se dogodilo i drugu o mogućem uzroku. Za koju biste od njih morali pribaviti još jedan dokaz?

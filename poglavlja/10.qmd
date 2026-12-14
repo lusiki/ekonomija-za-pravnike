@@ -12,11 +12,17 @@ Kako će se dogradnja razvrstati u nacionalnim računima? Koliko će domaćih na
 source("../dizajn/slike.R")
 ```
 
+**Nakon poglavlja moći ćete** razvrstati dogradnju škole i izračunati učinak ponovljenih domaćih kupnji.
+
 ## Tko kupuje ono što proizvedemo? {#tema-10-1}
 
 Pođite od računa koji glasi na grad. Dogradnjom nastaje prostor koji će škola upotrebljavati godinama. Ulaganje koje povećava kapacitet zgrade pripada bruto investicijama u fiksni kapital. Redovito čišćenje postojeće učionice ulaz je u tekuće pružanje usluge obrazovanja. Isti naručitelj, ista adresa i dvije različite stavke. U Prilogu A Uredbi (EU) br. 549/2013 o europskom sustavu nacionalnih i regionalnih računa potražite točke 3.124. i 3.125. o fiksnoj imovini i većim poboljšanjima. [Uredba (EU) br. 549/2013](https://eur-lex.europa.eu/eli/reg/2013/549/oj/hrv)
 
 **Četiri odluke o kupnji.** Roditelj kupi stolac za djetetovu sobu. U računima kućanstva riječ je o trajnom dobru, a u rashodnom prikazu BDP-a o osobnoj potrošnji. Stolac može trajati dulje od godine. Kad ista obitelj naruči gradnju novog stana, stambena je izgradnja investicija. Ako poduzeće kupi novi stroj za proizvodnju stolaca, i to je investicija. Kupnja postojeće dionice proizvođača mijenja vlasništvo nad financijskom imovinom. Posebno bi se računala usluga posredovanja da je naplaćena.
+
+Pokušajte sada svakoj kupnji pronaći prodavatelja. Roditelj je u trgovini kupio stolac izložen još lani. Stolac je bio u zalihama trgovca pa se sada smanjuje vrijednost onoga što je ostalo u skladištu. Tko je i kada proizveo stolac, a tko je obavio uslugu prodaje? U drugom ugovoru roditelj je kupio stan u kojemu je deset godina živjela druga obitelj. Premda je možda uzet velik novi kredit, na adresi je jednako stanova kao i jučer. Treći je prodavatelj poduzeću dopremio stroj iz inozemstva i u pogonu organizirao montažu. Tek uz rastavljen račun moći ćemo vidjeti koji je dio vrijednosti nastao ovdje.
+
+S dionicom se često javlja još jedna nedoumica. Što ako je poduzeće izdalo novu dionicu upravo zato da bi nabavilo stroj? Ulagačica tada uplaćuje novac poduzeću. Poslije će poduzeće taj novac platiti proizvođaču stroja. Na prvoj potvrdi vidite kako je ulaganje financirano. Druga se odnosi na nabavu proizvedenog dobra. Kad biste oba iznosa od po 50.000 eura upisali kao ulaganje u proizvodnu opremu, u računu biste dobili vrijednost dvaju strojeva iako u pogonu možete pokazati samo jedan. Isti se problem javlja kad uz cijenu učionice pokušate dodati iznos zajma koji je grad za nju dobio.
 
 Kako sve te odluke stanu u jedan račun? Prvo zbrojimo izdatke za konačnu potrošnju kućanstava i neprofitnih ustanova koje im služe ($C$), bruto investicije svih sektora ($I$) i državnu konačnu potrošnju ($G$). Dodamo izvoz ($X$), a oduzmemo uvoz ($M$). Vrijednost domaće proizvodnje označimo s $Y$.
 
@@ -26,7 +32,13 @@ $$
 
 Razliku izvoza i uvoza zovemo neto izvozom. Oprema iz inozemstva već je u iznosu investicije. Oduzimamo je jednom da iz ukupne vrijednosti izdvojimo domaću proizvodnju. U investicije smo uključili i promjenu zaliha. Ako tvornica do 31. prosinca proizvede sto stolaca, proda devedeset i deset spremi, tih deset pridonosi ovogodišnjoj proizvodnji. Kad ih škola dogodine preuzme, pad zaliha sprječava da isti stolci još jednom povećaju BDP.
 
+**Može li kupnja uvoznog stroja smanjiti BDP?** Neka uređaj na granici stoji 40.000 eura, a domaće poduzeće naplati još 10.000 eura za prijevoz i montažu. Sve se događa u istoj godini. Kupac u pogonu ima postavljeni stroj vrijedan 50.000 eura. U $I$ upišite svih 50.000, a u $M$ samo 40.000. U zemlji je dodano 10.000 eura ako prijevoznik i monter za taj posao nisu ništa uvezli. Kad biste upisali samo uvoz s predznakom minus, propustili biste izdatak u kojemu je uvezeni stroj već obuhvaćen.
+
+Sad pretpostavite da je na raspolaganju bio i domaći stroj. Bi li u zemlji bilo proizvedeno više da ga je kupac izabrao? To pitanje traži usporedbu s drugom mogućom odlukom. Ako bi domaća tvornica zbog te narudžbe odustala od prodaje istog stroja u inozemstvu, veća domaća narudžba zamijenila bi izvoz. Ako je dotad stajala prazna, učinak bi mogao biti posve drukčiji. Razlog za oduzimanje uvoza u računu i posljedica odluke da se nešto uveze dva su pitanja na koja često pokušavamo odgovoriti istim minusom.
+
 **Zašto neka knjiga navodi gradnju pod državnim kupnjama?** U pojednostavnjenom modelu sva državna ulaganja mogu se uključiti u državne kupnje. U tom zapisu moraju se izostaviti iz privatnih investicija. Ovdje pratimo rashodne kategorije nacionalnih računa. Dogradnja je jednom u $I$, dok $G$ obuhvaća državnu konačnu potrošnju. Provjerite što autor uključuje u svako slovo prije usporedbe dviju tablica.
+
+Zamislite sada da u knjigama škole tražite vrijednost jednog dana nastave. Graditelj je ispostavio račun za zidove, trgovac za ploču, a učenici na kraju sata ustaju i odlaze bez prolaska pokraj blagajne. Jesu li danas dobili uslugu? Zašto je onda mnogo lakše naći iznos koji je škola platila za čišćenje učionice nego cijenu nastave održane u njoj? Prije računanja odvojite način na koji se usluga financira od onoga što učenici za vrijeme sata dobivaju.
 
 ::: {.callout-note title="Iz sudske prakse · Učionica bez školarine"}
 U belgijskom predmetu *Humbel* obitelj učenika osporavala je obvezu plaćanja upisnine. Sud je ispitivao je li nastava u nacionalnom sustavu školovanja usluga uz naknadu prema tadašnjem pravu Zajednice. U točkama 17. do 20. objasnio je da kod školovanja koje država organizira radi svojih društvenih i obrazovnih zadaća te u pravilu financira iz javnih sredstava izostaje tražena gospodarska protučinidba. Doprinos učenika pojedinim troškovima sam po sebi ne mijenja ocjenu.
@@ -40,11 +52,31 @@ Bi li zato škola imala proizvodnju jednaku nuli? Statistika mora mjeriti i netr
 
 **Riješeni primjer.** Dogradnja povećava investicije za 100.000 eura i uvoz za 20.000. Izravno ostaje 80.000 eura domaće proizvodnje. Plaće su dio dohotka iz te proizvodnje. Ako ih pribrojite, dvaput brojite isti rad. Novčana pomoć može dovesti do naknadne kupnje. Treba utvrditi koliko su obitelji stvarno potrošile i na što.
 
+Otvorite sada troškovnik izvođača. Uz 20.000 eura uvezene opreme navedeno je 35.000 eura za prozore iz domaće tvornice i 30.000 za plaće na gradilištu. Izvođač od cijene radova zadržava još 15.000 prije ostalih obračuna. Uzmimo da je tvornica sama proizvela svu vrijednost prozora, a drugih kupljenih dobara i usluga u primjeru nema. Koliko je dodao izvođač, a koliko tvornica?
+
+Izvođač od 100.000 oduzima 55.000 za opremu i prozore. Njegova je dodana vrijednost 45.000 eura. Tvornica je dodala 35.000. Dobili ste istih 80.000 kao iz računa potrošnje. Možete sada u onih 45.000 izvođačeve dodane vrijednosti zaokružiti plaće i ostatak. U tvornici biste mogli jednako zaokružiti plaće radnika koji su sastavili prozore. Zbroj svih zaokruženih dijelova ponovno bi dao 80.000. Promijenili ste mjesto s kojega promatrate proizvodnju.
+
+Što bi se promijenilo kad bi tvornica za prozore upotrijebila staklo uvezeno za 5.000 eura? Račun koji je grad dobio ostao bi na 100.000, pa čak i račun za prozore na 35.000. Tvornica bi sada dodala 30.000 eura. Ukupni bi domaći doprinos pao na 75.000. Kad vam izvođač pošalje popis svojih dobavljača s domaćim adresama, sjetite se do kojeg ste računa morali doći da biste pronašli staklo. U nastavku ćemo se vratiti početnoj pretpostavci iz zadatka o 20.000 eura ukupnog uvoza.
+
+Možete li isto učiniti pri provjeri kupljenih dionica? Iz izvoda se vidi da je novac promijenio račun, a iz evidencije vlasništva da dionice sada drži izvođač. Nedostaje upravo ono što ste mogli pratiti uz staklo, prozore i učionicu, novi proizvod nastao radom u toj godini. Ako je posrednik naplatio pedeset eura za provedbu transakcije, potražite njegov račun za uslugu. Ta je usluga nastala ove godine i onda kada je sama dionica izdana prije dvadeset godina.
+
 **Promijenite kupca.** Za ručak pokraj gradilišta račun plaća domaći radnik. Uvrštavamo ga u osobnu potrošnju. Ako isti ručak kupi turist koji je rezident druge zemlje, imamo izvoz usluge. Za vrijeme prekida putovanja zato se na prometu jednoga restorana mogao vidjeti i pad izvoza. Prije zaključka o uzroku pada treba utvrditi tko je ranije sjedio za stolovima.
+
+**Jedan restoran tijekom prekida putovanja.** Prisjetite se proljeća 2020. i ograničene mogućnosti putovanja. Uzmimo zamišljenu ulicu u kojoj su godinu prije strani gosti tjedno platili 600 obroka, a domaći kupci 400. Svaki je obrok stajao deset eura. Kad su putovanja prestala, domaći kupci naručivali su za dostavu 450 obroka po istoj cijeni. Ukupni je promet pao za 5.500 eura, dok je izdatak domaćih kupaca porastao za 500. U kojim se dvjema sastavnicama BDP-a vide te promjene? Za izravan domaći učinak treba dodati još jedan podatak. Koliko se smanjila nabava uvoznih namirnica?
+
+**Tri naslova uz istu tablicu.** Neka je u zamišljenoj zemlji BDP iznosio sto milijuna eura, od čega je osobna potrošnja bila šezdeset milijuna. Iduće godine uz iste je cijene porasla na 63 milijuna, dok su sve ostale stavke ostale jednake. U početnoj godini osobna potrošnja čini 60 % BDP-a. Njezina je stopa rasta 5 % jer tri dodatna milijuna dijelite sa šezdeset. Njezin doprinos rastu BDP-a iznosi tri postotna boda jer ista tri milijuna uspoređujete sa sto. Kad pročitate „potrošnja raste za pet posto”, još ne znate koliko je porastao BDP.
+
+Neka sada od dodatna tri milijuna potrošnje dva odlaze na uvezena dobra. Uz nepromijenjene investicije, državnu potrošnju i izvoz povećanje uvoza oduzima dva postotna boda od rasta. BDP raste samo za 1 %. U objašnjenju se ponovo pojavljuje stroj s početka odjeljka. Uvide li vijećnici koliko je za ovaj jednostavan račun važan uvozni dio potrošnje, lakše će razumjeti i zašto u ponudi tražimo podrijetlo opreme.
 
 ## Kako jedan izdatak pokreće drugi {#tema-10-2}
 
 Vijećnica se vraća izvođaču. „U računu za dogradnju već imamo vaše plaće. Koji novi račun nastaje kad ih radnici potroše?” Izvođač joj pokazuje narudžbu u restoranu. Kuhar priprema dodatni ručak. Ako je prije radio skraćeno i imao slobodnu kuhinju, može pripremiti više obroka po istoj cijeni. Tu je nastala druga proizvodnja.
+
+Što bi se dogodilo da je radnik i bez dogradnje namjeravao ručati u istom restoranu? Iz njegove nove plaće plaćen je obrok koji bi možda inače platio iz ušteđevine. Restoran će izdati račun u oba slučaja. Za učinak gradskog posla tražimo razliku između dviju narudžbi. Ona u ovom slučaju iznosi nula.
+
+Zato pitamo koliko se od **dodatnog** eura dohotka potroši. Neka obitelj pri raspoloživom dohotku od 2.000 eura mjesečno troši 1.800, a pri dohotku od 2.100 troši 1.870 eura. Početno je trošila devet desetina dohotka. Od povećanja je potrošila sedam desetina. Taj drugi omjer nazivamo **graničnom sklonošću potrošnji**. Od dodatnih sedamdeset eura neka dvadeset ode na uvoz. Od svakih sto eura dodatnog dohotka tada za novu domaću proizvodnju ostaje pedeset. To je broj koji trebamo za sljedeći krug.
+
+Nema razloga da sve obitelji postupaju jednako. Netko će zaostalu plaću gotovo cijelu odmah potrošiti u trgovini, drugi će otplatiti dio kredita, a treći naručiti telefon iz inozemstva. U računu koji slijedi pretpostavljamo da je na razini cijelog gospodarstva udio koji se vraća u domaću proizvodnju stalan. Gradske odluke o početnoj narudžbi i porezima zasad uzimamo kao zadane. Ekonomisti takvu veličinu zovu **egzogenom**. Grad je o narudžbi morao odlučiti, a mi u ovom modelu pokušavamo objasniti posljedice već donesene odluke.
 
 **Tri kruga.** U primjeru sa školom svaki euro novog domaćeg dohotka stvara još pola eura izdatka za domaću proizvodnju. Iz prvih 80.000 eura nastaje 40.000, a iz njih 20.000. Nakon tri kruga zbroj je 140.000 eura. Promotrite preostali razmak do vodoravne crte. Zašto se svaki put prepolovi?
 
@@ -73,6 +105,8 @@ Na trećem stupcu donji dio prikazuje 120.000 eura iz prva dva kruga. Vrh je 20.
 
 **Kada se narudžbe i proizvodnja izjednače?** Pretpostavimo da prodavači opaze kako se zalihe smanjuju brže od plana. Naručuju novu robu pa proizvođači povećaju proizvodnju. Kad planirani izdaci odgovaraju proizvodnji, nema više neočekivane promjene zaliha. U računovodstvenoj jednakosti iz 10.1 i neplanirane zalihe uvijek su uključene. Za predviđanje ponašanja važna je razlika između onoga što se planiralo i onoga što se dogodilo.
 
+Vratimo se proizvođaču stolaca. Planira prodati devedeset i povećati zalihu za deset komada. Proizvede sto. Neočekivano dođe narudžba pa na kraju proda 98 stolaca. Kupci su preuzeli 98, dva su ostala na zalihi, proizvedeno ih je upravo sto. Sve se slaže. No proizvođač ima osam stolaca manje nego što je želio imati u skladištu. Ako želi popuniti tu prazninu uz očekivanu prodaju od 98, idući će put naručiti proizvodnju 106 komada. Tako račun koji je na kraju svakog razdoblja točan može skrivati vrlo jak razlog za promjenu proizvodnje u sljedećem razdoblju.
+
 ::: {.callout-note collapse="true" title="Od računa do multiplikatora"}
 Označimo početni autonomni izdatak za domaću proizvodnju s $A$, a dodatni domaći izdatak iz svakog eura dohotka s $c$, pri čemu vrijedi $0 \leq c < 1$. Poreze, kamate i sve ostale samostalne izdatke držimo zadanima. Ukupna promjena ravnotežne proizvodnje mora pokriti početnu narudžbu i potrošnju koju sama potakne.
 
@@ -92,7 +126,55 @@ Uz $c=0{,}5$ multiplikator iznosi dva. Od 80.000 eura početne domaće narudžbe
 ```
 :::
 
+**Treba li računati beskonačno mnogo krugova?** Nakon prva tri dobili smo 140.000 eura. Neka je to već cijeli učinak. Iz njega bi prema našoj pretpostavci nastalo 70.000 eura dodatne potražnje. Kad joj dodate početnih 80.000, kupci bi ukupno tražili 150.000 eura. Još nedostaje 10.000, upravo koliko nastaje u četvrtom krugu. Pokušajte sa 160.000. Polovica je 80.000, a s početnom narudžbom točno 160.000 eura. Time ste bez zbrajanja svih krugova našli iznos koji zadovoljava uvjet ravnoteže.
+
+**Vratite pomoć obiteljima u račun.** Grad isplaćuje i 10.000 eura pomoći iz početnog zadatka. Neka obitelji od toga odmah potroše pola na domaću proizvodnju. Tada trgovine i pružatelji usluga prve dodatne narudžbe dobivaju u iznosu od 5.000 eura. Uz isti multiplikator ukupna dodatna domaća proizvodnja od te pomoći iznosi 10.000 eura. Kad bi grad za isti iznos izravno naručio nove domaće usluge, prvi bi izdatak iznosio 10.000, a cijeli bi učinak bio 20.000 eura. Koju biste mjeru izabrali ako je cilj da upravo obitelji kojima je prihod pao mogu podmiriti najamninu? Zbroj proizvodnje neće vam reći komu je stigla pomoć.
+
+U oba smo slučaja pretpostavili da se drugi izdaci ne mijenjaju. Da bi prikupio deset tisuća eura za pomoć, grad bi mogao za isti iznos povisiti porez drugoj skupini obitelji. Ako bi i one na domaće proizvode potrošile polovicu tih deset tisuća, dodatne narudžbe prve skupine točno bi nadomjestile izgubljene narudžbe druge. Promijenila se raspodjela dohotka. Ukupna se proizvodnja u toj inačici ne mijenja. Što bi se dogodilo da skupina koja plaća porez gotovo sve dodatne prihode inače štedi?
+
 **Što ako nema slobodne ekipe?** Ako izvođač zbog škole odustane od jednako vrijednog privatnog posla, prvi je neto učinak manji. Ako mora ponuditi veće nadnice da privuče radnike s drugih gradilišta, dio nominalnog rasta bit će rast cijena. A ako grad čeka dvije godine na dozvolu, današnja nezaposlenost slabo govori o slobodnim kapacitetima kad radovi počnu. Vijećnici zato uz račun treba i popis odbijenih narudžbi s datumima.
+
+Slična pitanja postavljala su se za Velike gospodarske krize. U sklopu američkog programa *New Deal* privremena je uprava za javne radove (*Civil Works Administration*) tijekom zime 1933. na 1934. zapošljavala ljude i na izgradnji ili popravcima škola, cesta i igrališta. Iz popisa zaposlenih možete saznati koliko je radnika dobilo posao u programu. Da biste doznali koliko ih je više radilo u cijelom gospodarstvu, morali biste procijeniti što bi oni i njihovi mogući drugi poslodavci učinili bez programa. [Američki državni arhiv, *Family Experiences and New Deal Relief*](https://www.archives.gov/publications/prologue/2012/fall/fera.html)
+
+Tu je razlog zašto smo toliko vremena proveli uz ponudu za jednu učionicu. O cijeni izvedenih radova možete izvijestiti na temelju ugovora i računa. O privremenom povećanju zaposlenosti treba vam još podatak o drugim poslovima. O trajnoj vrijednosti škole za grad trebali biste čuti i učenike koji će u njoj provesti godine. Možda je učionica gradu potrebna čak i ako se zbog nje gradnja drugog objekta mora odgoditi. Tada se vraćate početnom pitanju iz prve lekcije, što vrijedi više od onoga čega se grad odriče.
+
+## Provjera znanja {#provjera-10 .unnumbered}
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Pročelnica drži ugovor na sto tisuća eura. Ekonomist traži račun dobavljača iz inozemstva, a pravnica tehnički opis radova. Trebaju im različiti prilozi istoj fakturi.
+:::
+
+**Ključni pojmovi i račun.** Bruto investicija, uvoz i multiplikator. Ukupna promjena proizvodnje u jednostavnom modelu jednaka je prvoj domaćoj narudžbi podijeljenoj s 1 − c, uz stalni domaći udio c manji od jedan.
+
+::: {.callout-warning title="Česta pogreška"}
+Na puni iznos ugovora primjenjujete multiplikator, a uvoz odbijate tek na kraju. Uvezeni dio već u prvom krugu ne stvara domaći dohodak.
+:::
+
+**Provjerite razumijevanje.** Zašto uvoz oduzimamo čak i ako oprema koristi domaćoj školi?
+
+**A · Polazište.** U poslu od 100.000 eura uvoz vrijedi 20.000. Koliki je prvi domaći krug?
+
+**B · Promjena uvjeta.** Tri petine svakog novog dohotka odlaze na domaće proizvode. Izračunajte sljedeća dva kruga.
+
+**C · Primjena.** Uz isti udio koliki uvoz dopušta da svi krugovi zajedno iznose 150.000 eura?
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Oprema je već uključena u investiciju. Njezinu inozemnu proizvodnju treba izdvojiti iz računa domaće proizvodnje.
+
+**A.** Ostaje 80.000 eura.
+
+**B.** Drugi iznosi 48.000, treći 28.800 eura.
+:::
+
+**Ispitno pitanje.** Je li izvještaj o dovršenoj dogradnji dokaz da je za toliko porastao BDP?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Izvještaj potvrđuje izvršenje radova. Za dodatnu proizvodnju treba izdvojiti uvoz i utvrditi čime bi se radnici inače bavili. Ako je privatna dogradnja odgođena zbog istih majstora, dio javne narudžbe zamjenjuje postojeću potražnju.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Pročelnice, uz troškovnik zatražite raspored drugih ugovorenih poslova izvođača. Vijeću prikažite zasebno kapacitet nove učionice i očekivani učinak radova na domaću zaposlenost.
+:::
 
 ## Bilješka za spis {.unnumbered}
 
@@ -104,4 +186,4 @@ Uz $c=0{,}5$ multiplikator iznosi dva. Od 80.000 eura početne domaće narudžbe
 
 **Što još ne znamo.** Držali smo kamatu stalnom. Poduzetnica koja bi istu ekipu angažirala za novi pogon sada pita po kojoj će cijeni moći dobiti kredit. S njom ulazimo u 11. poglavlje.
 
-**Izvori za ovo poglavlje.** Blanchard, poglavlje 3, Samuelson i Nordhaus, poglavlje 22, i [Eurostat, ESA 2010, poglavlje 3](https://ec.europa.eu/eurostat/esa2010/chapter/view/3). Škola, narudžbe i udjeli potrošnje su zamišljeni. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.
+**Izvori za ovo poglavlje.** Blanchard, poglavlje 3, Samuelson i Nordhaus, poglavlje 22, i [Eurostat, ESA 2010, poglavlje 3](https://ec.europa.eu/eurostat/esa2010/chapter/view/3). Škola, narudžbe, primjeri troškovnika i restorana te podaci o potrošnji zamišljeni su za vježbu. Povijesni primjer javnih radova preuzet je iz navedenog pregleda američkog državnog arhiva. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.

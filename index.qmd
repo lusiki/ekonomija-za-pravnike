@@ -12,6 +12,10 @@ Ovo radno izdanje ima 21 poglavlje. Ako imate pred sobom konkretan predmet, poč
 
 Prije računa pokušajte predvidjeti čiju će odluku pravilo promijeniti. Kad izračunate rezultat, vratite se osobi iz uvodnog slučaja. Možete li joj odgovoriti iz modela ili vam treba podatak o tržištu, odredba ugovora ili obrazloženje suda? Uz izvore u tekstu navedeni su članci, odlomci ili tablice koji pomažu u tom koraku.
 
+**Kako vježbati.** Na kraju svakog poglavlja pokušajte riješiti tri zadatka redom. Provjerite postupak za A i B, a za C zapišite i pretpostavku o kojoj rezultat ovisi. Prije čitanja oglednog odgovora sami napišite četiri rečenice za ispit. Usporedite ih s bilješkom za klijenta. Koju biste pojedinost zadržali na ispitu, a izostavili u dopisu?
+
+U [pregledu pokusa](dodaci/A.qmd#pokusi) možete izabrati koji ćete uvjet promijeniti i što potom potražiti u spisu. Za nepoznatu riječ otvorite [rječnik](dodaci/C.qmd#rjecnik). Ako znate naziv predmeta ili pojma, [predmetno kazalo](dodaci/F.qmd#kazalo) vodi izravno u primjer. U [literaturi](dodaci/E.qmd#literatura) ćete pronaći izvore za dublje čitanje.
+
 Svako poglavlje završava bilješkom za spis. To je zadatak kakav bi pravnik dobio na poslu, upućen osobi iz uvodnog slučaja, s rokom, opsegom od jedne stranice i popisom odredbi na koje se bilješka oslanja. Svi propisi i presude iz teksta skupljeni su u [popisu pravnih izvora](dodaci/D.qmd#pravni-izvori), uz oznaku jesu li pravno provjereni.
 
 ::: {.content-visible when-format="html"}
@@ -19,7 +23,7 @@ Svako poglavlje završava bilješkom za spis. To je zadatak kakav bi pravnik dob
 
 [Preuzmite radni prijelom za tisak (PDF)](ekonomija-za-pravnike.pdf)
 
-U mrežnom izdanju možete mijenjati i [trošak rasvjete](poglavlja/07.qmd#tema-7-2), [udio uvoza u dogradnji škole](poglavlja/10.qmd#tema-10-2), [stopu pričuve](poglavlja/14.qmd#tema-14-2), [inflaciju i kamatu](poglavlja/15.qmd#tema-15-3) te [iznos novih obveznica](poglavlja/16.qmd#tema-16-2). Najprije zapišite što očekujete, potom promijenite jedan uvjet i objasnite razliku.
+U mrežnom izdanju možete isprobati 22 računa. Počnite s [raspodjelom paviljona](poglavlja/01.qmd#provjera-01), provjerite [koliko vrijedi obveznica](poglavlja/08.qmd#provjera-08) ili ispitajte [kako carina utječe na zaradu](poglavlja/19.qmd#provjera-19). U [usporedbi četiriju gospodarstava](poglavlja/21.qmd#usporedba) pronaći ćete i godišnje nizove koje možete preuzeti.
 
 Za učenje uz asistenta odaberite jednu vježbu i priložite joj [mentorsku uputu](ucenje/mentor.md).
 

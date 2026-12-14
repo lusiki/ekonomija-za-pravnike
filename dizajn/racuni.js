@@ -1,6 +1,64 @@
 // Isti računi služe prikazu u poglavlju i provjeri graničnih vrijednosti.
 (() => {
   const modeli = {
+    paviljoni(k) {
+      return { sud:4*k, skola:30-k*(k+1), iduci:2*(k+1) };
+    },
+    kruh(p,q) {
+      return { prihod:p*q, promjena:p*q-400, e:((q-200)/(q+200))/((p-2)/(p+2)) };
+    },
+    knjige(p) {
+      const q = 10*(40-p);
+      return { q, vise:q*(p-20), gubitak:(200-q)*(p-20)/2 };
+    },
+    mreza(q,n) {
+      return { fiksni:6*n, ukupno:6*n+.5*q, prosjek:6*n/q+.5 };
+    },
+    lijek(q,c) {
+      const p=11-q, optimum=(11-c)/2;
+      return { p, doprinos:1000*(p-c)*q, gubitak:500*(11-c-q)**2, optimum };
+    },
+    ugljik(t) {
+      const mjere=[20,45,80].filter(c=>c<t), ostaje=3-mjere.length;
+      return { ostaje, trosak:mjere.reduce((a,b)=>a+b,0), porez:ostaje*t };
+    },
+    obveznica(i,n) {
+      const cijena=10000/(1+i/100)**n;
+      return { cijena, razlika:10000-cijena, jedan:cijena*(1+i/100) };
+    },
+    kosarica(p,r) {
+      const najam=800*(1+r/100);
+      return { najam, realno:najam/(1+p/100), posto:100*((1+r/100)/(1+p/100)-1) };
+    },
+    islm(a,b) {
+      const i=(a-b)/10;
+      return { i, y:b+5*i, ostatak:5000-1000*i };
+    },
+    rad(n,u) {
+      return { ljudi:n*u/100, posao:n*(1-u/100), udio:n*u/1000 };
+    },
+    phillips(e,u,s) {
+      const jaz=-.5*(u-6);
+      return { jaz, inflacija:e+jaz+s, razlika:jaz+s };
+    },
+    grad(novi,izuzeto) {
+      const osnovica=25-izuzeto, iznos=3.5+novi;
+      return { osnovica, udio:100*iznos/osnovica, prostor:.2*osnovica-iznos };
+    },
+    dolar(p,f) {
+      return { danas:10000*p, fiksno:10000*f, razlika:10000*(p-f) };
+    },
+    trgovina(z,t) {
+      return { a:4*t-2*z, b:6*z-8*t };
+    },
+    carina(t,p) {
+      const namet=.9*t;
+      return { namet:100*namet, trosak:90+namet, ostaje:p-90-namet };
+    },
+    euro(p,i) {
+      return { cijene:4.9-p, kamata:2.6-i, oba:p<=4.9 && i<=2.6 };
+    },
+
     svjetlo(cijena, sati) {
       const korist = [12, 9, 3].slice(0, sati).reduce((a,b) => a+b, 0);
       return { korist, trosak: cijena*sati, neto: korist-cijena*sati,
@@ -34,6 +92,119 @@
   const eur = v => format(v,2) + " €";
   const mil = v => format(v) + " mil. €";
   const opisi = {
+    paviljoni: {
+      naslov:"Još jedan paviljon za sud",
+      pitanje:"Školi ostaju paviljoni s najviše učionica. Hoće li treća skupina od četiri sudnice stajati više učionica nego druga?",
+      polja:[["Paviljoni za sud",0,5,1,2,""]],
+      ishod:x=>[["Sudnice",x.sud],["Učionice",x.skola],["Žrtvovane učionice",30-x.skola]],
+      tumaci:x=>x.sud===20?"Sud je zauzeo sve paviljone.":"Još četiri sudnice smanjile bi broj učionica za "+x.iduci+"."
+    },
+    kruh: {
+      naslov:"Poskupljenje i dnevni prihod",
+      pitanje:"Polazište je 200 kruhova po 2 €. Koliko komada smijete izgubiti prije nego što prihod počne padati?",
+      polja:[["Nova cijena",2.05,3,.05,2.2,"€"],["Nova prodaja",100,200,1,160,"kom."]],
+      ishod:x=>[["Prihod",eur(x.prihod)],["Promjena prihoda",eur(x.promjena)],["Lučna elastičnost",format(x.e,2)]],
+      tumaci:x=>Math.abs(x.promjena)<1e-6?"Prihod je ostao jednak.":x.promjena<0?"Prodaja pada dovoljno snažno da nadjača poskupljenje. Za dobit trebate još i trošak.":"Veća cijena pokriva pad prodaje. Odvojite prihod od dobiti."
+    },
+    knjige: {
+      naslov:"Tko je odustao od knjige?",
+      pitanje:"Cijena polazi od 20 €. Može li iznos koji su kupci platili više pasti dok sve više studenata odustaje?",
+      polja:[["Nova cijena",20,40,1,25,"€"]],
+      ishod:x=>[["Kupljeno",x.q],["Ukupno preplaćeno",eur(x.vise)],["Izgubljeni probitak onih koji odustaju",eur(x.gubitak)]],
+      tumaci:x=>x.q===0?"Nitko ne kupuje. Cijeli početni probitak nestaje.":"Preplaćeni iznos odnosi se na kupljene primjerke. Broj onih kojih više nema na računu iznosi "+(200-x.q)+"."
+    },
+    mreza: {
+      naslov:"Jedna ulica, dvije mreže",
+      pitanje:"Svaka mreža stoji šest milijuna eura godišnje, a kubik još 0,50 €. Što će udvostručenje mreže učiniti trošku po kubiku?",
+      polja:[["Ukupna isporuka",1,10,.5,4,"mil. m³"],["Broj mreža",1,2,1,1,""]],
+      ishod:x=>[["Stalni trošak",mil(x.fiksni)],["Ukupni trošak",eur(x.ukupno*1e6)],["Po kubiku",eur(x.prosjek)]],
+      tumaci:(x,[q,n])=>n===1?"Uz istu ukupnu isporuku još jedna mreža dodala bi "+eur(6/q)+" po kubiku.":"Usporedite uštedu na mreži s drugim prednostima, primjerice pouzdanošću isporuke."
+    },
+    lijek: {
+      naslov:"Količina za prodavatelja i za društvo",
+      pitanje:"Cijena iznosi 11 umanjeno za broj tisuća kutija. Hoće li prodavatelj odabrati količinu pri kojoj nestaje gubitak blagostanja?",
+      polja:[["Prodaja",0,10,.5,4,"tis. kutija"],["Granični trošak",1,7,1,3,"€"]],
+      ishod:x=>[["Cijena",eur(x.p)],["Prihod iznad promjenjivog troška",eur(x.doprinos)],["Gubitak blagostanja",eur(x.gubitak)]],
+      tumaci:(x,[q,c])=>"Uz jedinstvenu cijenu doprinos pokriću najveći je pri "+format(x.optimum,1)+" tis. kutija. Društveni višak najveći je pri "+format(11-c)+" tis. kutija. "+(q>11-c?"Posljednje kutije stoje više nego što ih kupci vrednuju.":"")
+    },
+    ugljik: {
+      naslov:"Platiti porez ili smanjiti emisiju?",
+      pitanje:"Pogon ispušta tri tone. Uklanjanje stoji redom 20, 45 i 80 € po toni. Koliko će tona ostati pri porezu od 50 €?",
+      polja:[["Porez po preostaloj toni",0,100,5,50,"€"]],
+      ishod:x=>[["Preostale tone",x.ostaje],["Trošak uklanjanja",eur(x.trosak)],["Porez ukupno",eur(x.porez)]],
+      tumaci:(x,[t])=>[20,45,80].includes(t)?"Na granici su obje odluke jednako skupe. Prikaz računa da pogon radije plaća porez.":"Pogon uklanja svaku tonu čije je uklanjanje jeftinije od poreza. Ukupno izdvaja "+eur(x.trosak+x.porez)+"."
+    },
+    obveznica: {
+      naslov:"Koliko biste platili za 10.000 €?",
+      pitanje:"Nema kupona i isplata je sigurna. Gubi li više na cijeni dulja ili kraća obveznica kad traženi prinos poraste?",
+      polja:[["Godišnji prinos",0,12,.25,5,"%"],["Do isplate",1,10,1,1,"god."]],
+      ishod:x=>[["Danas",eur(x.cijena)],["Za godinu uz isti prinos",eur(x.jedan)],["Diskont danas",eur(x.razlika)]],
+      tumaci:(x,[i,n])=>"Uz prinos viši za jedan postotni bod današnja bi cijena bila niža za "+eur(x.cijena-10000/(1+(i+1)/100)**n)+"."
+    },
+    kosarica: {
+      naslov:"Koliko vrijedi novi iznos zakupnine?",
+      pitanje:"Zakupnina je bila 800 €. Koja promjena čuva njezinu kupovnu moć?",
+      polja:[["Rast cijena košarice",-5,15,.5,6,"%"],["Promjena zakupnine",-5,15,.5,4,"%"]],
+      ishod:x=>[["Novi iznos",eur(x.najam)],["Po starim cijenama",eur(x.realno)],["Realna promjena",format(x.posto,2)+" %"]],
+      tumaci:x=>Math.abs(x.posto)<1e-6?"Kupovna moć ostaje ista.":x.posto>0?"Zakupodavac može kupiti veću košaricu.":"Za isti broj košarica zakupodavcu bi trebalo više novca."
+    },
+islm: {
+      naslov:"Dvije ravnoteže i jedan pogon",
+      pitanje:"IS daje Y = A − 5i, a LM daje Y = B + 5i. Hoće li projekt od 100.000 € uz primitak od 105.000 € preživjeti pomak A na 140?",
+      polja:[["Početni član IS (A)",100,160,5,120,""],["Početni član LM (B)",60,100,5,80,""]],
+      ishod:x=>[["Kamata",format(x.i,1)+" %"],["Proizvodnja",format(x.y,1)+" mil. €"],["Nakon otplate",eur(x.ostatak)]],
+      tumaci:x=>x.ostatak===0?"Projekt upravo pokriva otplatu.":"Uz pretpostavku da banka odmah primijeni tu stopu projekt "+(x.ostatak>0?"daje višak.":"ostavlja manjak.")
+    },
+    rad: {
+      naslov:"Tisuću mladih, dva nazivnika",
+      pitanje:"Ako se poveća broj aktivnih, može li uz istu stopu nezaposlenosti porasti broj nezaposlenih?",
+      polja:[["Aktivni među tisuću mladih",100,1000,1,297,""],["Stopa nezaposlenosti",0,50,.1,18.3,"%"]],
+      ishod:x=>[["Nezaposleni, približno",format(Math.round(x.ljudi))],["Zaposleni, približno",format(Math.round(x.ljudi+x.posao)-Math.round(x.ljudi))],["Nezaposleni među svim mladima",format(x.udio,2)+" %"]],
+      tumaci:(x,[n])=>"Izvan radne snage ostaje "+(1000-n)+" osoba. Za stopu nezaposlenosti nazivnik je "+n+"."
+    },
+    phillips: {
+      naslov:"Ista nezaposlenost, drukčija inflacija",
+      pitanje:"Ravnotežna stopa je 6 %. Koliko se inflacija mijenja ako se šok poveća za tri boda?",
+      polja:[["Očekivana inflacija",0,10,.5,2,"%"],["Nezaposlenost",2,12,.5,4,"%"],["Troškovni šok",-4,6,.5,0,"bodova"]],
+      ishod:x=>[["Doprinos tržišta rada",format(x.jaz,2)+" bod."],["Inflacija",format(x.inflacija,2)+" %"],["Otklon od očekivanja",format(x.razlika,2)+" bod."]],
+      tumaci:(x,[e,u])=>u===6?"Otklon od očekivanja u cijelosti dolazi od šoka.":"Uz zadani nagib svaki dodatni bod nezaposlenosti smanjuje inflaciju za pola boda, dok šok i očekivanja ostaju isti."
+    },
+    grad: {
+      naslov:"Stane li most u proračun?",
+      pitanje:"Prihodi su 25 milijuna eura, postojeće obveze 3,5 milijuna. Hoće li smanjenje novog godišnjeg tereta na 480.000 € biti dovoljno za račun uz granicu od 20 %?",
+      polja:[["Nova godišnja obveza",0,1.5,.01,.6,"mil. €"],["Isključenja iz osnovice",0,10,.1,5,"mil. €"]],
+      ishod:x=>[["Osnovica",eur(x.osnovica*1e6)],["Opterećenje",format(x.udio,2)+" %"],["Preostali prostor",eur(x.prostor*1e6)]],
+      tumaci:x=>x.prostor < -1e-8?"Prag je premašen. Provjerite primjenjuje li se iznimka.":"Iznos je unutar praga. Provjerite svrhu, odluku i suglasnost zasebno."
+    },
+    dolar: {
+      naslov:"Zaključati tečaj za 10.000 dolara?",
+      pitanje:"Koliko biste platili ako dolar na dan dospijeća stoji manje nego u terminskom ugovoru?",
+      polja:[["Tečaj na dospijeću",.75,1.15,.01,.99,"€/USD"],["Dogovoreni tečaj",.75,1.15,.01,.92,"€/USD"]],
+      ishod:x=>[["Kupnja na dospijeću",eur(x.danas)],["Terminski ugovor",eur(x.fiksno)],["Ušteda uz ugovor",eur(x.razlika)]],
+      tumaci:x=>x.razlika<0?"Za izvjesnost ovdje plaćate više. Promijenite samo tržišni tečaj.":"Unaprijed poznat izdatak ne ovisi o tržišnom tečaju na dan plaćanja. Troškove ugovaranja smo zanemarili."
+    },
+    trgovina: {
+      naslov:"Mogu li obje zemlje uštedjeti sate?",
+      pitanje:"Zemlja A daje zaslone, a B pisače. Za zaslon i pisač A treba 2 i 4 sata, B treba 6 i 8. Koji omjer odgovara objema?",
+      polja:[["Zasloni iz A",1,12,1,3,""],["Pisači iz B",1,6,1,2,""]],
+      ishod:x=>[["Ušteda A",format(x.a)+" h"],["Ušteda B",format(x.b)+" h"]],
+      tumaci:x=>x.a>0&&x.b>0?"Obje štede vrijeme. Kolike troškove prijevoza mogu podnijeti?":x.a<0||x.b<0?"Zemlja "+(x.a<0?"A":"B")+" troši više sati nego uz vlastitu proizvodnju.":"Jednoj je zemlji svejedno. Potražite omjer pri kojem obje štede."
+    },
+    carina: {
+      naslov:"Tko snosi carinu?",
+      pitanje:"Sto zaslona vrijedi 9.000 €. Ako prodajna cijena poraste za 5 €, je li cijela carina od 10 % prenesena na kupca?",
+      polja:[["Ogledna stopa",0,25,1,10,"%"],["Prodajna cijena",95,135,1,110,"€"]],
+      ishod:x=>[["Carina za pošiljku",eur(x.namet)],["Trošak po zaslonu",eur(x.trosak)],["Preostaje po zaslonu",eur(x.ostaje)]],
+      tumaci:x=>"Prije ostalih troškova razlika za svih sto prodanih zaslona iznosi "+eur(100*x.ostaje)+". Promjena prodaje može promijeniti zaključak."
+    },
+    euro: {
+      naslov:"Dva uvjeta iz ocjene 2022.",
+      pitanje:"Referentne vrijednosti držimo na 4,9 % i 2,6 %. Što se događa kad je jedna stopa točno na granici?",
+      polja:[["Prosječna inflacija",0,8,.1,4.7,"%"],["Dugoročna kamata",0,6,.1,.8,"%"]],
+      ishod:x=>[["Do granice za cijene",format(x.cijene,1)+" bod."],["Do granice za kamate",format(x.kamata,1)+" bod."]],
+      tumaci:x=>x.oba?"Obje su stope unutar granice. Preostaju druge provjere iz 20. poglavlja.":"Negativan razmak znači prekoračenje. Bolji rezultat na drugom kriteriju to ne nadoknađuje."
+    },
+
     svjetlo: {
       naslov:"Koliko sati ostaviti svjetlo upaljeno?",
       pitanje:"Promijenite cijenu sata pa pronađite najveću ukupnu neto korist.",
@@ -97,6 +268,7 @@
     dodaj(okvir,"div","Isprobajte sami","vjezba-oznaka");
     dodaj(okvir,"div",opis.naslov,"vjezba-naslov");
     dodaj(okvir,"div",opis.pitanje,"vjezba-pitanje");
+    dodaj(okvir,"div","Prije pomicanja klizača predvidite smjer promjene. Provjerite ga mijenjajući po jedan uvjet.","vjezba-predvidi");
     const unos = opis.polja.map(([ime,min,max,step,v,jed],i) => {
       const red = dodaj(okvir,"div",undefined,"vjezba-polje");
       const label = dodaj(red,"label",ime);
@@ -119,7 +291,7 @@
     function osvjezi() {
       const podaci = unos.map(({el,broj,jed})=>{
         const vrijednost = Number(el.value);
-        broj.textContent = (format(vrijednost) + " " + jed).trim();
+        broj.textContent = (format(vrijednost,(el.step.split(".")[1]||"").length) + " " + jed).trim();
         el.setAttribute("aria-valuetext",broj.textContent);
         return vrijednost;
       });

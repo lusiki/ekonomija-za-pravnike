@@ -1,45 +1,341 @@
-# Mali rječnik ekonomije i prava
+# Mali rječnik ekonomije i prava {#rjecnik}
 
-**Bruto investicije** obuhvaćaju ulaganje u fiksni kapital, promjene zaliha i neto nabavu dragocjenosti. [Dogradnja škole](../poglavlja/10.qmd#tema-10-1).
+Uz svaku natuknicu pronaći ćete kratak opis i poveznice na primjere u knjizi. Broj 3.2, primjerice, vodi u drugi odsjek trećeg poglavlja. Za pojedini sudski predmet, ustanovu ili slučaj koji se nastavlja kroz više poglavlja otvorite [predmetno kazalo](F.qmd#kazalo).
 
-**Deflator BDP-a** (*GDP deflator*). Omjer nominalnog i realnog BDP-a pomnožen sa 100. Pokazuje kako su se promijenile cijene svega što je u zemlji proizvedeno. [Gospodarstvo sa sirom i biciklima](../poglavlja/09.qmd#tema-9-1).
+## A – C {#rjecnik-a-c .unnumbered}
 
-**Depozit** je za klijenta tražbina prema banci, a za banku obveza prema klijentu. [Plaćanje između banaka](../poglavlja/14.qmd#tema-14-2).
+**Agregatna potražnja**. Povezuje opću razinu cijena i ukupnu količinu domaće proizvodnje koju bi kupci iz zemlje i inozemstva kupili, uz ostale zadane uvjete. [13.2 · otkazivanje narudžbi](../poglavlja/13.qmd#tema-13-2), [15.1 · učinak kamatnih stopa](../poglavlja/15.qmd#tema-15-1).
 
-**Eksternalija** je učinak na treću osobu koji donositelj odluke ne uzima u cijelosti u obzir. [Čađa na prozorima](../poglavlja/07.qmd#tema-7-1).
+**Analiza troškova i koristi**. Uspoređuje dodatne koristi i troškove odluke u odnosu na izvedivu alternativu. Obuhvaća i učinke za koje donositelj odluke ne prima račun. [1.2 · procjena mjere](../poglavlja/01.qmd#tema-1-2), [7.1 · trošak za susjede](../poglavlja/07.qmd#tema-7-1).
 
-**Eurosustav** čine Europska središnja banka i nacionalne središnje banke članica koje su uvele euro. [Tko odlučuje o kamatama](../poglavlja/15.qmd#tema-15-1).
+**Apsolutna prednost**. Proizvođač za jednaku količinu određenoga dobra treba manje istovrsnih sredstava od drugoga. U primjeru s radnim satima usporedite utrošak za isti proizvod. [19.1 · zasloni i pisači](../poglavlja/19.qmd#tema-19-1).
 
-**Gornja granica cijene** (*price ceiling*). Najviša dopuštena cijena. U [primjeru najma](../poglavlja/02.qmd#tema-2-2) granica od 800 eura dopušta sklapanje ugovora po nižoj ravnotežnoj cijeni.
+**Arbitraža na financijskom tržištu**. Istodobnim poslovima moguće je iskoristiti razliku cijena i u modelu ostvariti siguran dobitak bez vlastitog početnog ulaganja. Ako završni tečaj ostaje nepoznat, ishod može biti rizičan. [18.2 · ulaganja u dvjema valutama](../poglavlja/18.qmd#tema-18-2).
 
-**Harmonizirani indeks potrošačkih cijena** (*harmonised index of consumer prices*, HICP). Indeks potrošačkih cijena koji se u svim državama članicama EU-a računa po istim pravilima i obuhvaća svu potrošnju na području zemlje, pa i potrošnju stranih turista. [Koji indeks piše u ugovoru](../poglavlja/09.qmd#tema-9-2).
+**Asimetrični šok**. Promjena koja različito pogađa dijelove zajedničkog valutnog područja. Slaba turistička sezona jače se osjeti u području koje većinu prihoda dobiva od gostiju. [20.1 · prilagodba u zajedničkoj valuti](../poglavlja/20.qmd#tema-20-1).
 
-**Indeksna klauzula** (*indexation clause*). Ugovorna odredba kojom se novčani iznos veže uz kretanje indeksa. U [primjeru naknade](../poglavlja/15.qmd#tema-15-3) omjer završnog i početnog indeksa određuje novi iznos.
+**Automatski stabilizatori** (*automatic stabilisers*). Dijelovi poreznog sustava i javnih rashoda koji uz postojeća pravila ublažavaju kolebanja raspoloživog dohotka. U padu aktivnosti smanjuju se neke porezne uplate i rastu određene naknade. [16.1 · porezi i rashodi u recesiji](../poglavlja/16.qmd#tema-16-1).
 
-**Javno dobro** u čistom obliku može koristiti još jedna osoba bez smanjenja koristi drugih, a isključivanje je teško ili preskupo. [Rasvjeta na trgu](../poglavlja/07.qmd#tema-7-2).
+**Bruto domaći proizvod (BDP)**. Vrijednost konačnih dobara i usluga proizvedenih na gospodarskom području zemlje tijekom određenog razdoblja. Međuproizvod koji je već u cijeni konačnog proizvoda ne pribrajajte ponovno. [9.1 · tri pristupa mjerenju](../poglavlja/09.qmd#tema-9-1), [10.1 · rashodne sastavnice](../poglavlja/10.qmd#tema-10-1), [21.1 · usporedba zemalja](../poglavlja/21.qmd#tema-21-1).
 
-**Komparativna prednost** znači niži oportunitetni trošak proizvodnje dobra u odnosu na drugog proizvođača. [Razmjena zaslona i pisača](../poglavlja/19.qmd#tema-19-1).
+**Bruto investicije**. Obuhvaćaju ulaganje u fiksni kapital, promjene zaliha i neto nabavu dragocjenosti. U rashodnom prikazu dogradnja škole ulazi među investicije i kad je naručuje grad. [10.1 · dogradnja škole](../poglavlja/10.qmd#tema-10-1), [16.1 · javni radovi](../poglavlja/16.qmd#tema-16-1).
 
-**Konsolidacija** uklanja međusobna potraživanja i obveze jedinica koje promatramo zajedno. [Dug opće države](../poglavlja/17.qmd#tema-17-2).
+**Carina**. Davanje na robu pri prelasku carinske granice prema primjenjivim pravilima. Kod uvozne carine iskazane postotkom na trošak utječu i stopa i utvrđena carinska vrijednost. [19.2 · razvrstavanje zaslona](../poglavlja/19.qmd#tema-19-2).
 
-**Mjerodavno tržište** (*relevant market*). U analizi tržišnog natjecanja određuje se koje proizvode i koje područje treba zajedno promatrati kako bi se ocijenio konkurentski pritisak. [Primjer s pekarnicama i trgovinama](../poglavlja/03.qmd#tema-3-2).
+**Ceteris paribus**. Pretpostavka da se pri razmatranju učinka jedne promjene ostali bitni uvjeti ne mijenjaju. Utjecaj visine najamnine tako promatramo uz zadani dohodak stanara. [1.3 · pretpostavke modela](../poglavlja/01.qmd#tema-1-3), [2.1 · krivulja potražnje](../poglavlja/02.qmd#tema-2-1).
 
-**Multiplikator izdataka** pokazuje za koliko se mijenja ravnotežna proizvodnja kad se autonomni izdaci povećaju za jednu jedinicu. [Izdatak grada](../poglavlja/10.qmd#tema-10-2). U [modelu ponovnog polaganja](../poglavlja/14.qmd#tema-14-2) multiplikator povezuje druge veličine.
+**Ciklička nezaposlenost**. Dio nezaposlenosti povezan sa slabljenjem gospodarske aktivnosti. Kad narudžbe padnu u mnogim djelatnostima, poduzeća ukidaju smjene i odgađaju zapošljavanje. [12.2 · razlozi gubitka posla](../poglavlja/12.qmd#tema-12-2), [13.2 · pad narudžbi](../poglavlja/13.qmd#tema-13-2).
 
-**Postotni bod** (*percentage point*). Jedinica razlike između dviju stopa iskazanih u postocima. Porast stope s 3 % na 4 % iznosi jedan postotni bod. [Primjer s kamatama](../poglavlja/15.qmd#tema-15-1).
+**Cjenovna diskriminacija**. Prodavatelj različitim kupcima ili skupinama naplaćuje različite cijene koje se ne mogu objasniti razlikama u trošku opsluživanja. Važna je mogućnost preprodaje među skupinama. [6.2 · različite cijene](../poglavlja/06.qmd#tema-6-2).
 
-**Primarni saldo** je razlika prihoda i rashoda bez kamata na dug. [Most i otplata](../poglavlja/16.qmd#tema-16-2).
+**Cjenovna elastičnost ponude**. Postotna promjena ponuđene količine podijeljena postotnom promjenom cijene, uz ostale jednake uvjete. Za prilagodbu kapaciteta obično treba više vremena nego za promjenu smjene. [3.1 · rok prilagodbe](../poglavlja/03.qmd#tema-3-1).
 
-**Proizvodni jaz** je razlika stvarne i potencijalne proizvodnje, obično izražena u postotku potencijalne. [Dvije vrste šoka](../poglavlja/13.qmd#tema-13-2).
+**Cjenovna elastičnost potražnje**. Omjer postotne promjene tražene količine i postotne promjene vlastite cijene uz ostale jednake uvjete. Pri čitanju broja provjerite je li prikazan s predznakom ili po apsolutnoj vrijednosti. [3.1 · kruh i prihod](../poglavlja/03.qmd#tema-3-1).
 
-**Realna kamatna stopa** mjeri promjenu kupovne moći uloženog iznosa. [Od 8 % do 4,85 %](../poglavlja/15.qmd#tema-15-3).
+**Coaseov teorem**. Uz jasno određena prava, pregovaranje bez troškova i druge pretpostavke modela stranke mogu dogovoriti učinkovit ishod. Početna raspodjela prava utječe na to tko kome plaća. [7.1 · ugradnja filtra](../poglavlja/07.qmd#tema-7-1).
 
-**Sekuritizacija** u prikazanom primjeru dijeli rizik naplate skupa kredita na tranše koje različito snose gubitak. [Krediti i vrijednosni papiri](../poglavlja/08.qmd#tema-8-2).
+## Č – E {#rjecnik-c-e .unnumbered}
 
-**Tečaj** je cijena jedne valute izražena u drugoj. [Dolarski račun](../poglavlja/18.qmd#tema-18-1).
+**Deflacija**. Pad opće razine cijena. Za zaključak da je nastupila treba pratiti širi indeks jer jedan proizvod može pojeftiniti dok košarica poskupljuje. [13.1 · cijena košarice](../poglavlja/13.qmd#tema-13-1).
 
-**Tok i stanje** (*flow and stock*). Tok mjeri iznos u nekom razdoblju, primjerice godišnji BDP ili proračunski manjak. Stanje mjeri iznos na određeni dan, primjerice dug opće države na kraju godine. [Manjak i dug](../poglavlja/09.qmd#tema-9-1).
+**Deflator BDP-a** (*GDP deflator*). Omjer nominalnog i realnog BDP-a pomnožen sa 100 kada oba imaju istu vrijednost u referentnoj godini. Odražava cijene domaće proizvodnje, uključujući izvoz. [9.1 · sir i bicikli](../poglavlja/09.qmd#tema-9-1), [9.2 · usporedba indeksa](../poglavlja/09.qmd#tema-9-2).
 
-**Transakcijski troškovi** (*transaction costs*). Troškovi pronalaženja druge strane, pregovora te praćenja i provedbe dogovora. [Tvornica i susjedi](../poglavlja/07.qmd#tema-7-1).
+**Depozit**. Za klijenta je tražbina prema banci, a za banku obveza prema klijentu. Kad klijent plati drugoj osobi u istoj banci, mijenja se kome banka duguje novac. [14.1 · sredstva na računu](../poglavlja/14.qmd#tema-14-1), [14.2 · knjiženje kredita](../poglavlja/14.qmd#tema-14-2).
 
-**Unakrsna cjenovna elastičnost potražnje** (*cross-price elasticity of demand*). Omjer postotne promjene tražene količine jednog proizvoda i postotne promjene cijene drugoga, uz ostale nepromijenjene uvjete. [Račun za dvije pekarnice](../poglavlja/03.qmd#tema-3-2).
+**Dezinflacija**. Snižavanje stope inflacije. Pri padu s 6 % na 2 % cijene u prosjeku još rastu, ali sporije. [13.1 · rast i razina cijena](../poglavlja/13.qmd#tema-13-1).
+
+**Dionica** (*share*). Vrijednosni papir koji daje udio u društvu i pripadajuća članska prava. Iznos buduće dividende ovisi o rezultatima, pravima uz dionicu i odluci o raspodjeli dobiti. [8.2 · prava dioničarke](../poglavlja/08.qmd#tema-8-2).
+
+**Diskontiranje**. Svođenje budućih iznosa na vrijednost na raniji datum. Istu buduću isplatu pri pozitivnoj stopi više umanjuje dulje čekanje. [8.3 · cijena obveznice](../poglavlja/08.qmd#tema-8-3), [15.1 · usporedba otplata](../poglavlja/15.qmd#tema-15-1).
+
+**Diversifikacija**. Raspodjela ulaganja među različitim poslovima radi smanjenja izloženosti pojedinom riziku. Korist je manja ako poslovi često podbacuju istodobno. [8.2 · krediti u istom gradu](../poglavlja/08.qmd#tema-8-2).
+
+**Dodana vrijednost**. Razlika vrijednosti proizvodnje i vrijednosti dobara i usluga utrošenih u toj proizvodnji kao međupotrošnja. Tako se može zbrojiti doprinos više proizvođača istoga konačnog dobra. [9.1 · proizvodni pristup](../poglavlja/09.qmd#tema-9-1).
+
+**Dohodovna elastičnost potražnje**. Mjeri za koliko se posto mijenja tražena količina kad dohodak poraste za 1 %, uz ostale jednake uvjete. Predznak pokazuje smjer promjene kupnje. [3.1 · dohodak i kupnja](../poglavlja/03.qmd#tema-3-1).
+
+**Dominantna strategija**. Igraču donosi najbolji ishod neovisno o potezu drugoga. Ako je ishod uvijek strogo bolji nego uz svaku drugu mogućnost, riječ je o strogo dominantnoj strategiji. [6.4 · izbor poteza](../poglavlja/06.qmd#tema-6-4).
+
+**Donja granica cijene**. Najniža dopuštena cijena. U jednostavnom konkurentskom modelu iznad ravnotežne cijene nastaje višak ponude. Za rad uz jednog velikog poslodavca provjerite pretpostavke modela. [2.2 · minimalna plaća](../poglavlja/02.qmd#tema-2-2), [12.1 · monopson](../poglavlja/12.qmd#tema-12-1).
+
+**Doprinos rastu BDP-a**. Dio ukupne stope rasta koji se pripisuje promjeni jedne sastavnice, iskazan u postotnim bodovima. U jednostavnom primjeru sa stalnim cijenama podijelite njezin prirast početnim BDP-om. [21.1 · udio i stopa rasta](../poglavlja/21.qmd#tema-21-1).
+
+**Državna potpora**. Pri ocjeni moguće potpore ispituju se podrijetlo javnih sredstava, selektivna ekonomska prednost te učinci na natjecanje i trgovinu među članicama. Zasebno se ispituje može li mjera biti spojiva s unutarnjim tržištem. [5.4 · naknada za javnu uslugu](../poglavlja/05.qmd#tema-5-4), [6.6 · potpora poduzeću](../poglavlja/06.qmd#tema-6-6).
+
+**Dvodijelna tarifa**. Račun ima fiksni dio za pristup i dio koji ovisi o korištenju. Za odluku o dodatnom kubnom metru vode važan je iznos za koji bi se račun povećao. [5.4 · račun za vodu](../poglavlja/05.qmd#tema-5-4).
+
+**Ekonomija**. Proučava kako ljudi i društva biraju što proizvoditi, kako to učiniti i tko će moći koristiti proizvedeno kada su sredstva ograničena. [1.1 · izbor grada](../poglavlja/01.qmd#tema-1-1).
+
+**Ekonomija opsega**. Zajednička proizvodnja različitih dobara stoji manje od njihove odvojene proizvodnje u istim količinama. Ušteda može nastati dijeljenjem opreme. [5.2 · zajednička proizvodnja](../poglavlja/05.qmd#tema-5-2).
+
+**Ekonomija razmjera**. Veći opseg proizvodnje snižava dugoročni prosječni trošak. Ukupni trošak ipak može rasti ako poduzeće proizvodi znatno više. [5.2 · trošak po jedinici](../poglavlja/05.qmd#tema-5-2), [5.4 · jedna mreža](../poglavlja/05.qmd#tema-5-4).
+
+**Ekonomska analiza prava**. Ispituje kako pravila i način njihove provedbe mijenjaju poticaje, ponašanje i raspodjelu troškova i koristi. Usporedba počinje mogućim ishodom uz drukčije pravilo. [1.2 · učinak pravila](../poglavlja/01.qmd#tema-1-2), [7.1 · pravo i pregovori](../poglavlja/07.qmd#tema-7-1).
+
+**Ekonomska dobit**. Prihod umanjen za sve ekonomske troškove, uključujući propuštene zarade od vlastitog rada i kapitala. Pozitivna računovodstvena dobit može pratiti ekonomsku dobit jednaku nuli. [5.3 · ured u vlastitom prostoru](../poglavlja/05.qmd#tema-5-3), [6.1 · ulazak na tržište](../poglavlja/06.qmd#tema-6-1).
+
+**Eksternalija**. Korist ili šteta koju nečija odluka stvara trećoj osobi, a donositelj je pri izboru ne uzima u cijelosti u obzir. Čišćenje čađe trošak je i kad ga snose susjedi. [7.1 · tvornica i stanarke](../poglavlja/07.qmd#tema-7-1).
+
+**Eurosustav**. Čine ga Europska središnja banka i nacionalne središnje banke članica koje su uvele euro. U širi Europski sustav središnjih banaka uključene su i ostale središnje banke EU-a. [15.1 · zajednička politika](../poglavlja/15.qmd#tema-15-1), [20.2 · uvođenje eura](../poglavlja/20.qmd#tema-20-2).
+
+## F – I {#rjecnik-f-i .unnumbered}
+
+**Fiksna kamatna stopa**. Stopa koja se tijekom ugovorenog razdoblja ne mijenja. Obračunani iznos kamate ipak može pasti ako se smanjuje glavnica na koju se stopa primjenjuje. [15.1 · otplatni plan](../poglavlja/15.qmd#tema-15-1).
+
+**Fiksni trošak**. U zadanom razdoblju ostaje jednak pri promjeni količine proizvodnje. Ugovorena mjesečna zakupnina može ostati ista i ako ured taj mjesec ne primi stranke. [5.3 · ugovor i trajanje troška](../poglavlja/05.qmd#tema-5-3).
+
+**Fisherova jednadžba**. Povezuje nominalnu kamatnu stopu, realni prinos i inflaciju. U zadanim uvjetima faktor nominalnog prinosa jednak je umnošku faktora realnog prinosa i faktora rasta cijena. [15.3 · očekivani i ostvareni prinos](../poglavlja/15.qmd#tema-15-3).
+
+**Frikcijska nezaposlenost**. Nastaje jer radnicima treba vremena da pronađu prikladno slobodno radno mjesto, a poslodavcima da izaberu radnika. Postoji i kad ima dovoljno otvorenih mjesta. [12.2 · potraga za poslom](../poglavlja/12.qmd#tema-12-2).
+
+**Godišnja stopa inflacije**. Pri mjesečnom podatku obično uspoređuje indeks s istim mjesecom prošle godine. Promjena prosjeka svih dvanaest mjeseci prema prošlogodišnjem prosjeku može dati drukčiji rezultat. [9.2 · izbor razdoblja](../poglavlja/09.qmd#tema-9-2), [13.1 · usporedba dvaju prosinaca](../poglavlja/13.qmd#tema-13-1).
+
+**Gornja granica cijene** (*price ceiling*). Najviša dopuštena cijena. Ograniči li se najamnina na 800 eura pri ravnotežnih 600, stan se i dalje može iznajmiti po 600. [2.2 · najamnina](../poglavlja/02.qmd#tema-2-2).
+
+**Granica proizvodnih mogućnosti**. Pokazuje najveću dostižnu količinu jednoga dobra za svaku zadanu količinu drugoga uz raspoloživa sredstva i tehnologiju. Točka izvan granice zasad je nedostižna. [1.1 · izbor dviju namjena](../poglavlja/01.qmd#tema-1-1).
+
+**Granična korisnost**. Promjena ukupne korisnosti zbog još jedne jedinice dobra uz nepromijenjene količine ostalih dobara. Drugi primjerak iste knjige može čitatelju pružiti manju dodatnu korist od prvoga. [4.1 · još jedna knjiga](../poglavlja/04.qmd#tema-4-1).
+
+**Granična porezna stopa**. Udio dodatne jedinice porezne osnovice koji odlazi na dodatni porez. Za usporedbu s prosječnom stopom odvojite dodatni iznos od cijele osnovice. [16.1 · porezni račun](../poglavlja/16.qmd#tema-16-1).
+
+**Granična stopa supstitucije**. Pokazuje koliko bi se jednoga dobra potrošač odrekao po dodatnoj jedinici drugoga pri maloj promjeni košarice i nepromijenjenoj korisnosti. [4.1 · nagib krivulje indiferencije](../poglavlja/04.qmd#tema-4-1).
+
+**Granični društveni trošak**. Dodatni trošak za sve pogođene zbog još jedne jedinice aktivnosti. Kod onečišćenja zbrojite dodatni privatni trošak i dodatnu vanjsku štetu. [7.1 · posljednji sat proizvodnje](../poglavlja/07.qmd#tema-7-1).
+
+**Granični prihod**. Promjena ukupnog prihoda po dodatno prodanoj jedinici. Za prodavatelja koji cijenu prihvaća kao zadanu jednak je cijeni te jedinice. [6.1 · konkurencija](../poglavlja/06.qmd#tema-6-1), [6.2 · monopol](../poglavlja/06.qmd#tema-6-2).
+
+**Granični proizvod rada**. Porast proizvodnje po dodatnoj jedinici rada kad se ostali proizvodni čimbenici ne mijenjaju. Na gradilištu s jednim strojem može opadati i dok ukupna proizvodnja raste. [5.1 · još jedan radnik](../poglavlja/05.qmd#tema-5-1), [12.1 · potražnja za radom](../poglavlja/12.qmd#tema-12-1).
+
+**Granični trošak** (*marginal cost*). Promjena ukupnog troška po dodatnoj jedinici proizvodnje. Kad količina poraste za deset jedinica, promjenu troška podijelite s deset za prosječni dodatni trošak na tom rasponu. [5.3 · izračun troška](../poglavlja/05.qmd#tema-5-3), [6.1 · ponuda](../poglavlja/06.qmd#tema-6-1), [6.2 · količina monopolista](../poglavlja/06.qmd#tema-6-2).
+
+**Harmonizirani indeks potrošačkih cijena (HIPC)** (*harmonised index of consumer prices, HICP*). Izračunava se prema zajedničkoj metodologiji radi usporedbe inflacije u državama EU-a. Pri sastavljanju košarice uzima se u obzir i potrošnja stranih turista u zemlji. [9.2 · izbor indeksa](../poglavlja/09.qmd#tema-9-2), [20.2 · stabilnost cijena](../poglavlja/20.qmd#tema-20-2), [21.2 · učinak promjene valute](../poglavlja/21.qmd#tema-21-2).
+
+**Indeks potrošačkih cijena (IPC)**. Prati kretanje cijena košarice potrošačkih dobara i usluga. Utjecaj pojedinog poskupljenja ovisi o težini te stavke u košarici. [9.2 · od računa do indeksa](../poglavlja/09.qmd#tema-9-2), [13.1 · obračun plaće](../poglavlja/13.qmd#tema-13-1), [15.3 · ugovorena naknada](../poglavlja/15.qmd#tema-15-3).
+
+**Indeksna klauzula** (*indexation clause*). Ugovorna odredba koja novčani iznos veže uz kretanje određenog indeksa. Za račun su važni izbor indeksa, polazno i završno razdoblje te datum usklađivanja. [9.2 · zakupnina](../poglavlja/09.qmd#tema-9-2), [13.1 · plaća](../poglavlja/13.qmd#tema-13-1), [15.3 · naknada](../poglavlja/15.qmd#tema-15-3).
+
+**Inflacija**. Rast opće razine cijena u određenom razdoblju. Za tumačenje stope treba znati koji je indeks upotrijebljen i koja se dva razdoblja uspoređuju. [9.2 · mjerenje](../poglavlja/09.qmd#tema-9-2), [13.1 · očekivanja i plaće](../poglavlja/13.qmd#tema-13-1), [21.2 · promjena valute](../poglavlja/21.qmd#tema-21-2).
+
+**IS–LM**. Model istodobne ravnoteže na tržištu dobara (IS) i novca (LM). Sjecište daje proizvodnju i kamatnu stopu koje zadovoljavaju oba uvjeta uz zadane pretpostavke. [11.2 · odluka o ulaganju](../poglavlja/11.qmd#tema-11-2), [18.3 · otvoreno gospodarstvo](../poglavlja/18.qmd#tema-18-3).
+
+**Istiskivanje privatnih izdataka**. Kad veća javna potražnja povisi kamatu ili zaposli već zauzete resurse, dio privatnih ulaganja ili kupnji može izostati. Veličina učinka ovisi o raspoloživim kapacitetima i financiranju. [11.2 · kamata i ulaganje](../poglavlja/11.qmd#tema-11-2), [13.2 · slobodni kapaciteti](../poglavlja/13.qmd#tema-13-2).
+
+**Izokvanta**. Krivulja kombinacija proizvodnih čimbenika kojima se može postići jednaka razina proizvodnje. Odabir najjeftinije kombinacije ovisi i o cijenama tih čimbenika. [5.2 · rad i kapital](../poglavlja/05.qmd#tema-5-2).
+
+## J – L {#rjecnik-j-l .unnumbered}
+
+**Javni dug**. Stanje dugovanja određenog javnog sektora na izabrani dan. Uz svaki podatak provjerite obuhvat jedinica, instrumenata i postupak uklanjanja međusobnih dugovanja. [16.2 · godišnja promjena](../poglavlja/16.qmd#tema-16-2), [17.2 · dug opće države](../poglavlja/17.qmd#tema-17-2), [21.4 · Hrvatska](../poglavlja/21.qmd#tema-21-4).
+
+**Javno dobro**. Čistim javnim dobrom može se koristiti još jedna osoba bez smanjenja koristi drugih, a isključivanje korisnika teško je ili vrlo skupo. Koristi od iste jedinice zbrajaju se među korisnicima. [7.2 · rasvjeta na trgu](../poglavlja/07.qmd#tema-7-2).
+
+**Kamatni paritet**. Uvjet izjednačenja usporedivih prinosa u različitim valutama nakon preračunavanja u istu valutu. Pokriveni paritet koristi unaprijed ugovoreni tečaj, a nepokriveni očekivani budući tečaj. [18.2 · usporedba uloga](../poglavlja/18.qmd#tema-18-2), [18.3 · fiksni tečaj](../poglavlja/18.qmd#tema-18-3).
+
+**Kartel**. Dogovor suparnika kojim ograničavaju međusobno natjecanje, primjerice usklađivanjem cijena ili podjelom kupaca. Kod sličnih cjenika treba istražiti kako su odluke donesene. [6.4 · dogovor suparnika](../poglavlja/06.qmd#tema-6-4), [6.5 · nalazi istrage](../poglavlja/06.qmd#tema-6-5).
+
+**Komparativna prednost**. Proizvođač se za dodatnu jedinicu dobra odriče manje drugoga dobra nego njegov trgovinski partner. To može vrijediti i kad za oba proizvoda troši više radnih sati. [19.1 · cijena izražena drugim dobrom](../poglavlja/19.qmd#tema-19-1).
+
+**Komplementi**. Dobra koja se koriste zajedno. Poskupljenje jednoga može smanjiti potražnju za drugim, primjerice za dopunama određenog uređaja. [2.1 · pomak potražnje](../poglavlja/02.qmd#tema-2-1), [4.1 · izbor košarice](../poglavlja/04.qmd#tema-4-1).
+
+**Konsolidacija**. Pri zajedničkom prikazu uklanja međusobna potraživanja i obveze uključenih jedinica. Zajam jedne jedinice drugoj ostaje u njihovim knjigama i kad se ukloni iz zajedničkog prikaza. [17.2 · dug opće države](../poglavlja/17.qmd#tema-17-2).
+
+**Konvergencija**. Približavanje gospodarskih pokazatelja. Kad se ispituje spremnost za uvođenje eura, naglasak je na cijenama, javnim financijama, tečaju i dugoročnim kamatama. Približavanje životnog standarda provjerava se drugim pokazateljima. [20.2 · uvjeti za euro](../poglavlja/20.qmd#tema-20-2), [21.1 · razine dohotka](../poglavlja/21.qmd#tema-21-1).
+
+**Kratkoročna agregatna ponuda**. Prikazuje koliko bi poduzeća zajedno proizvela pri različitim razinama cijena dok se neki troškovi i ugovori još nisu prilagodili. Poskupljenje ulaznih dobara može pomaknuti cijelu krivulju. [13.2 · skuplja ambalaža](../poglavlja/13.qmd#tema-13-2).
+
+**Kritični gubitak** (*critical loss*). Relativni pad prodane količine uz koji se dobit nakon zadanog poskupljenja izjednačava s početnom. Uspoređuje se s očekivanim stvarnim gubitkom prodaje. [3.2 · prag isplativosti](../poglavlja/03.qmd#tema-3-2).
+
+**Krivulja indiferencije**. Povezuje košarice koje potrošač jednako vrednuje. Dvije jednako poželjne košarice mogu imati različite cijene. [4.1 · izbor potrošača](../poglavlja/04.qmd#tema-4-1), [4.2 · dostupne košarice](../poglavlja/04.qmd#tema-4-2).
+
+**Kupovna opcija**. Kupcu daje pravo da pod ugovorenim uvjetima kupi određenu imovinu. Ako se pravo ne iskoristi, plaćena premija ostaje trošak kupca. [8.2 · izvedeni instrumenti](../poglavlja/08.qmd#tema-8-2), [18.1 · izbor tečaja](../poglavlja/18.qmd#tema-18-1).
+
+**Kvantitativno popuštanje**. Središnja banka kupuje vrijednosne papire u većem opsegu kako bi ublažila uvjete financiranja. Učinak na depozite klijenata ovisi i o tome tko je prodao papir. [15.2 · kupnje obveznica](../poglavlja/15.qmd#tema-15-2).
+
+**Likvidnost**. Za imovinu označuje lakoću s kojom se može pretvoriti u sredstvo plaćanja bez velikog gubitka vrijednosti. Za dužnika znači mogućnost pravodobnog podmirenja dospjelih obveza. [8.1 · prodaja papira](../poglavlja/08.qmd#tema-8-1), [11.1 · plaće u petak](../poglavlja/11.qmd#tema-11-1), [14.2 · namira](../poglavlja/14.qmd#tema-14-2).
+
+## M – N {#rjecnik-m-n .unnumbered}
+
+**Mjerodavno tržište** (*relevant market*). Skup proizvoda i zemljopisno područje unutar kojih se ocjenjuju konkurentski pritisci na poduzetnika. Udaljenost i trošak prelaska drugom prodavatelju mogu utjecati na granice. [3.2 · pekarnice i trgovine](../poglavlja/03.qmd#tema-3-2), [6.5 · vladajući položaj](../poglavlja/06.qmd#tema-6-5).
+
+**Monetarna trilema**. U prikazanom modelu zemlja ne može istodobno trajno održavati fiksni tečaj, potpuno slobodno kretanje kapitala i neovisnu monetarnu politiku. [18.3 · izbor tečajnog režima](../poglavlja/18.qmd#tema-18-3).
+
+**Monetarni nominalizam**. Polazište prema kojem se novčana obveza ispunjava brojem novčanih jedinica na koji glasi. U konkretnom ugovoru provjerite pravilo o izračunu iznosa i zakonske iznimke. [15.3 · nominalni iznos obveze](../poglavlja/15.qmd#tema-15-3).
+
+**Monopol**. Na promatranom tržištu postoji jedan prodavatelj. Kad za veću prodaju mora sniziti jedinstvenu cijenu, uzima u obzir i smanjenje prihoda od prethodnih jedinica. [6.2 · izbor cijene i količine](../poglavlja/06.qmd#tema-6-2), [5.4 · trošak mreže](../poglavlja/05.qmd#tema-5-4).
+
+**Monopolistička konkurencija**. Mnogo prodavatelja nudi slične proizvode koje kupci ipak razlikuju. Kupci spremni platiti više za određenu marku pružaju prodavatelju nešto prostora pri izboru cijene. [6.3 · izbor marke](../poglavlja/06.qmd#tema-6-3).
+
+**Monopson** (*monopsony*). Na promatranom tržištu postoji jedan kupac. Ako je to poslodavac, odluka o zapošljavanju dodatnih radnika može promijeniti plaću koju mora ponuditi i ostalima. [6.2 · tržišna moć kupca](../poglavlja/06.qmd#tema-6-2), [12.1 · pogon u malom gradu](../poglavlja/12.qmd#tema-12-1).
+
+**Moralni hazard**. Nakon sklapanja ugovora stranka čije je ponašanje teško pratiti može preuzimati više rizika jer dio posljedica snosi netko drugi. [7.3 · ponašanje nakon potpisa](../poglavlja/07.qmd#tema-7-3), [8.2 · provjera dužnika](../poglavlja/08.qmd#tema-8-2).
+
+**Mrežni učinak**. Vrijednost usluge korisniku mijenja se s brojem ili sastavom drugih korisnika. Više kupaca na platformi može privući prodavatelje i obratno. [6.7 · digitalne platforme](../poglavlja/06.qmd#tema-6-7).
+
+**Mrtvi teret** (*deadweight loss*). Gubitak ukupnog probitka u usporedbi s učinkovitijom mogućnošću. Iznos koji kupac izgubi, a prodavatelj primi, sam je po sebi prijenos između njih. [6.2 · ograničenje količine](../poglavlja/06.qmd#tema-6-2), [19.2 · carina](../poglavlja/19.qmd#tema-19-2).
+
+**Multiplikator izdataka**. Promjena ravnotežne proizvodnje po jedinici promjene autonomnih izdataka. Iznos ovisi o tome koliko se dodatnog dohotka u svakom krugu vraća u potražnju za domaćim proizvodima. [10.2 · gradska narudžba](../poglavlja/10.qmd#tema-10-2), [11.2 · reakcija kamate](../poglavlja/11.qmd#tema-11-2).
+
+**Nashova ravnoteža**. Kombinacija strategija u kojoj nijedan sudionik ne može sam promjenom svoje strategije poboljšati ishod dok ostali zadržavaju svoje. Zajednička bi im promjena ipak mogla koristiti. [6.4 · usporedba isplata](../poglavlja/06.qmd#tema-6-4).
+
+**Nepovoljan izbor** (*adverse selection*). Prije ugovaranja jedna strana bolje poznaje važnu značajku posla. Zajednička cijena za različite kvalitete može otjerati prodavatelje kvalitetnije robe. [7.3 · rabljena vozila](../poglavlja/07.qmd#tema-7-3), [8.1 · rizik naplate](../poglavlja/08.qmd#tema-8-1).
+
+**Nepovratni trošak**. Trošak koji je već nastao i više ga se ne može izbjeći nijednom preostalom odlukom. Pri izboru nastavka posla uspoređuju se buduće razlike. [5.3 · nastavak poslovanja](../poglavlja/05.qmd#tema-5-3).
+
+**Neto izvoz**. Vrijednost izvoza dobara i usluga umanjena za vrijednost uvoza. U rashodnom prikazu BDP-a uvoz se oduzima jer se već pojavljuje među izdacima. [10.1 · uvezena oprema](../poglavlja/10.qmd#tema-10-1), [18.1 · tečaj i trgovina](../poglavlja/18.qmd#tema-18-1), [21.1 · turizam](../poglavlja/21.qmd#tema-21-1).
+
+**Neto sadašnja vrijednost** (*net present value*). Razlika sadašnjih vrijednosti svih očekivanih primitaka i izdataka projekta. Pozitivna vrijednost pokazuje prednost pred mogućnošću izraženom izabranom diskontnom stopom. [8.3 · ulaganje 9.500 eura](../poglavlja/08.qmd#tema-8-3), [11.2 · odluka o pogonu](../poglavlja/11.qmd#tema-11-2).
+
+**Nominalni BDP**. Vrijednost proizvodnje po cijenama promatranoga razdoblja. Može porasti i kad proizvedene količine ostanu iste, a poskupe proizvodi. [9.1 · tekuće cijene](../poglavlja/09.qmd#tema-9-1), [21.4 · nazivnik omjera duga](../poglavlja/21.qmd#tema-21-4).
+
+**Normativna ekonomija**. Ocjenjuje koji bi ishod bio poželjan prema izabranom vrijednosnom mjerilu. Odluka o važnosti dostupnosti stanova u odnosu na druge ciljeve traži takvu prosudbu. [1.3 · ciljevi propisa](../poglavlja/01.qmd#tema-1-3).
+
+**Novac**. Služi kao obračunska jedinica, sredstvo razmjene i sredstvo očuvanja vrijednosti. Čuvanje istog broja novčanih jedinica ne jamči očuvanje njihove kupovne moći. [14.1 · tri funkcije](../poglavlja/14.qmd#tema-14-1), [15.3 · vrijednost isplate](../poglavlja/15.qmd#tema-15-3).
+
+**Novčani multiplikator**. U modelu ponovnog polaganja omjer graničnog zbroja depozita i prvog pologa. Jednak je recipročnoj vrijednosti udjela pričuve samo uz zadana pravila kreditiranja i povrata novca. [14.2 · račun po krugovima](../poglavlja/14.qmd#tema-14-2).
+
+## O – P {#rjecnik-o-p .unnumbered}
+
+**Obveznica** (*bond*). Dužnički vrijednosni papir čiji uvjeti određuju iznose ili način izračuna budućih isplata i njihove rokove. Čak i uz urednu otplatu cijena prije dospijeća može pasti. [8.2 · dug izdavatelja](../poglavlja/08.qmd#tema-8-2), [8.3 · prinos](../poglavlja/08.qmd#tema-8-3), [15.2 · kupnja obveznica](../poglavlja/15.qmd#tema-15-2).
+
+**Očekivana inflacija**. Stopa rasta cijena s kojom sudionici računaju pri odlučivanju o budućim iznosima. Prognozu zabilježite uz datum odluke da biste poslije prepoznali iznenađenje. [13.1 · ugovor o plaći](../poglavlja/13.qmd#tema-13-1), [15.3 · realni prinos](../poglavlja/15.qmd#tema-15-3).
+
+**Oligopol**. Mali broj važnih prodavatelja mora pri izboru cijene ili količine uzeti u obzir reakcije suparnika. Ishod ovisi i o tome tko odlučuje prvi. [6.4 · strateške odluke](../poglavlja/06.qmd#tema-6-4).
+
+**Omjer preusmjeravanja** (*diversion ratio*). Od prodaje koju izgubi jedan prodavatelj, udio koji preuzima određeni drugi prodavatelj. U nazivniku je izgubljena prodaja prvoga. [3.2 · kupci koji prelaze u drugu pekarnicu](../poglavlja/03.qmd#tema-3-2).
+
+**Opća država**. Statistički sektor koji obuhvaća središnju i lokalnu državu, fondove socijalne sigurnosti i druge jedinice razvrstane prema pravilima nacionalnih računa. Provjerite obuhvat prije usporedbe podataka. [17.2 · statističke granice](../poglavlja/17.qmd#tema-17-2), [21.4 · hrvatski dug](../poglavlja/21.qmd#tema-21-4).
+
+**Oportunitetni trošak** (*opportunity cost*). Vrijednost najbolje ostvarive mogućnosti koje se odričete odabirom druge. Vlasnik koji radi u vlastitom uredu odriče se najamnine koju bi mogao primati. [1.1 · gradska parcela](../poglavlja/01.qmd#tema-1-1), [5.3 · odvjetnički ured](../poglavlja/05.qmd#tema-5-3), [19.1 · cijena specijalizacije](../poglavlja/19.qmd#tema-19-1).
+
+**Optimalno valutno područje**. Područje na kojem koristi zajedničke valute opravdavaju troškove odricanja od zasebnog tečaja i monetarne politike. Važni su pokretljivost radnika i načini dijeljenja rizika. [20.1 · koristi i troškovi zajedničke valute](../poglavlja/20.qmd#tema-20-1).
+
+**Oskudnost**. Zbog ograničenog vremena, prostora ili novca nije moguće ostvariti sve želje odjednom. Gradska parcela može biti oskudna čak i kad je grad dobije besplatno. [1.1 · namjena zemljišta](../poglavlja/01.qmd#tema-1-1).
+
+**Paretova učinkovitost**. Stanje u kojem više nema izvedivog Paretova poboljšanja. Taj kriterij sam po sebi ne određuje koliko je raspodjela pravedna. [1.1 · raspodjela i učinkovitost](../poglavlja/01.qmd#tema-1-1).
+
+**Paretovo poboljšanje**. Promjena koja barem jednoj osobi poboljšava položaj, a nikomu ga ne pogoršava. Ako postoji gubitnik, provjerite je li doista dobio potrebnu naknadu. [1.1 · vrednovanje izbora](../poglavlja/01.qmd#tema-1-1), [7.2 · plaćanje rasvjete](../poglavlja/07.qmd#tema-7-2).
+
+**Phillipsova krivulja**. U modelu s očekivanjima povezuje odstupanje nezaposlenosti od ravnotežne razine s razlikom ostvarene i očekivane inflacije. Dodatni troškovni pritisci mogu pomaknuti cijelu krivulju. [13.1 · dvije godine pregovora](../poglavlja/13.qmd#tema-13-1).
+
+**Ponuda**. Pokazuje koliko su prodavatelji spremni i sposobni ponuditi po različitim cijenama u određenom razdoblju. Trošak koji se promijeni pri svim cijenama može pomaknuti cijelu krivulju. [2.1 · ponuda stanova](../poglavlja/02.qmd#tema-2-1), [6.1 · trošak i odluka o proizvodnji](../poglavlja/06.qmd#tema-6-1).
+
+**Porezna incidencija**. Raspodjela stvarnog tereta poreza nakon prilagodbe cijena i količina. Dio poreza koji uplaćuje prodavatelj može završiti u cijeni koju plaća kupac. [2.2 · teret poreza](../poglavlja/02.qmd#tema-2-2), [3.1 · osjetljivost na cijenu](../poglavlja/03.qmd#tema-3-1).
+
+**Poslovni ciklus**. Smjenjivanje razdoblja širenja i slabljenja gospodarske aktivnosti. Usporedba proizvodnje s prijašnjim vrhom razlikuje početak oporavka od povratka na prijašnju razinu. [9.1 · ekspanzija i recesija](../poglavlja/09.qmd#tema-9-1), [21.1 · pad i oporavak](../poglavlja/21.qmd#tema-21-1).
+
+**Postotni bod** (*percentage point*). Jedinica razlike dviju stopa iskazanih u postocima. Porast stope s 3 % na 4 % iznosi jedan postotni bod, odnosno približno trećinu početne stope. [15.1 · promjena kamate](../poglavlja/15.qmd#tema-15-1), [21.1 · doprinos rastu](../poglavlja/21.qmd#tema-21-1).
+
+**Potražnja**. Odnos cijene i količine koju su kupci spremni i sposobni kupiti u određenom razdoblju uz ostale jednake uvjete. Jednoj cijeni odgovara određena tražena količina. [2.1 · tržište stanova](../poglavlja/02.qmd#tema-2-1), [3.1 · promjena količine](../poglavlja/03.qmd#tema-3-1).
+
+**Potražnja za novcem**. Iznos koji ljudi i poduzeća žele držati u novčanom obliku pri određenom dohotku i kamatama. Veća zarada na drugim oblicima imovine povećava trošak držanja gotovine. [11.1 · novac za plaće](../poglavlja/11.qmd#tema-11-1), [14.1 · likvidnost](../poglavlja/14.qmd#tema-14-1).
+
+**Potrošačev probitak** (*consumer surplus*). Razlika između kupčeve spremnosti na plaćanje i iznosa koji je stvarno platio, zbrojena za kupljene jedinice. To je korist za kupca iskazana u novcu. [4.3 · kupac u knjižari](../poglavlja/04.qmd#tema-4-3), [19.2 · učinak carine](../poglavlja/19.qmd#tema-19-2).
+
+**Povlaštena informacija**. U primjeru trgovanja dionicama provjeravaju se preciznost informacije, dostupnost javnosti, veza s izdavateljem ili instrumentom i vjerojatnost znatnog utjecaja objave na cijenu. Važno je što se znalo u trenutku trgovanja. [8.4 · odlazak direktora](../poglavlja/08.qmd#tema-8-4).
+
+**Pozitivna ekonomija**. Istražuje što se događa i kako bi neka promjena mogla utjecati na ishod. Prognozu o broju ponuđenih stanova moguće je usporediti s podacima. [1.3 · provjerljiva tvrdnja](../poglavlja/01.qmd#tema-1-3), [2.2 · ponuda stanova](../poglavlja/02.qmd#tema-2-2).
+
+**Pričuve banaka**. U primjeru namire riječ je o sredstvima koja poslovne banke drže kod središnje banke. Prijenos pričuva između banaka može pratiti prijenos depozita između njihovih klijenata. [14.1 · vrste novca](../poglavlja/14.qmd#tema-14-1), [14.2 · dvije banke](../poglavlja/14.qmd#tema-14-2), [15.1 · prekonoćna posudba](../poglavlja/15.qmd#tema-15-1).
+
+**Prijenos monetarne politike**. Niz odluka kojim se promjene instrumenata središnje banke preko tržišnih uvjeta, očekivanja i izdataka odražavaju na aktivnost i cijene. Rokovi u ugovorima utječu na brzinu prijenosa. [15.1 · dvije dužnice](../poglavlja/15.qmd#tema-15-1), [11.2 · ulaganje](../poglavlja/11.qmd#tema-11-2).
+
+**Primarni saldo** (*primary balance*). Razlika prihoda i rashoda kada se iz rashoda izostave kamate na dug. Primarni višak može postojati i u godini u kojoj ukupni saldo pokazuje manjak. [16.2 · kamate i proračun](../poglavlja/16.qmd#tema-16-2).
+
+**Primarno tržište**. Tržište na kojem ulagači kupuju novoizdani vrijednosni papir. Uplatom na tome tržištu izdavatelj prikuplja sredstva za poslovanje ili druge potrebe. [8.1 · novo izdanje](../poglavlja/08.qmd#tema-8-1), [16.2 · financiranje manjka](../poglavlja/16.qmd#tema-16-2).
+
+**Prinosi na opseg**. Opisuju promjenu proizvodnje kada se količine svih proizvodnih čimbenika povećaju u istom omjeru. Ako udvostručenje svih čimbenika utrostruči proizvodnju, prinosi su rastući. [5.2 · promjena razmjera proizvodnje](../poglavlja/05.qmd#tema-5-2).
+
+**Prirodna stopa nezaposlenosti**. U modelu tržišta rada odgovara ravnoteži između plaće koju radnici ispregovaraju i realne plaće koja proizlazi iz određivanja cijena. Promjene institucija i proizvodnosti mogu utjecati na tu ravnotežu. [12.1 · određivanje plaća i cijena](../poglavlja/12.qmd#tema-12-1), [13.1 · inflacija i nezaposlenost](../poglavlja/13.qmd#tema-13-1).
+
+**Prirodni monopol**. Jedno poduzeće može zadovoljiti traženu količinu uz niži ukupan trošak nego više poduzeća zajedno. Kod vodovoda je bitan trošak usporedne mreže. [5.4 · gradski vodovod](../poglavlja/05.qmd#tema-5-4), [6.2 · moć prodavatelja](../poglavlja/06.qmd#tema-6-2).
+
+**Proizvodna funkcija**. Povezuje količine rada, opreme i drugih ulaznih dobara s najvećom ostvarivom proizvodnjom uz poznatu tehnologiju. Pri usporedbi odredite što ostaje fiksno. [5.1 · gradilište](../poglavlja/05.qmd#tema-5-1), [5.2 · promjena svih ulaganja](../poglavlja/05.qmd#tema-5-2).
+
+**Proizvodni jaz** (*output gap*). Razlika stvarne i potencijalne proizvodnje, obično u postotku potencijalne. Pri ostvarenih 96 i procijenjenih potencijalnih 100 jedinica jaz iznosi −4 %. [13.2 · slobodni kapaciteti](../poglavlja/13.qmd#tema-13-2), [16.1 · ciklus i proračun](../poglavlja/16.qmd#tema-16-1).
+
+**Proizvodni potencijal**. Razina proizvodnje koja se uz postojeće resurse i tehnologiju može održavati bez rastućeg pritiska na inflaciju. Procjena se može promijeniti i kad podatak o stvarnoj proizvodnji ostane jednak. [9.1 · potencijalni BDP](../poglavlja/09.qmd#tema-9-1), [13.2 · procjena proizvodnog jaza](../poglavlja/13.qmd#tema-13-2).
+
+**Proizvodnost rada**. Obujam proizvodnje po zaposlenoj osobi ili odrađenom satu. Pomak između rada s punim i nepunim vremenom može različito utjecati na ta dva omjera. [5.1 · prosječni proizvod](../poglavlja/05.qmd#tema-5-1), [13.1 · trošak rada po boci](../poglavlja/13.qmd#tema-13-1), [21.4 · račun po zaposlenome](../poglavlja/21.qmd#tema-21-4).
+
+**Proizvođačev probitak** (*producer surplus*). Zbroj razlika između primljene cijene i najnižeg iznosa za koji bi prodavatelj ponudio pojedinu jedinicu. U kratkom roku iz njega još treba pokriti fiksne troškove. [4.4 · prodaja knjiga](../poglavlja/04.qmd#tema-4-4), [5.3 · troškovi](../poglavlja/05.qmd#tema-5-3), [19.2 · dobitak proizvođača](../poglavlja/19.qmd#tema-19-2).
+
+**Promjenjiva kamatna stopa**. Mijenja se prema ugovorenom pravilu. U prikazanom kreditu tiskare referentnoj se stopi na dan očitanja dodaje ugovoreni broj postotnih bodova. [15.1 · datum očitanja](../poglavlja/15.qmd#tema-15-1).
+
+**Proračunski manjak**. Iznos za koji rashodi u promatranom razdoblju premašuju prihode prema odabranom obračunu. Novo zaduživanje može osigurati sredstva za pokriće manjka. [9.1 · godišnji tok](../poglavlja/09.qmd#tema-9-1), [16.2 · gradnja mosta](../poglavlja/16.qmd#tema-16-2), [17.2 · europski nadzor](../poglavlja/17.qmd#tema-17-2).
+
+**Proračunsko izvršenje**. Prikazuje što se od proračunskih prihoda, rashoda i financiranja ostvarilo u promatranom razdoblju. Za ocjenu odstupanja utvrdite uspoređujete li izvršenje s početnim ili izmijenjenim planom. [17.1 · gradski plan i rebalans](../poglavlja/17.qmd#tema-17-1), [21.4 · novac za projekte](../poglavlja/21.qmd#tema-21-4).
+
+**Proračunsko ograničenje**. Određuje koje košarice potrošač može platiti uz zadane cijene i raspoloživi dohodak. Na proračunskom pravcu potrošio bi cijeli iznos. [4.2 · kućni proračun](../poglavlja/04.qmd#tema-4-2).
+
+**Protučinjenični ishod**. Procjena onoga što bi se dogodilo bez promatrane mjere ili događaja. Za učinak promjene valute potrebna je procjena kretanja cijena koje bismo očekivali da je ostala stara valuta. [1.2 · učinak promjene pravila](../poglavlja/01.qmd#tema-1-2), [21.2 · cijene nakon konverzije](../poglavlja/21.qmd#tema-21-2).
+
+## R – S {#rjecnik-r-s .unnumbered}
+
+**Radna snaga**. Zaposlene i nezaposlene osobe zajedno prema određenoj statističkoj definiciji. Pripadnost dobnoj skupini sama nije dovoljna da bi osoba bila u radnoj snazi. [12.2 · anketna mjerila](../poglavlja/12.qmd#tema-12-2), [21.3 · mladi na tržištu rada](../poglavlja/21.qmd#tema-21-3).
+
+**Raspoloživi dohodak**. Dohodak koji ostaje za potrošnju i štednju nakon uračunavanja poreza i primljenih transfera. Od odluke koliko potrošiti ovisi koliki će se dio dodatnog dohotka pretvoriti u potražnju. [10.2 · krugovi izdataka](../poglavlja/10.qmd#tema-10-2), [16.1 · naknade i porezi](../poglavlja/16.qmd#tema-16-1).
+
+**Ravnotežna cijena**. Pri toj su cijeni ponuđena i tražena količina jednake. Propisom utvrđena cijena može biti iznad ili ispod ravnotežne. [2.1 · sjecište krivulja](../poglavlja/02.qmd#tema-2-1), [2.2 · dopuštena najamnina](../poglavlja/02.qmd#tema-2-2).
+
+**Realna kamatna stopa**. Mjeri promjenu kupovne moći uloženog iznosa. Faktor nominalnog prinosa podijelite faktorom rasta cijena i oduzmite jedan. Uz 8 % i inflaciju od 3 % dobivate oko 4,85 %. [15.3 · obračun prinosa](../poglavlja/15.qmd#tema-15-3).
+
+**Realna plaća**. Kupovna moć novčane plaće. Podijelite iznos plaće indeksom cijena izraženim kao faktor da biste dobili iznos po cijenama početnog razdoblja. [12.1 · pregovori o nadnicama](../poglavlja/12.qmd#tema-12-1), [13.1 · ponuda uprave](../poglavlja/13.qmd#tema-13-1), [21.4 · dostupnost stana](../poglavlja/21.qmd#tema-21-4).
+
+**Realni BDP**. Mjera obujma proizvodnje koja iz promjene vrijednosti izdvaja utjecaj cijena. U jednostavnom računu s istim cijenama rast proizlazi iz promjene količina. [9.1 · stalne cijene](../poglavlja/09.qmd#tema-9-1), [21.1 · oporavak proizvodnje](../poglavlja/21.qmd#tema-21-1).
+
+**Ricardijanska jednakost**. U modelu s posebnim pretpostavkama kućanstva današnju poreznu uštedu zbog zaduživanja države štede za budući porez. Sama odgoda poreza pritom ne povećava njihovu potrošnju. [16.3 · današnja štednja i budući porez](../poglavlja/16.qmd#tema-16-3).
+
+**Rizik refinanciranja**. Opasnost da dužnik za postojeći dug pri dospijeću neće moći pribaviti novo financiranje ili će ga pribaviti znatno skuplje. Važan je raspored dospijeća. [8.2 · zamjena kredita](../poglavlja/08.qmd#tema-8-2), [16.2 · dospijeće javnog duga](../poglavlja/16.qmd#tema-16-2).
+
+**Savršena konkurencija**. Model u kojem pojedini sudionik prihvaća tržišnu cijenu kao zadanu. Usporedba te cijene s graničnim troškom pomaže poduzeću odrediti količinu proizvodnje. [6.1 · odluka malog proizvođača](../poglavlja/06.qmd#tema-6-1).
+
+**Sekundarno tržište**. Na njemu se preprodaju već izdani vrijednosni papiri. Kupovnina pripada dotadašnjem vlasniku, dok se dug izdavatelja samom preprodajom ne povećava. [8.1 · prodaja prije dospijeća](../poglavlja/08.qmd#tema-8-1), [15.2 · kupnje Eurosustava](../poglavlja/15.qmd#tema-15-2).
+
+**Sekuritizacija**. U primjeru iz knjige isplate ulagateljima ovise o naplati skupa kredita. Kreditni rizik dijeli se na tranše koje prema ugovorenom redoslijedu snose gubitke. [8.2 · hipotekarni krediti](../poglavlja/08.qmd#tema-8-2).
+
+**Slobodni jahač**. Korisnik koji prepušta drugima plaćanje dobra u čijoj koristi i sam može uživati. Zbog toga dobrovoljni prilozi mogu biti manji od troška i kad je ukupna korist velika. [7.2 · financiranje rasvjete](../poglavlja/07.qmd#tema-7-2).
+
+**Solventnost**. Sposobnost podmirenja ukupnih obveza. U pojednostavnjenoj bilanci usporedite procijenjenu vrijednost imovine s obvezama, uključujući one koje tek trebaju dospjeti. [14.2 · gubitak na kreditu](../poglavlja/14.qmd#tema-14-2), [15.1 · privremeni manjak sredstava](../poglavlja/15.qmd#tema-15-1).
+
+**Spremnost na plaćanje**. Najviši iznos kojeg bi se kupac odrekao za određenu jedinicu dobra. Za drugi primjerak isti kupac može navesti drugi iznos. [4.3 · kupnja knjige](../poglavlja/04.qmd#tema-4-3), [7.2 · još jedan sat rasvjete](../poglavlja/07.qmd#tema-7-2).
+
+**Stagflacija**. Razdoblje visoke inflacije uz slabu ili opadajuću gospodarsku aktivnost. Jedno od mogućih objašnjenja jest velik porast troškova dobara koja koriste brojne djelatnosti. [13.2 · šok ponude](../poglavlja/13.qmd#tema-13-2).
+
+**Standard kupovne moći**. Zajednička obračunska jedinica koja ispravlja razlike u razinama cijena među zemljama. Pomaže usporediti količine dobara koje se mogu pribaviti različitim novčanim iznosima. [9.3 · usporedba blagostanja](../poglavlja/09.qmd#tema-9-3), [21.1 · BDP po stanovniku](../poglavlja/21.qmd#tema-21-1).
+
+**Sterilizacija devizne intervencije**. Središnja banka dodatnom operacijom poništava učinak kupnje ili prodaje deviza na domaću likvidnost. Za izračun promjene pričuva pratite obje operacije. [18.3 · devizna aukcija](../poglavlja/18.qmd#tema-18-3).
+
+**Stopa aktivnosti**. Udio radne snage u ukupnom stanovništvu promatrane dobne skupine. Može pasti ako ljudi prestanu tražiti posao čak i kad broj zaposlenih ostane jednak. [12.2 · stanovništvo i rad](../poglavlja/12.qmd#tema-12-2), [21.3 · primjer mladih](../poglavlja/21.qmd#tema-21-3).
+
+**Stopa nezaposlenosti**. Broj nezaposlenih podijeljen brojem osoba u radnoj snazi, izražen u postocima. Za mlađu dobnu skupinu u brojniku i nazivniku primijenite istu dobnu granicu. [12.2 · brojnik i nazivnik](../poglavlja/12.qmd#tema-12-2), [21.3 · stopa i udio mladih](../poglavlja/21.qmd#tema-21-3).
+
+**Strukturna nezaposlenost**. Poslovi i ljudi koji ih traže trajnije se ne podudaraju po vještinama, lokaciji ili drugim bitnim obilježjima. U istom razdoblju mogu postojati brojna nepopunjena mjesta. [12.2 · prekvalifikacija](../poglavlja/12.qmd#tema-12-2).
+
+**Stvarna individualna potrošnja**. Obuhvaća dobra i usluge kojima se koriste pojedinci neovisno o tome plaćaju li ih kućanstva, država ili neprofitne ustanove koje im služe. [9.3 · životni standard](../poglavlja/09.qmd#tema-9-3), [21.1 · potrošnja po stanovniku](../poglavlja/21.qmd#tema-21-1).
+
+**Supstituti**. Dobra koja se u potrošnji mogu zamijeniti. Porast cijene jednoga obično povećava potražnju za drugim kad ostali uvjeti ostanu isti. [2.1 · zamjena proizvoda](../poglavlja/02.qmd#tema-2-1), [3.2 · dvije pekarnice](../poglavlja/03.qmd#tema-3-2).
+
+## Š – T {#rjecnik-s-t .unnumbered}
+
+**Tečaj**. Cijena jedne valute izražena u drugoj. Uz broj uvijek navedite jedinice jer porast broja eura za dolar znači pad broja dolara za euro. [18.1 · dolarski račun](../poglavlja/18.qmd#tema-18-1), [20.2 · konverzija](../poglavlja/20.qmd#tema-20-2).
+
+**Terminska kupnja valute**. Ugovorom se danas određuju uvjeti buduće kupnje valute, uključujući tečaj. Ako nestane uvozna narudžba, provjerite kakva obveza ostaje iz terminskog ugovora. [8.2 · izvedeni instrumenti](../poglavlja/08.qmd#tema-8-2), [18.1 · zaštita uvoznika](../poglavlja/18.qmd#tema-18-1).
+
+**Test hipotetskog monopolista**. Misaoni pokus kojim se ispituje bi li jednom prodavatelju svih promatranih proizvoda bilo isplativo trajnije povisiti cijene za malen, ali primjetan iznos. Odgovor ovisi i o mogućnosti prelaska izvan skupine. [3.2 · pokus s cijenom kruha](../poglavlja/03.qmd#tema-3-2).
+
+**Tok i stanje** (*flow and stock*). Tok mjerite u razdoblju, primjerice tijekom godine. Stanje očitavate na određeni dan. Godišnji manjak je tok, a dug 31. prosinca stanje. [9.1 · dva načina mjerenja](../poglavlja/09.qmd#tema-9-1), [14.1 · promet i saldo](../poglavlja/14.qmd#tema-14-1), [16.2 · proračun i dug](../poglavlja/16.qmd#tema-16-2).
+
+**Transakcijski troškovi** (*transaction costs*). Traženje druge strane, pregovaranje, provjera i provedba dogovora troše vrijeme i sredstva. Ti troškovi mogu premašiti dobitak od dogovora. [1.2 · ugovaranje](../poglavlja/01.qmd#tema-1-2), [7.1 · tvornica i susjedi](../poglavlja/07.qmd#tema-7-1).
+
+**Transfer**. Isplata za koju primatelj zauzvrat ne isporučuje tekuće dobro ili uslugu. Novčana naknada može povećati potrošnju kućanstva tek kad ono sredstva potroši. [16.1 · naknade i državne kupnje](../poglavlja/16.qmd#tema-16-1).
+
+**Tranša**. U prikazanoj sekuritizaciji označuje dio izdanja s određenim prvenstvom u raspodjeli naplate i gubitka. Na nižu tranšu može pasti cijeli prvi gubitak. [8.2 · red naplate](../poglavlja/08.qmd#tema-8-2).
+
+## U – Ž {#rjecnik-u-z .unnumbered}
+
+**Unakrsna cjenovna elastičnost potražnje** (*cross-price elasticity of demand*). Omjer postotne promjene tražene količine jednog proizvoda i postotne promjene cijene drugoga uz ostale jednake uvjete. Pozitivan predznak upućuje na zamjenjivost. [3.2 · zamjenjivost kruha](../poglavlja/03.qmd#tema-3-2).
+
+**Unutarnje tržište EU-a**. Područje na kojem se promatra slobodno kretanje robe, osoba, usluga i kapitala. Za prelazak granice najprije utvrdite što se kreće i koji je konkretan posao ograničen. [20.3 · četiri slobode](../poglavlja/20.qmd#tema-20-3).
+
+**Uvozna kvota** (*import quota*). Ograničava količinu određenog uvoza u promatranom razdoblju. Kad je ograničenje obvezujuće, pravo uvoza može steći posebnu vrijednost. [19.2 · renta od kvote](../poglavlja/19.qmd#tema-19-2).
+
+**Varijabilni trošak**. Mijenja se s opsegom proizvodnje. Trošak papira za tiskanje više primjeraka može rasti i dok zakupnina za prostor ostaje ista. [5.3 · sastav ukupnog troška](../poglavlja/05.qmd#tema-5-3), [6.1 · odluka o nastavku rada](../poglavlja/06.qmd#tema-6-1).

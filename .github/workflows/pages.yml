@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '17 6 12 1,4,7,10 *'
 permissions:
   contents: read
   pages: write
@@ -25,14 +27,25 @@ jobs:
         with:
           version: 1.9.38
       - run: python3 urednistvo/provjeri-pokrivenost.py
+      - run: node urednistvo/provjeri-racune.cjs
       - uses: r-lib/actions/setup-r@v2
         with:
           use-public-rspm: true
       - run: Rscript -e 'install.packages(c("ggplot2", "knitr", "rmarkdown"))'
       - run: quarto render --to all
+      - name: Osvježi godišnje serije u mrežnom izdanju
+        run: |
+          if python3 urednistvo/obnovi-podatke.py --out "$RUNNER_TEMP/presjek"; then
+            cp "$RUNNER_TEMP"/presjek/{serije.js,usporedba.csv} _book/podaci/
+          else
+            echo "::warning::Novi podaci nisu dostupni. Ostaje provjereni presjek iz repozitorija."
+          fi
       - name: Provjeri izlaze
         run: |
           test -s _book/index.html
+          test -s _book/podaci/usporedba.csv
+          test -s _book/dodaci/F.html
+          test "$(grep -l 'id="provjera-' _book/poglavlja/*.html | wc -l)" -eq 21
           test -s _book/ekonomija-za-pravnike.pdf
           test -s _book/ucenje/mentor.md
           for file in ucenje/*.md; do cmp "$file" "_book/$file"; done

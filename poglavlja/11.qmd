@@ -12,19 +12,45 @@ Počet ćemo od novca koji poduzetnica drži za plaće. Zatim ćemo ispitati kak
 source("../dizajn/slike.R")
 ```
 
+**Nakon poglavlja moći ćete** riješiti dvije jednadžbe ravnoteže i utvrditi pri kojoj kamati nestaje višak projekta.
+
 ## Zašto držimo novac kad možemo zaraditi kamatu? {#tema-11-1}
 
 U petak dospijeva 20.000 eura plaća. Poduzetnica taj iznos može držati na dostupnom računu bez kamata ili na tri mjeseca vezati sredstva uz godišnju stopu od 4 %. U drugom slučaju ne može ih povući prije dospijeća. Koliko plaća za mogućnost da u petak bez odgode plati radnike?
 
+Pođite od kalendara. Jutros je na računu 20.000 eura. U petak banka treba provesti naloge za plaće. Kupac je obećao platiti prozore idući tjedan. Poduzetnica je već isporučila robu i ima vrijedno potraživanje, ali radnicima ne može jednostavno prenijeti dio kupčeva obećanja umjesto novca. Kad bi kupac uplatio danas, isti bi se posao u računu dobiti mogao činiti jednako uspješnim, a petak bi izgledao posve drukčije.
+
+Možete li potraživanje pretvoriti u novac do petka? Možda ga je netko spreman otkupiti danas. Pitanje je koliki bi popust tražio. Imovina je **likvidnija** ako je možemo brzo upotrijebiti za plaćanje ili zamijeniti za novac uz malen gubitak vrijednosti. Dvije tvrtke mogu posjedovati imovinu jednake procijenjene vrijednosti, a samo jedna imati čime podmiriti plaće na vrijeme. Zato uz iznos u svakoj stavci bilance zapišite i koliko je vremena potrebno da se njome posluži blagajnik.
+
 **Riješeni primjer.** Uz jednostavni obračun tri mjeseca nose četvrtinu godišnje kamate. Na 20.000 eura propušta 200 eura. Ako bi je premošćivanje manjka stajalo 350 eura, vezivanjem bi izgubila 150. Pri jednakoj sigurnosti, roku i uvjetima raspolaganja veći je prinos privlačan. Ovdje uvjeti raspolaganja nisu isti.
+
+**Koliko dana uspoređujemo?** Dvjesto eura cijena je propuštene prilike da se danas ugovori upravo tromjesečni posao. Ne bismo toliko zaradili u tri dana do petka. Kad bi se po istih 4 % godišnje sredstva mogla uložiti samo na tri dana, uz ugovorenu godinu od 360 dana pripalo bi nam $20.000 \times 0{,}04 \times 3/360$, približno 6,67 eura. Posrednik koji naplaćuje deset eura po takvom poslu već bi potrošio više od cijele kamate. Prije izbora među ponudama uskladite prvi i posljednji dan na koji se svaka odnosi i provjerite jesu li sredstva na dan dospijeća dostupna prije slanja naloga za plaće.
+
+Promijenite samo uvjete dostupnog računa. Banka odsad i na taj račun plaća 1 % godišnje. Na 20.000 eura to je pedeset eura za tri mjeseca. Uz istu stopu na oročenje prednost vezanih sredstava pada s 200 na 150 eura. Što se dogodilo s troškom držanja raspoloživog novca? Računamo ga usporedbom najboljeg dostupnog prinosa kojega se odričemo s prinosom koji i dalje dobivamo. Zato na izbor može utjecati razlika dviju kamatnih stopa čak i kad se obje povećavaju.
+
+Direktorica prodaje sada kaže da prozori gotovo uvijek budu plaćeni na vrijeme. Predlaže da poduzeće zadrži samo najmanji iznos dovoljan za predvidive isplate. Stavite uz kalendar još popis kvarova i hitnih narudžbi u zadnjih godinu dana. Ako je račun jučer stigao za neočekivani popravak peći, vrijedi ponešto i mogućnost da majstora platimo odmah. Novac potreban za poznate račune objašnjava zašto poduzeće drži sredstva radi obavljanja transakcija. Iznos iznad toga može biti pričuva iz opreza. Koliko pričuve vrijedi imati ovisit će i o tome može li se istoga dana pouzdano dobiti kratkoročni kredit.
 
 Kad prodaja raste, poduzeću obično treba više novca za redovite isplate. Pri višoj kamati na druge oblike imovine isplati mu se pažljivije uskladiti uplate i isplate i na računu držati manje. To su dva smjera promjene **potražnje za novcem**. Pitamo koliko raspoloživih sredstava netko želi držati na određeni dan. Željeni iznos novog kredita zasebna je odluka.
 
+**Koliko novca prođe računom, a koliko na njemu ostaje?** Uzmite kućanstvo koje prvog dana mjeseca primi 1.800 eura. Troši jednoliko sve do posljednjeg dana, kada mu više ništa ne ostaje. Prosječan je iznos na računu približno 900 eura. Ako isti primitak podijelimo na dvije jednake uplate, jednu na početku i drugu sredinom mjeseca, kućanstvo u svakoj polovici počinje s 900 i završava s nulom. Prosjek je sada približno 450. Trošilo se jednako, a za to je bilo dovoljno u prosjeku držati upola manje novca. Zbog toga učestalost uplata i brzina izvršenja naloga ulaze u priču o potražnji za novcem.
+
+Povećajte zatim sve cijene i primitke tog kućanstva za desetinu. Raspored plaćanja ostaje jednak. Za isti sadržaj košarice u prvoj inačici prosječno će trebati 990 umjesto 900 eura. Kad novi prosjek podijelite s 1,10, vraćate se na prijašnju kupovnu moć. Zato ćemo za usporedbu s količinom proizvedenih dobara upotrebljavati **realnu količinu novca**. Nominalni iznos $M$ dijelimo razinom cijena $P$, izraženom tako da u polaznom razdoblju iznosi jedan.
+
 Pretpostavimo da je ukupna količina novca zadana, a cijene se zasad ne mijenjaju. Ako svi žele više novca, pokušavaju prodati obveznice. Kupac mora biti na drugoj strani svake prodaje pa se količina novca u gospodarstvu tako ne povećava. Cijena obveznica pada, a prinos raste, baš kao u [8.3](08.qmd#tema-8-3). Pri višem prinosu ljudima je privlačnije držati obveznice. Pritisak popušta kad se željena količina novca izjednači s raspoloživom.
+
+Pogledajte to na obveznici koja za godinu dana isplaćuje 1.040 eura. Po cijeni od 1.000 eura kupcu donosi 4 %. Ako zbog većeg broja prodajnih naloga cijena padne na 980 eura, novi će kupac na uloženih 980 dobiti šezdeset eura povrh uloženog, približno 6,12 %. Izdavatelj nije promijenio ni obećani iznos ni datum. Promijenila se cijena za koju dotadašnji vjerovnik danas može dobiti novac. Kad raspravljate o tome kako je tržišna kamata porasla, ne morate zamišljati da je netko otvorio sve izdane obveznice i prepravio iznos isplate.
+
+Tko u toj priči određuje ponudu novca? U prvom modelu odredit ćemo je mi kako bismo pratili posljedice promjene želja kupaca obveznica. Poslije ćemo središnjoj banci zadati drugi cilj, održavanje određene kratkoročne kamate. Način na koji se u stvarnosti pri odobravanju kredita stvaraju novi depoziti vidjet ćete u [14. poglavlju](14.qmd#tema-14-2). Za sada pazite na razliku između prodaje postojeće obveznice drugom štediši i sklapanja novog kreditnog posla s bankom.
 
 ## Kako IS–LM povezuje kamatu i ulaganje {#tema-11-2}
 
 Pogon bi na kraju jedne godine donio 105.000 eura uključujući vrijednost opreme pri prodaji. Ulaganje od 100.000 eura financira se jednogodišnjim kreditom uz povrat cijele glavnice na kraju godine. Pri 4 % banci ide 104.000 eura, pa poduzetnici ostaje 1.000. Pri 6 % nedostaje 1.000. Uz iste narudžbe samo je promjena kamate preokrenula odluku.
+
+**Koji je najskuplji prihvatljivi kredit?** U našoj jednostavnoj ponudi 5 % iscrpljuje cijeli iznos od 105.000 eura. Uz 4 % ostaje tek tisuću eura prostora za pogrešku. Jesu li u procjenu uključeni troškovi preseljenja strojeva? Ako su zaboravljeni i na kraju godine treba izdvojiti još 1.500 eura, iz pogona stiže samo 103.500 eura. Sada je prijelomna stopa 3,5 %. Ista ponuda banke koju je poduzetnica smatrala povoljnom postaje preskupa.
+
+Neka je procjena primitka od 105.000 pouzdana, a poduzetnica ima vlastitih 100.000 eura. Je li time kamata nestala iz odluke? Ako isti novac može drugdje uložiti uz 6 % i jednaku sigurnost, za godinu dana imala bi 106.000 eura. Usporedba ponovno govori u prilog čekanju. Cijena financiranja ušla je u prvi račun kao iznos koji se plaća banci, a u drugi kao propušteni prinos na vlastitu imovinu.
+
+Sad zamislite stotinu poduzetnica s ponudama različite isplativosti. Nekoj bi novi pogon donio čak 115.000 eura, drugoj samo 102.000. Kad se kamata povisi s 4 % na 6 %, prva i dalje ulaže, druga je od plana odustala već prije, a dobavljačica prozora upravo je promijenila odluku. Za procjenu ukupnoga pada ulaganja trebamo znati koliko je planiranih pogona blizu granice odustajanja i koliko bi svaki od njih stajao. U tome je veza pojedinačnog spisa s krivuljom za cijelo gospodarstvo.
 
 **Tržište dobara.** Za svaku moguću kamatu izračunajte koliko bi poduzeća uložila i kolika bi se proizvodnja uz tu potražnju prodala. Povezivanjem tih parova kamate i proizvodnje dobivate krivulju **IS**. Viša kamata u primjeru odgađa dio ulaganja i smanjuje ravnotežnu proizvodnju. Nova gradska narudžba pri svakoj danoj kamati povećava potražnju i pomiče IS.
 
@@ -32,7 +58,25 @@ Pogon bi na kraju jedne godine donio 105.000 eura uključujući vrijednost oprem
 
 **Provjerite račun.** Neka je $Y$ proizvodnja u milijunima eura, a $i$ kamatna stopa upisana u postocima, tako da broj 4 znači 4 %. U zamišljenom gospodarstvu uvjet IS glasi $Y=120-5i$, a uvjet LM glasi $Y=80+5i$. Zašto predznaci nisu isti? Izjednačite desne strane. Početna kamata je 4 %, a proizvodnja 100.
 
-Nakon gradske narudžbe prvi se uvjet mijenja u $Y=140-5i$. Drugi zasad ostaje isti. Nova je kamata 6 %, a proizvodnja 110. Pri nepromijenjenoj kamati od 4 % proizvodnja bi dosegnula 120. Razlika od deset milijuna pokazuje koliko je porast kamate u ovom modelu istisnuo privatnu potražnju. U taj se račun uklapa odluka poduzetnice da pričeka. Ako gradska narudžba poveća i njezin očekivani primitak na 108.000 eura, izračunajte bi li opet čekala.
+**Odakle dolaze dva pravca?** Počnimo na tržištu dobara s računom iz [10. poglavlja](10.qmd#tema-10-2). Zamislite da kupci na dodatnu domaću proizvodnju troše polovicu dodatnog dohotka. Pri kamati od nula posto svi ostali planirani izdaci za domaća dobra iznose šezdeset milijuna. Svaki postotni bod više smanjuje planirano ulaganje za 2,5 milijuna. Kad se narudžbe i proizvodnja izjednače, vrijedi
+
+$$
+Y=60-2{,}5i+0{,}5Y.
+$$
+
+Oduzmite polovicu $Y$ s obje strane pa pomnožite s dva. Dobili ste $Y=120-5i$. Zašto smo kamatu množili s pet kad je ulaganje padalo za samo dva i pol milijuna? Kad izostane narudžba za pogon, izostaju i neki od ručkova koje bi njegovi graditelji kupili u restoranu. Multiplikator dva već je ugrađen u nagib prvog pravca.
+
+Prijeđite na tržište novca. Neka je realna količina novca u gospodarstvu šesnaest milijuna eura. Uz kamatu od nula posto ljudi bi za obavljanje plaćanja željeli držati petinu iznosa godišnje proizvodnje. Svaki postotni bod više smanjuje željeni iznos za milijun eura. Uz proizvodnju od sto milijuna i kamatu od 4 % dobit ćete dvadeset manje četiri, upravo raspoloživih šesnaest milijuna. Općenito tražimo parove koji zadovoljavaju
+
+$$
+16=0{,}2Y-i.
+$$
+
+Dodajte $i$ na obje strane i pomnožite s pet. Dobit ćete $Y=80+5i$. Veća proizvodnja povećava broj plaćanja pa uz isti iznos novca treba veća kamata da se ljudima isplati držati manje novca pri svakom zadanom iznosu prometa.
+
+U oba smo računa upisali istu kamatnu stopu. Pretpostavili smo stalne cijene, izostanak očekivane inflacije i jednake uvjete financiranja. Zadržat ćemo te pretpostavke dok ne pročitamo stvarnu odluku središnje banke. Uzmimo sada veliki gradski program od deset milijuna eura dodatnih domaćih narudžbi. Dogradnja iz prethodnog poglavlja tek je malen primjer posla koji bi takav program mogao obuhvatiti. Zbog multiplikatora dva u jednadžbi IS broj 120 raste na 140.
+
+Nakon gradske narudžbe prvi se uvjet mijenja u $Y=140-5i$. Drugi zasad ostaje isti. Nova je kamata 6 %, a proizvodnja 110. Pri nepromijenjenoj kamati od 4 % proizvodnja bi dosegnula 120. Porast kamate za dva postotna boda smanjuje ulaganja za pet milijuna. Smanjena ulaganja povlače još pet milijuna manje potrošnje. Tako je rast proizvodnje za deset milijuna manji nego uz nepromijenjenu kamatu. To smanjenje privatne potražnje zbog rasta kamate zovemo **istiskivanjem**. U taj se račun uklapa odluka poduzetnice da pričeka. Ako gradska narudžba poveća i njezin očekivani primitak na 108.000 eura, izračunajte bi li opet čekala.
 
 ```{r}
 #| label: fig-pogon-is-lm
@@ -66,6 +110,10 @@ ggplot(d, aes(y)) +
 
 **Pokrijte rukom pravac LM.** Krenite iz A i pratite vodoravnu crtu do nove krivulje IS. U C poduzetnica još može financirati pogon po 4 %. Otkrijte LM. Za prodaju od 120 milijuna pri toj bi kamati ljudi željeli držati više novca nego što ga ima. Prstom pratite novu IS do sjecišta B. Što se između C i B dogodilo s ulaganjima?
 
+**Koliko bi novca trebalo u točki C?** Uvrstite $Y=120$ i $i=4$ u izraz za željenu količinu novca. Dobivate $0{,}2 \times 120-4=20$. U gospodarstvu smo ostavili šesnaest milijuna eura. Da bi se uz novu narudžbu mogla održati kamata od 4 %, u ovom bi modelu realna količina novca morala porasti za četiri milijuna. Sada znate što bi se još moralo promijeniti da biste s crteža smjeli pročitati točku C kao ravnotežu.
+
+Vratimo se poduzetnici. Ako vlasnici novih zgrada naruče i prozore pa očekivani primitak naraste na 108.000 eura, nakon otplate 106.000 ostaje joj 2.000 eura. Skuplji kredit nije je odvratio od ulaganja. Kako se to slaže s pričom o istiskivanju? S novim narudžbama i istim primitkom od 108.000 pri kamati od 4 % ostalo bi joj 4.000 eura. Porast kamate i dalje je smanjio privlačnost posla za dvije tisuće eura. Da biste izdvojili učinak jedne promjene, u obje ponude morate zadržati isti prihod od prodaje.
+
 ::: {.callout-note title="Iz prakse ESB-a · Koju je stopu Vijeće promijenilo?"}
 Upravno vijeće ESB-a 6. lipnja 2024. odlučilo je smanjiti tri ključne stope za po 25 baznih bodova, odnosno za četvrtinu postotnog boda. Pročitajte datum od kojega se primjenjuju nove stope i usporedite ga s datumom odluke. Potražite i što je Vijeće reklo o budućim odlukama.
 
@@ -74,7 +122,72 @@ Kad središnja banka određuje kratkoročnu stopu i osigurava potrebnu likvidnos
 *[ESB, odluke o monetarnoj politici, 6. lipnja 2024., odjeljak o ključnim stopama](https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.mp240606~2148ecdb3c.en.html). Izvor pregledan 14. prosinca 2026.*
 :::
 
+**Može li se pomaknuti i drugi pravac?** Vratite gradsku narudžbu na početnu razinu. Zadržite početni IS, a povećajte realnu ponudu novca sa šesnaest na osamnaest milijuna. Uvjet na novčanom tržištu postaje $18=0{,}2Y-i$. Isti par možete zapisati kao $Y=90+5i$. Nacrtate li ga na prozirnom papiru i položite na prethodnu sliku, vidjet ćete da pri svakoj kamati ima dovoljno novca za deset milijuna više proizvodnje nego prije.
+
+Koliko će se zaista prodati? Zadržali smo staru potražnju za dobrima pa novu ravnotežu tražimo iz $120-5i=90+5i$. Dobivate kamatu od 3 % i proizvodnju od 105 milijuna. Niža kamata potaknula je neka od ulaganja. Izdatak za njih raste za 2,5 milijuna, a ostalo je porast potrošnje. Iznos za koji se promijenila ponuda novca, početno povećanje ulaganja i konačan porast proizvodnje tri su različita broja. Na kojem se mjestu u ovom računu pojavilo ponašanje poduzetnice? U odluci da dodatnu narudžbu opreme učini ovisnom o cijeni financiranja.
+
+Što bi se dogodilo da je sama narudžba prozora postala neizvjesna? Možda poduzetnica ne bi pokrenula pogon ni po znatno nižoj kamati. Kad bi isto mislila brojna poduzeća, iznos za koji ulaganja rastu pri padu kamatne stope za jedan postotni bod bio bi manji. Nagib prvog pravca morali biste ponovno izračunati. U krajnjem slučaju, kad nijedan kupac zbog niže kamate ne bi promijenio narudžbu, iz same promjene na novčanom tržištu u ovom modelu ne bi nastala nova proizvodnja.
+
+**Šest dana između odluke i primjene.** U odluci od 6. lipnja 2024. kao početak primjene naveden je 12. lipnja. Nova stopa za glavne operacije refinanciranja iznosila je 4,25 %, za mogućnost posudbe na kraju dana 4,50 %, a za novčani depozit 3,75 %. Vijeće je buduće odluke povezalo s novim podacima, bez obvezivanja na unaprijed određeni niz stopa. Iz priopćenja se stoga ne može izvući obećanje o još jednom sniženju na idućoj sjednici. [ESB, odluka od 6. lipnja 2024.](https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.mp240606~2148ecdb3c.en.html)
+
+Odložite povijesni primjer i vratite se ponudi koja vrijedi do petka. Neka banka smanji cijenu izvora iz kojih financira posao s 3 % na 2,75 %, ali zbog slabije sigurnosti naplate povisi dodatak koji traži od poduzetnice s jednog na 1,5 postotnih bodova. Konačna bi ponuda porasla s 4 % na 4,25 %. Na 100.000 eura za punu godinu razlika iznosi 250 eura. U toj je usporedbi za klijenticu presudan zbroj dviju promjena. Za već sklopljeni ugovor najprije treba utvrditi je li stopa fiksna ili ugovorne strane predviđaju promjenu po određenom pravilu.
+
+A ako se baš u petak prije zatvaranja banke pojavi vijest koju je suradnik čekao? Zatražite važeću ponudu s cijenom, naknadama, uvjetima povlačenja sredstava i rokom prihvata te odredbu iz koje bi proizlazilo da će banka primijeniti povoljniju stopu. Ako u spisu imate samo javno priopćenje središnje banke, još ne znate uvjete po kojima će trgovačko društvo moći povući kredit. Ostaje i početno pitanje može li ministar ishoditi jeftiniji kredit tako da zatraži promjenu ključne stope.
+
 Članak 130. Ugovora o funkcioniranju Europske unije (UFEU) uređuje neovisnost pri obavljanju povjerenih zadaća. Ministrova želja da se olakša financiranje ne daje mu ovlast da naloži središnjoj banci promjenu kamate. [UFEU, pročišćena inačica iz 2016.](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/hrv)
+
+Pokušajte zamisliti što bi se dogodilo da ministar ipak javno najavi ubrzanje gradnje velikog broja škola. Ako se najava pretvori u stvarne narudžbe, tvornice bi mogle imati više posla, a procjena budućeg kretanja cijena mogla bi se promijeniti. U idućoj procjeni gospodarskih prilika središnja će banka moći uzeti u obzir i posljedice tih narudžbi. To što odluke jednog tijela mijenjaju okolnosti u kojima drugo tijelo odlučuje spojivo je sa samostalnim donošenjem odluka. Na kojem biste mjestu u zapisniku sa sastanka tražili razliku između razmjene procjena i izdavanja naloga?
+
+## Provjera znanja {#provjera-11 .unnumbered}
+
+::: {.callout-note title="Iz sudske prakse · Weiss i neovisnost središnje banke"}
+U [predmetu Weiss](15.qmd#tema-15-2) razmotrite kupnju državnih obveznica. Sud ispituje pravne granice programa. U našem crtežu promjena ponude novca može pomaknuti LM. Objasnite zašto sam pomak crte još ništa ne govori o dopuštenosti postupka kojim je do njega došlo.
+:::
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Poduzetnica drži ponudu s rokom važenja. Ekonomist računa moguću promjenu tržišne stope. Pravnica provjerava obvezuje li ponuda banku sve do potpisivanja.
+:::
+
+**Ključni pojmovi i račun.** Likvidnost, IS i LM. Ako je Y = A − 5i i Y = B + 5i, onda je i = (A − B) / 10. U ovim jednadžbama broj 4 znači 4 %.
+
+::: {.callout-warning title="Česta pogreška"}
+Kamatnu stopu u jednadžbu ravnoteže upisujete kao 0,04 pa u izračun otplate kao 4. Prvo provjerite jedinice svake jednadžbe.
+:::
+
+**Provjerite razumijevanje.** Zašto biste držali novac na računu koji nema kamatu?
+
+**A · Polazište.** Postavite A na 120 i B na 80. Izračunajte kamatu i proizvodnju.
+
+**B · Promjena uvjeta.** Povećajte A na 140. Kolika je razlika prema proizvodnji koju predviđa IS uz staru kamatu?
+
+**C · Primjena.** Koliki bi morao biti B da uz A = 140 kamata ostane 4 %?
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Ako plaće dospijevaju prije isteka oročenja, dostupnost novca omogućuje pravodobnu isplatu.
+
+**A.** Kamata je 4 %, a oba izraza daju proizvodnju od 100 milijuna eura.
+
+**B.** Nova kamata je 6 %, proizvodnja 110. Pri 4 % IS daje 120. Razlika je 10 milijuna.
+:::
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div data-racun="islm"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+
+:::
+
+**Ispitno pitanje.** Može li pročelnica obećati poduzetnici da će javne radove pratiti nepromijenjena cijena kredita?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Uz nepromijenjen pravac LM model predviđa rast stope. Za istu kamatu mora se promijeniti i drugi uvjet. Čak i tada cijena zajma ovisi o ugovorenoj marži i procjeni rizika. Proračunska odluka sama po sebi ne obvezuje banku.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Za ulaganje tražite pisanu potvrdu stope, naknada i zadnjeg dana povlačenja kredita. Uz primitak od 105.000 eura već pet posto godišnje odnosi sav višak iznad glavnice.
+:::
 
 ## Bilješka za spis {.unnumbered}
 
@@ -86,4 +199,4 @@ Kad središnja banka određuje kratkoročnu stopu i osigurava potrebnu likvidnos
 
 **Što još ne znamo.** Kad pogon ipak otvori vrata, trebaju mu radnici. U sljedećem spisu drugi pogon, onaj za preradu voća, mora dogovoriti plaće za iduću godinu.
 
-**Izvori za ovo poglavlje.** Blanchard, poglavlja 4 i 5, te Samuelson i Nordhaus, poglavlje 23. Jednadžbe, iznosi i ponuda banke služe za vježbu. Pravni navod pregledan je 14. prosinca 2026. i čeka pravnu recenziju.
+**Izvori za ovo poglavlje.** Blanchard, poglavlja 4 i 5, te Samuelson i Nordhaus, poglavlje 23. Jednadžbe, kućanstvo, poslovni iznosi i ponude banke zamišljeni su za vježbu. Stope iz povijesnog primjera preuzete su iz navedene odluke ESB-a od 6. lipnja 2024. Pravni navod pregledan je 14. prosinca 2026. i čeka pravnu recenziju.

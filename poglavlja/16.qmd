@@ -12,9 +12,19 @@ Pravnica mora ustanoviti gdje bi se u proračunu vidjele gradnja, kamata i otpla
 source("../dizajn/slike.R")
 ```
 
+**Nakon poglavlja moći ćete** uskladiti manjak s promjenom duga i prepoznati kada kućanstvo može sačuvati poreznu olakšicu.
+
 ## Porezi, javni radovi i naknade {#tema-16-1}
 
 Ako se most izgradi idućeg ljeta, sati rada, beton i čelik potrebni su idućeg ljeta. Te iste sate izvođač ne može istodobno upotrijebiti za obnovu druge škole. Prodaja obveznice određuje kome će grad morati platiti u budućnosti. Radove može odgoditi jedino promjena rasporeda gradnje.
+
+**Koliko vrijedi skraćeni put?** Četiri milijuna na naslovnici ponude govore koliko bi grad platio. Za odluku o gradnji treba nam još jedan račun. Neka preko potoka svaki školski dan prelazi 500 učenika. Na putu u školu svaki uštedi deset minuta, a na povratku još deset. Tijekom 180 nastavnih dana uštede 500 × 20 × 180 = 1.800.000 minuta. Kad to podijelite sa 60, dobit ćete 30.000 sati u godini. Ako most izdrži dvadeset godina, vožnje se ne promijene i škola ostane jednako velika, ušteda je 600.000 sati.
+
+Podijelite sada četiri milijuna sa 600.000. Dobivate približno 6,67 eura po ušteđenom satu. Biste li taj broj smjeli nazvati cijenom djetetova sata? On pokazuje koliko bi ušteđeni sat morao vrijediti da bi sama ušteda vremena opravdala izdatak za gradnju u tom prvom, grubom računu. Nitko nije pitao učenike što bi radili s dodatnih dvadeset minuta.
+
+Uvedimo dva podatka koja bi pravnica mogla naći u spisu. Izvođač procjenjuje da će održavanje stajati 20.000 eura godišnje. Ravnateljica pak najavljuje da bi nakon deset godina preko mosta prelazilo još samo 300 učenika dnevno. Trošak kroz dvadeset godina raste na 4,4 milijuna, a očekivana ušteda pada na 300.000 + 180.000 = 480.000 sati. Po satu sada dobivate oko 9,17 eura.
+
+Još nismo uzeli u obzir da grad plaća gradnju odmah, a do zadnje uštede čeka dvadeset godina. Za to će vam trebati postupak kojim je ulagačica u [8.3](08.qmd#tema-8-3) buduće iznose svela na današnju vrijednost. Prije toga vrijedi izići pred školu. Vozi li roditelj dijete samo zbog obilaska potoka, novim bi mostom i roditelj mogao dobiti vrijeme. Ako je vožnja usputna stanica na putu do posla, cijelo trajanje putovanja roditelja ne može se pripisati mostu. Na kojem biste mjestu u procjeni tražili pretpostavku o tome što bi obitelj činila bez mosta?
 
 **Tri računa pred vijećnicom.** Na prvom je račun izvođača za most. Na drugom je prijedlog jednokratne naknade kućanstvima koja djecu voze u školu. Na trećem je procjena utjecaja porezne olakšice. Sva tri prijedloga mogu pogoršati proračunski saldo za jednak iznos. Kako će se razlikovati prvi učinak na narudžbe?
 
@@ -22,11 +32,27 @@ Grad koji ugovori most kupuje radove. U prikazu iz [10.1](10.qmd#tema-10-1) novi
 
 **Riješeni primjer.** Za dodatnih 100 eura naknade obitelj potroši 75, od toga 15 na uvoz. Domaći proizvođači u prvom krugu dobiju 60 eura novih narudžbi. Da je grad izravno naručio domaće usluge za 100 eura bez uvoznih inputa, prvi bi iznos bio 100 eura. Za konačan učinak još trebate znati što bi izvođači radili bez te narudžbe i koliko bi se promijenile cijene.
 
+**Pomoć prijevozniku ili prijevoz učenika?** Dva naloga za plaćanje mogu glasiti na istog prijevoznika i na isti iznos. U prvom ugovoru grad plaća dodatnu vožnju do škole. U drugom mu daje novac da za vrijeme obustave nastave zadrži vozače. Usporedite što grad zauzvrat može tražiti od prijevoznika. U prvom ćete slučaju naći vozni red i dokaz o obavljenim vožnjama. U drugom se mogu tražiti obračuni plaća i dokaz o zadržavanju radnih mjesta. Da biste u proizvodnju za vrijeme obustave ubrojili još jednu vožnju, morali biste pokazati da je autobus zaista vozio. To pitanje postavite i kad čitate o državnim izdacima u vrijeme pandemije.
+
+**Što se događa s ostatkom naknade?** Od sto eura iz prethodnog primjera obitelj je 25 uštedjela. Uvoz od 15 eura donio je posao nekom drugom gospodarstvu. Preostalih 60 ulazi u račun za domaće proizvođače. Vratite sada pretpostavku iz [10.2](10.qmd#tema-10-2) da primatelji svakog sljedećeg eura dohotka polovicu potroše na domaću proizvodnju. Prvih 60 vodi do 30 pa do 15 i tako dalje, ukupno do 120 eura. Narudžba domaće usluge kreće od 100, a uz isti nastavak dolazi do 200 eura. Usporedba vrijedi uz nepromijenjene cijene, slobodne kapacitete i isti način financiranja. Hoće li prijevoznik moći uvesti novu vožnju bez dodatnoga autobusa? To je provjera jedne od pretpostavki na terenu.
+
 **Odakle dolazi novac?** Plaću i socijalnu naknadu tražite po ekonomskoj vrsti rashoda. Želite li znati koje tijelo troši, otvorite organizacijsku klasifikaciju. Ako vas zanimaju svi rashodi za obrazovanje neovisno o tijelu koje ih plaća, otvorite funkcijsku. Isti se iznos može pojaviti u sva tri prikaza pa ih nemojte zbrojiti. Članci 16., 29. i 30. Zakona o proračunu upućuju na klasifikacije te opći i posebni dio proračuna. [Zakon o proračunu, NN 144/2021](https://narodne-novine.nn.hr/clanci/sluzbeni/2021_12_144_2457.html)
 
 Porezi na dohodak i dobit izravno se vežu uz dohodak odnosno dobit. PDV plaćamo kroz cijenu. Doprinos potražite uz sustav osiguranja koji financira, a pristojbu uz radnju za koju se plaća. Pri usporedbi tereta vratite se poreznoj incidenciji iz 2. poglavlja. Dvije obitelji plate po 20 eura poreza pri istoj kupnji. Prva mjesečno raspolaže s 1.000, a druga s 2.000 eura. Isti iznos uzima prvoj 2 %, a drugoj 1 % mjesečnog dohotka. Za zaključak o ukupnoj raspodjeli tereta trebat će vam svi njihovi izdaci i porezi.
 
+**Povišica koja preskače prag.** Zamislimo godišnji porez kojim se prvih 10.000 eura osnovice oporezuje po 10 %, a samo dio iznad toga po 20 %. Na osnovicu od 9.900 eura porez iznosi 990 eura. Preostaje 8.910. Nakon povišice od 200 eura osnovica je 10.100. Sada prvih 10.000 nosi 1.000 eura poreza, a zadnjih 100 još 20. Ostaje 9.080 eura. Koliko je od povišice ostalo radnici? Razlika je 170 eura. Prvih sto eura povišice oporezovano je po nižoj, a sljedećih sto po višoj stopi.
+
+Radnica sada plaća 1.020 od 10.100 eura, odnosno približno 10,1 % osnovice. To je njezina **prosječna porezna stopa**. Od sljedećeg eura, ako se ništa drugo ne mijenja, platit će 20 centi. To je **granična porezna stopa** od 20 %. Radi li se o odluci da prihvati još jednu smjenu, pitat će koliko joj donosi ta smjena. Pri izračunu ukupnog godišnjeg tereta zanimat će je cijela osnovica. Ovdje smo sami napisali pravilo za račun. Za stvarni obračun trebalo bi provjeriti i koju naknadu radnica može izgubiti prelaskom dohodovnog praga.
+
 **Kad se ništa ne izglasa.** Zamislite da hotel uz potok izgubi narudžbe. Smanje se dobici, sati rada i prodaja u obližnjim trgovinama. Porezni prihodi mogu pasti, a isplate naknada za nezaposlene porasti po već postojećim pravilima. Takvi **automatski stabilizatori** ublažavaju pad raspoloživog dohotka. Nova odluka o prijevremenom početku gradnje bila bi diskrecijska mjera. Ako projekt još čeka dozvolu, prvi radnici možda će doći tek kad se hotel opet napuni.
+
+Pretpostavite da sezonski radnik zbog gubitka posla u hotelu izgubi 1.000 eura primitaka. Na taj je iznos plaćao 200 eura poreza, a sada prima 400 eura naknade. Od 800 eura kojima je raspolagao ostaje mu 400. Pad njegova raspoloživog dohotka iznosi 400 eura. Proračunu nedostaje 200 eura prihoda, a rashodi su porasli za 400. Proračunski se saldo pogoršao za 600 eura. U računu pratimo sva javna tijela zajedno. Ne pretpostavljamo da je grad nadležan za isplatu te naknade.
+
+**Kako razlikovati odluku od posljedice krize?** U dvije općine prvotno su prihodi jednaki rashodima. U prvoj zbog otkaza nastaje manjak od 60.000 eura po pravilima koja su već vrijedila. U drugoj hoteli posluju kao lani, a vijeće izglasa 60.000 eura dodatnih radova bez novih prihoda. U godišnjem izvještaju oba salda glase −60.000 eura. Promotrite što bi se dogodilo da se svi otpušteni vrate na posao. U prvoj bi općini uz naše pretpostavke nestao cijeli manjak. Za drugu morate doznati koliko je radova ugovoreno za sljedeću godinu.
+
+Dio promjene salda koji povezujemo s odstupanjem proizvodnje od potencijalne zovemo cikličkim. Za njegovu procjenu trebaju nam i podaci o tome koliko na proizvodnju reagiraju pojedini prihodi i rashodi. Pri procjeni **strukturnog salda** izdvajaju se i privremene, jednokratne mjere. Trajno povećanje rashoda i jednokratna sanacija nakon poplave mogu jednakom snagom opteretiti današnji račun, ali ostavljaju različite obveze za sljedeću godinu.
+
+Kad vlast poveća narudžbe ili snizi poreze kako bi potaknula ukupnu potražnju, govorimo o ekspanzivnoj fiskalnoj politici. Kad smanjuje izdatke ili povećava poreze kako bi prigušila potražnju, govorimo o restriktivnoj politici. Mjera djeluje protuciklički ako ublažava kolebanje aktivnosti. Pogledajte četiri datuma za most. Kad je pala prodaja? Kad je vijeće donijelo odluku? Kad je izvođač počeo zapošljavati? Kad je stigao novac? Ubrzanje gradnje u vrijeme manjka narudžbi može sačuvati radna mjesta. Isti ugovor, počne li se izvršavati usred građevinskog uzleta, može za školu značiti skuplje radove.
 
 U toj se raspravi vide tri zadaće fiskalne politike. Grad osigurava prijelaz koji je teško naplatiti svakom prolazniku. Odabirom korisnika naknade raspoređuje teret prijevoza. Vremenom početka radova može ublažiti ili pojačati kolebanje aktivnosti. Za svaku zadaću uspjeh ćete mjeriti drukčije. Kraći put do škole može opravdati most i kad su svi građevinari zaposleni.
 
@@ -36,7 +62,7 @@ Vijećnica otvara račun prihoda i rashoda. Kolega pokazuje izvadak na kojem se 
 
 {{< include ../ucenje/most.md >}}
 
-**Riješeni primjer.** Ukupni saldo iznosi 50 − 53 = −3 milijuna eura. Manjak iznosi tri milijuna. Uklonimo li dvije jedinice kamata iz rashoda, preostaje 51 milijun. **Primarni saldo** je 50 − 51 = −1 milijun. Radove od četiri milijuna već smo ubrojili u rashode. Kad bismo ih dodali još jednom, izračunali bismo lažan manjak od sedam milijuna.
+**Riješeni primjer.** Ukupni saldo iznosi 50 − 53 = −3 milijuna eura. Manjak iznosi tri milijuna. Oduzmemo li od rashoda dva milijuna eura kamata, preostaje 51 milijun. **Primarni saldo** je 50 − 51 = −1 milijun. Radove od četiri milijuna već smo ubrojili u rashode. Kad bismo ih dodali još jednom, izračunali bismo lažan manjak od sedam milijuna.
 
 Za pokriće manjka trebaju tri milijuna, a za povrat stare glavnice još četiri. Zajam od sedam milijuna bio bi dovoljan. Grad je primio osam, pa je na računu ostao milijun više nego na početku. Zbrojite novčane tokove, 50 + 8 − 53 − 4 = 1. Zatim otvorite popis dugova. Izdavanje osam i otplata četiri znače da je na kraju godine dug 60 + 8 − 4 = 64 milijuna. Dug je porastao za četiri, iako je manjak tri.
 
@@ -67,6 +93,14 @@ Smanjite izdanje na sedam milijuna. Nestaje posljednji stupac, novčani se saldo
 ```
 :::
 
+**Može li isti dug dospjeti prebrzo?** Vijećnica dobiva dva popisa obveza. Na dnu obaju piše 64 milijuna eura. Prije nego što ih usporedite, označite glavnice koje treba vratiti u sljedećih dvanaest mjeseci. U prvom popisu zbroj je četiri milijuna, u drugom šesnaest. U oba slučaja očekuje se manjak s kamatama od tri milijuna i želi se sačuvati dosadašnja novčana zaliha. Koliko novih sredstava treba pribaviti? U prvom sedam, u drugom devetnaest milijuna. Uspije li grad pribaviti cijeli iznos, u oba će slučaja godinu završiti s dugom od 67 milijuna. Usporedite 64 + 7 − 4 s 64 + 19 − 16.
+
+Gdje je onda razlika? Ako je na dan dospijeća teško naći kupca novog izdanja, drugi je popis mnogo nepovoljniji. Opasnost da dužnik neće uspjeti zamijeniti dospjelu glavnicu novim izvorom sredstava pod prihvatljivim uvjetima zovemo **rizikom refinanciranja**. Rokove potražite u ugovorima. Ni uz povoljnu kamatu novi novac primljen 1. srpnja ne rješava bez dodatnog dogovora obvezu dospjelu 30. lipnja.
+
+**Čija se kamata promijenila?** Od ukupno 64 milijuna duga neka četiri dospijevaju danas. Dosadašnja je godišnja kamata bila 3 % na sav dug, a za novo zaduženje traži se 5 %. Za ovu usporedbu zanemarimo manjak, zamijenimo samo četiri milijuna i zadržimo fiksnu stopu na preostalih 60. Dotadašnja godišnja kamata iznosila je 1,92 milijuna. Nova iznosi 1,8 milijuna na stari dio i 200.000 eura na novi, ukupno dva milijuna. Razlika je 80.000 eura. Da su danas dospjela sva 64 milijuna, razlika bi bila 1,28 milijuna. To je isti razlog zbog kojeg ste kod tiskare u [15.1](15.qmd#tema-15-1) tražili datum promjene stope.
+
+Ulagačica iz 8. poglavlja pri kupnji će pitati i koliko je sigurna otplata. Ako joj dvije jednogodišnje obveznice obećavaju po 10.000 eura, za onu kod koje sumnja u punu naplatu možda će ponuditi manje. Niža cijena uz istu obećanu isplatu znači viši ugovoreni prinos. Kreditni rejting može joj poslužiti kao tuđa procjena kreditnog rizika. Zašto ni usporedba dvaju prinosa istoga dana nije dovoljna da izmjerite razliku u riziku neplaćanja? Provjerite možete li obje obveznice jednako brzo prodati, u kojoj valuti dospijevaju i plaćaju li na isti datum.
+
 **Promijenimo razinu.** Za cijelu državu uspoređujemo konsolidirani bruto dug opće države s godišnjim nominalnim BDP-om. Zamislite sada državu kojoj dug poraste sa 60 na 64 milijarde eura, a BDP sa 100 na 110 milijardi. Početni omjer je 60 %, završni oko 58,18 %. Porast duga za četiri milijarde prati pad udjela za 1,82 postotna boda. Provjerite što bi se dogodilo da je završni BDP 95 milijardi. [Hrvatski primjer](21.qmd#tema-21-4) pokazuje zašto su nam potrebna oba stupca.
 
 ::: {.callout-note collapse="true" title="Kada omjer duga može ostati isti?"}
@@ -78,6 +112,10 @@ $$
 
 Uz početni dug od 60 milijardi, kamatu od 5 %, rast nominalnog BDP-a od 3 % i $A=0$, dug smije porasti za 1,8 milijardi ako želimo zadržati isti omjer. Kamate iznose tri milijarde pa treba primarni suficit od 1,2 milijarde. Niži omjer danas ne jamči da sutra ima dovoljno novca za dospjelu glavnicu. Za to otvorite kalendar dospijeća.
 :::
+
+**Koliki je prostor za kamate?** Država iz okvira ima primarni suficit od 1,2 milijarde eura i sve obveze može obnoviti na godinu dana. Ako se kamata na cijeli početni dug spusti na 3 %, račun daje 60 + 1,8 − 1,2 = 60,6 milijardi. Uz nominalni BDP od 103 milijarde udio se spušta na približno 58,83 %. Zadržite umjesto toga kamatu od 5 %, ali neka BDP ostane 100 milijardi. Na kraju imate 61,8 milijardi duga i udio od 61,8 %. Isti primarni suficit jednom je bio više nego dovoljan, drugi put premalen za održavanje početnog omjera.
+
+Ta računica objašnjava zašto vjerovnika zanima može li se država i ubuduće financirati. Jedno je imati gotovinu na dan dospijeća, drugo imati mogućnost da se tijekom vremena prihodima pokriju preuzete obveze. Država koja može vratiti zajam iz budućih poreza ipak može danas ostati bez novca. Kad dobije pomoć za premošćivanje takve poteškoće, komu sutra odgovara za dug?
 
 ::: {.callout-note title="Iz sudske prakse · Tko ostaje dužnik?"}
 U predmetu *Pringle* Sud EU-a razmatrao je može li se uspostaviti Europski stabilizacijski mehanizam. Članak 125. stavak 1. Ugovora o funkcioniranju Europske unije (UFEU) uređuje odgovornost za obveze drugih država članica. Sud u točki 137. razlikuje preuzimanje obveza od financijske pomoći uz uvjete koji potiču zdravu proračunsku politiku, pri kojoj država primateljica i dalje odgovara svojim vjerovnicima.
@@ -95,6 +133,48 @@ Obitelj uz potok ove bi godine platila 100 eura manje poreza. Za godinu dana pla
 
 **Provjerite.** Roditelj mora danas kupiti djetetu naočale za 100 eura, a nitko mu ne odobrava kredit. Što mu znači odgoda? Zatim vratite mogućnost štednje, ali uz prinos od samo 2 %. Nakon godine dana nedostajat će tri eura. Razlikujte problem današnje likvidnosti od razlike u kamatama.
 
+**Dvije obitelji uz isti most.** Jedna obitelj namjerava trajno ostati uz školu. Druga se seli za šest mjeseci. Neka budući porez u našem primjeru plaćaju samo oni koji tada ondje stanuju. Obitelj koja se seli može računati s izbjegnutim izdatkom. No što ako prodaje kuću, a kupac već zna koliki ga porez čeka? Ako za godinu dana mora platiti dodatnih 105 eura i ima priliku zaraditi 5 %, možda će već danas ponuditi 100 eura manje. Plaćanje poreza prešlo je na kupca, a dio ekonomskog tereta vratio se prodavatelju kroz cijenu kuće. To je stara priča o incidenciji s novim datumom plaćanja.
+
+Sada odvojite dvije odluke vijeća. Prva glasi hoće li se most graditi. U tom računu uspoređivate uštedu vremena i druge koristi s utrošenim radom, materijalom i održavanjem. Druga glasi tko će platiti, po kojoj kamati i kada. Ricardijanska jednakost počinje tek kada ste prvu odluku zadržali istom. Ni obitelj koja u cijelosti štedi za budući porez ne može iz svog računa zaključiti je li most vrijedan gradnje. Za to se mora vratiti onim dvadeset minuta s početka poglavlja.
+
+## Provjera znanja {#provjera-16 .unnumbered}
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Proračunski službenik vidi osam milijuna novog zaduženja. Pravnik traži raspored dospijeća. Koliko bi grad morao posuditi bez gradnje mosta ako sve ostalo ostaje jednako i želi očuvati početno stanje računa?
+:::
+
+**Ključni pojmovi i račun.** Godišnji saldo, primarni saldo i stanje duga. Završni dug u vježbi jednak je početnom dugu uvećanom za izdanje i umanjenom za otplatu glavnice.
+
+::: {.callout-warning title="Česta pogreška"}
+Glavnicu iz stare obveznice još jednom ubrajate u rashode. Na taj biste način iskazali dodatni manjak samo zato što je dug dospio.
+:::
+
+**Provjerite razumijevanje.** Može li država izdati obveznicu bez manjka?
+
+**A · Polazište.** Prihodi su 50, rashodi 53, od čega kamate 2 milijuna eura. Koliki su saldo i primarni saldo?
+
+**B · Promjena uvjeta.** Početni dug je 60, izdanje 8, dospijeće 4. Koliki su završni dug i promjena novca?
+
+**C · Primjena.** Izdanje smanjite na 6. Koliko početnog novca treba za uredno izvršenje bez drugih izvora?
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Može zamijeniti dospjelu glavnicu novom obveznicom ili povećati novac na računu.
+
+**A.** Saldo je −3 milijuna, a bez kamata −1 milijun.
+
+**B.** Dug je 64. Od izdanja nakon otplate i manjka ostaje milijun više na računu.
+:::
+
+**Ispitno pitanje.** Može li grad nazvati svih osam milijuna novim novcem za most?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Četiri milijuna vraća vjerovnicima, tri pokrivaju godišnji manjak, jedan povećava saldo računa. Za iznos stvarno utrošen na most zatražio bih situacije izvođača i podatke o isplatama. Bruto izdanje to ne pokazuje.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Vijećnici, na naslovnici izvještaja prikažite odvojeno godišnji manjak i stanje duga na zadnji dan. Uz njih priložite plan mjesečnih dospijeća jer pozitivan saldo u prosincu ne osigurava novac u lipnju.
+:::
+
 ## Bilješka za spis {.unnumbered}
 
 **Za koga i do kada.** Za vijećnicu do ponedjeljka 14. prosinca sastavite bilješku od jedne stranice o financiranju mosta.
@@ -105,4 +185,4 @@ Obitelj uz potok ove bi godine platila 100 eura manje poreza. Za godinu dana pla
 
 **Što još ne znamo.** Račun se slaže i kad za zajam nedostaje suglasnost. U 17. poglavlju pravnica odvaja gradsku odluku o mostu od prijedloga državnog proračuna koji joj je vijećnica priložila.
 
-**Izvori za ovo poglavlje.** Blanchard, poglavlje 22, i Samuelson i Nordhaus, poglavlje 31. Grad, obitelji, svi iznosi i stope služe za račun. Za primjenu na opću državu pogledajte i [metodološka objašnjenja DZS-a, NR-2026-4-1/2](https://podaci.dzs.hr/2026/hr/121047). Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.
+**Izvori za ovo poglavlje.** Blanchard, poglavlje 22, i Samuelson i Nordhaus, poglavlje 31. Grad, obitelji, iznosi, stope, porezni razredi, opisi ugovora i trajanje radova zamišljeni su za nastavu. Usporedba dviju isplata prijevozniku ilustrira razvrstavanje i ne opisuje uvjete pojedinog programa potpore. Za primjenu na opću državu pogledajte i [metodološka objašnjenja DZS-a, NR-2026-4-1/2](https://podaci.dzs.hr/2026/hr/121047). Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.

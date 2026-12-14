@@ -2,7 +2,7 @@
 
 Utorak je, 27. listopada 2026. Na dvjema benzinskim postajama na istom raskrižju litra benzina stoji 1,69 eura. Vozač koji to fotografira i pošalje Agenciji za zaštitu tržišnog natjecanja (AZTN) pita jednostavno pitanje. Jesu li se vlasnici postaja dogovorili? Istražiteljica koja otvara spis mora razmotriti barem tri objašnjenja. Oba su poduzeća mogla reagirati na isti trošak nafte. Cijenu je mogla odrediti Vlada. Ili su se konkurenti zaista dogovorili. Prvo objašnjenje je ekonomija, drugo je propis, a samo treće je povreda prava. Ovo poglavlje daje alat da ih razlikujete.
 
-Odgovor za taj utorak već postoji u Narodnim novinama. Vlada na temelju članka 9. stavka 2. Zakona o tržištu nafte i naftnih derivata uredbom propisuje najviše maloprodajne cijene goriva i obnavlja ih svaka dva tjedna. Od 27. listopada 2026. najviša cijena benzina bila je 1,69 eura po litri, a dizela 1,88 eura. [Uredba o utvrđivanju najviših maloprodajnih cijena naftnih derivata, NN 36/2026](https://www.zakon.hr/c/vijest/956808/nn-36-2026-%286.4.2026.%29%2C-uredba-o-utvrdivanju-najvisih-maloprodajnih-cijena-naftnih-derivata); [tportal, 26. listopada 2026.](https://www.tportal.hr/biznis/clanak/vlada-objavila-nove-cijene-goriva-20261026) Kad postaje naplaćuju upravo najvišu dopuštenu cijenu, ista cijena ne dokazuje dogovor. Ali spis tu ne završava. Što ako propis jednoga dana prestane važiti, a cijene ostanu iste? Tada trebamo znati kako se cijene oblikuju kad nitko ne propisuje gornju granicu.
+Odgovor za taj utorak već postoji u Narodnim novinama. Na temelju članka 9. stavka 2. Zakona o tržištu nafte i naftnih derivata Vlada je odredila najviše maloprodajne cijene za sedam dana počevši od 27. listopada 2026. Za goriva bez dodatnih aditiva na postajama izvan autocesta granica je bila 1,69 eura po litri benzina i 1,88 eura po litri dizela. Na autocestama se premija određivala slobodno. [Uredba o utvrđivanju najviših maloprodajnih cijena naftnih derivata, NN 122/2026, članci 3. do 5.](https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_122_1457.html) i [objava Vlade od 26. listopada](https://vlada.gov.hr/od-utorka-nove-cijene-goriva-47486/47486) Kad postaje naplaćuju upravo najvišu dopuštenu cijenu, ista cijena ne dokazuje dogovor. Ali spis tu ne završava. Što ako propis jednoga dana prestane važiti, a cijene ostanu iste? Tada trebamo znati kako se cijene oblikuju kad nitko ne propisuje gornju granicu.
 
 **Što već znate.** U 5. poglavlju vidjeli ste kako poduzeće računa granični trošak ($MC$), prosječni ukupni trošak ($ATC$) i prosječni varijabilni trošak ($AVC$). U 4. poglavlju naučili ste da je potrošačev probitak razlika između onoga što je kupac spreman platiti i onoga što stvarno plati. Ovdje te dvije ideje spajamo. Pitamo koliko je kupaca i prodavatelja na tržištu i koliko slobode prodavatelj ima pri izboru cijene.
 
@@ -16,6 +16,8 @@ Odgovor za taj utorak već postoji u Narodnim novinama. Vlada na temelju članka
 | Monopol | jedan | bez bliske zamjene | zatvoren | velik |
 
 : Četiri tržišne strukture {#tbl-strukture}
+
+**Nakon poglavlja moći ćete** pronaći količinu koja najviše donosi jedinom prodavatelju i prosuditi dokaz o usklađivanju cijena.
 
 ## Kad nitko ne može diktirati cijenu {#tema-6-1}
 
@@ -66,7 +68,7 @@ Pri drugoj tisući kutija cijena je 9 eura, ali granični prihod je samo 8 tisu�
 
 $$MR = MC$$
 
-Cijenu zatim očitava s krivulje potražnje. Pri 4 tisuće kutija kupci su spremni platiti 7 eura. Cijena je dakle 7 eura, a granični trošak 3 eura. Kod monopolista uvijek vrijedi $P > MC$. Dobit iznosi $(P - ATC) \cdot Q$, a uz stalan granični trošak i bez fiksnih troškova to je $(7 - 3) \cdot 4 = 16$ tisuća eura mjesečno.
+Cijenu zatim očitava s krivulje potražnje. Pri 4 tisuće kutija kupci su spremni platiti 7 eura. Cijena je dakle 7 eura, a granični trošak 3 eura. U prikazanom unutarnjem optimumu uz jedinstvenu cijenu vrijedi $P > MC$. Dobit iznosi $(P - ATC) \cdot Q$, a uz stalan granični trošak i bez fiksnih troškova to je $(7 - 3) \cdot 4 = 16$ tisuća eura mjesečno.
 
 ```{r}
 #| label: fig-monopol
@@ -111,7 +113,7 @@ $$\tfrac{1}{2} \cdot (8 - 4) \cdot (7 - 3) = 8 \text{ tisuća eura mjesečno}$$
 
 Usporedite zbrojeve. Uz konkurentsku cijenu kupci bi imali probitak od 32 tisuće eura mjesečno. Uz monopolsku cijenu kupcima ostaje 8, monopolistu pripada 16, a 8 nestaje. Dobit monopolista je prijenos od kupaca prema prodavatelju. Mrtvi teret nije ničiji. Isti ste trokut u 4. poglavlju izračunali za kartel izdavača udžbenika, gdje je pedeset studenata ostalo bez knjige koju bi kupili po konkurentskoj cijeni. To je razlika koju pravo tržišnog natjecanja najčešće ima na umu kada kaže da neko ponašanje šteti potrošačima.
 
-**Kad patent istekne.** Zašto onda pravo uopće daje patent? Zato što bez izgleda za monopolsku dobit nitko ne bi platio istraživanje novog lijeka. Patent je svjesna nagodba. Društvo dvadeset godina trpi mrtvi teret da bi lijek uopće postojao. Kad patent istekne, ulaze proizvođači generičkih lijekova, cijena pada prema graničnom trošku i trokut nestaje. Zato je za tržišno natjecanje tako važno pitanje smije li proizvođač originalnog lijeka platiti generičkim proizvođačima da odgode ulazak. Sud Europske unije u predmetu *Lundbeck* (C-591/16 P) potvrdio je da takav sporazum može biti zabranjen.
+**Kad patent istekne.** Zašto onda pravo uopće daje patent? Zato što bez izgleda za monopolsku dobit nitko ne bi platio istraživanje novog lijeka. Patent je svjesna nagodba. Društvo dvadeset godina trpi mrtvi teret da bi lijek uopće postojao. Kad patent istekne, ulaze proizvođači generičkih lijekova, cijena pada prema graničnom trošku i trokut nestaje. Zato je za tržišno natjecanje tako važno pitanje smije li proizvođač originalnog lijeka platiti generičkim proizvođačima da odgode ulazak. Sud Europske unije u predmetu [*Lundbeck* (C-591/16 P), točke 114. i 115.](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62016CJ0591) potvrdio je da takav sporazum može biti zabranjen. Zašto se novac prenosi i je li neto korist dovoljno velika da bi potencijalnog konkurenta odvratila od ulaska? To se ispituje za svaki sporazum zasebno.
 
 **Odakle monopol dolazi.** Patent je jedna od prepreka ulasku. Druge su isključivo pravo koje država dodijeli jednom poduzeću, nadzor nad ključnim resursom i troškovi koji se toliko smanjuju s veličinom proizvodnje da jedna mreža opskrbljuje tržište jeftinije od dviju. Posljednji slučaj je [prirodni monopol](05.qmd#tema-5-4) iz 5. poglavlja. Distribucija električne energije ili vode u Hrvatskoj nije monopol zato što je netko zabranio konkurenciju, nego zato što druga mreža cijevi ili kabela nema ekonomskog smisla. Zato cijenu takve mreže ne prepuštamo poduzeću, nego je odobrava sektorski regulator.
 
@@ -168,7 +170,7 @@ Ali postaje na raskrižju ne igraju samo jednom. Igraju svaki dan, godinama. U *
 
 Koji model odgovara benzinskim postajama? Gorivo je gotovo isti proizvod, kupci lako uspoređuju cijene na ploči, a postaje mijenjaju cijene brzo. To upućuje na Bertranda i na nisku cijenu. Ali vozač na autocesti nema drugu postaju idućih trideset kilometara, pa tamo iste postaje mogu naplatiti više. Hrvatska uredba to priznaje izrijekom, jer premiju postaja na autocestama ne ograničava.
 
-**Kada ista cijena postaje dokaz.** Pravo razlikuje prešutnu koordinaciju od zabranjenog sporazuma. Članak 101. UFEU-a i članak 8. ZZTN-a zabranjuju sporazume među poduzetnicima i **usklađeno djelovanje** koji imaju za cilj ili posljedicu ograničavanje tržišnog natjecanja, osobito izravno ili neizravno utvrđivanje cijena. Sud Europske unije u predmetu *Wood Pulp* (C-89/85) zaključio je da paralelno ponašanje dokazuje usklađeno djelovanje samo ako je usklađivanje jedino uvjerljivo objašnjenje tog ponašanja. [UFEU, pročišćena inačica](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/hrv) Ista cijena sama po sebi zato nije dokaz. Istražiteljica traži nešto više. To mogu biti poruke među konkurentima, sastanci, razmjena podataka o budućim cijenama ili cijena koja se ne može objasniti troškovima.
+**Kada ista cijena postaje dokaz.** Pravo razlikuje prešutnu koordinaciju od zabranjenog sporazuma. Članak 101. UFEU-a i članak 8. ZZTN-a zabranjuju sporazume među poduzetnicima i **usklađeno djelovanje** koji imaju za cilj ili posljedicu ograničavanje tržišnog natjecanja, osobito izravno ili neizravno utvrđivanje cijena. Sud Europske unije u predmetu [*Wood Pulp* (C-89/85 i dr.), točka 71.](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61985CJ0089%2801%29) zaključio je da paralelno ponašanje dokazuje usklađeno djelovanje samo ako je usklađivanje jedino uvjerljivo objašnjenje tog ponašanja. [UFEU, pročišćena inačica](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/hrv) Ista cijena sama po sebi zato nije dokaz. Istražiteljica traži nešto više. To mogu biti poruke među konkurentima, sastanci, razmjena podataka o budućim cijenama ili cijena koja se ne može objasniti troškovima.
 
 **Zadatak za spis.** Pretpostavite da uredba o najvišim cijenama goriva prestane važiti i da dvije postaje na raskrižju i dalje mijenjaju cijene istoga dana, za isti iznos. Napišite istražiteljici popis od četiri podatka koje bi trebala pribaviti. Za svaki podatak napišite kojem bi objašnjenju išao u prilog, zajedničkom trošku, prešutnoj koordinaciji ili dogovoru.
 
@@ -195,9 +197,9 @@ Pogledajte što je kartel prodavao kupcima. Sva su poduzeća nudila proizvode is
 
 Važno je razlikovati položaj od ponašanja. Vladajući položaj sam po sebi nije zabranjen. Poduzeće ga može steći boljim proizvodom ili nižim troškovima, a prirodni monopol iz 5. poglavlja ga ima po definiciji. Zabranjena je **zlouporaba**. Članak 102. UFEU-a i članak 13. ZZTN-a navode primjere. To su nametanje nepravednih cijena ili uvjeta, ograničavanje proizvodnje na štetu potrošača, nejednaki uvjeti za istovrsne poslove i uvjetovanje ugovora dodatnim obvezama koje s njim nisu povezane.
 
-Jedan je oblik zlouporabe posebno zanimljiv ekonomistu. **Predatorske cijene** znače da poduzeće u vladajućem položaju spusti cijenu ispod troška kako bi istisnulo manjeg konkurenta, a zatim je ponovno podigne. To je Bertrandov model iz 6.4 s namjerom. Problem je dokaz, jer niska cijena je i ono što tržišno natjecanje treba donositi. Sud Europske unije je u predmetu *AKZO* (C-62/86) zato postavio mjerilo troškova. Cijena ispod prosječnog varijabilnog troška smatra se zlouporabom. Cijena između prosječnog varijabilnog i prosječnog ukupnog troška smatra se zlouporabom ako je dio plana za istiskivanje konkurenta. Pojmovi iz 5. poglavlja ovdje postaju pravno mjerilo.
+Jedan je oblik zlouporabe posebno zanimljiv ekonomistu. **Predatorske cijene** znače da poduzeće u vladajućem položaju spusti cijenu ispod troška kako bi istisnulo manjeg konkurenta, a zatim je ponovno podigne. To je Bertrandov model iz 6.4 s namjerom. Problem je dokaz, jer niska cijena je i ono što tržišno natjecanje treba donositi. Sud Europske unije je u predmetu [*AKZO* (C-62/86), točke 71. i 72.](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61986CJ0062) zato postavio mjerilo troškova. Cijena ispod prosječnog varijabilnog troška smatra se zlouporabom. Cijena između prosječnog varijabilnog i prosječnog ukupnog troška smatra se zlouporabom ako je dio plana za istiskivanje konkurenta. Pojmovi iz 5. poglavlja ovdje postaju pravno mjerilo.
 
-**Koncentracije.** Treća vrsta predmeta nije zabrana ponašanja, nego prethodna kontrola. Kad se dva poduzeća spajaju ili jedno preuzima drugo, a njihovi prihodi prelaze pragove iz članka 17. ZZTN-a, moraju to prijaviti AZTN-u prije provedbe. Za veće koncentracije nadležna je Europska komisija prema Uredbi (EZ) br. 139/2004. Razlikujemo **horizontalne** koncentracije, između konkurenata na istoj razini, primjerice dvaju trgovačkih lanaca, **vertikalne**, između dobavljača i kupca, primjerice proizvođača mesa i trgovačkog lanca, i **konglomeratske**, između poduzeća iz različitih djelatnosti. Horizontalne su najčešće sporne jer izravno smanjuju broj konkurenata.
+**Koncentracije.** Treća vrsta predmeta nije zabrana ponašanja, nego prethodna kontrola. Pri spajanju ili preuzimanju provjerite najprije doseže li koncentracija pragove iz članka 1. stavaka 2. ili 3. [Uredbe Vijeća (EZ) br. 139/2004](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:32004R0139). Za koncentracije od značaja za Uniju prema članku 21. stavku 2. te uredbe u pravilu je nadležna Komisija. U nacionalnom postupku [članak 17. stavak 1. ZZTN-a](https://narodne-novine.nn.hr/clanci/sluzbeni/2009_07_79_1877.html) traži da se zajedno provjere poslovni prihodi na svjetskom i hrvatskom tržištu te prisutnost sudionika u Hrvatskoj. Ako su uvjeti ispunjeni, namjera provedbe koncentracije prijavljuje se AZTN-u prije provedbe. Razlikujemo **horizontalne** koncentracije, između konkurenata na istoj razini, primjerice dvaju trgovačkih lanaca, **vertikalne**, između dobavljača i kupca, primjerice proizvođača mesa i trgovačkog lanca, i **konglomeratske**, između poduzeća iz različitih djelatnosti. Horizontalne su najčešće sporne jer izravno smanjuju broj konkurenata.
 
 Agencija se pritom ne pita samo koliki će biti udio novog poduzeća, nego na kojem tržištu. Tu se vraća pitanje iz 3. poglavlja.
 
@@ -211,7 +213,7 @@ Sva tijela iz ovog odsjeka nadziru poduzeća. Ponekad, međutim, tržišno natje
 
 ## Kada država pomaže jednom poduzeću? {#tema-6-6}
 
-U siječnju 2018. Europska komisija odobrila je Hrvatskoj državno jamstvo za kredit od 96 milijuna eura brodogradilištu Uljanik u Puli, koje je tada zapošljavalo oko 1.800 ljudi. Komisija je potporu odobrila kao potporu za sanaciju, uz uvjet da Hrvatska u roku od najviše šest mjeseci dostavi plan restrukturiranja koji će brodogradilištu vratiti dugoročnu održivost bez daljnje javne potpore. [Europska komisija, priopćenje od 22. siječnja 2018.](https://ca.marketscreener.com/news/latest/State-aid-Commission-clears-rescue-aid-for-Croatian-shipbuilder-Uljanik-25849767) U ožujku 2019. Vlada je odbila predloženi plan restrukturiranja brodogradilišta Uljanik i 3. Maj, procijenjen na najmanje 7,5 milijardi kuna, uz obrazloženje da je trošak za porezne obveznike prevelik. [N1, 28. ožujka 2019.](https://n1info.hr/english/news/a380987-Government-rejects-euro1-billion-restructuring-plan-for-shipyards) Nakon toga uslijedio je stečaj.
+U siječnju 2018. Europska komisija odobrila je Hrvatskoj državno jamstvo za kredit od 96 milijuna eura brodogradilištu Uljanik u Puli. Od prve isplate kredita tekao je šestomjesečni rok za prestanak jamstva. Zaseban rok od šest mjeseci tekao je od odobrenja potpore. U njemu je Hrvatska trebala Komisiji dostaviti dokaz o prestanku jamstva, plan restrukturiranja ili plan likvidacije. [Europska komisija, SA.49619, 22. siječnja 2018., točke 46. i 47.](https://ec.europa.eu/competition/state_aid/cases/272430/272430_1961882_178_2.pdf) U ožujku 2019. Vlada je odbila predloženi plan restrukturiranja brodogradilišta Uljanik i 3. Maj, procijenjen na najmanje 7,5 milijardi kuna, uz obrazloženje da je trošak za porezne obveznike prevelik. [N1, 28. ožujka 2019.](https://n1info.hr/english/news/a380987-Government-rejects-euro1-billion-restructuring-plan-for-shipyards) U svibnju je otvoren [stečaj Uljanik Brodogradilišta](https://vlada.gov.hr/vijesti/stecaj-uljanik-brodogradilista-nije-kraj-sada-ide-nova-faza/25949).
 
 Zašto država ne može jednostavno pomoći poduzeću koje zapošljava tisuće ljudi? Pogledajte to očima konkurenta. Brodogradilište u drugoj državi članici koje se natječe za istu narudžbu nema državno jamstvo. Kredit uz jamstvo jeftiniji je od kredita bez njega, pa poduzeće s potporom može ponuditi nižu cijenu. Potpora mu snižava trošak kapitala, dakle pomiče njegove troškove naniže, i to ne zato što je učinkovitije. Kupac broda dobiva nižu cijenu, ali tu razliku plaćaju porezni obveznici, a učinkovitiji konkurent može izgubiti posao.
 
@@ -227,15 +229,66 @@ U 4. poglavlju razlikovali smo čizme koje kupcu vrijede više zato što ih nose
 
 Klasično pravo tržišnog natjecanja na to odgovara sporo. Postupak zbog zlouporabe vladajućeg položaja traži da se najprije odredi mjerodavno tržište, zatim dokaže vladajući položaj i na kraju zlouporaba, a sve to može trajati godinama. Na tržištu koje se brzo priklanja jednom poduzeću konkurent do tada može nestati.
 
-Europska unija zato je donijela **Akt o digitalnim tržištima**, Uredbu (EU) 2022/1925. Ona najvećim platformama, koje Komisija imenuje nadzornicima pristupa (*gatekeepers*), unaprijed propisuje obveze. Ne mora se dokazivati zlouporaba u svakom pojedinom slučaju. Primjerice, nadzornik pristupa ne smije sprječavati poslovne korisnike da kupce upućuju na ponude izvan njegove trgovine. Komisija je 23. travnja 2025. izrekla prve kazne prema toj uredbi, 500 milijuna eura poduzeću Apple zbog ograničavanja upućivanja kupaca na ponude izvan trgovine aplikacijama i 200 milijuna eura poduzeću Meta zbog načina na koji je korisnicima nudilo izbor usluge koja koristi manje osobnih podataka. [Europska komisija, 23. travnja 2025.](https://digital-markets-act.ec.europa.eu/commission-finds-apple-and-meta-breach-digital-markets-act-2025-04-23_en?prefLang=it)
+Europska unija zato je donijela **Akt o digitalnim tržištima**, Uredbu (EU) 2022/1925. Ona najvećim platformama, koje Komisija imenuje nadzornicima pristupa (*gatekeepers*), unaprijed propisuje obveze. Ne mora se dokazivati zlouporaba u svakom pojedinom slučaju. Članak 5. stavak 4. poslovnim korisnicima jamči da kupcima mogu besplatno predstaviti i ponude izvan platforme. Stavak 2. istog članka uređuje, među ostalim, spajanje osobnih podataka iz različitih usluga i pristanak korisnika. [Uredba (EU) 2022/1925, članci 3., 5. i 30.](https://eur-lex.europa.eu/eli/reg/2022/1925/oj/hrv) Komisija je 23. travnja 2025. Appleu zbog ograničavanja upućivanja kupaca na ponude izvan trgovine aplikacijama izrekla kaznu od 500 milijuna eura. Meti je izrekla kaznu od 200 milijuna eura jer korisnicima nije omogućila odgovarajući izbor istovrijedne usluge s manjom upotrebom osobnih podataka. [Sažetak odluke o Appleu, DMA.100109, točka 25.](https://eur-lex.europa.eu/eli/C/2025/3348/oj) i [sažetak odluke o Meti, DMA.100055, točka 20.](https://eur-lex.europa.eu/eli/C/2025/3466/oj/eng)
 
 To je isti pomak koji smo vidjeli kod HERA-e i HAKOM-a. Kad je tržišna moć trajna i teško ju je osporiti, pravo prelazi s naknadnog kažnjavanja na pravila unaprijed.
 
 **Provjerite.** Zašto bi pravilo koje zabranjuje platformi da favorizira vlastite proizvode u rezultatima pretraživanja moglo koristiti kupcima, iako im ne donosi nižu cijenu?
 
+## Provjera znanja {#provjera-06 .unnumbered}
+
+::: {.callout-note title="Iz sudske prakse · Wood Pulp"}
+Vratite se na [točku 71. presude i cijene goriva](#tema-6-4). Možete li iz fotografije dviju cijena isključiti objašnjenje koje ne zahtijeva kontakt prodavatelja? Napišite koji bi vas dodatni dokaz naveo da promijenite mišljenje.
+:::
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Ekonomist pita bi li dva neovisna prodavatelja odabrala istu cijenu. Pravnik traži trag kontakta koji bi pomogao razlikovati sporazum od dviju zasebnih odluka.
+:::
+
+**Ključni pojmovi i račun.** Granični prihod, granični trošak i gubitak blagostanja. Za cijenu 11 − Q granični prihod iznosi 11 − 2Q. Količina se mjeri u tisućama kutija.
+
+::: {.callout-warning title="Česta pogreška"}
+Iznos iznad promjenjivog troška nazivate dobiti i prije nego što ste platili stalni trošak.
+:::
+
+**Provjerite razumijevanje.** Zašto je granični prihod ispod cijene?
+
+**A · Polazište.** Prodavatelj isporučuje četiri tisuće kutija uz granični trošak od 3 eura. Koliki je prihod?
+
+**B · Promjena uvjeta.** Odredite optimalnu količinu i doprinos pokriću stalnog troška.
+
+**C · Primjena.** Odredite količinu pri kojoj cijena pokriva upravo granični trošak i gubitak blagostanja zbog manjeg obujma prodaje.
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Pri jedinstvenoj cijeni popust potreban za dodatnu prodaju odnosi se i na ranije jedinice.
+
+**A.** Cijena je 7 eura, prihod 28.000 eura.
+
+**B.** Iz 11 − 2Q = 3 slijedi Q = 4. Ostaje 4.000 × 4 = 16.000 eura.
+:::
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div data-racun="lijek"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+
+:::
+
+**Ispitno pitanje.** Znače li dvije jednako visoke cijene da prodavatelji dijele monopolsku dobit?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Ista cijena spojiva je sa zajedničkim troškom ili propisanom granicom. Usporedio bih cijene poslije prestanka ograničenja i provjerio postoje li poruke o budućim cijenama. Iz same fotografije ne znam ni ostvarenu maržu.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Poštovani, sačuvajte izvorne fotografije, vrijeme i naziv goriva. Za usporedbu prikupite i cijene na postajama s drukčijim dobavljačima nakon isteka mjere.
+:::
+
 ## Bilješka za spis {.unnumbered}
 
-**Za koga i do kada.** Vozač s početka poglavlja pita treba li fotografiju dviju postaja poslati AZTN-u kao prijavu. Odgovorite mu bilješkom od najviše jedne stranice prije nego što istekne četrnaest dana u kojima vrijede najviše cijene iz uredbe.
+**Za koga i do kada.** Vozač s početka poglavlja pita treba li fotografiju dviju postaja poslati AZTN-u kao prijavu. Odgovorite mu bilješkom od najviše jedne stranice prije nego što istekne sedam dana u kojima vrijede najviše cijene iz uredbe.
 
 **Što bilješka mora sadržavati.** U prvom odlomku objasnite zašto ista cijena na dvije postaje 27. listopada 2026. ne upućuje na dogovor. U drugom navedite što bi se moralo promijeniti da biste predložili prijavu AZTN-u, primjerice kako bi se cijene kretale kad uredba više ne bi vrijedila, i zašto prema presudi *Wood Pulp* paralelno ponašanje samo po sebi nije dokaz usklađenog djelovanja. U trećem odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju propisa i onoga za što vam još nedostaje podatak.
 
@@ -243,4 +296,4 @@ To je isti pomak koji smo vidjeli kod HERA-e i HAKOM-a. Kad je tržišna moć tr
 
 **Što još ne znamo.** U svim slučajevima iz ovog poglavlja trošak loše cijene snose kupci, dakle oni koji sudjeluju u razmjeni. Što ako trošak snosi netko tko u razmjeni uopće ne sudjeluje, poput susjeda tvornice koja dimi? Tim spisom počinje 7. poglavlje.
 
-**Izvori za ovo poglavlje.** Ekonomski dio slijedi Pindyck i Rubinfeld, poglavlja 8 do 13, i Samuelson i Nordhaus, poglavlja 8 do 11. Brojevi u primjeru s lijekom su zamišljeni. Pravni navodi provjereni su 5. prosinca 2026. i čekaju pravnu recenziju.
+**Izvori za ovo poglavlje.** Ekonomski dio slijedi Pindyck i Rubinfeld, poglavlja 8 do 13, i Samuelson i Nordhaus, poglavlja 8 do 11. Brojevi u primjeru s lijekom su zamišljeni. Pregled izvora od 5. prosinca 2026. dopunjen je 14. prosinca za uredbu o cijenama goriva, presude Suda EU-a i odluke Komisije. Pravni navodi čekaju pravnu recenziju.

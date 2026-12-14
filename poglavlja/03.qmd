@@ -12,6 +12,8 @@ Mjesec dana poslije vlasnici objiju pekarnica najave da se spajaju u jedno druš
 source("../dizajn/slike.R")
 ```
 
+**Nakon poglavlja moći ćete** izračunati lučnu elastičnost, preusmjeravanje i prag pri kojem poskupljenje prestaje biti unosno.
+
 ## Koliko kupci mijenjaju navike? {#tema-3-1}
 
 Vlasnicu pekarnice A ne zanima samo smjer promjene. Da će prodati manje kruha, znala je i prije nego što je promijenila cijenu. Zanima je koliko manje. Ako zbog deset posto više cijene izgubi jednog kupca od stotinu, poskupljenje joj se isplati. Ako izgubi svakog petog, prihod joj pada. Pravnici koja ocjenjuje spajanje važno je još nešto. Ona mora znati kamo su kupci otišli.
@@ -238,7 +240,7 @@ Usporedite ga sa stvarnim gubitkom, koji daje elastičnost. Ako je elastičnost 
 
 Uočite jednu stvar koju riješeni primjer iz prethodnog odsjeka lako prikrije. Elastičnost od 2 koju smo izračunali za pekarnicu A nije elastičnost koja ulazi u test. Kad poskupi samo A, mnogi kupci prelaze u B, i zbog toga je potražnja za kruhom iz A elastična. Hipotetski monopolist drži i A i B, pa ga kupci koji prelaze preko trga ne mogu napustiti. Elastičnost cijele skupine pekarnica zato je uvijek manja od elastičnosti jedne pekarnice. Pravnik koji u spisu vidi broj 2 mora pitati čiji je to broj.
 
-**Kamo su otišli kupci.** Iz istog primjera možemo izračunati još jedan pokazatelj. Pekarnica A izgubila je 40 kupnji, a B je dobila 5. Od izgubljenih kupnji u B je otišlo 5 od 40, dakle 12,5 %. Taj omjer Komisija u točki 53. Obavijesti naziva pokazateljem gubitka prodaje, a u literaturi se zove omjer preusmjeravanja. On izravno odgovara na pitanje iz spisa o spajanju. Ako samo osmina kupaca koji napuštaju A odlazi u B, A i B nisu jedna drugoj najbliža zamjena, i spajanje im ne uklanja glavnog suparnika. Ako bi taj omjer iznosio pola, slika bi bila sasvim drukčija. Ista točka navodi da se iz podataka o prijašnjoj zamjeni mogu procijeniti i cjenovna i unakrsna elastičnost.
+**Kamo su otišli kupci.** Iz istog primjera možemo izračunati još jedan pokazatelj. Pekarnica A izgubila je 40 kupnji, a B je dobila 5. Ako svih pet novih kupnji u B potječe iz A, u B je prešlo 5 od 40 izgubljenih kupnji, dakle 12,5 %. Taj omjer Komisija u točki 53. Obavijesti naziva pokazateljem gubitka prodaje, a u literaturi se zove omjer preusmjeravanja. Omjer pomaže pri ocjeni spajanja. Je li B najbliža zamjena za A? Ako drugih 35 kupnji primi jedan suparnik, on preuzima mnogo više od B. Ako se rasprše na mnoštvo prodavača, B može biti prva po broju preuzetih kupnji. Trebate još podatke o ostalim odredištima te o kupcima koji su odustali. Ista točka navodi da se iz podataka o prijašnjoj zamjeni mogu procijeniti i cjenovna i unakrsna elastičnost.
 
 Ali omjer vrijedi koliko i podatak iz kojeg je izračunan. Pet dodatnih kruhova u B moglo je doći od Marte, a moglo je doći i od nekoga tko s pekarnicom A nema nikakve veze. Upravo to ispituje sljedeća vježba.
 
@@ -257,13 +259,60 @@ Usporedite to s pekarnicama. Sud nije pitao vole li ljudi banane. Pitao je kolik
 
 **Kad je postojeća cijena već previsoka.** Test hipotetskog monopolista polazi od cijene koja se danas naplaćuje. U spisu o spajanju to je razumno, jer pitamo hoće li spajanje omogućiti novo poskupljenje. U spisu o zlouporabi vladajućeg položaja ista polazna točka može zavesti. Poduzeće koje već ima tržišnu moć cijenu je već podiglo do razine na kojoj bi svako daljnje poskupljenje otjeralo kupce. Na toj cijeni potražnja je elastična upravo zato što je cijena visoka, a ne zato što kupci imaju dobru zamjenu. Sjetite se pravca na kojem elastičnost raste s cijenom (@fig-pravac). Što više na krivulji stojite, to je potražnja elastičnija.
 
-Pogreška nosi ime po celofanu. U predmetu *United States protiv du Ponta* iz 1956. američki Vrhovni sud zaključio je da celofan pripada širem tržištu fleksibilnih materijala za pakiranje, jer su kupci pri postojećoj cijeni lako prelazili na druge materijale. Kritičari su poslije upozorili da je du Pont tu cijenu već bio podigao toliko visoko da su drugi materijali postali privlačni. [United States v. E. I. du Pont de Nemours & Co., 351 U.S. 377 (1956)](https://supreme.justia.com/cases/federal/us/351/377/) Komisija u točki 30. Obavijesti i bilješci uz nju upozorava da u takvim predmetima postojeća cijena može već biti iznad konkurentske razine, pa test treba provesti od cijene koja bi vrijedila uz djelotvorno tržišno natjecanje ili se osloniti na druge dokaze.
+Pogreška nosi ime po celofanu. U predmetu *United States protiv du Ponta* iz 1956. američki Vrhovni sud zaključio je da celofan pripada širem tržištu fleksibilnih materijala za pakiranje, jer su kupci pri postojećoj cijeni lako prelazili na druge materijale. [United States v. E. I. du Pont de Nemours & Co., 351 U.S. 377 (1956), str. 395–400](https://tile.loc.gov/storage-services/service/ll/usrep/usrep351/usrep351377/usrep351377.pdf) Što ako su drugi materijali kupcima postali privlačni tek zato što je du Pont već podigao cijenu? Komisija u [točki 30. Obavijesti i bilješci 55.](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:52024XC01645) upozorava da u takvim predmetima postojeća cijena može već biti iznad konkurentske razine, pa test treba provesti od cijene koja bi vrijedila uz djelotvorno tržišno natjecanje ili se osloniti na druge dokaze.
 
 **Zamjenjivost na strani ponude.** Granicu tržišta ne određuju samo kupci. Zamislite da pekarnica peče samo bijeli kruh i da poskupi integralni. Ako svaka pekara u gradu istim pećima i istim ljudima može za nekoliko dana početi peći integralni kruh, poskupljenje se neće održati, iako kupac bijeli kruh ne smatra zamjenom za integralni. Uredba o načinu i kriterijima utvrđivanja mjerodavnog tržišta u članku 10. takvu zamjenjivost ponude veže uz sposobnost proizvođača da brzo i uz male troškove počnu proizvoditi zamjenski proizvod. Komisija u točki 33. Obavijesti traži da se većina dobavljača može prebaciti uz tek neznatne dodatne nepovratne troškove i da novi proizvod može djelotvorno staviti na tržište u kratkom roku. Slastičarnica koja bi za kruh trebala novu peć, novo osoblje i dozvole ne ispunjava taj uvjet. Elastičnost ponude iz prethodnog odsjeka ovdje dobiva pravno značenje. Visoka elastičnost ponude u kratkom roku širi tržište, a niska ga ostavlja uskim.
 
-**Zemljopisna granica.** Isto pitanje postavlja se za prostor. Hoće li kupac iz našeg grada otići po kruh u susjedni grad udaljen dvadeset kilometara? Za kruh gotovo sigurno ne, jer put stoji više od uštede. Za perilicu rublja možda hoće. Komisija u točki 39. Obavijesti među dokazima za zemljopisno tržište navodi čimbenike povezane s udaljenošću koji utječu na troškove. Zato su tržišta svakodnevne robe najčešće lokalna, a tržišta skupe i lako prenosive robe šira. Vježba o predmetu Studenac/Pemo pokazala je kako AZTN istodobno ispituje županiju i jedan grad.
+**Zemljopisna granica.** Isto pitanje postavlja se za prostor. Hoće li kupac iz našeg grada otići po kruh u susjedni grad udaljen dvadeset kilometara? Za kruh gotovo sigurno ne, jer put stoji više od uštede. Za perilicu rublja možda hoće. Komisija u točki 39. Obavijesti među dokazima za zemljopisno tržište navodi čimbenike povezane s udaljenošću koji utječu na troškove. Zato su tržišta svakodnevne robe najčešće lokalna, a tržišta skupe i lako prenosive robe šira. U [predmetu Studenac/Pemo](https://www.aztn.hr/aztn-odobrio-koncentraciju-studenacpemo/) AZTN je ispitao područje Dubrovačko-neretvanske županije i podredno područje Grada Dubrovnika.
 
 **Što pravnik traži od ekonomista.** Pravo ne propisuje koji broj elastičnosti tržište čini užim ili širim. Propisuje pitanje, a odgovor treba dokazati. U spisu ćete vidjeti ankete kupaca, podatke o prodaji nakon ranijih promjena cijena, procijenjene elastičnosti i omjere preusmjeravanja. Za svaki dokaz pitajte isto što ste pitali u ovom poglavlju. Čija je to elastičnost, jedne trgovine ili cijele skupine? Pri kojoj cijeni je izmjerena? Kojom su metodom izračunani postoci? I je li porast prodaje kod suparnika stvarno došao od kupaca koji su otišli, ili od nečega što se u isto vrijeme dogodilo u susjedstvu?
+
+## Provjera znanja {#provjera-03 .unnumbered}
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Vlasnik zna koliko je kruhova ostalo na polici. Za ocjenu spajanja pravnicu zanima kamo bi kupci otišli da sve pekarnice u užem krugu istodobno povise cijenu.
+:::
+
+**Ključni pojmovi i račun.** Lučna elastičnost dijeli relativnu promjenu količine relativnom promjenom cijene, svaku prema njezinu prosjeku. Prihod je cijena puta količina.
+
+::: {.callout-warning title="Česta pogreška"}
+Pet novih računa u B pripisujete bivšim kupcima A. Otvaranje škole u blizini može istoga dana povećati prodaju B.
+:::
+
+**Provjerite razumijevanje.** Može li prodaja jedne pekarnice jače reagirati od prodaje svih zajedno?
+
+**A · Polazište.** Uz 200 kruhova po 2 eura pa 160 po 2,20 eura usporedite dnevne prihode.
+
+**B · Promjena uvjeta.** Izračunajte lučnu elastičnost za iste dane.
+
+**C · Primjena.** Pet kupnji sigurno je prešlo u B, a još sedam možda. Odredite raspon omjera preusmjeravanja za 40 izgubljenih kupnji.
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Može. Prelazak iz A u B smanjuje prodaju A, ali ostavlja prodaju para nepromijenjenom.
+
+**A.** Prihod pada s 400 na 352 eura, odnosno za 12 %.
+
+**B.** Količina se mijenja za −40 / 180, cijena za 0,20 / 2,10. Količnik je približno −2,33.
+:::
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div data-racun="kruh"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+
+:::
+
+**Ispitno pitanje.** Je li B najbliži suparnik A ako prima osminu izgubljenih kupnji?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Ako svih ostalih 35 kupnji primi jedna pekarnica, ona je bliža zamjena. Ako ih podijeli dvanaest prodajnih mjesta tako da nijedno ne dobije više od četiri, B može biti prva. Trebam preusmjeravanje prema svakom suparniku i provjeru odustajanja od kupnje.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Vlasnici pekarnica, sačuvajte dnevne podatke po proizvodu, račun o promjeni cijene i raspored akcija susjeda. Jedan prometan dan nije pouzdana osnova za opis tržišta.
+:::
 
 ## Bilješka za spis {.unnumbered}
 
@@ -275,4 +324,4 @@ Pogreška nosi ime po celofanu. U predmetu *United States protiv du Ponta* iz 19
 
 **Što još ne znamo.** Elastičnost zbraja odluke mnogih kupaca u jedan broj. Ne objašnjava zašto Marta prelazi trg, a Filip ne. Oboje plaćaju istu cijenu i znaju za istu pekarnicu preko puta. Razlika je u tome što svaki od njih vrednuje, u pet minuta, u okusu kruha i u dvadeset centi. Kako jedan kupac bira između mogućnosti koje su mu dostupne, pita 4. poglavlje. Pita to na studentici koja dan poslije na oglasnoj ploči fakulteta pronalazi rabljeni udžbenik, a odgovor će se na kraju vratiti i Marti i Filipu.
 
-**Izvori za ovo poglavlje.** Ekonomski dio slijedi Samuelson i Nordhaus, poglavlje 4, i Pindyck i Rubinfeld, poglavlje 2. Brojevi o pekarnicama, parkiranju, nakladniku, plaži i voću zamišljeni su radi računa. Postoci se u cijelom poglavlju računaju od početne vrijednosti. Pravni navodi provjereni su 5. prosinca 2026. i čekaju pravnu recenziju. Članak 7. ZZTN-a prepričan je prema tekstu iz NN 79/2009 i treba ga usporediti s važećim pročišćenim tekstom. Točke 12., 29., 30., 33., 39., 53. i 59. Obavijesti C/2024/1645 i članci 4., 5., 48., 58. i 63. Zakona o pomorskom dobru i morskim lukama prepričani su i treba ih provjeriti prema službenom tekstu.
+**Izvori za ovo poglavlje.** Ekonomski dio slijedi Samuelson i Nordhaus, poglavlje 4, i Pindyck i Rubinfeld, poglavlje 2. Brojevi o pekarnicama, parkiranju, nakladniku, plaži i voću zamišljeni su radi računa. Postoci se u cijelom poglavlju računaju od početne vrijednosti. Pregled izvora od 5. prosinca 2026. dopunjen je 14. prosinca za tržište celofana i predmet Studenac/Pemo. Pravni navodi čekaju pravnu recenziju. Članak 7. ZZTN-a prepričan je prema tekstu iz NN 79/2009 i treba ga usporediti s važećim pročišćenim tekstom. Točke 12., 29., 30., 33., 39., 53. i 59. Obavijesti C/2024/1645 i članci 4., 5., 48., 58. i 63. Zakona o pomorskom dobru i morskim lukama prepričani su i treba ih provjeriti prema službenom tekstu.

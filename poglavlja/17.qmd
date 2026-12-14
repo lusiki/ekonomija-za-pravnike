@@ -12,19 +12,41 @@ Pravnica otvara tri mape. U prvoj je odluka grada, u drugoj državni proračun, 
 source("../dizajn/slike.R")
 ```
 
+**Nakon poglavlja moći ćete** odrediti osnovicu opterećenja i složiti redoslijed akata prije sklapanja gradskog ugovora.
+
 ## Hrvatska pravila zaduživanja {#tema-17-1}
 
 **Tko piše na prvoj stranici ugovora?** Ako piše ime grada, izdvojite upravo zajam za most. Pretpostavimo da je riječ o ulaganju financiranom iz gradskog proračuna, bez europskog sufinanciranja i bez posebne iznimke. Suradnik želi priložiti samo proračunsku stavku od četiri milijuna eura. Koje isprave još nedostaju?
 
-Prema članku 120. stavcima 1. do 5. Zakona o proračunu najprije treba utvrditi pripada li projekt među dopuštene investicije. Gradsko vijeće odlučuje o dugoročnom zaduživanju prije zahtjeva za suglasnost. U opisanom slučaju suglasnost daje Vlada na prijedlog ministra financija. Prema članku 123. stavcima 1. i 2. gradonačelnik sklapa ugovor nakon dobivene suglasnosti i prilaže je ugovoru. Prije potpisa provjerite i ograničenja iz zakona o izvršavanju državnog proračuna za godinu u kojoj se grad zadužuje. [Zakon o proračunu, NN 144/2021](https://narodne-novine.nn.hr/clanci/sluzbeni/2021_12_144_2457.html)
+Prema članku 120. stavcima 1. do 5. Zakona o proračunu najprije treba utvrditi pripada li projekt među dopuštene investicije. Gradsko vijeće odlučuje o dugoročnom zaduživanju prije zahtjeva za suglasnost. U opisanom slučaju suglasnost daje Vlada na prijedlog ministra financija. Prema članku 123. stavcima 1. do 3. gradonačelnik sklapa ugovor nakon dobivene suglasnosti i prilaže je ugovoru. Ugovor sklopljen bez potrebne suglasnosti je ništetan. Prije potpisa provjerite i ograničenja iz zakona o izvršavanju državnog proračuna za godinu u kojoj se grad zadužuje. [Zakon o proračunu, NN 144/2021](https://narodne-novine.nn.hr/clanci/sluzbeni/2021_12_144_2457.html)
+
+U spisu vidite prazan pretinac za prilog. Kako ćete opisati taj nalaz? Možete napisati da u pregledanom primjerku nema suglasnosti. Tvrdnja da je nadležno tijelo uopće nije dalo išla bi korak dalje. Zatražite izvornik i provjerite na koje se zaduženje odnosi te kada je izdana. Ako se nakon odluke vijeća promijenila ponuda banke, usporedite glavnicu, rok i ostale uvjete u svakoj ispravi. Tako pravno pitanje o valjanosti dolazi na red tek kada ste ustanovili što se zapravo dogodilo.
+
+**Zašto bi državu zanimala odluka jednog grada?** Stanovnici grada prolaze mostom, a vijećnici velik dio političkog priznanja za gradnju mogu dobiti već na dan otvaranja. Velik dio računa dospjet će nakon sljedećih izbora. Ako vjerovnici računaju da bi u slučaju teškoća država priskočila u pomoć, mogu ponuditi povoljne uvjete i kad su izgledi za urednu otplatu iz gradskih prihoda slabi. Tada stanovnici drugih gradova imaju razloga zanimati se za uvjete zajma. Očekivanje pomoći može utjecati na ponašanje već danas, čak i ako pomoć na kraju nikada ne bude isplaćena.
+
+Postoji i razlog za oprez pri ograničavanju zajmova. Grad u koji se doseljavaju obitelji trebat će školu prije nego što kroz više godina prikupi dovoljno prihoda za njezinu gradnju. Koristit će je i djeca budućih poreznih obveznika. Odgoda ima cijenu u prenapučenim učionicama i dugim putovanjima. Zato kod gornje granice vrijedi proučiti koje trajne prihode ona priznaje i kako postupa s ulaganjem za koje već postoji drugi izvor financiranja.
+
+Za vježbu s propisom uzet ćemo nove podatke. U prošlom poglavlju sastavili smo račun za godinu gradnje. Ovdje nam ponajprije treba izvještaj o prihodima ostvarenima u godini prije zaduživanja. Ne možemo ga zamijeniti ovogodišnjom procjenom čak ni kad očekujemo velik rast prihoda.
 
 **Riješeni primjer.** Članak 121. stavci 1. do 4. traže usporedbu ukupne godišnje obveze s prethodno ostvarenim prihodima, uz propisana umanjenja. Grad je prošle godine ostvario 25 milijuna eura prihoda. U našem primjeru pet milijuna treba izuzeti po stavku 4. Preostaje 20 milijuna. Dvadeset posto od toga iznosi četiri milijuna eura.
+
+Otvorite izvještaj i označite tri milijuna pomoći od subjekata unutar općeg proračuna i donacija te još dva milijuna od dodatnih udjela u porezu na dohodak za financiranje decentraliziranih funkcija. To je naših pet milijuna. Zamislite da je među donacijama milijun koji je bivša stanovnica grada ostavila školi za gradnju knjižnice. Novac je doista stigao. Na čemu bi se ipak temeljilo očekivanje da će grad takvu uplatu dobivati svake godine tijekom otplate mosta?
+
+Na drugoj strani računa otvorite popis kredita i zajmova, izdanih vrijednosnih papira, jamstava i suglasnosti obuhvaćenih člankom 121. stavkom 2. Zatražite i posljednji raspoloživi financijski izvještaj zbog dospjelih obveza. Zašto ne bismo jednostavno prepisali koliko je prošle godine isplaćeno bankama? Uzmite obveznicu od milijun eura koju grad u cijelosti otplaćuje na kraju pete godine. Prema ugovoru prve četiri godine plaća samo kamate. Kada bi se gledala samo isplata glavnice prošle godine, obveza bi četiri puta izgledala kao nula pa bi odjednom iznosila milijun. U stavku 3. pronaći ćete kako se za takvu obveznicu u račun uzima pripadajući godišnji dio glavnice zajedno s kamatama.
 
 Pretpostavimo da sve obveze koje prema zakonu ulaze u račun prije mosta iznose 3,5 milijuna eura godišnje. Novi bi kredit dodao 600.000 eura prosječne godišnje otplate s kamatama. Zbroj je 4,1 milijun, odnosno 20,5 % prilagođenih prihoda. Iznos iznad granice je 100.000 eura. Da smo u nazivnik stavili svih 25 milijuna, dobili bismo 16,4 % i savjetovali pogrešan sljedeći korak.
 
 **Provjerite.** Kolika najviše smije biti nova godišnja obveza u ovom računu? Ako banka ponudi dulji rok uz godišnji iznos od 480.000 eura, ostaje 20.000 eura prostora. Usporedite i zbroj kamata tijekom oba roka. Dokaz da je zadovoljen jedan brojčani uvjet još ne sadrži odluku vijeća ni suglasnost Vlade.
 
+**Dva otplatna plana.** Obje banke odmah isplaćuju četiri milijuna. Prva traži osam godišnjih uplata po 600.000 eura. Druga traži jedanaest po 480.000. U oba se slučaja prva uplata obavlja za godinu dana, kamatna stopa je fiksna i nema dodatnih naknada. Ukupne su uplate 4,8 milijuna prema prvoj i 5,28 milijuna prema drugoj ponudi. Kad oduzmete primljenu glavnicu, ostaje 800.000 odnosno 1.280.000 eura kamata. U drugoj ponudi grad prve godine lakše podnosi otplatu, a još tri godine nakon završetka prvog plana mora izdvajati novac za most.
+
+Bi li vijeće smjelo zaključiti da bi zbog druge ponude grad danas izgubio točno 480.000 eura? To je razlika među zbrojevima uplata u različitim godinama. Za usporedbu na današnji dan potrebno je odabrati diskontnu stopu i svaku buduću uplatu svesti na sadašnju vrijednost. Već pri stopi od 3 % posljednjih 480.000 eura vrijedi danas približno 347.000 eura jer taj iznos dijelimo s $1{,}03^{11}$. Uz izračun troška zadržite još i kalendar stvarnih dospijeća. Ako banka naplaćuje u veljači, a najveći dio gradskih prihoda stiže ljeti, udovoljavanje godišnjoj granici neće samo po sebi osigurati novac u veljači.
+
 **Promijenite samo izvor sredstava.** Sada grad ima odluku o sufinanciranju iz fonda EU-a. Otvorite članak 121. stavak 5. i članak 122. stavke 1. do 3. Utvrdite ukupni prihvatljivi trošak projekta. Do tog iznosa vrijedi posebni režim sa suglasnošću ministra financija. Iznad njega suglasnost daje Vlada. Pratite i kako se moraju upotrijebiti primljena sredstva za otplatu zaduženja. Sam natpis „projekt EU-a” na naslovnici nije dovoljan za račun. [Zakon o proračunu, NN 144/2021](https://narodne-novine.nn.hr/clanci/sluzbeni/2021_12_144_2457.html)
+
+Neka ukupna cijena ostane četiri milijuna eura. U odluci o sufinanciranju utvrđeno je tri milijuna prihvatljivog troška, od čega fond pokriva 60 %, dakle 1,8 milijuna. Grad bi morao premostiti razmak između plaćanja izvođaču i naknadnog primitka pomoći. Ako za milijun neprihvatljivog troška ima vlastit novac, mogao bi zatražiti zajam od tri milijuna. On se točno poklapa s prihvatljivim troškom. Ako želi zajam za punu cijenu mosta, tražit će četiri milijuna i prijeći tu granicu. Usporedite kome upućuje zahtjev u svakom slučaju.
+
+Pratite sada novac u prvoj inačici. Uz jednokratnu isplatu fonda, bez dotadašnjih otplata i zanemarujući kamate, na glavnicu od tri milijuna uplaćuje se primljenih 1,8 milijuna za odgovarajući dio projekta. Ostaje 1,2 milijuna glavnice. Zajedno s već uloženim milijunom grad snosi 2,2 milijuna. Ako ste dobili milijun i dvjesto tisuća kao ukupan gradski trošak, vratite se na onaj dio gradnje koji fond uopće ne priznaje.
 
 **Kad se zadužuje država.** Odložite gradski ugovor. U drugoj je mapi izdanje državnih obveznica. Članak 91. Ustava Republike Hrvatske propisuje da se državni prihodi i rashodi utvrđuju u državnom proračunu. Donosi ga Hrvatski sabor većinom glasova svih zastupnika. Za zakon koji traži financijska sredstva moraju se predvidjeti njihovi izvori. [Ustav Republike Hrvatske, pročišćeni tekst](https://www.zakon.hr/z/94/ustav-republike-hrvatske)
 
@@ -34,15 +56,29 @@ Ministarstvo financija izrađuje nacrt, a Vlada utvrđuje prijedlog i prema čla
 
 **Plan, rebalans i izvršenje.** U siječnju je u planu za jednu stavku predviđeno 10 milijuna eura. U rujnu je izmjenama i dopunama taj iznos spušten na osam. U godišnjem izvještaju o izvršenju stoji 7,2 milijuna. Izvršeno je 72 % početnog i 90 % izmijenjenog plana. Članak 45. stavak 1. Zakona o proračunu vezuje izmjene i dopune uz plan tekuće godine. Uz svaki postotak izvršenja stoga zapišite datum plana s kojim uspoređujete isplatu.
 
+**Što se dogodilo između plana i izvršenja?** U godišnjem izvještaju o prihodima pronašli ste indeks 95 uz porez na dodanu vrijednost. Dok ne pročitate zaglavlje, otvorena su barem dva tumačenja. Prihod od 950 milijuna uz plan od milijardu znači podbačaj prema planu za 5 %. Ako je godinu prije stiglo 900 milijuna, isti je prihod porastao za oko 5,6 % u odnosu na tu godinu. Obje tvrdnje stanu u isto izvješće. Za raspravu o kvaliteti procjene Ministarstva važna je prva usporedba. Za pitanje koliko se novca dodatno slilo u proračun važna je druga.
+
+Prisjetite se kako je teško bilo unaprijed procijeniti potrošnju u godini izbijanja pandemije. Plan koji polazi od prošlogodišnjeg broja gostiju brzo gubi vrijednost kad gosti više ne mogu putovati. Čak i kada znate koliko ih je manje došlo, za procjenu naplate PDV-a trebate pretpostavke o njihovoj potrošnji i o tome koliko su domaći kupci promijenili svoje kupnje. Uz izvornu procjenu sačuvajte podatke dostupne na dan kad je izrađena. Naknadni podatak može pomoći objasniti odstupanje, ali tek usporedba s tada dostupnim podacima pokazuje je li procjena već na početku bila teško obranjiva.
+
+A što vam govori rashod od 7,2 milijuna za školu? Ako je ugovoreno deset jednakih učionica po 800.000 eura, plaćeni iznos odgovara cijeni devet učionica. Moguće je da je devet učionica završeno. Moguće je i da je svih deset spremno, ali zadnji račun dospijeva u siječnju. Treća je mogućnost da je izvođač dobio predujam pa još nijedna učionica nije spremna za nastavu. Razmak između novca, izvedenih radova i učinka na broj mjesta za učenike objašnjava zašto će vam uz financijski izvještaj trebati zapisnik o primopredaji i podaci škole.
+
 Za prethodnu godinu čelnik za svoje razdoblje odgovornosti sastavlja Izjavu o fiskalnoj odgovornosti. Članak 34. stavci 1. i 2. Zakona o fiskalnoj odgovornosti povezuju tu dužnost s korištenjem sredstava i unutarnjim kontrolama. Uz iznos od 7,2 milijuna zatražite dokaz što je za taj novac isporučeno. Iz samog postotka izvršenja nećete saznati je li škola dobila ugovorene radove. [Zakon o fiskalnoj odgovornosti, pročišćeni tekst](https://www.zakon.hr/z/425/zakon-o-fiskalnoj-odgovornosti)
 
 ## Kako EU čita državni proračun? {#tema-17-2}
 
 U trećoj mapi država izgleda veća. Podaci za **opću državu** obuhvaćaju središnju i lokalnu državu te fondove socijalne sigurnosti. Ako jedna jedinica unutar tog sektora drži obveznicu druge, pri konsolidaciji duga uklanja se međusobna obveza. Obveznica u rukama kućanstva ostaje u dugu. Usporedite što bi se dogodilo kad bi kućanstvo prodalo tu obveznicu drugoj jedinici unutar opće države. [DZS, NR-2026-4-1/2, metodološka objašnjenja](https://podaci.dzs.hr/2026/hr/121047)
 
+Uzmimo gospodarstvo u kojem središnja država duguje 56 milijardi eura, a lokalna šest. Od tih šest milijardi jednu čine gradske obveznice koje drži fond socijalne sigurnosti iz istog sektora. Drugih međusobnih potraživanja nema i fond se sam ne zadužuje. Zbroj pojedinačnih dugova iznosi 62 milijarde, a konsolidirani dug 61 milijardu. Grad i dalje duguje svih šest. Njegovom blagajniku podatak o konsolidaciji neće smanjiti iznos potreban na dan otplate.
+
+Ako fond proda gradske obveznice kućanstvima, konsolidirani dug raste na 62 milijarde bez ijedne nove gradske obveznice. Fond je zauzvrat stekao novac. Kada čitate podatak o **bruto dugu**, sjetite se da se od njega općenito ne oduzima novac kojim sektor raspolaže. Usporedite to s pitanjem koliko bi sredstava nedostajalo kad bi se sva raspoloživa novčana sredstva odmah upotrijebila za otplatu. Za taj drugi račun potrebno je znati i što država posjeduje te kojim dijelom te imovine može raspolagati.
+
+I nazivnik se može promijeniti. U prvoj inačici s dugom od 61 milijarde i godišnjim BDP-om od 100 milijardi omjer je 61 %. Uz isti dug i BDP od 105 milijardi omjer pada na približno 58,1 %. Sada zamislite da je narasla samo razina cijena, dok se stvarni obujam proizvodnje nije promijenio. Pad omjera točno je izračunan. Zaključak da je država otplatila dio glavnice ili da stanovnici proizvode više dobara ipak ne proizlazi iz tih brojeva.
+
 **Kada se otvara pitanje prekomjernog deficita?** Za godišnji manjak i dug na kraju godine članak 1. Protokola br. 12 uz Ugovor o funkcioniranju Europske unije (UFEU) daje referentne vrijednosti od 3 % i 60 % BDP-a. Članak 2. definira obuhvat. Zatim otvorite članak 126. stavak 2. UFEU-a. Za dug iznad referentne vrijednosti važno je smanjuje li se dovoljno i približava li joj se zadovoljavajućom brzinom. Za manjak pročitajte uvjete o blizini granice, smanjenju te iznimnom i privremenom prekoračenju. [UFEU i Protokol br. 12, pročišćena inačica iz 2016.](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj/hrv)
 
 Komisija u slučajevima iz stavka 3. priprema izvješće. Nakon daljnjih koraka Vijeće na prijedlog Komisije odlučuje postoji li prekomjerni deficit prema stavku 6. Ako ga utvrdi, upućuje preporuke prema stavku 7. To je korektivni postupak. Iz jedne zaokružene stope u priopćenju teško ćete utvrditi u kojoj je fazi postupak. Potražite akt i njegova adresata.
+
+Zamislite dva objavljena manjka od 3,0 % BDP-a. Jedan je prije zaokruživanja bio 2,96 %, a drugi 3,04 %. Na jednu decimalu ne možete ih razlikovati. Izvorna vrijednost omogućuje prvu usporedbu s referentnom vrijednošću. Za daljnju ocjenu drugog slučaja trebat će vam i podaci o prethodnim godinama, razlozima prekoračenja i izgledima za iduću godinu. Zatim provjerite što su institucije s tim podacima učinile. U sporu koji slijedi upravo se na posljednjem koraku pokazalo koliko je važan oblik odluke.
 
 ::: {.callout-note title="Iz sudske prakse · Kad u Vijeću nema većine"}
 Komisija je osporila postupanje Vijeća prema Francuskoj i Njemačkoj. Nije bilo dovoljno glasova za predložene mjere. Vijeće je potom donijelo zaključke o mirovanju postupaka i izmijenilo ranije preporuke.
@@ -61,7 +97,58 @@ Sud je razlikovao izostanak potrebne većine od donošenja akta s pravnim učinc
 
 **Riješeni primjer.** U prvom retku razlika je 4,5 postotnih bodova godišnjeg rasta neto rashoda. U istom dokumentu odstupanje za tu godinu izraženo prema BDP-u iznosi 1,8 % BDP-a. U čemu je razlika? Prvi račun uspoređuje stope rasta rashoda, a drugi iznos odstupanja stavlja u odnos s vrijednošću proizvodnje. U drugom retku razlika od 0,8 postotnih bodova u trenutku objave bila je prognoza. Za ocjenu usklađenosti valja uzeti i kumulativni račun te dopuštena odstupanja za obranu. [Preporuka Vijeća od 10. srpnja 2026., SL C/2026/3924, uvodne izjave 6., 7., 15. i 16.](https://eur-lex.europa.eu/eli/C/2026/3924/oj/hrv)
 
+**Od godišnje stope do iznosa.** Pokušajte ponoviti račun na zamišljenim podacima s malim brojevima. Neka neto rashodi u početnoj godini iznose 40 milijardi eura, a BDP u godini za koju mjerimo odstupanje 100 milijardi. Rast od 6,4 % dodaje 2,56 milijardi. Rast od 10,9 % dodaje 4,36 milijardi. Razlika od 1,8 milijardi čini upravo 1,8 % BDP-a. Da smo krenuli od 20 milijardi rashoda, pri istim bismo stopama i istom BDP-u dobili 0,9 % BDP-a. Početne smo veličine izabrali radi lakšeg računa. Za Hrvatsku iznose i službene prilagodbe treba potražiti u dokumentima uz preporuke.
+
+Zašto promatrati i nekoliko godina zajedno? Stavite početnu razinu rashoda na 100. Prema preporučenim stopama nakon prve godine dobivate 106,4, a nakon druge $106{,}4 \times 1{,}049$, odnosno oko 111,61. Prema naknadnom podatku i projekciji dobivate 110,9 pa $110{,}9 \times 1{,}057$, odnosno oko 117,22. Druga stopa svaki put djeluje na drukčiju osnovicu. Čak i kad bi u drugoj godini obje stope bile jednake, razlika iz prve godine ostala bi u razini rashoda. Ovime smo pokazali samo kako radi složeni rast. Službena ocjena uključuje i pravila o tome koja se odstupanja uzimaju u obzir.
+
 **Provjerite.** U koji biste redak stavili podatak „55,7 % BDP-a na kraju 2025.”? Ni u jedan. On pripada tablici duga u [21.4](21.qmd#tema-21-4). Vijećničin izrezak sada možete vratiti u pravu mapu.
+
+## Provjera znanja {#provjera-17 .unnumbered}
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Ekonomist izračuna prostor za novu obvezu. Pravnica otvara odluku o financiranju i provjerava koja stavka prihoda ulazi u osnovicu te tko daje suglasnost.
+:::
+
+**Ključni pojmovi i račun.** Godišnja obveza i prilagođeni prihodi. Opterećenje se dobiva dijeljenjem zbroja uključenih godišnjih obveza korigiranim prošlogodišnjim prihodima.
+
+::: {.callout-warning title="Česta pogreška"}
+U nazivnik unosite planirane prihode iduće godine. Otvorite izvještaj o ostvarenju za mjerodavnu godinu.
+:::
+
+**Provjerite razumijevanje.** Zašto dulji rok može olakšati prolaz na godišnjoj provjeri?
+
+**A · Polazište.** Od 25 milijuna prihoda izuzmite pet i odredite 20 % ostatka.
+
+**B · Promjena uvjeta.** Postojeće obveze iznose 3,5 milijuna, a nova 600.000 eura. Koliko nedostaje do prihvatljivog iznosa prema općem pravilu?
+
+**C · Primjena.** Uz novu obvezu od 480.000 naknadno otkrijete još 200.000 eura prihoda koje treba isključiti. Prolazi li izračun?
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Otplata se raspoređuje na više godina. Ukupne kamate pritom mogu porasti.
+
+**A.** Osnovica je 20 milijuna, a granica četiri milijuna eura.
+
+**B.** Ukupno 4,1 milijun daje 20,5 %. Iznos treba smanjiti za 100.000 eura.
+:::
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div data-racun="grad"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+
+:::
+
+**Ispitno pitanje.** Smije li gradonačelnik potpisati ugovor čim izračun padne ispod 20 %?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Izračun odgovara samo na pitanje godišnjeg tereta. Za opisani most provjerio bih dopuštenu namjenu, odluku vijeća i prethodnu suglasnost Vlade. Dokaz o sufinanciranju iz fonda EU-a mogao bi promijeniti put do suglasnosti.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Gradonačelniče, uz ponudu s manjim godišnjim iznosom zatražite ukupni iznos kamata do zadnje rate. Prije potpisa priložite odluku vijeća i odgovarajuću suglasnost.
+:::
 
 ## Bilješka za spis {.unnumbered}
 
@@ -73,4 +160,4 @@ Sud je razlikovao izostanak potrebne većine od donošenja akta s pravnim učinc
 
 **Što još ne znamo.** Cijeli račun vodili smo u eurima. Uvozniku u idućem spisu obveza je iskazana u dolarima. Iznos na njegovu računu ostaje isti dok se trošak u eurima mijenja.
 
-**Izvori za ovo poglavlje.** Iznosi gradskog zajma, prihoda, obveza i izvršenja su zamišljeni. Stope neto rashoda preuzete su 14. prosinca 2026. iz navedenih preporuka Vijeća u inačicama iz siječnja 2025. i srpnja 2026. Isti je dan pregledan tekst pravnih izvora. Za konkretan potpis potrebni su važeći godišnji akti i stručna pravna provjera. Poglavlje čeka pravnu recenziju.
+**Izvori za ovo poglavlje.** Primjeri gradskog financiranja, izvršenja, konsolidacije i zaokruživanja te početne razine rashoda za vježbu su zamišljeni. Stope neto rashoda preuzete su 14. prosinca 2026. iz navedenih preporuka Vijeća u inačicama iz siječnja 2025. i srpnja 2026. Isti je dan pregledan tekst pravnih izvora. Za konkretan potpis potrebni su važeći godišnji akti i stručna pravna provjera. Poglavlje čeka pravnu recenziju.

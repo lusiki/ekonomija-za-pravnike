@@ -12,6 +12,8 @@ Kako je to moguće? Ako je knjiga vrijedila 20 eura, Petra nije ništa dobila. A
 source("../dizajn/slike.R")
 ```
 
+**Nakon poglavlja moći ćete** razlikovati preplaćeni iznos od izgubljenog probitka i odrediti čiji se gubitak dokazuje.
+
 ## Koliko vrijedi još jedan primjerak? {#tema-4-1}
 
 Zamislite planinara koji se nakon pet sati hoda spušta do izvora. Prva čaša vode za njega je spas. Druga je i dalje dobrodošla. Treću pije polako, četvrtu iz pristojnosti, a petu odbija. Kad bi ga netko natjerao na šestu, bilo bi mu zlo. Voda je pritom cijelo vrijeme ista. Promijenilo se samo to koliko je već popio.
@@ -116,7 +118,7 @@ ggplot() +
 
 **Kad korist ovisi o drugima.** Model dosad pretpostavlja da Petra bira sama, bez obzira na to što kupuju drugi. To nije uvijek tako. Neki proizvodi vrijede kupcu više što ih više ljudi već ima. Određeni model čizama postane moderan i odjednom ga svi žele, pred trgovinom se čeka u redu za novi telefon, a proizvod koji preporuče popularni autori na društvenim mrežama prodaje se u tjedan dana. To je **učinak pomodnosti** (*bandwagon effect*). Neki proizvodi rade obrnuto. Torbica za koju se čeka na listi, sat iz ograničene serije ili slika s dražbe vrijede kupcu to više što ih manje ljudi ima. To je **učinak snobizma** (*snob effect*). Kod pomodnosti potražnja raste brže nego što bi rasla samo zbog pada cijene, a kod snobizma sporije. Pomodnost treba razlikovati od mrežnih učinaka [iz 6. poglavlja](06.qmd#tema-6-7). Telefon ili platna kartica vrijede više što ih više ljudi koristi zato što s njima možete komunicirati ili plaćati. Čizme ne vrijede više zato što ih nosi susjed, nego zato što ih kupac želi nositi kad ih nose svi. Treba ih razlikovati i od trenutka u kojem građani u velikom broju upisuju državne obveznice. Tu nitko ne kupuje zato što drugi kupuju, nego zato što svi vide istu kamatu.
 
-**Racionalan potrošač i prosječni potrošač.** Potrošač iz ovog odsjeka zna što želi, dosljedno bira i ne griješi. Pravo Europske unije ima svoju inačicu takve osobe. Sud Europske unije u predmetu *Gut Springenheide* (C-210/96, presuda od 16. srpnja 1998., točka 31.) zavaravajuću oznaku na jajima ocjenjivao je prema očekivanjima **prosječnog potrošača** koji je razumno obaviješten te razumno pažljiv i oprezan. [Sud EU, C-210/96](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:61996CJ0210) Isto mjerilo danas stoji u Zakonu o zaštiti potrošača. Prema članku 34. stavku 1. poslovna je praksa nepoštena ako je protivna zahtjevima profesionalne pažnje i bitno narušava ili je vjerojatno da će bitno narušiti ekonomsko ponašanje prosječnog potrošača kojemu je namijenjena. Stavak 2. istog članka mijenja mjerilo kad je praksa usmjerena na skupinu koja je zbog dobi, invaliditeta ili lakovjernosti posebno osjetljiva. Tada se gleda prosječni pripadnik te skupine. [Zakon o zaštiti potrošača, NN 19/2022 i 59/2023](https://informator.hr/zakoni/496887-zakon-o-zastiti-potrosaca)
+**Racionalan potrošač i prosječni potrošač.** Potrošač iz ovog odsjeka zna što želi, dosljedno bira i ne griješi. Pravo Europske unije ima svoju inačicu takve osobe. Sud Europske unije u predmetu *Gut Springenheide* (C-210/96, presuda od 16. srpnja 1998., točka 31.) zavaravajuću oznaku na jajima ocjenjivao je prema očekivanjima **prosječnog potrošača** koji je razumno obaviješten te razumno pažljiv i oprezan. [Sud EU, C-210/96](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:61996CJ0210) Isto mjerilo danas stoji u Zakonu o zaštiti potrošača. Prema članku 34. stavku 1. poslovna je praksa nepoštena ako je protivna zahtjevima profesionalne pažnje i bitno narušava ili je vjerojatno da će bitno narušiti ekonomsko ponašanje prosječnog potrošača kojemu je namijenjena. Stavak 2. istog članka mijenja mjerilo kad je praksa usmjerena na skupinu koja je zbog dobi, invaliditeta ili lakovjernosti posebno osjetljiva. Tada se gleda prosječni pripadnik te skupine. [Zakon o zaštiti potrošača, NN 19/2022, članak 34.](https://narodne-novine.nn.hr/clanci/sluzbeni/2022_02_19_203.html)
 
 Usporedite dvije osobe. Ekonomistov potrošač ima potpune i dosljedne želje. Pravnikov prosječni potrošač nije savršen. On je razumno pažljiv, što znači da ne čita sitna slova svakog ugovora, ali ni ne vjeruje svemu što mu se kaže. Između njih leži pitanje kojim se bavi 4.3. Što ako trgovac iskoristi upravo ono u čemu stvarni ljudi odstupaju od modela?
 
@@ -324,7 +326,7 @@ Probitak je mjera koju ne vidite ni na jednom računu. Blagajna bilježi 20 eura
 
 **Probitak počiva na onome što kupac zna.** Pretpostavite da je prodavač Petri prešutio da u udžbeniku nedostaje pedeset stranica ili da je riječ o izdanju koje ne prati važeće gradivo. Petra je bila spremna dati 30 eura za knjigu kakvu je zamišljala. Za knjigu kakva jest možda ne bi dala ni 10. Njezin probitak od 10 eura pretvara se u gubitak, a da cijena nije porasla ni za cent. Model iz 4.1 pretpostavlja da potrošač zna što kupuje. Pravo zaštite potrošača veliki dio svojih pravila posvećuje upravo situacijama u kojima to nije točno.
 
-Zakon o zaštiti potrošača zabranjuje nepoštenu poslovnu praksu, a članak 35. stavak 1. smatra zavaravajućom praksu koja sadrži netočne informacije ili na drugi način dovodi ili je vjerojatno da će dovesti prosječnog potrošača u zabludu, tako da donese odluku o kupnji koju inače ne bi donio. Mjerilo je dakle upravo odluka o kupnji, točka na krivulji potražnje. Članak 53. smatra nepoštenom ugovornu odredbu o kojoj se nije pojedinačno pregovaralo ako protivno načelu savjesnosti i poštenja uzrokuje znatnu neravnotežu u pravima i obvezama stranaka na štetu potrošača, a prema članku 59. takva je odredba ništetna. Kod ugovora sklopljenih na daljinu i izvan poslovnih prostorija potrošač prema članku 79. i sljedećima ima pravo jednostrano raskinuti ugovor u roku od 14 dana bez navođenja razloga. [Zakon o zaštiti potrošača, NN 19/2022 i 59/2023](https://informator.hr/zakoni/496887-zakon-o-zastiti-potrosaca); [gov.hr, Prava potrošača pri kupovini na daljinu](https://gov.hr/hr/prava-potrosaca-pri-kupovini-na-daljinu-ili-izvan-poslovnih-prostorija/566)
+Zakon o zaštiti potrošača zabranjuje nepoštenu poslovnu praksu, a članak 35. stavak 1. smatra zavaravajućom praksu koja sadrži netočne informacije ili na drugi način dovodi ili je vjerojatno da će dovesti prosječnog potrošača u zabludu, tako da donese odluku o kupnji koju inače ne bi donio. Mjerilo je dakle upravo odluka o kupnji, točka na krivulji potražnje. Članak 53. smatra nepoštenom ugovornu odredbu o kojoj se nije pojedinačno pregovaralo ako protivno načelu savjesnosti i poštenja uzrokuje znatnu neravnotežu u pravima i obvezama stranaka na štetu potrošača, a prema članku 59. takva je odredba ništetna. Kod ugovora sklopljenih na daljinu i izvan poslovnih prostorija članak 79. stavci 1. i 2. potrošaču u pravilu daju 14 dana za jednostrani raskid bez navođenja razloga. Kad preko interneta naručite jednu knjigu, rok počinje teći kad vi ili osoba koju ste odredili, osim prijevoznika, preuzmete knjigu. Bi li bilo isto da ste naručili primjerak s posvetom utisnutom po vašoj narudžbi? Članak 86. stavak 1. točka 3. izuzima robu izrađenu prema specifikaciji potrošača ili jasno prilagođenu njemu. [Zakon o zaštiti potrošača, NN 19/2022](https://narodne-novine.nn.hr/clanci/sluzbeni/2022_02_19_203.html) i [izmjene iz NN 59/2026](https://narodne-novine.nn.hr/clanci/sluzbeni/2026_06_59_728.html)
 
 Posljednje pravilo ima jasnu ekonomsku logiku. Tko kupuje putem interneta, ne može knjigu prelistati prije plaćanja. Njegova spremnost na plaćanje oblikuje se na temelju opisa i slike, pa je vjerojatnost da se prevari veća nego u knjižari. Rok od 14 dana omogućuje mu da spremnost na plaćanje provjeri nakon što proizvod vidi. Pravo mu time vraća informaciju koju je kupac u trgovini imao prije kupnje. Trošak toga snosi trgovac, koji mora primiti vraćenu robu, i dio tog troška vjerojatno će se vratiti kupcima kroz cijenu. Koliki dio, ovisi o elastičnostima iz 3. poglavlja.
 
@@ -402,6 +404,53 @@ Ta tvrdnja ima dvije ograde koje pravnik mora znati izgovoriti, i uz njih jedan 
 
 **Provjerite.** Pri cijeni haljine od 600 eura izračunajte probitak svake krojačice. Zatim neka druga krojačica kupi novi stroj i trošak joj padne na 550 eura. Za koliko raste ukupni proizvođačev probitak pri cijeni od 800 eura? Za tržište udžbenika izračunajte ukupni probitak kad se prodaje samo 150 primjeraka po 25 eura, kao u primjeru kartela. Koliko pripada kupcima, koliko prodavateljima i koliko je nestalo? Na kraju za knjižaru iz primjera s distributerom recite kako bi se izmakla korist promijenila da je knjižara dio primjeraka mogla nabaviti od drugog dobavljača po 15 eura.
 
+## Provjera znanja {#provjera-04 .unnumbered}
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Ekonomist vidi pravokutnik i trokut. Pravnica u svakom traži osobu koja bi potpisala zahtjev. Kakav dokaz ima netko tko je iz knjižare izišao praznih ruku?
+:::
+
+**Ključni pojmovi i račun.** Spremnost na plaćanje, probitak potrošača i prekomjerna cijena. Pri cijeni P kupci uzimaju 400 − 10P knjiga.
+
+::: {.callout-warning title="Česta pogreška"}
+Množite poskupljenje početnom količinom. Tako i onim studentima koji više ne kupuju pripisujete račun koji nisu platili.
+:::
+
+**Provjerite razumijevanje.** Zašto se visina trokuta smanjuje prema zadnjem kupcu?
+
+**A · Polazište.** Cijena knjige raste s 20 na 25 eura. Koliko je primjeraka ostalo bez kupca?
+
+**B · Promjena uvjeta.** Koliki su pravokutnik i trokut izgubljenog probitka?
+
+**C · Primjena.** Pretpostavite da bi bez povrede cijena bila 22 eura. Ponovite račun.
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Što se više približavate staroj graničnoj količini, spremnost na plaćanje približava se staroj cijeni.
+
+**A.** Količina pada s 200 na 150. Odustaje se od 50 primjeraka.
+
+**B.** Na kupljenima je razlika 150 × 5 = 750 eura, a na izostalima 50 × 5 / 2 = 125 eura.
+:::
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div data-racun="knjige"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+
+:::
+
+**Ispitno pitanje.** Može li udruga studenata svaki euro izgubljenog probitka nazvati preplaćenim iznosom?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Računi za 150 knjiga daju razliku od 750 eura prema cijeni od 20. Još 125 eura proizlazi iz pretpostavljene potražnje onih koji su odustali. Za pojedinačni zahtjev treba utvrditi tko je pretrpio koju štetu i kako je povezana s povredom.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Studenti, uz račun zabilježite izdanje, datum i raspoložive popuste. Ako za usporedbu uzmemo cijenu rabljenog primjerka, razliku u stanju knjige mogli bismo pripisati povredi.
+:::
+
 ## Bilješka za spis {.unnumbered}
 
 **Za koga i do kada.** Odvjetnica zastupa udrugu studenata koja razmatra tužbu protiv izdavača udžbenika nakon što je AZTN utvrdio da su se dogovorili o cijeni. Treba bilješku od najviše jedne stranice prije nego što udruga odluči hoće li tužiti.
@@ -412,4 +461,4 @@ Ta tvrdnja ima dvije ograde koje pravnik mora znati izgovoriti, i uz njih jedan 
 
 **Što još ne znamo.** U ovom poglavlju trošak knjižare i krojačica bio je zadan, 12 eura po primjerku i od 500 do 900 eura po haljini. Odakle ti brojevi? Zašto bi četvrtoj krojačici haljina stajala više nego prvoj i zašto bi trošak dodatnog primjerka rastao s količinom? Odgovor leži u tome kako se kombiniraju rad, oprema i vrijeme, i daje ga 5. poglavlje. Ono se vraća gradu iz 1. poglavlja, kojem je privatno poduzeće upravo ponudilo drugi vodovod.
 
-**Izvori za ovo poglavlje.** Ekonomski dio slijedi Pindyck i Rubinfeld, poglavlja 3, 4 i 9, i Samuelson i Nordhaus, poglavlje 5. Nazivi slijede raniju praksu ove knjige, uz probitak kao glavni i višak kao usporedni naziv, i prije objave ih treba usporediti s hrvatskim izdanjima tih udžbenika. Brojevi o Petri, čašama vode, ploči, krojačicama i udžbeniku zamišljeni su radi računa. Pravni navodi provjereni su 5. prosinca 2026. prema pročišćenim tekstovima na mrežnim stranicama zakon.hr i informator.hr i čekaju pravnu recenziju. Članci 1046. i 1089. ZOO-a te članak 173. Ovršnog zakona prepričani su bez navoda iznosa i treba ih usporediti s važećim tekstom u Narodnim novinama.
+**Izvori za ovo poglavlje.** Ekonomski dio slijedi Pindyck i Rubinfeld, poglavlja 3, 4 i 9, i Samuelson i Nordhaus, poglavlje 5. Nazivi slijede raniju praksu ove knjige, uz probitak kao glavni i višak kao usporedni naziv, i prije objave ih treba usporediti s hrvatskim izdanjima tih udžbenika. Brojevi o Petri, čašama vode, ploči, krojačicama i udžbeniku zamišljeni su radi računa. Pregled izvora od 5. prosinca 2026. dopunjen je 14. prosinca za pravila o jednostranom raskidu. Pravni navodi čekaju pravnu recenziju. Članci 1046. i 1089. ZOO-a te članak 173. Ovršnog zakona prepričani su bez navoda iznosa i treba ih usporediti s važećim tekstom u Narodnim novinama.

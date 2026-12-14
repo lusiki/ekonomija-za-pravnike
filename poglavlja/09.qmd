@@ -15,6 +15,8 @@ source("../dizajn/slike.R")
 tema_knjige <- function() tema_mjere("bottom")
 ```
 
+**Nakon poglavlja moći ćete** odvojiti rast cijena od rasta količina i sastaviti provjerljivu indeksnu klauzulu.
+
 ## Što sve ulazi u BDP? {#tema-9-1}
 
 Do tridesetih godina prošlog stoljeća nijedna vlada nije znala koliko njezino gospodarstvo proizvodi. Kad je nastupila Velika depresija, političari su o padu mogli suditi tek po pojedinim podacima, po prijevozu tereta željeznicom, cijenama dionica ili redovima nezaposlenih. Ukupne mjere nije bilo. Sustav nacionalnih računa, iz kojeg je nastao današnji BDP, razvijen je upravo zato da bi se na takvo pitanje moglo odgovoriti jednim brojem.
@@ -51,7 +53,7 @@ Pravnici taj račun već poznaju iz poreznog prava. Porez na dodanu vrijednost s
 
 Zašto bi tri zbroja morala dati isti broj? Zato što je svaki euro koji kupac kruha plati ujedno nečiji prihod. Šest eura iz tablice raspodijeljeno je kao plaće pekara i mlinara, zarada poljoprivrednika i dobit pekare. Kad grad plati novu sudnicu, izdatak grada prihod je građevinske tvrtke, a njezini troškovi plaće su radnika. U praksi se tri zbroja ne poklapaju savršeno jer se podaci prikupljaju iz različitih izvora, pa statističari razliku usklađuju.
 
-**Zašto se BDP računa po zajedničkim pravilima.** Hrvatska BDP ne računa po vlastitom nahođenju. Uredba (EU) br. 549/2013 o Europskom sustavu nacionalnih i regionalnih računa (ESA 2010) propisuje pojmove, definicije i pravila knjiženja koji vrijede u svim državama članicama. [Uredba (EU) br. 549/2013](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:32013R0549) Razlog nije samo statistička urednost. O BDP-u i srodnim mjerama u Uniji ovise novac i obveze. Najveći dio uplate svake države u proračun Unije razmjeran je njezinu bruto nacionalnom dohotku, prema članku 2. stavku 1. točki (d) Odluke Vijeća (EU, Euratom) 2020/2053 o sustavu vlastitih sredstava. [Odluka Vijeća (EU, Euratom) 2020/2053](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:32020D2053) Granice iz postupka u slučaju prekomjernog deficita izražene su kao postotak BDP-a. Država koja bi BDP računala velikodušnije od drugih plaćala bi manje u zajednički proračun ili bi lakše ostala ispod granica. Zajednička pravila zato su uvjet da bi se pravila o novcu uopće mogla primijeniti.
+**Zašto se BDP računa po zajedničkim pravilima.** Hrvatska BDP ne računa po vlastitom nahođenju. Uredba (EU) br. 549/2013 o Europskom sustavu nacionalnih i regionalnih računa (ESA 2010) u članku 1. stavku 2. točki (a) i Prilogu A propisuje pojmove, definicije i pravila knjiženja koji vrijede u svim državama članicama. [Uredba (EU) br. 549/2013](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:32013R0549) Razlog nije samo statistička urednost. O BDP-u i srodnim mjerama u Uniji ovise novac i obveze. Najveći dio uplate svake države u proračun Unije razmjeran je njezinu bruto nacionalnom dohotku, prema članku 2. stavku 1. točki (d) Odluke Vijeća (EU, Euratom) 2020/2053 o sustavu vlastitih sredstava. [Odluka Vijeća (EU, Euratom) 2020/2053](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:32020D2053) Granice iz postupka u slučaju prekomjernog deficita izražene su kao postotak BDP-a. Kad bi država iskazala veći BDP uz isti dug, omjer duga i BDP-a bio bi niži. Za vlastito sredstvo Unije na temelju bruto nacionalnog dohotka vrijedi drugi račun. Kad bi samo toj državi porastao udio u ukupnom bruto nacionalnom dohotku Unije, porastao bi i njezin udio u financiranju zadanog iznosa iz tog izvora. Zajednička pravila zato su uvjet da bi se pravila o novcu uopće mogla primijeniti.
 
 ESA 2010 donosi i jedno pravilo koje studente prava redovito iznenadi. U BDP ulaze i nezakonite djelatnosti ako u njima kupac i prodavatelj dobrovoljno razmjenjuju dobra ili usluge, primjerice prodaja droge ili krijumčarenje. Statistika ne ocjenjuje je li razmjena dopuštena. Pita samo je li proizvedeno nešto što netko kupuje. Od 2014. države članice moraju takve procjene uključiti u svoje nacionalne račune.
 
@@ -141,7 +143,7 @@ Deflator je odgovorio na pitanje koliko su porasle cijene svega proizvedenog. Ul
 
 Zamislite da trebate izmjeriti koliko je poskupio život kućanstva. Prva je ideja jednostavna. Sastavite popis svega što prosječno kućanstvo kupi u godini dana, zapišite koliko je ta košarica stajala lani, a koliko danas, i podijelite dva iznosa. Upravo to radi **indeks potrošačkih cijena**. Državni zavod za statistiku (DZS) svakog mjeseca prikuplja cijene nekoliko stotina proizvoda i usluga u trgovinama diljem zemlje, od kruha i struje do frizerskih usluga. Svaku skupinu ponderira prema tome koliki dio izdataka kućanstva na nju otpada. Kad poskupi hrana, na koju kućanstva troše više od četvrtine novca, indeks se pomakne mnogo više nego kad poskupe usluge obrazovanja. Neki proizvodi u košarici su samo dio godine. Sladoled ili ljetna odjeća zimi se gotovo ne kupuju, pa statistika za njih ima posebna pravila. Zato je mjesečna promjena indeksa u listopadu, kad u trgovine stiže nova sezonska odjeća, često veća nego u kolovozu, kad je odjeća na sniženju.
 
-**Dva indeksa za istu zemlju.** DZS objavljuje dva indeksa potrošačkih cijena. Nacionalni **indeks potrošačkih cijena** (IPC) prati izdatke hrvatskih kućanstava. **Harmonizirani indeks potrošačkih cijena** (HIPC) računa se po pravilima koja vrijede u cijeloj Europskoj uniji i obuhvaća sve izdatke za potrošnju na hrvatskom području, pa i izdatke stranih turista. Pravni temelj HIPC-a je Uredba (EU) 2016/792 o harmoniziranim indeksima potrošačkih cijena. [Uredba (EU) 2016/792](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:32016R0792) HIPC je nastao zbog prava. Članak 140. UFEU-a i Protokol br. 13 o kriterijima konvergencije traže da se stabilnost cijena država koje žele uvesti euro mjeri indeksom potrošačkih cijena na usporedivoj osnovi. Isti indeks danas koristi Europska središnja banka kad ocjenjuje je li postigla svoj cilj stabilnosti cijena.
+**Dva indeksa za istu zemlju.** DZS objavljuje dva indeksa potrošačkih cijena. Nacionalni **indeks potrošačkih cijena** (IPC) prati potrošnju privatnih kućanstava koja žive u Hrvatskoj. **Harmonizirani indeks potrošačkih cijena** (HIPC) u Hrvatskoj obuhvaća i novčane izdatke nerezidenata, primjerice turista, te institucionalnih kućanstava. [DZS, metodološka objašnjenja uz indekse potrošačkih cijena](https://podaci.dzs.hr/media/pdhdyigu/cij-2026-1-2_2-indeksi-potro%C5%A1a%C4%8Dkih-cijena-u-velja%C4%8Di-2026-prva-procjena.pdf#page=3) Zajednička pravila o obuhvatu daje [Uredba (EU) 2016/792, članci 1. do 3.](https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:32016R0792) HIPC je nastao zbog prava. Članak 140. UFEU-a i Protokol br. 13 o kriterijima konvergencije traže da se stabilnost cijena država koje žele uvesti euro mjeri indeksom potrošačkih cijena na usporedivoj osnovi. Isti indeks danas koristi Europska središnja banka kad ocjenjuje je li postigla svoj cilj stabilnosti cijena.
 
 Razlika u obuhvatu nije sitnica. Pogledajte pondere iz listopadske objave DZS-a.
 
@@ -242,9 +244,13 @@ Ulagačica ima susjeda koji drži instrukcije iz matematike. Uzima 20 eura za sa
 
 Važno je razumjeti i što statistika već radi. ESA 2010 traži da BDP bude iscrpan. DZS zato procjenjuje i dio proizvodnje koji se ne vidi u poreznim prijavama i dodaje ga službenom BDP-u. Siva ekonomija nije dakle sasvim izvan BDP-a. Problem je u tome što se procjenjuje, a ne mjeri.
 
-**Kako pravo smanjuje sivu zonu.** Hrvatska je 2013. uvela fiskalizaciju u prometu gotovinom. Zakon o fiskalizaciji u prometu gotovinom obvezao je prodavatelje da svaki račun plaćen novčanicama, kovanicama ili karticom prije izdavanja elektronički prijave Poreznoj upravi, koja mu dodjeljuje jedinstvenu oznaku. [Zakon o fiskalizaciji u prometu gotovinom, NN 133/2012](https://www.zakon.hr/z/1473/zakon-o-fiskalizaciji-u-prometu-gotovinom-2013-2016) Kupac koji uzme račun može provjeriti je li prijavljen. Ekonomska logika je jednostavna. Prodavatelj koji ne izda račun riskira kaznu, a kupac postaje nadzornik bez plaće. Zakon o fiskalizaciji iz 2025. obvezu je proširio. Od 1. siječnja 2026. fiskaliziraju se i računi plaćeni preko transakcijskog računa, a poduzetnici u sustavu PDV-a međusobno razmjenjuju i fiskaliziraju elektroničke račune. [Zakon o fiskalizaciji, NN 89/2025](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2025_06_89_1233.html) Svaki takav propis mijenja i BDP. Posao koji izađe iz sive zone prestaje biti procjena i postaje zabilježena proizvodnja, pa službeni BDP može porasti iako nitko nije proizveo ništa novo.
+**Kako pravo smanjuje sivu zonu.** Hrvatska je tijekom 2013. u tri koraka uvela fiskalizaciju u prometu gotovinom. U promet gotovinom ubrajalo se i plaćanje karticom. U redovitom postupku obveznik je pri izdavanju računa elektronički potpisivao i slao podatke Poreznoj upravi. Nakon uspješne provjere ona mu je vraćala jedinstveni identifikator računa. Kupac je mogao provjeriti prijavu u roku od 30 dana. [Zakon o fiskalizaciji u prometu gotovinom, NN 133/2012, članci 2., 17., 27. i 37.](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2012_12_133_2822.html) Ekonomska logika je jednostavna. Prodavatelj koji ne izda račun riskira kaznu, a kupac postaje nadzornik bez plaće.
 
-**Utaja nije isto što i porezno planiranje.** U raspravama o porezima često se u istu rečenicu stave dvije različite stvari. Instruktor koji ne prijavi prihod skriva porezno relevantnu činjenicu. Kad je skriveni porez dovoljno velik, to je kazneno djelo utaje poreza ili carine iz članka 256. Kaznenog zakona. Multinacionalno poduzeće koje sjedište i prava intelektualnog vlasništva preseli u državu s nižom stopom poreza na dobit postupa drukčije. Ako je preseljenje stvarno i prijavljeno, to je zakonito porezno planiranje, koliko god ga netko smatrao nepravednim. Granicu između njih povlače pravila o zlouporabi prava i o stvarnom sjedištu, a ne ekonomska analiza.
+Od 1. siječnja 2026. obveza fiskalizacije u krajnjoj potrošnji obuhvaća i račune plaćene preko transakcijskog računa. Odvojeno je uređena razmjena eRačuna za domaće transakcije. Poduzetnik u sustavu PDV-a u pravilu ih od tada izdaje i prima, a obje strane fiskaliziraju eRačun. Za obveznike poreza na dobit ili na dohodak od samostalne djelatnosti izvan sustava PDV-a obveza primanja počela je 2026., a obveza izdavanja počinje 1. siječnja 2027. [Zakon o fiskalizaciji, NN 89/2025, članci 3., 4., 38., 39., 41., 47. i 80.](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2025_06_89_1233.html)
+
+Kad će se to vidjeti u BDP-u? Ako je statistika posao u sivoj zoni već točno procijenila, promjena izvora podataka neće promijeniti ukupni iznos. Ako ga je podcijenila, službeni BDP može porasti iako nitko nije proizveo ništa novo.
+
+**Utaja nije isto što i porezno planiranje.** U raspravama o porezima često se u istu rečenicu stave dvije različite stvari. Instruktor koji ne prijavi prihod skriva porezno relevantnu činjenicu. Je li time počinio kazneno djelo? Prema [članku 256. stavku 1. Kaznenog zakona](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2011_11_125_2498.html) treba, među ostalim, utvrditi cilj izbjegavanja plaćanja poreza te je li zbog propusta obveza smanjena ili ostala neutvrđena iznad zakonskog praga. Iznos neprijavljenog prihoda nije iznos izbjegnutog poreza. Multinacionalno poduzeće koje sjedište i prava intelektualnog vlasništva preseli u državu s nižom stopom poreza na dobit postupa drukčije. Prijava novog sjedišta sama po sebi još ne dokazuje da je riječ o zakonitom poreznom planiranju. Granicu između njih povlače pravila o zlouporabi prava i o stvarnom sjedištu, a ne ekonomska analiza.
 
 Za mjerenje je drugi slučaj zanimljiviji, jer može napuhati BDP. Irska je najpoznatiji primjer. Kad je nekoliko velikih tehnoloških i farmaceutskih poduzeća 2015. u Irsku prenijelo prava intelektualnog vlasništva, irski realni BDP u jednoj je godini porastao za oko četvrtinu. Irci nisu počeli raditi četvrtinu više. Dobit od tih prava knjiži se u Irskoj, ali velik dio odlazi stranim vlasnicima. Zato irski statistički ured uz BDP objavljuje posebnu mjeru dohotka koja uklanja te učinke.
 
@@ -306,6 +312,53 @@ Slično vrijedi za kvalitetu institucija, koju BDP ne mjeri izravno, a o kojoj o
 
 **Zadatak.** Za svaku tvrdnju odredite je li za nju prikladniji BDP po stanovniku, stvarna individualna potrošnja po stanovniku ili ni jedno ni drugo, i obrazložite u jednoj rečenici. Hrvatska ima pravo na najviši udio kohezijskih sredstava. Prosječno hrvatsko kućanstvo troši manje od prosječnog irskog. Hrvatski građani 2025. žive bolje nego 2015. Siromašni u Hrvatskoj žive bolje nego prije deset godina.
 
+## Provjera znanja {#provjera-09 .unnumbered}
+
+::: {.callout-note title="Ekonomist i pravnik"}
+U istom gradu rastu cijene proizvedenih dobara i potrošačke košarice različitim stopama. Ekonomist opisuje obuhvat, pravnik pita koji su rizik stranke htjele podijeliti.
+:::
+
+**Ključni pojmovi i račun.** Nominalni i realni BDP, deflator i indeks potrošačkih cijena. Faktor realnog rasta dobijete dijeljenjem nominalnog faktora faktorom rasta cijena.
+
+::: {.callout-warning title="Česta pogreška"}
+Promjenu bazne godine tumačite kao pad cijena. Prije usporedbe prepišite obje vrijednosti iz niza s istom bazom.
+:::
+
+**Provjerite razumijevanje.** Ulazi li uvozna kava izravno u domaću proizvodnju i u potrošačku košaricu?
+
+**A · Polazište.** Zakupnina je 800 eura. Koliko iznosi nakon povećanja od 4 %?
+
+**B · Promjena uvjeta.** Košarica je poskupjela 6 %. Kolika je nova zakupnina u početnim cijenama?
+
+**C · Primjena.** Naknadno doznajete da ugovor traži omjer indeksa 114,4 i 110. Kolika je razlika prema isplati iz prvog zadatka?
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+U košarici može biti. Proizvodnja kave iz inozemstva ne ulazi u domaći BDP. Domaća trgovačka usluga ulazi.
+
+**A.** Novi je iznos 832 eura.
+
+**B.** 832 / 1,06 daje 784,91 euro. Realni pad iznosi približno 1,89 %.
+:::
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div data-racun="kosarica"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+
+:::
+
+**Ispitno pitanje.** Može li zakupodavac umjesto ugovorenog indeksa primijeniti rast nominalnog BDP-a?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Rast nominalnog BDP-a uključuje promjenu proizvedenih količina. Čak i kada bi se njegove stope slučajno podudarale sa stopama potrošačkih cijena, iz toga ne slijedi ugovorna ovlast. U obračun bih prenio ugovoreni niz i razdoblje.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Prije potpisa predlažem da navedete puni naziv niza, mjesec obračuna i postupak za zakašnjelu objavu. Priložite primjer kako bi obje strane iz istog priopćenja dobile isti iznos.
+:::
+
 ## Bilješka za spis {.unnumbered}
 
 **Za koga i do kada.** Ulagačica s početka poglavlja treba bilješku od najviše jedne stranice prije siječanjskog usklađenja zakupnine, jer je odvjetnički ured već pitao o kojem je indeksu riječ.
@@ -316,4 +369,4 @@ Slično vrijedi za kvalitetu institucija, koju BDP ne mjeri izravno, a o kojoj o
 
 **Što još ne znamo.** Izmjerili smo BDP. Koliko će domaći proizvođači prodati ako grad naruči radove i dio opreme kupi u inozemstvu? Vratimo se zato gradu iz 1. poglavlja, koji je birao između sudnice i škole. Kad naruči obnovu škole, izvođač isplati radnike, a radnici dio plaće potroše u lokalnim trgovinama. Koliko proizvodnje pokrene jedan gradski izdatak, pita 10. poglavlje.
 
-**Izvori za ovo poglavlje.** Ekonomski dio slijedi Blanchard, poglavlje 2, i Samuelson i Nordhaus, poglavlje 20. Primjeri sa sirom i biciklima te s pšenicom i kruhom preuzeti su s predavanja, a ulagačica, zakupnina od 800 eura, studentica sa studentskog servisa i susjedi izmišljeni su radi računa. Podaci o BDP-u, dugu i manjku opće države, HIPC-u i standardu kupovne moći preuzeti su s Eurostatove baze 5. prosinca 2026., a podaci o IPC-u iz priopćenja DZS-a od 16. studenoga 2026. Podaci o dugu uspoređeni su 14. prosinca 2026. s tablicom 1 priopćenja NR-2026-4-1/2. Pravni navodi provjereni su 5. prosinca 2026. i čekaju pravnu recenziju. Članak 2. Protokola br. 12, članak 2. stavak 1. točka (d) Odluke 2020/2053, članak 108. stavak 2. Uredbe 2021/1060 i članak 256. Kaznenog zakona prepričani su i treba ih usporediti sa službenim tekstom. Za Zakon o fiskalizaciji u prometu gotovinom treba potvrditi datum početka primjene i koja je sredstva plaćanja obuhvatio, a za Zakon o fiskalizaciji iz 2025. obveze po skupinama obveznika i rokove. Opis obuhvata IPC-a i HIPC-a treba usporediti s metodološkim objašnjenjima DZS-a.
+**Izvori za ovo poglavlje.** Ekonomski dio slijedi Blanchard, poglavlje 2, i Samuelson i Nordhaus, poglavlje 20. Primjeri sa sirom i biciklima te s pšenicom i kruhom preuzeti su s predavanja, a ulagačica, zakupnina od 800 eura, studentica sa studentskog servisa i susjedi izmišljeni su radi računa. Podaci o BDP-u, dugu i manjku opće države, HIPC-u i standardu kupovne moći preuzeti su s Eurostatove baze 5. prosinca 2026., a podaci o IPC-u iz priopćenja DZS-a od 16. studenoga 2026. Podaci o dugu uspoređeni su 14. prosinca 2026. s tablicom 1 priopćenja NR-2026-4-1/2. Pregled izvora od 5. prosinca 2026. dopunjen je 14. prosinca za nacionalne račune, obuhvat indeksa cijena, fiskalizaciju i utaju poreza. Pravni navodi čekaju pravnu recenziju. Posebno treba provjeriti primjenu članka 2. Protokola br. 12, članka 2. stavka 1. točke (d) Odluke 2020/2053 i članka 108. stavka 2. Uredbe 2021/1060.

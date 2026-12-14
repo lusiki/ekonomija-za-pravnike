@@ -14,6 +14,8 @@ Ni na jedno od tih pitanja ne odgovara samo pravo. Pravo kaže tko o vojarni smi
 source("../dizajn/slike.R")
 ```
 
+**Nakon poglavlja moći ćete** odabrati paviljone uz zadani broj sudnica i novčano vrednovati propuštenu prodaju.
+
 ## Čega se grad odriče kad bira? {#tema-1-1}
 
 Zrak u predavaonici nitko ne dijeli i nitko za njega ne plaća. Ima ga dovoljno za sve, i kad jedan student udahne više, drugome ne ostaje manje. Takva dobra zovemo **slobodnim dobrima**. Paviljoni u vojarni nisu takvi. Svaka prostorija koju dobije sud više nije na raspolaganju školi. Kad dobra nema dovoljno da svi dobiju koliko žele, ono je **ekonomsko dobro**, a stanje u kojem ga nema dovoljno zove se **oskudnost**. Gotovo sve što pravnik susreće u spisima ekonomsko je dobro. Zemljište, novac u proračunu, sati rada sudaca, pa i vrijeme samih stranaka.
@@ -26,7 +28,7 @@ Iz oskudnosti slijedi definicija koju je britanski ekonomist Lionel Robbins zapi
 
 Sada se vratite bilješci na margini proračuna. Zgrade grad doista ne stoje ni eura na računu, jer ih je već dobio. Ali grad ih je mogao prodati. Pretpostavite da je sudski vještak tržišnu vrijednost vojarne procijenio na 4 milijuna eura. Grad koji paviljone obnovi za školu ne plaća samo 3,2 milijuna za radove. Odriče se i 4 milijuna koje bi dobio prodajom. Ekonomist zato kaže da škola grad stoji 7,2 milijuna eura, a ne 3,2. Prvi iznos vidi se u proračunu. Drugi se ne vidi nigdje, a jednako je stvaran. Bilješka na margini zamijenila je trošak koji se plaća s troškom koji se propušta, i to je pogreška koju ćete u spisima sretati često. Zemljište u vlasništvu općine, poslovni prostor u kojem radi vlastita tvrtka, vrijeme koje vlasnik obrta ulaže u svoj posao. Ništa od toga nije besplatno samo zato što nitko ne ispostavlja račun.
 
-Zakon je ovu pogrešku djelomično već ispravio. Prema članku 391. stavku 1. Zakona o vlasništvu i drugim stvarnim pravima nekretnine u vlasništvu jedinice lokalne samouprave mogu se otuđiti samo na osnovi javnog natječaja i uz naknadu utvrđenu prema tržišnoj cijeni, ako zakonom nije drukčije određeno. [Zakon o vlasništvu i drugim stvarnim pravima](https://www.zakon.hr/z/241/Zakon-o-vlasnistvu-i-drugim-stvarnim-pravima) Zakonodavac je time gradu zabranio da se pravi kako vojarna nema cijenu. Stavak 2. istog članka dopušta iznimku kad nekretninu stječe Republika Hrvatska ili druga jedinica samouprave, ako je to u interesu i cilju općega gospodarskog i socijalnog napretka građana. Grad bi, dakle, ministarstvu možda smio prepustiti paviljone i bez natječaja i ispod tržišne cijene. Oportunitetni trošak time ne nestaje. Samo ga više ne pokazuje cijena u ugovoru, pa ga vijeće mora izračunati samo.
+Zakon je ovu pogrešku djelomično već ispravio. Prema članku 391. stavku 1. Zakona o vlasništvu i drugim stvarnim pravima nekretnine u vlasništvu jedinice lokalne samouprave mogu se otuđiti samo na osnovi javnog natječaja i uz naknadu utvrđenu prema tržišnoj cijeni, ako zakonom nije drukčije određeno. [Zakon o vlasništvu i drugim stvarnim pravima, pročišćeni tekst, NN 81/2015](https://narodne-novine.nn.hr/clanci/sluzbeni/2015_07_81_1548.html) Zakonodavac je time gradu zabranio da se pravi kako vojarna nema cijenu. Stavak 2. istog članka dopušta iznimku kad nekretninu stječe Republika Hrvatska ili druga jedinica samouprave, ako je to u interesu i cilju općega gospodarskog i socijalnog napretka građana. Vijeće zato prvo treba razjasniti stječe li Republika Hrvatska vlasništvo ili ministarstvo samo uzima paviljone u zakup. Sama činjenica da je zakupnik ministarstvo ne znači da su ispunjene pretpostavke iz stavka 2. Oportunitetni trošak time ne nestaje. Samo ga više ne pokazuje cijena u ugovoru, pa ga vijeće mora izračunati samo.
 
 **Granica proizvodnih mogućnosti.** Pogledajmo sada pet paviljona izbliza. Nisu jednaki. Prvi ima velike dvorane s visokim stropom, a malo prozora. U njemu stanu četiri sudnice, ali samo dvije učionice po propisanim mjerilima. Posljednji je podijeljen na mnogo svijetlih soba srednje veličine, idealnih za razrede, a nijedna nije dovoljno velika za raspravu s više stranaka. U svakom paviljonu možete urediti ili sudnice ili učionice.
 
@@ -142,7 +144,7 @@ Pristup se razvio u šezdesetima i sedamdesetima prošlog stoljeća na američki
 
 Ekonomska analiza prava postavlja dva različita pitanja. Prvo glasi kako će se ljudi ponašati pod određenim pravilom. Na to smo pitanje maloprije odgovorili za ministarstvo. Drugo glasi koje bi pravilo trebalo izabrati. Na to pitanje ekonomija sama ne odgovara, jer ono ovisi o tome čije koristi i troškove koliko vrednujemo. Razliku između tih dvaju pitanja razvit ćemo u sljedećem odsjeku.
 
-**Trošak dogovora.** Grad i ministarstvo dogovorit će se tek nakon mnogo posla. Treba naručiti procjenu vještaka, pregovarati o trajanju zakupa, napisati ugovor, pribaviti odluku vijeća i suglasnosti, a poslije provjeravati poštuje li druga strana ono što je obećala. Sve to stoji vrijeme i novac. Troškove pronalaženja druge strane, pregovaranja te praćenja i provedbe dogovora zovemo **transakcijskim troškovima**. Velik dio prava postoji upravo zato da ih smanji. Zemljišna knjiga štedi kupcu istraživanje tko je vlasnik. Dispozitivna pravila Zakona o obveznim odnosima štede strankama pisanje odredbi za svaki mogući slučaj. Kad su transakcijski troškovi visoki, dogovor koji bi koristio objema stranama možda se neće ni sklopiti. Zašto je to tako i što pravo tada može učiniti, pokazat ćemo u 7. poglavlju, na susjedima tvornice koja dimi.
+**Trošak dogovora.** Grad i ministarstvo dogovorit će se tek nakon mnogo posla. Treba naručiti procjenu vještaka, pregovarati o trajanju zakupa, napisati ugovor, pribaviti odluku vijeća i suglasnosti, a poslije provjeravati poštuje li druga strana ono što je obećala. Sve to stoji vrijeme i novac. Troškove pronalaženja druge strane, pregovaranja te praćenja i provedbe dogovora zovemo **transakcijskim troškovima**. Velik dio prava postoji upravo zato da ih smanji. Zemljišna knjiga štedi kupcu istraživanje tko je vlasnik. Prema [članku 11. Zakona o obveznim odnosima](https://narodne-novine.nn.hr/clanci/sluzbeni/2005_03_35_707.html) stranke mogu drukčije urediti svoj odnos kad im to dopuštaju odredba i njezin smisao. Ako o takvom pitanju ništa ne ugovore, vrijedi zakonsko pravilo. Ta **dispozitivna pravila** štede im pisanje odredbi za svaki mogući slučaj. Kad su transakcijski troškovi visoki, dogovor koji bi koristio objema stranama možda se neće ni sklopiti. Zašto je to tako i što pravo tada može učiniti, pokazat ćemo u 7. poglavlju, na susjedima tvornice koja dimi.
 
 **Tri posla države.** U spisu s vojarnom država nastupa kao vlasnik i kao kupac. To je samo jedna od njezinih uloga. Američki ekonomist Richard Musgrave 1959. razvrstao je ono što država radi u gospodarstvu u tri posla, i ta je podjela i danas najkorisnija karta za pravnika koji čita proračun.
 
@@ -233,6 +235,53 @@ Treća je **zaboravljeni ceteris paribus**. Model kaže da kupci pri višoj cije
 
 **Provjerite.** Za prijedlog da sud dobije prvi i drugi paviljon napišite dvije rečenice. U prvoj predvidite kako bi osam sudnica utjecalo na čekanje na ročište i navedite podatak koji bi vam trebao za provjeru, ali i grad s kojim biste usporedili ishod. U drugoj obrazložite zašto biste prednost dali sudnicama ili učionicama. Zatim u prvoj rečenici označite pretpostavku ceteris paribus koju ste prešutno uveli.
 
+## Provjera znanja {#provjera-01 .unnumbered}
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Vještak može dati vrijednost zgrade. Pravnica prvo otvara ispravu kojom je grad zgradu stekao. Ako postoji zabrana prodaje, koju alternativu još smijete staviti u račun?
+:::
+
+**Ključni pojmovi i račun.** Oportunitetni trošak, granica proizvodnih mogućnosti i poticaj. Trošak dodatne sudnice mjerite brojem izgubljenih učionica podijeljenim brojem novih sudnica.
+
+::: {.callout-warning title="Česta pogreška"}
+Zbrajanjem propuštene prodaje i svih budućih zakupnina dvaput koristite istu zgradu. Odaberite najbolju ostvarivu alternativu.
+:::
+
+**Provjerite razumijevanje.** Može li učinkovita raspodjela biti nepravedna?
+
+**A · Polazište.** Poredajte paviljone s 2, 4, 6, 8 i 10 mogućih učionica. Svaki prima četiri sudnice. Koliko učionica ostaje uz osam sudnica?
+
+**B · Promjena uvjeta.** Koliko učionica po sudnici stoji prijelaz s osam na dvanaest sudnica?
+
+**C · Primjena.** Sud zahtijeva zaseban ulaz koji imaju samo posljednja dva paviljona. Koliko učionica za osam sudnica stoji taj uvjet?
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Može. Učinkovitost isključuje mogućnost da dobijemo više jednoga bez odricanja od drugoga. Ne određuje kome pripada prostor.
+
+**A.** Sud dobiva prva dva. Ostaje 6 + 8 + 10 = 24 učionice.
+
+**B.** Treći paviljon stoji šest učionica. Svaka dodatna sudnica prosječno stoji 6 / 4 = 1,5 učionica.
+:::
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div data-racun="paviljoni"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+
+:::
+
+**Ispitno pitanje.** Je li raspored s osam sudnica i dvanaest učionica dokaz lošeg upravljanja?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Bez uvjeta o ulazu sud bi mogao dobiti istih osam sudnica uz dvanaest dodatnih učionica. Uz obvezan zaseban ulaz prva dva paviljona možda otpadaju. Prije zaključka o rasipanju zatražio bih nacrte i procjenu troška pristupa.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Pročelnice, procjenu vojarne vodite odvojeno od izdatka za obnovu. Prije glasanja potvrdite smije li grad prodati zgradu i priložite usporedbu dvaju rasporeda s jednakim brojem sudnica.
+:::
+
 ## Bilješka za spis {.unnumbered}
 
 **Za koga i do kada.** Pročelnica s početka poglavlja treba bilješku od najviše jedne stranice za sjednicu gradskog vijeća u petak, 4. prosinca 2026. Vijećnici nisu ni ekonomisti ni pravnici, pa svaki pojam objasnite rečenicom koju bi mogli ponoviti na sjednici.
@@ -243,4 +292,4 @@ Treća je **zaboravljeni ceteris paribus**. Model kaže da kupci pri višoj cije
 
 **Što još ne znamo.** Vojarna je imala vlasnika koji je odlučivao, i cijena u spisu nije igrala glavnu ulogu. Na većini tržišta nitko ne odlučuje sam. Tisuće kupaca i prodavatelja bira svaki za sebe, a cijena se oblikuje iz njihovih izbora. Kako se to događa i što se dogodi kad propis pokuša cijenu odrediti umjesto njih, pokazuje 2. poglavlje. Počinje istog tjedna, s mladom pravnicom koja za 400 eura traži stan u Zagrebu.
 
-**Izvori za ovo poglavlje.** Ekonomski dio slijedi Samuelson i Nordhaus, poglavlja 1 i 2, i Pindyck i Rubinfeld, poglavlje 1. Od trojice autora udžbenika iz popisa literature Nobelovu nagradu za ekonomiju dobio je Paul Samuelson, 1970. Definicija ekonomije potječe iz knjige Lionela Robbinsa *An Essay on the Nature and Significance of Economic Science* iz 1932., a podjela poslova države iz knjige Richarda Musgravea *The Theory of Public Finance* iz 1959. Vojarna, paviljoni, iznosi i čekanje u dvama gradovima izmišljeni su radi računa. Podaci o dugu i manjku opće države preuzeti su iz izvješća DZS-a od 22. travnja 2026., a revidirani omjer duga iz listopadskog izvješća NR-2026-4-1/2, pregledanog 14. prosinca 2026. Pravni navodi provjereni su 5. prosinca 2026. i čekaju pravnu recenziju. Pragove iz članka 48. Zakona o lokalnoj i područnoj (regionalnoj) samoupravi i doseg iznimke iz članka 391. stavka 2. Zakona o vlasništvu i drugim stvarnim pravima treba usporediti s važećim pročišćenim tekstom.
+**Izvori za ovo poglavlje.** Ekonomski dio slijedi Samuelson i Nordhaus, poglavlja 1 i 2, i Pindyck i Rubinfeld, poglavlje 1. Od trojice autora udžbenika iz popisa literature Nobelovu nagradu za ekonomiju dobio je Paul Samuelson, 1970. Definicija ekonomije potječe iz knjige Lionela Robbinsa *An Essay on the Nature and Significance of Economic Science* iz 1932., a podjela poslova države iz knjige Richarda Musgravea *The Theory of Public Finance* iz 1959. Vojarna, paviljoni, iznosi i čekanje u dvama gradovima izmišljeni su radi računa. Podaci o dugu i manjku opće države preuzeti su iz izvješća DZS-a od 22. travnja 2026., a revidirani omjer duga iz listopadskog izvješća NR-2026-4-1/2, pregledanog 14. prosinca 2026. Pregled izvora od 5. prosinca 2026. dopunjen je 14. prosinca za raspolaganje gradskom imovinom i dispozitivna pravila. Pravni navodi čekaju pravnu recenziju. Pragove iz članka 48. Zakona o lokalnoj i područnoj (regionalnoj) samoupravi i doseg iznimke iz članka 391. stavka 2. Zakona o vlasništvu i drugim stvarnim pravima treba usporediti s važećim pročišćenim tekstom.

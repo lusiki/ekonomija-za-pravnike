@@ -12,15 +12,43 @@ Tko će dugovati carinu i koju stopu uopće treba primijeniti? Može li uvoznik 
 source("../dizajn/slike.R")
 ```
 
+**Nakon poglavlja moći ćete** odrediti raspon obostrano povoljne razmjene i razlikovati carinskog dužnika od osobe koja snosi trošak.
+
 ## Zašto trgujemo i kad smo u svemu brži? {#tema-19-1}
 
 U zemlji A za sastavljanje zaslona treba dva sata, a za sastavljanje pisača četiri. U zemlji B za zaslon treba šest, a za pisač osam sati. Zemlja A troši manje rada za oba proizvoda. Ako radnici mogu prijeći s jednog proizvoda na drugi, koliko zaslona svaka zemlja žrtvuje za pisač?
 
+Prvi odgovor često glasi da se zemlji A više isplati sve napraviti kod kuće. Usporedite najprije vrijeme potrebno za po jedan primjerak iste robe. Radnik iz A za šest sati sastavi tri zaslona dok njegov kolega iz B dovrši jedan. U proizvodnji pisača isti omjer pada na dva prema jedan. A ima **apsolutnu prednost** u obje proizvodnje. Njezina je prednost osobito velika kod zaslona. Kako bi je mogla iskoristiti?
+
+Zatvorite na trenutak granicu i svakoj zemlji dajte po 48 sati rada. Zanemarit ćemo sve ostale troškove i pretpostaviti da je vrijeme izrade svakog sljedećeg primjerka jednako. Dopunite prazna mjesta u tablici tako da se svi sati upotrijebe. U svakoj ćeliji za zaslone upisujete koliko ih se još može proizvesti nakon što su sastavljeni pisači iz prvog stupca.
+
+| Broj pisača | Broj zaslona u A | Broj zaslona u B |
+|---:|---:|---:|
+| 0 | 24 | 8 |
+| 3 | 18 | ? |
+| 6 | ? | 0 |
+
+Za tri pisača u B trebaju 24 sata. Od preostalih 24 dobit ćete četiri zaslona. Za šest pisača u A trebaju također 24 sata. Preostalo je vremena za dvanaest zaslona. Pomičući se niz tablicu po tri pisača odjednom možete vidjeti što se u svakoj zemlji mora žrtvovati. U A nestaje po šest zaslona, u B po četiri. To su različiti nagibi dviju granica proizvodnih mogućnosti koje ste susreli u prvom poglavlju.
+
 **Riješeni primjer.** U zemlji A za četiri sata mogu se napraviti dva zaslona ili jedan pisač. Cijena pisača u propuštenim zaslonima iznosi dva. U zemlji B osam sati dovoljno je za jedan pisač ili četiri trećine zaslona. Pisač ima niži oportunitetni trošak u B, a zaslon u A. Tu razliku zovemo **komparativnom prednošću**.
+
+Provjerite rezultat iz suprotnog smjera. Za jedan zaslon u A žrtvuje se pola pisača, a u B tri četvrtine pisača. Uspoređujte uvijek iste jedinice. Četiri trećine zaslona po pisaču i pola pisača po zaslonu ne možete neposredno usporediti, kao što niste mogli neposredno usporediti dolare za euro i eure za dolar.
+
+**Pregovori o cijeni.** Predstavnica B nudi pisač za tri zaslona. Kupac iz A ustaje od stola. Kod kuće može dobiti pisač za cijenu dvaju zaslona. Uzvrati li ponudom jednog zaslona za pisač, i predstavnica B ima razloga otići. Osam sati potrebnih za pisač kod kuće joj donosi više od jednog zaslona. Za obostranu korist tražimo cijenu višu od četiri trećine i nižu od dva zaslona po pisaču. Na samoj granici jedna zemlja nema što dobiti od trgovine. Koliko će kome pripasti unutar toga raspona ovisi i o pregovaračkoj snazi i o drugim ponudama na tržištu.
 
 Dogovore li razmjenu dva pisača za tri zaslona, zemlja A za ta tri zaslona radi šest sati. Dva bi pisača sama sastavljala osam sati. Zemlja B za dva pisača radi šesnaest sati. Tri bi zaslona sama sastavljala osamnaest. Svaka uštedi po dva sata. Zašto prije potpisa ugovora treba uračunati i prijevoz?
 
+Vratite svakoj zemlji po 48 sati. A ih sada sve upotrijebi za izradu 24 zaslona, a B za šest pisača. Nakon dogovorene razmjene A raspolaže s 21 zaslonom i dva pisača. Za takvu bi kombinaciju sama trebala $21 \times 2 + 2 \times 4 = 50$ sati. B raspolaže s tri zaslona i četiri pisača. I njoj bi za samostalnu proizvodnju trebalo 50 sati. Obje su dobile pristup kombinaciji izvan svojih proizvodnih mogućnosti. Jesu li izabrale upravo onu koju njihovi kupci najviše žele? Za to nam nedostaje podatak o potražnji.
+
+Uvedite sada pregled i prijevoz pošiljke. Ako svaka strana mora angažirati svojeg radnika još jedan sat, svakoj ostaje jedan sat uštede. Uz dva sata na svakoj strani prednost razmjene po ugovorenom omjeru nestaje. Kad bi cijeli posao od tri dodatna sata morala obaviti samo jedna strana, ona bi mogla odbiti posao čak i kad drugoj ostaju puna dva sata koristi. Pregovaranje o mjestu isporuke i o tome tko organizira prijevoz može odlučiti hoće li se trgovina uopće dogoditi.
+
+**Zašto je razlika u satima nastala?** Zamislite da tvornica u A ima nacrt prema kojem jedan radnik može sastaviti zaslon bez dugotrajnog podešavanja. S istim brojem radnika, istim strojevima i istom količinom ostalih materijala za jedan joj zaslon treba manje vremena. Takva razlika u postupku proizvodnje dobro se uklapa u primjer s kojim smo počeli.
+
 Ricardov model naglašava razlike u proizvodnosti rada. Heckscher–Ohlinov model pita kojim čimbenicima zemlja razmjerno obiluje i koji se proizvod njima intenzivno koristi. Ako izvoz poveća potražnju za jednim tipom rada, a uvoz smanji za drugim, ukupna ušteda sati ne govori što se dogodilo s dohotkom svakog radnika.
+
+Za drugu mogućnost zamislite dvije zemlje s istim nacrtima. Prva na sto radnika ima dvadeset strojeva, druga na tisuću radnika sto strojeva. Druga zemlja ima pet puta više strojeva. Ipak, na jednog radnika u prvoj dolazi dvostruko više strojeva. Upravo u tom smislu prva zemlja razmjerno obiluje kapitalom. Ako proizvodnja zaslona traži mnogo strojeva po radniku, a sklapanje pisača razmjerno mnogo rada, u jednostavnom Heckscher–Ohlinovu modelu očekujemo da prva zemlja izvozi zaslone. Za zaključak je bilo potrebno znati i sastav sredstava u zemlji i sastav sredstava u svakoj proizvodnji.
+
+Vratimo radnicu iz pogona pisača u A u priču. Njezino se radno mjesto zatvara čim trgovac zamijeni domaće pisače uvoznima. Tvornica zaslona na drugom kraju zemlje raspisuje natječaj za osobu koja zna upravljati novim strojem. Da bi njezina obitelj mogla iskoristiti prednost razmjene, radnici trebaju vrijeme za osposobljavanje, stan u drugom gradu i prihod za prijelazno razdoblje. U tablici smo pretpostavili da se sat rada mogao odmah prenijeti iz jednog pogona u drugi. To je snažna pretpostavka. Sada možemo razumjeti zašto upravo radnici iz jedne industrije mogu tražiti zaštitu od uvoza i kada je zemlja kao cjelina na dobitku.
 
 ## Carine i kvote na granici {#tema-19-2}
 
@@ -28,9 +56,17 @@ Vratimo uvozniku njegovu pošiljku. Uzmimo za vježbu da je utvrđena carinska v
 
 **Riješeni primjer.** Carina je 900 eura, odnosno devet eura po zaslonu. Trošak po komadu raste s 90 na 99 eura. Ako škole imaju pravo na cijenu od 110 eura, razlika između prodajne cijene i troška uvoza pada s 20 na 11 eura. Ako se za sljedeću isporuku ugovori 115 eura, škole plaćaju pet eura više, a uvozniku ostaju četiri eura manje po komadu nego prije carine. Za ukupni učinak pitajte koliko će komada škole tada kupiti.
 
+Razlika od jedanaest eura još mora pokriti plaće, skladištenje, jamstvene popravke i druge izdatke. Na sto prodanih komada ostaje ukupno 1.100 eura za te namjene. Uz cijenu od 115 eura ostaje 16 eura po komadu. Kad bi škola tada naručila samo šezdeset zaslona i kad bi se narudžba dobavljaču mogla smanjiti na isti broj, ostalo bi 960 eura. Veća razlika po prodanom komadu u tom bi slučaju poduzeću donijela manje novca. Koliko bi komada najmanje trebalo prodati da ostane barem 1.100 eura? Sa 68 komada dobiva se 1.088, a sa 69 već 1.104 eura.
+
+Promijenite redoslijed događaja. Svih sto zaslona već je u skladištu kada škola smanjuje narudžbu na šezdeset. Novac za uvoz cijele pošiljke već je isplaćen. U blagajnu stiže 6.900 eura, dok je na nabavu i carinu otišlo 9.900. Razlika od tri tisuće eura pokazuje koliko se novca još nije vratilo. Uvoznik pritom još ima četrdeset zaslona. Za procjenu konačnog gubitka treba znati komu će ih prodati, po kojoj cijeni i s kojim dodatnim troškovima.
+
 Kupac koji može lako nabaviti zamjenski proizvod ograničava prijenos troška. Ako dobavljač želi zadržati kupca, možda će i on sniziti ponuđenu cijenu. Usporedite to s [rastom cijene dolara](18.qmd#tema-18-1). Oba su računa u ovom primjeru povećala izdatak uvoznika za 900 eura. Tko je primio razliku u pojedinom slučaju?
 
 **Što treba provjeriti u deklaraciji?** Prema članku 70. stavcima 1. i 3. Carinskog zakonika Unije polazište je uz propisane uvjete transakcijska vrijednost uz potrebne prilagodbe. Kod redovitoga puštanja robe koja nije roba Unije u slobodni promet članak 77. stavci 1. do 3. uređuju nastanak carinskog duga prihvaćanjem deklaracije i položaj deklaranta kao dužnika. U neizravnom zastupanju dužnik je i osoba za čiji se račun deklaracija podnosi. Zato u spisu treba i punomoć posrednika. [Uredba (EU) br. 952/2013 o Carinskom zakoniku Unije](https://eur-lex.europa.eu/eli/reg/2013/952/oj/hrv)
+
+Zamislite da je predstavnik prodaje poručio školi da će njihovo društvo „podmiriti sva davanja”. Ta vam poruka može pomoći utvrditi tko je u međusobnom odnosu obećao snositi izdatak. Za pitanje prema komu carinsko tijelo može usmjeriti svoj zahtjev vratite se na deklaraciju, način zastupanja i odredbu o dužniku. Za treće pitanje, komu se zbog mjere na kraju smanjio dohodak, ponovno će vam trebati cijene i prodane količine. Ta tri pitanja pripadaju različitim dijelovima istog spisa.
+
+Na računu stoji „zaslon za nastavu”. Može li ista oznaka pokrivati i uređaj koji škola spaja na jedno računalo i uređaj koji u dvorani prima nekoliko vrsta signala? Platna kartica, ugovor i račun potvrđuju izdatak, ali nijedan od tih dokumenata možda ne otkriva kakve priključke uređaj ima ili za koje je funkcije izrađen. Tu nastaje problem iz starijeg spora pred Sudom EU-a.
 
 ::: {.callout-note title="Iz sudske prakse · Što sve može zaslon?"}
 U predmetu *Kamino International Logistics* monitori su imali više priključaka pa su mogli primati i signale iz drugih izvora osim računala. Sud EU-a u točki 31. polazi od objektivnih obilježja robe. Sama mogućnost prikaza drugih signala nije isključivala tadašnje razvrstavanje među jedinice računalnog sustava. Za ocjenu glavne uporabe trebalo je razmotriti tehnička svojstva i odgovarajuća objašnjenja.
@@ -40,9 +76,110 @@ Za našeg uvoznika tražite tehnički list. Nemojte mu prepisati tarifnu oznaku 
 *[Sud EU-a, C-376/07, 19. veljače 2009., točka 31., točke 57. do 61. i izreka](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62007CJ0376). Tekst pregledan 14. prosinca 2026.*
 :::
 
+**Od jedne pošiljke do cijelog tržišta.** Sada izdvojite drugi primjer. Zamislite malo tržište na kojemu svi prodaju jednak proizvod, svaki kupac može bez troška prijeći drugom prodavatelju, a cijena u inozemstvu ostaje 90 eura koliko god mi kupili. Kupci mogu uvoziti izravno. Nema troškova prijevoza ni ranije ugovorenih prodajnih cijena. Ovdje stoga nema razlike između nabavne i prodajne cijene kakvu je imao uvoznik iz našeg spisa.
+
+Za 90 eura domaći kupci žele 120 zaslona, a domaće tvornice nude ih dvadeset. Preostalih sto stiže iz uvoza. Sa svakim eurom više kupci žele jedan zaslon manje, a tvornice nude jedan više. Uvedemo li carinu od devet eura po komadu, koliko će iznositi nova cijena? Ispod 99 eura nitko ne bi htio uvoziti, a domaćih zaslona nema dovoljno. Iznad 99 eura kupci bi se okrenuli uvozu. Tako se na ovom tržištu cijeli iznos carine prenosi u cijenu.
+
+Po novoj cijeni domaće tvornice nude 29 zaslona, a kupci traže 111. Uvoz pada na 82 komada. Zašto čak za osamnaest kad su domaće tvornice preuzele tek devet? Preostalih devet zaslona kupci su pri višoj cijeni prestali kupovati. Država će od carine dobiti $82 \times 9 = 738$ eura. Tko je predvidio 900 eura prihoda, točno je izračunao iznos po komadu i propustio prilagoditi broj komada.
+
+```{r}
+#| label: fig-carina-uvoz
+#| echo: false
+#| dev: png
+#| dpi: 200
+#| fig-width: 6
+#| fig-height: 3.4
+#| fig-cap: "Od sto uvezenih zaslona nakon carine ostaju 82. Pravokutnik prikazuje prihod od carine, a dva trokuta gubitke zbog promjena proizvodnje i potrošnje."
+#| fig-alt: "Pri cijeni od 90 eura domaća je ponuda 20, a potražnja 120. Pri cijeni od 99 eura ponuda je 29, a potražnja 111. Razlika od 82 komada čini novi uvoz."
+gubitak <- data.frame(
+  x = c(20,29,29,111,111,120), y = c(90,99,90,90,99,90),
+  strana = rep(c("ponuda", "potražnja"), each = 3)
+)
+ggplot() +
+  annotate("rect", xmin = 29, xmax = 111, ymin = 90, ymax = 99, fill = boja_modra, alpha = .17) +
+  geom_polygon(data = gubitak, aes(x, y, group = strana), fill = boja_crvena, alpha = .55) +
+  geom_hline(yintercept = c(90,99), colour = tinta, linewidth = .45) +
+  annotate("segment", x = c(20,29,111,120), xend = c(20,29,111,120),
+           y = 81, yend = c(90,99,99,90), linetype = "dotted", colour = tinta) +
+  annotate("segment", x=11, y=81, xend=42, yend=112, colour=boja_ponude, linewidth=.95) +
+  annotate("segment", x=98, y=112, xend=129, yend=81, colour=boja_potraznje, linewidth=.95) +
+  annotate("text", x=46, y=108, label="Ponuda", hjust=0, colour=boja_ponude, size=3.4) +
+  annotate("text", x=94, y=108, label="Potražnja", hjust=1, colour=boja_potraznje, size=3.4) +
+  annotate("text", x=70, y=94.5, label="82 × 9 = 738 eura", colour=tinta, size=3.5) +
+  scale_x_continuous(breaks=c(20,29,111,120), limits=c(4,136)) +
+  scale_y_continuous(breaks=c(81,90,99,108), expand = expansion(mult=c(0,.05))) +
+  labs(x="Broj zaslona", y="Cijena u eurima") + tema_knjige()
+```
+
+**Kamo je otišao novac kupaca?** Kupci koji još kupuju 111 zaslona za njih plaćaju ukupno 999 eura više. Od toga 738 odlazi državi, a $29 \times 9 = 261$ euro više plaćaju za domaće zaslone u odnosu na cijenu po kojoj su ih prije mogli uvesti. Dio tih 261 euro potreban je da se pokriju veći troškovi proizvodnje dodatnih devet domaćih zaslona.
+
+Zašto dio predstavlja stvarni gubitak? Prve dodatne zaslone tvornice mogu proizvesti uz trošak malo iznad 90 eura. Za posljednje moraju angažirati skuplje strojeve i radnike pa se trošak približava cijeni od 99. Sve smo ih mogli uvesti po 90 eura. Uz pravocrtnu ponudu razlika dodatnog troška u prosjeku iznosi 4,50 eura. Za devet zaslona troši se 40,50 eura više sredstava nego što bi trebalo za uvoz. To je lijevi trokut na slici. Od iznosa od 261 euro preostaje 220,50 eura povećanja proizvođačeva probitka.
+
+S druge strane slike potražite kupce koji odustaju. Koliko im vrijedi devet zaslona između količina 111 i 120? Više od 90, a manje od 99 eura po komadu. Uz pravocrtnu potražnju prosječno im je vrijedilo dati 94,50 eura za nešto što se moglo uvesti za 90. Odustajanjem se gubi još 40,50 eura. Ukupni pad potrošačeva probitka iznosi 999 eura dodatne isplate i 40,50 eura koristi propuštenih kupnji, zajedno 1.039,50 eura.
+
+Oduzmite od toga dobitak domaćih proizvođača i prihod države. Ostaje 81 euro, upravo površina dvaju trokuta. Taj **mrtvi teret** pokazuje koliku smo ukupnu korist izgubili kad smo u računu svakom euru probitka kupca, proizvođača i prihoda države pridali jednaku težinu. Kad biste procjenjivali prijedlog pomoći radnicima koji su iznenada izgubili posao, morali biste još raspraviti kome pomoć treba stići te koliko je od tih 220,50 eura doista pripalo radnicima o kojima je riječ.
+
 **Promijenite mjeru.** Umjesto carine dopustite uvoz samo 80 zaslona. Ako bi se inače uvezlo sto, kvota ograničava količinu. Tko dobiva razliku ako zbog nestašice naraste prodajna cijena? Potražite kako se dodjeljuju dozvole. Besplatna dodjela i javna dražba mogu uz istu količinu dati različit prihod državi.
 
+Na našem tržištu svaki euro rasta cijene smanjuje uvoz za dva komada. Za pad sa sto na osamdeset stoga treba porast od deset eura. Pri cijeni od sto eura kupci traže 110 zaslona, a tvornice nude trideset. Onaj tko dobije pravo da uveze po 90 i proda po sto eura stječe korist od deset eura po zaslonu. Za svih osamdeset to je 800 eura. Zovemo je **rentom od kvote**. Uz dovoljno ponuđača na dražbi država bi od prodaje prava na uvoz mogla prikupiti gotovo cijelu tu svotu.
+
+Prijašnja carina i nova kvota još nisu sasvim usporedive. Jedna je dopustila uvoz 82 komada, druga osamdeset. Spustimo stoga carinu na nulu i izdamo besplatne dozvole za upravo 82 komada. Dobili bismo cijenu od 99 eura i rentu od 738 eura u rukama vlasnika dozvola. Sada povećajte potražnju za deset komada pri svakoj cijeni. Pri staroj carini od devet eura kupci bi mogli uvesti još deset zaslona po istoj cijeni. Uz nepromijenjenu kvotu to ne mogu. Cijena se mora podići za pet eura, dok domaći proizvođači ne dodaju pet komada i kupci ne odustanu od preostalih pet. Jednaki početni ishodi dviju mjera razilaze se čim se promijene tržišne prilike.
+
+Na kraju u spis stiže zahtjev za dodatnim ispitivanjem svakog modela zaslona. Pretpostavimo trošak od tisuću eura po modelu, neovisno o broju uvezenih komada. Onomu tko uvozi deset primjeraka to dodaje sto eura po komadu, a onomu tko ih uvozi tisuću samo jedan euro. Pravilo s jednakim iznosom po modelu može tako osobito pogoditi male dobavljače. Za ocjenu mjere ipak još trebate doznati koju opasnost ispitivanje smanjuje, koliko korisnici time dobivaju i postoji li jeftiniji način da se postigne isto. Uočiti da mjera poskupljuje uvoz prvi je korak u njezinoj gospodarskoj analizi.
+
+**Što kada druga zemlja odgovori?** U račun o zaslonima još nismo uvrstili domaće proizvođače pisača koji izvoze na tržište našeg dobavljača. Ako ondje poraste carina na pisače, kupcima te zemlje poskupljuju naši proizvodi. Domaći izvoznik može sniziti svoju cijenu, izgubiti dio narudžbi ili potražiti nove kupce. Poduzeća koja su tražila zaštitu od konkurencije na domaćem tržištu i poduzeća čija se prodaja smanjila u inozemstvu možda uopće ne posluju u istom gradu. Zato uz izračun iz jednog sektora potražite i prigovore izvoznika. Njihovi se gubici neće pojaviti ni u deklaraciji za zaslone ni u prihodu od te carine.
+
+Nećete svaki takav zahtjev za zaštitom moći provjeriti na jednoj tečajnoj ili carinskoj listi. U trgovinskim pregovorima članice mogu preuzeti obvezu da za određenu robu neće prijeći određenu razinu carinske stope. Stopa koju u nekom trenutku doista primjenjuju može biti niža od te razine. Zamislite gornju granicu od 12 % i primijenjenu stopu od 8 %. Na 9.000 eura razlika je 360 eura. Za trošak današnje isporuke zanima vas primijenjena stopa za konkretnu robu. Za razmatranje što bi se moglo promijeniti prije sljedeće isporuke želite znati i koliki je razmak do preuzete granice. [Svjetska trgovinska organizacija, carinski profil Europske unije](https://ttd.wto.org/en/profiles/european-union)
+
 **Zadatak.** U [TARIC-u Europske komisije](https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=hr) unesite datum, podrijetlo i tarifnu oznaku tek kad ih utvrdite. U [profilu EU-a pri Svjetskoj trgovinskoj organizaciji](https://ttd.wto.org/en/profiles/european-union) usporedite primijenjenu i obvezujuću stopu. Obrazložite zašto prosjek skupine ne rješava ovaj spis. Za spornu necarinsku prepreku najprije pronađite mjeru i članice između kojih bi se vodio spor.
+
+## Provjera znanja {#provjera-19 .unnumbered}
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Ekonomist pita koliko će škola još kupovati uz višu cijenu. Pravnik čita deklaraciju i provjerava u čije ime posrednik nastupa. Odgovori mogu voditi različitim osobama.
+:::
+
+**Ključni pojmovi i račun.** Komparativna prednost i prijenos troška. Oportunitetni trošak jednog pisača izražavamo brojem zaslona koje bismo izradili u istim satima.
+
+::: {.callout-warning title="Česta pogreška"}
+Zaključujete da brža zemlja mora sve proizvoditi sama. Usporedite najprije što svaka žrtvuje za dodatni proizvod.
+:::
+
+**Provjerite razumijevanje.** Zašto carina od devet eura ne mora povisiti cijenu za devet?
+
+**A · Polazište.** Zemlji A trebaju dva sata za zaslon i četiri za pisač. Zemlji B treba šest i osam. Koliko zaslona stoji pisač u svakoj zemlji?
+
+**B · Promjena uvjeta.** A predaje tri zaslona za dva pisača iz B. Koliko sati svaka štedi?
+
+**C · Primjena.** Svaka zemlja gubi po jedan sat na prijevoz. Kolika je neto ušteda i kada bi nestala za obje?
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Uvoznik može prihvatiti manju razliku po jedinici kako bi zadržao dio prodaje.
+
+**A.** U A dva zaslona, u B četiri trećine zaslona. B ima niži oportunitetni trošak pisača.
+
+**B.** A radi šest umjesto osam sati. B radi šesnaest umjesto osamnaest. Svaka štedi dva sata.
+:::
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div data-racun="trgovina"></div>
+<div data-racun="carina"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+
+:::
+
+**Ispitno pitanje.** Sto zaslona vrijedi 9.000 eura. Uz oglednu carinu od 10 % cijena raste sa 110 na 115. Tko snosi teret uz istu količinu?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Kupci daju ukupno 500 eura više. Uvozniku se razlika smanjuje za četiri eura po komadu, ukupno 400. Zbroj pokriva 900 eura carine. Tko je carinski dužnik utvrdio bih iz deklaracije i načina zastupanja.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Za školsku ponudu priložite tehnički list zaslona i zatražite potvrdu razvrstavanja. U ponudi izrijekom navedite jesu li davanja uključena te koliki iznos vrijedi ako se količina smanji.
+:::
 
 ## Bilješka za spis {.unnumbered}
 
@@ -54,4 +191,4 @@ Za našeg uvoznika tražite tehnički list. Nemojte mu prepisati tarifnu oznaku 
 
 **Što još ne znamo.** Uvoznik je dobio i ponudu iz Italije u eurima. Usporedit ćemo što duguje zajedničkoj valuti, a što pravilima unutarnjeg tržišta.
 
-**Izvori za ovo poglavlje.** Samuelson i Nordhaus, poglavlje 15, te Pindyck i Rubinfeld, poglavlje 16. Troškovi, sati rada, kvota i carinska stopa zamišljeni su isključivo za vježbu. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.
+**Izvori za ovo poglavlje.** Samuelson i Nordhaus, poglavlje 15, te Pindyck i Rubinfeld, poglavlje 16. Sati rada, cijene, troškovi, ponuda i potražnja, kvote i carinske stope zamišljeni su isključivo za vježbu. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.

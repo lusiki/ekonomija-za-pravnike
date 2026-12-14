@@ -34,4 +34,35 @@ for (let izdanje = 0; izdanje <= 12; izdanje++) {
     assert.equal(x.dug - 60, x.novac - x.saldo);
   }
 }
-console.log("Provjereno pet interaktivnih računa.");
+const m = require("../dizajn/racuni.js");
+assert.equal(Object.keys(m).length, 21);
+assert.deepEqual(m.paviljoni(2), {sud:8,skola:24,iduci:6});
+blizu(m.kruh(2.2,160).e, -2.33);
+blizu(m.kruh(2.2,160).prihod, 352);
+assert.deepEqual(m.knjige(25), {q:150,vise:750,gubitak:125});
+blizu(m.mreza(4,2).prosjek, 3.5);
+blizu(m.lijek(4,3).gubitak, 8000);
+assert.deepEqual(m.ugljik(50), {ostaje:1,trosak:65,porez:50});
+assert.equal(m.ugljik(45).ostaje,2);
+blizu(m.obveznica(5,1).cijena,9523.81);
+blizu(m.kosarica(6,4).realno,784.91);
+assert.deepEqual(m.islm(140,80),{i:6,y:110,ostatak:-1000});
+blizu(m.rad(297,18.3).ljudi,54.351);
+blizu(m.phillips(2,4,3).inflacija,6);
+blizu(m.grad(.48,5.2).prostor,-.02);
+blizu(m.dolar(.99,.92).razlika,700);
+assert.deepEqual(m.trgovina(3,2),{a:2,b:2});
+assert.deepEqual(m.carina(10,115),{namet:900,trosak:99,ostaje:16});
+assert.equal(m.euro(4.9,2.6).oba,true);
+assert.equal(m.euro(5,1).oba,false);
+const fs=require("node:fs"), path=require("node:path");
+const widgets=[];
+for (let i=1;i<=21;i++) {
+  const num=String(i).padStart(2,"0");
+  const source=fs.readFileSync(path.join(__dirname,"../poglavlja/"+num+".qmd"),"utf8");
+  for (const part of ["Iz sudske prakse","Ekonomist i pravnik","Česta pogreška","Bilješka za klijenta","Ogledni odgovor za odličan","#provjera-"+num]) assert.ok(source.includes(part),num+" "+part);
+  for(const item of source.matchAll(/data-racun="([a-z]+)"/g)) widgets.push(item[1]);
+  if(i===2)assert.ok(fs.readFileSync(path.join(__dirname,'../materijali/_najamnina.qmd'),'utf8').includes('id="granica"'));
+}
+assert.deepEqual(widgets.sort(),Object.keys(m).sort());
+console.log("Provjereno 21 poglavlje i svi zajednički modeli.");

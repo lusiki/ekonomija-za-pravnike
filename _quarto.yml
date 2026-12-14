@@ -5,6 +5,8 @@ project:
     - ucenje/*.md
     - dizajn/fontovi/*
     - dizajn/racuni.js
+    - dizajn/usporedba.js
+    - podaci/*
 lang: hr
 language:
   toc-title-document: "U ovom poglavlju"
@@ -69,6 +71,8 @@ book:
     - dodaci/B.qmd
     - dodaci/C.qmd
     - dodaci/D.qmd
+    - dodaci/E.qmd
+    - dodaci/F.qmd
 format:
   html:
     theme:

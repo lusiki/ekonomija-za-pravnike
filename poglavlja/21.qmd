@@ -12,6 +12,8 @@ Koji je akt promijenio valutu plaćanja i može li se iz njega izračunati kolik
 source("../dizajn/slike.R")
 ```
 
+**Nakon poglavlja moći ćete** usporediti četiri gospodarstva, protumačiti indeks stanova prema plaći i ograničiti zaključak na ono što podaci mjere.
+
 ## Kako usporediti dohodak po stanovniku? {#tema-21-1}
 
 Uvoznik je 2020. dostavljao robu hotelima. Kad je izostao dio gostiju iz inozemstva, hoteli su naručivali manje robe. Trošak stranoga gosta u hotelu dio je hrvatskog izvoza usluga. Manji hotelski račun ne otkriva sam koliko se promijenila potrošnja hrvatskih kućanstava. Zato izdvojite redak izvoza, redak osobne potrošnje i redak ulaganja.
@@ -80,6 +82,150 @@ Usporedite dvije završene godine iz iste statističke objave. Iznosi su u milij
 **Tko je vjerovnik?** Domaća banka i strani fond mogu držati istu državnu obveznicu u eurima. Preprodaja od banke fondu mijenja rezidentnost vjerovnika, a valuta i dospijeće ostaju isti. U tablici iz razdoblja kune razlikujte i valutnu klauzulu. Odgovor o valutnom riziku ne dobiva se iz adrese kupca.
 
 **Je li škola dovršena?** Uz projekt iz Mehanizma za oporavak i otpornost odvojite odobrenje sredstava, ispunjenje dogovorenih pokazatelja, isplatu i stvarnu predaju učionice. Otvorite [ocjenu Europske komisije za hrvatski zahtjev za plaćanje od 29. srpnja 2025.](https://commission.europa.eu/document/download/b79ee3c9-eb22-4fec-ab64-6359ce91606d_en?filename=C_2025_5360_1_EN_annexe_acte_autonome_nlw_part1_v1.pdf) i odaberite jedan pokazatelj. Koji dokument dokazuje njegovo ispunjenje? Za učinak naše zamišljene škole na održavanje nastave u jednoj smjeni potražite raspored prije i poslije radova te podatak o broju upisanih učenika.
+
+### Što plaća može kupiti? {#usporedba}
+
+Vratimo se Ani. Agent joj je u deset godina pokazao dva stana od pedeset četvornih metara. Drugi je stajao dvostruko više. „Je li se kupnja toliko udaljila od mene?” Za trenutak zanemarite razliku među stanovima. Ako je i Anina plaća dvostruko veća, za stan treba isti broj mjesečnih plaća. Ako je veća za polovinu, treba joj trećinu više plaća. Taj račun možete provesti i kad nemate ni jednu cijenu u eurima.
+
+Kako biste provjerili naslov o Hrvatskoj, stavite četiri područja na istu početnu crtu. Svakom pridružite vrijednost 100 u 2015. godini. Ako hrvatski stupac završi na 141,8, a europski na 117,4, saznali ste da je realna proizvodnja u Hrvatskoj porasla brže. Zamislite dvije trkačice. Prva je s deset kilometara tjedno prešla na četrnaest, druga sa sto na sto sedamnaest. Koja je više napredovala u postocima, a koja danas trči više?
+
+**Presjek za 2025.** Svi indeksi polaze od 100 u 2015. godini. U tri retka uz koja stoji znak % čitajte izravno stope i omjere. Europodručje ovdje obuhvaća istih 21 članicu kroz cijeli niz, a EU istih 27. Time se pri proširenju izbjegava skok zbog same promjene sastava. Hrvatska ulazi u oba prosjeka.
+
+| Pokazatelj | HR | EA21 | EU | SAD |
+|:----------------------------|----:|----:|----:|----:|
+| Realni BDP | 141,8 | 115,7 | 117,4 | 126,9 |
+| BDP po zaposlenome | 127,0 | 103,2 | 105,6 | 114,9 |
+| Bruto plaća | 190,7 | 135,4 | 140,1 | 148,9 |
+| Realna bruto plaća | 138,3 | 105,1 | 105,4 | 109,6 |
+| Inflacija (%) | 4,4 | 2,1 | 2,5 | 2,6 |
+| Broj zaposlenih | 111,7 | 112,1 | 111,1 | 110,5 |
+| Cijene stanova | 227,1 | 154,5 | 161,9 | 200,8 |
+| Stan prema plaći | 119,1 | 114,1 | 115,6 | 134,9 |
+| Dug (% BDP-a) | 55,7 | 88,6 | 82,6 | 124,8 |
+| Dugoročna kamata (%) | 3,0 | 3,1 | 3,3 | 4,3 |
+
+*Godišnji podaci preuzeti 14. prosinca 2026. Izračun je proveden prije zaokruživanja. Metoda i izvori su ispod primjera.*
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div id="usporedi"></div>
+<script defer src="../podaci/serije.js"></script>
+<script defer src="../dizajn/usporedba.js"></script>
+```
+
+[Preuzmite godišnje nizove u CSV-u](../podaci/usporedba.csv). U datoteci je decimalni znak točka. Provjerite datum uz grafikon jer se noviji niz može razlikovati od tiskanog presjeka.
+
+:::
+
+**Zašto stan odmiče premda realna plaća raste?** Pokrijte sve osim tri hrvatska retka. Indeks cijena stambenih nekretnina iznosi 227,09, a indeks nominalne bruto plaće 190,656. Podijelite prvi drugim pa pomnožite sa sto. Dobit ćete 119,11. Za kupnju usporedive nekretnine potreban je približno 19,1 % veći broj prosječnih bruto plaća nego 2015. Istodobno se za plaću može kupiti oko 38,3 % više prosječne potrošačke košarice. Koju biste od tih dviju brojki ponijeli na pregovore o cijeni stana, a koju na pregovore o naknadi za prehranu?
+
+Sad zamislite da je za stan u početku bilo potrebno 90 plaća. Uz dobiveni omjer danas biste ih trebali oko 107,2. Kad bi početni broj bio 150, rezultat bi bio 178,7. Indeks nam ne može otkriti koji je početak bio Anin. Za to od nje zatražite stari oglas i obračun plaće. Zatražite i novi oglas iz iste četvrti, provjerite površinu i stanje zgrade. Čak i kad se sve to poklopi, prodavatelj može prihvatiti cijenu nižu od oglašene.
+
+**Gdje je u računu banka?** Ana je uštedjela petinu cijene stana od 125.000 eura. Za kredit joj treba 100.000 eura. Ako prvog mjeseca nema otplate glavnice, uz jednostavan mjesečni obračun po godišnjoj stopi od 3 % kamate su 250 eura. Pri 5 % približno su 416,67 eura. Ponovite račun uz istu cijenu i plaću. Indeks cijene prema plaći ostao je na mjestu, a za same kamate treba gotovo 167 eura više. Dugoročna kamatna stopa u posljednjem retku tablice odnosi se na tržište državnog duga. Za ugovor zatražite ponudu banke i otplatni plan.
+
+**Koliko je narasla proizvodnja po zaposlenome?** Isti postupak vrijedi za pogon uvoznika. Ako mu proizvodnja naraste za 20 %, a broj zaposlenih za 10 %, količnik 120 kroz 110 daje rast od 9,09 %. Pogreška od gotovo jednog boda nastane već pri jednostavnom oduzimanju stopa. Za Hrvatsku podijelite 141,812 sa 111,662. Preračunato na osnovicu 100 dobivate približno 127. Kad promijenite broj radnih sati po zaposlenome, mijenja se i razmak između proizvodnosti po osobi i po satu. Za prijedlog skraćivanja smjene trebalo bi vam i drugo mjerilo.
+
+**Kako provjeriti račun.** U [bazi AMECO Europske komisije](https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/ameco-database_en) potražite realni BDP (OVGD), domaću zaposlenost u osobama (NETD), zaposlene za plaću (NWTD), konsolidirani bruto dug opće države prema BDP-u (UDGG) i dugoročnu nominalnu stopu (ILN). Broj zaposlenih uključuje i samozaposlene. U nazivnik plaće ulazi samo uža skupina zaposlenih za plaću. Za godišnju inflaciju usporedite prosječne indekse dviju uzastopnih godina. Rabimo europski HIPC (ZCPIH) i američki nacionalni indeks potrošačkih cijena (ZCPIN). Usporedite obuhvat stanovanja prije nego što razliku protumačite ponašanjem trgovaca.
+
+Bruto plaću približno računamo dijeljenjem iznosa plaća s brojem zaposlenih za plaću. U Europi preuzmite [Eurostat, nacionalni računi, D.11 u tekućim cijenama](https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=en), u SAD-u [BEA, plaće u nacionalnom dohotku, preko FRED-a](https://fred.stlouisfed.org/series/A034RC1A027NBEA). Američki brojnik slijedi nacionalni koncept, a broj zaposlenih domaći. Prekogranični rad može stoga utjecati na rezultat. Za realnu plaću podijelite indeks plaće indeksom potrošačkih cijena s jednakom bazom i pomnožite sa sto. Neto iznos za pojedinog zaposlenika ovisi i o porezima i doprinosima.
+
+Za nekretnine uzmite [Eurostat, godišnji indeks cijena stambenih nekretnina](https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table?lang=en) i [FHFA, američki indeks kupoprodaja](https://www.fhfa.gov/data/hpi/datasets), prosjek četiriju sezonski neprilagođenih tromjesečja. Američki niz prati ponovljene prodaje obiteljskih kuća uz određene hipotekarne kredite. Europski obuhvaća i nove stanove. Zato su pojedinačne putanje korisnije od natjecanja u desetinkama boda između zemalja.
+
+**Je li se razmak stalno povećavao?** U tablici ispod grafikona prekrijte posljednji redak i pokušajte odgovoriti samo iz prethodna dva. Zatim otkrijte 2025. godinu. Koliko bi se promijenio naslov u novinama da je novinar završio niz godinu ranije?
+
+```{r}
+#| label: fig-stan-place
+#| echo: false
+#| dev: png
+#| dpi: 200
+#| fig-height: 3.7
+#| fig-width: 6
+#| fig-cap: "Koliko je plaća potrebno za stan u odnosu na 2015.? Omjer indeksa cijena stambenih nekretnina i bruto plaće, 2015. = 100. Izračun prema izvorima uz presjek za 2025."
+#| fig-alt: "U sva četiri područja omjer završava iznad 100. Američki niz završava na 134,9, hrvatski na 119,1, EU na 115,6 i europodručje na 114,1."
+podaci <- read.csv("../podaci/usporedba.csv")
+podaci$zemlja <- factor(podaci$podrucje, levels = c("HRV","EA21","EU27","USA"),
+                        labels = c("Hrvatska","Europodručje","EU","SAD"))
+hr <- subset(podaci, podrucje == "HRV")
+stopifnot(nrow(podaci)==44, hr$godina[which(hr$stan_prema_placi>110)[1]] == 2020)
+ggplot(podaci, aes(godina, stan_prema_placi, colour = zemlja, linetype = zemlja)) +
+  geom_hline(yintercept = 100, colour = boja_siva, linewidth = .4) +
+  geom_line(linewidth = .95) +
+  geom_point(data = hr, size = 1.9) +
+  scale_x_continuous(breaks = seq(2015,2025,2)) +
+  scale_colour_manual(values = c(boja_modra,boja_crvena,boja_zelena,boja_oker)) +
+  scale_linetype_manual(values = c("solid","dashed","dotted","dotdash")) +
+  labs(x = NULL, y = "Omjer indeksa", colour = NULL, linetype = NULL) +
+  tema_mjere(legenda = "bottom")
+```
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+```{r}
+#| echo: false
+#| results: asis
+broj <- function(x) formatC(x, digits=2, format="f", decimal.mark=",")
+cat("| Godina | Stanovi | Plaća | Omjer |\n|:-----|-----:|-----:|-----:|\n")
+for (k in seq_len(nrow(hr))) {
+  cat(sprintf("| %s | %s | %s | %s |\n", hr$godina[k], broj(hr$stan[k]),
+              broj(hr$place[k]), broj(hr$stan_prema_placi[k])))
+}
+cat("\n")
+```
+
+*Hrvatska, godišnji indeksi iz tiskanog presjeka. Posljednji stupac računa se prije zaokruživanja.*
+
+Od 2022. do 2024. cijene su rasle, a omjer se smanjivao. Uzmite vrijednosti iz 2024. i podijelite ih vrijednostima iz 2022. Stanovi su za to vrijeme poskupjeli oko 23,7 %, dok je prosječna nominalna bruto plaća porasla oko 26,6 %. Ako je Anina plaća ostala ista, za nju se položaj pogoršao. U istom razdoblju tako možete točno opisati poboljšanje prosječnog odnosa i pogoršanje položaja jedne obitelji.
+
+**Promijenite samo početak usporedbe.** Uzmite 2022. kao 100. Indeks iz 2025. sada je 100 puta 119,11 podijeljeno sa 116,56, približno 102,19. Odabirom novoga početka rast se s 19,1 % smanjio na oko 2,2 %. Nijedan se ugovor nije promijenio. Na raspravi pitajte zašto je vještak izabrao upravo posljednje tri godine. Ako je Ana tada tek počela štedjeti za stan, možda postoji dobar razlog. Ako se raspravlja o desetogodišnjoj promjeni, izostavio je veći dio vremena.
+
+**Što može prikriti prosječna plaća?** U maloj tvrtki rade tri osobe. Dvije primaju po 1.000 eura, treća 2.500. Prosjek je 1.500. Kad jedna osoba s plaćom od 1.000 ode, prosjek preostalih raste na 1.750 eura bez ijedne povišice. Pri istoj cijeni stana omjer prema prosječnoj plaći pada za približno 14,3 %. Pokažite na čijem biste obračunu plaće mogli pronaći taj dobitak. Zato ćete, kad se spor odnosi na jednu skupinu radnika, zatražiti i podatke za usporediva radna mjesta u oba razdoblja.
+
+**Za seminar.** Pronađite u godišnjem nizu prvu godinu u kojoj je hrvatski indeks stanova prema plaći prešao 110. Zatim otvorite retke s plaćama i cijenama zasebno. Bi li isti rezultat bio moguć i da cijene nekretnina padaju? Sastavite jedan par brojeva koji to pokazuje. Na kraju vratite Ani njezin spis. Od tri brojke koje ste provjerili odaberite onu koja najviše pomaže njezinoj odluci hoće li unajmiti stan još godinu dana. Koji joj trošak i dalje nedostaje?
+
+## Provjera znanja {#provjera-21 .unnumbered}
+
+::: {.callout-note title="Iz sudske prakse · Statileo i prosječan stan"}
+Ponovno pročitajte [predmet Statileo protiv Hrvatske](02.qmd#tema-2-2). Koje biste podatke o stanu i teretu pojedinog vlasnika morali prikupiti uz nacionalni indeks? Prosjek vam može pomoći odabrati godinu za usporedbu. Visinu najamnine u određenom ugovoru morat ćete utvrditi iz spisa.
+:::
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Ekonomist provjerava jesu li oba niza svedena na istu bazu. Pravnica provjerava može li se taj prosjek primijeniti na konkretan ugovor. Anin račun možda ovisi o četvrti, datumu i vrsti stana.
+:::
+
+**Ključni pojmovi i račun.** Indeks, razina i promjena omjera. Indeks cijene stana podijelite indeksom nominalne plaće pa pomnožite sa sto. Za usporedbu razina trebate i početne iznose.
+
+::: {.callout-warning title="Česta pogreška"}
+Viši indeks proglašavate višim životnim standardom. Polazna vrijednost 100 svakoj zemlji skriva drukčiji iznos.
+:::
+
+**Provjerite razumijevanje.** Može li hrvatski BDP rasti brže od europskog, a BDP po stanovniku ostati niži?
+
+**A · Polazište.** Uzmite hrvatski indeks stanova 227,09 i plaće 190,656. Odredite njihov omjer na osnovici 100.
+
+**B · Promjena uvjeta.** U početku je trebalo 120 plaća. Koliko bi ih prema tom računu trebalo na kraju?
+
+**C · Primjena.** Uz nepromijenjenu cijenu nakon toga plaća poraste za 10 %. Koliko se približila početnom odnosu?
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Može. Početne razine i kretanje stanovništva mogu zadržati razmak i pri bržem rastu ukupne proizvodnje.
+
+**A.** Rezultat je 119,11. Broj prosječnih plaća potrebnih za usporediv stan porastao je oko 19,1 %.
+
+**B.** 120 × 1,1911 daje približno 142,93 plaće.
+:::
+
+**Ispitno pitanje.** Je li stanovanje prema ovom pokazatelju najskuplje ondje gdje je indeks najveći?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+SAD ima najveći porast omjera u tiskanom presjeku. Za poredak razina trebaju početni brojevi plaća za usporedive nekretnine, isti obuhvat i današnje cijene financiranja. Indeks može najviše narasti ondje gdje je početno opterećenje bilo malo.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Za izvještaj vlasnicima ostavite uz grafikon naziv niza, datum preuzimanja i jednu rečenicu o tome što mjeri. Tvrdnju o položaju naše zaposlenice provjerite zasebno iz njezina obračuna plaće i ponude banke.
+:::
 
 ## Bilješka za spis {#završna-bilješka-klijentu .unnumbered}
 

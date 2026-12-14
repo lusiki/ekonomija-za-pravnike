@@ -2,7 +2,7 @@
 
 Početak je prosinca 2026. U gradu od dvanaest tisuća stanovnika pogon za preradu voća zapošljava 300 ljudi i najveći je poslodavac u mjestu. Kolektivni ugovor istječe 31. prosinca. Sindikat traži da se osnovna plaća poveća za 8 %, a uprava nudi 4 % i usput spominje da za iduću sezonu planira dovesti četrdeset radnika iz trećih zemalja. Pravnica sindikata mora do petka napisati bilješku za pregovarački odbor. Prvo pitanje u bilješci nije koliko radnici zaslužuju, nego što se događa ako se strane ne dogovore. Kamo mogu otići radnici? Koga može zaposliti poslodavac? I koliko svaku stranu stoji svaki dan bez dogovora?
 
-Na dio pitanja odgovara propis. Zakon o radu određuje kako se sklapa kolektivni ugovor, kada je štrajk dopušten i koliki je otkazni rok. Zakon o strancima određuje kada poslodavac smije zaposliti radnika iz treće zemlje. Ali koliko je jak pregovarački položaj svake strane, propis ne kaže. To ovisi o tome koliko je drugih poslova u gradu, koliko je ljudi bez posla, kolika je naknada za nezaposlene i koliko lako pogon može podići cijenu svojih sokova. Ovo poglavlje daje alat da te okolnosti složite u odgovor.
+Na dio pitanja odgovara propis. [Zakon o radu, NN 93/2014](https://narodne-novine.nn.hr/clanci/sluzbeni/2014_07_93_1872.html) uređuje sadržaj, pregovaranje i pisani oblik kolektivnog ugovora u člancima 192. do 195., pravo na štrajk u članku 205. i otkazni rok u članku 122. Zakon o strancima određuje kada poslodavac smije zaposliti radnika iz treće zemlje. Ali koliko je jak pregovarački položaj svake strane, propis ne kaže. To ovisi o tome koliko je drugih poslova u gradu, koliko je ljudi bez posla, kolika je naknada za nezaposlene i koliko lako pogon može podići cijenu svojih sokova. Ovo poglavlje daje alat da te okolnosti složite u odgovor.
 
 **Što već znate.** U 5. poglavlju poduzeće je zapošljavalo dodatnog radnika dok god je on donosio više nego što stoji, a granični proizvod rada s vremenom je padao. Ondje ste vidjeli i da je plaća radnika na neodređeno vrijeme u kratkom roku gotovo fiksan trošak, jer je drži ugovor. U 6. poglavlju naučili ste da poduzeće s tržišnom moći cijenu postavlja iznad graničnog troška i da se takav kupac na tržištu s jednim kupcem zove monopsonist. U 2. poglavlju minimalna plaća pojavila se kao donja granica cijene. U 9. poglavlju naučili ste nominalnu plaću preračunati u realnu i vidjeli kako se smjenjuju ekspanzija i recesija. Ovdje te niti spajamo. Najprije gledamo jedan pogon i jedne pregovore, a zatim cijelo gospodarstvo i pitanje zašto u njemu uvijek netko traži posao.
 
@@ -12,6 +12,8 @@ Na dio pitanja odgovara propis. Zakon o radu određuje kako se sklapa kolektivni
 source("../dizajn/slike.R")
 tema_knjige <- function() tema_mjere("bottom")
 ```
+
+**Nakon poglavlja moći ćete** pronaći radnikovu najbolju drugu mogućnost i pravilno izabrati nazivnik stope nezaposlenosti.
 
 ## Od pregovora o plaći do cijene proizvoda {#tema-12-1}
 
@@ -100,7 +102,7 @@ ggplot() +
 
 To vrijedi samo dok minimalna plaća ne prijeđe konkurentsku razinu. Uz minimalnu plaću od 1.300 eura pogon bi zapošljavao 60 ljudi, kao na konkurentnom tržištu. Uz 1.500 eura vratio bi se na 40, a uz još višu zapošljavao bi manje nego bez propisa. Koliko je koji poslodavac blizu monopsona, i gdje je ta granica u stvarnom mjestu, model ne kaže. To je empirijsko pitanje.
 
-Prema članku 6. Zakona o minimalnoj plaći Vladi pri utvrđivanju iznosa nije zadan ni jedan od tih brojeva. Ministar nadležan za rad prije prijedloga savjetuje se sa socijalnim partnerima i uzima u obzir, među ostalim, inflaciju, kretanje plaća, zaposlenosti i nezaposlenosti te stanje gospodarstva, a iznos ne smije biti niži od onoga za prethodnu godinu. [Zakon o minimalnoj plaći, NN 118/2018 i 120/2021](https://www.zakon.hr/z/400/Zakon-o-minimalnoj-pla%C4%87i); [Uredba o visini minimalne plaće za 2027. godinu, NN 124/2026](https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_124_1481.html) Zakon dakle traži od Vlade da odvagne upravo ono o čemu govori ovo poglavlje, mogućnosti radnika i poslodavaca, a da ne zna točno koliko je koji poslodavac blizu monopsona.
+Prema članku 6. Zakona o minimalnoj plaći Vladi pri utvrđivanju iznosa nije zadan ni jedan od tih brojeva. Ministar nadležan za rad prije prijedloga savjetuje se sa socijalnim partnerima i uzima u obzir, među ostalim, inflaciju, kretanje plaća, zaposlenosti i nezaposlenosti te stanje gospodarstva, a iznos ne smije biti niži od onoga za prethodnu godinu. [Zakon o minimalnoj plaći, NN 118/2018, članak 6.](https://narodne-novine.nn.hr/clanci/sluzbeni/2018_12_118_2332.html), [izmjene iz NN 152/2024](https://narodne-novine.nn.hr/clanci/sluzbeni/2024_12_152_2515.html) i [Uredba o visini minimalne plaće za 2027. godinu, NN 124/2026](https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_124_1481.html) Zakon dakle traži od Vlade da odvagne upravo ono o čemu govori ovo poglavlje, mogućnosti radnika i poslodavaca, a da ne zna točno koliko je koji poslodavac blizu monopsona.
 
 **Od jednog pogona do cijelog gospodarstva.** Ostavimo grad s jednim pogonom. U cijelom gospodarstvu poslodavaca je mnogo, a plaće se ipak ne određuju na dražbi. Tisuće pregovora, kolektivnih i pojedinačnih, odvijaju se istodobno. Makroekonomija iz toga izvlači dvije veze koje vrijede u prosjeku. Prvu pišu radnici i poslodavci kad pregovaraju o plaći. Drugu pišu poduzeća kad određuju cijene.
 
@@ -162,7 +164,9 @@ $$F(u_n, z) = \frac{1}{1 + m}$$
 Na slici je $F(u, z) = 1{,}10 - 0{,}04\,u$, gdje je $u$ u postocima, a $m = 0{,}25$, pa je $1/(1+m) = 0{,}80$ i $u_n = 7{,}5\,\%$. Povećanje $z$ za 0,04 daje $u_n = 8{,}5\,\%$. Smanjenje marže na 20 % daje $1/(1+m) \approx 0{,}833$ i $u_n \approx 6{,}7\,\%$. Ostavili smo po strani razliku između očekivanih i ostvarenih cijena. Ona postaje glavna tema 13. poglavlja.
 :::
 
-**Radnici iz trećih zemalja.** Vratimo se pogonu i njegovu planu da dovede četrdeset sezonskih radnika. Do kraja 2020. Hrvatska je zapošljavanje državljana trećih zemalja ograničavala godišnjim kvotama. Zakon o strancima, koji je na snazi od 1. siječnja 2021., kvote je ukinuo. Umjesto njih poslodavac traži od Hrvatskog zavoda za zapošljavanje **test tržišta rada**. Zavod provjerava ima li u evidenciji nezaposlenih osoba koje mogu raditi taj posao i pokušava ih posredovati, a tek ako ih nema, poslodavac može dobiti mišljenje potrebno za dozvolu za boravak i rad. [RRiF, Novi Zakon o strancima, 3. prosinca 2020.](https://www.rrif.hr/novi_zakon_o_strancima-1834-vijest/) Izmjenama iz 2025. uvjeti za poslodavce su postroženi, među ostalim uvjetom da poslodavac ima zaposlenog barem jednog domaćeg radnika na neodređeno vrijeme i ograničenjem omjera stranih i domaćih radnika. [Zakon o izmjenama i dopunama Zakona o strancima, NN 40/2025](https://narodne-novine.nn.hr/clanci/sluzbeni/2025_03_40_545.html); [Novi list o izmjenama iz veljače 2025.](https://www.novilist.hr/?p=1607919)
+**Radnici iz trećih zemalja.** Vratimo se pogonu i njegovu planu da dovede četrdeset sezonskih radnika. Do kraja 2020. Hrvatska je zapošljavanje državljana trećih zemalja ograničavala godišnjim kvotama. Zakon o strancima, koji je na snazi od 1. siječnja 2021., kvote je ukinuo. Prije zahtjeva za dozvolu za boravak i rad poslodavac u pravilu traži od Hrvatskog zavoda za zapošljavanje **test tržišta rada**. Zavod provjerava evidenciju nezaposlenih i pokušava posredovati pri zapošljavanju. Rezultat testa i mišljenje o uvjetima koje ispunjava poslodavac dva su različita koraka. Prema članku 99. provjerava se, među ostalim, obavlja li poslodavac djelatnost povezanu s traženim zanimanjem i ima li podmirene obveze javnih davanja.
+
+Je li dovoljno da u spisu pogona piše »sezonski radnici«? Prema članku 97. stavku 7. za sezonski rad do 90 dana u poljoprivredi, šumarstvu, ugostiteljstvu i turizmu dozvola se može izdati bez testa i mišljenja. Za rad na liniji za punjenje sokova ne možete pretpostaviti istu iznimku samo zato što je voće dozrelo. Provjerite koje će poslove radnici obavljati i primjenjuje li se koja od drugih iznimaka iz članka 98. stavka 1. [Izmjene Zakona o strancima, NN 40/2025](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2025_03_40_545.html) i [NN 55/2026](https://narodne-novine.nn.hr/clanci/sluzbeni/2026_05_55_692.html)
 
 Koliko je to važno? Prema podacima Ministarstva unutarnjih poslova u 2025. izdane su 170.723 dozvole za boravak i rad, oko 17 % manje nego 2024. Najviše ih je bilo u turizmu i ugostiteljstvu, 52.858, i u graditeljstvu, 52.776. [MUP, mjesečne statistike, prosinac 2025.](https://mup.gov.hr/UserDocsImages/statistika/2026/1/Mjesecne%20statistike%20prosinac%202025.pdf)
 
@@ -194,7 +198,7 @@ Zaposleni i nezaposleni zajedno čine **radnu snagu**, ili aktivno stanovništvo
 
 Stopa nezaposlenosti iznosi $87 / 1.789 = 4{,}9\,\%$, a stopa aktivnosti $1.789 / 3.309 = 54{,}1\,\%$. Druga stopa je niska zato što u nazivniku ima i umirovljenike i studente. Za dob od 15 do 64 godine Eurostat bilježi stopu aktivnosti od 72,4 %.
 
-**Pravni status i statistička kategorija.** Gdje će se osoba naći u tablici, često ovisi o propisu. Kućanica koja ne traži posao nije nezaposlena, nego neaktivna. Roditelj koji je ostao kod kuće s djecom, prima za to naknadu od grada i ne traži posao također je neaktivan. Umirovljenik koji radi broji se kao zaposlen. Prema novom Zakonu o mirovinskom osiguranju, od 1. siječnja 2026. korisnik starosne mirovine može uz punu mirovinu raditi do polovice punog radnog vremena, a nakon navršenih 65 godina može raditi i dulje, uz isplatu polovice mirovine. [Zakon o mirovinskom osiguranju, NN 96/2025](https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_96_1305.html); [RRiF, Nove mogućnosti rada umirovljenika, 1. srpnja 2025.](https://www.rrif.hr/nove_mogucnosti_rada_umirovljenika_bez_obustave_mi-2442-vijest/) Promjena tog pravila može pomaknuti tisuće ljudi iz neaktivnih u zaposlene, a da se ni jedan novi posao nije otvorio. Kad čitate da je zaposlenost porasla, pitajte je li se promijenilo gospodarstvo ili pravilo.
+**Pravni status i statistička kategorija.** Gdje će se osoba naći u tablici, često ovisi o propisu. Kućanica koja ne traži posao nije nezaposlena, nego neaktivna. Roditelj koji je ostao kod kuće s djecom, prima za to naknadu od grada i ne traži posao također je neaktivan. Umirovljenik koji radi broji se kao zaposlen. Korisnik starosne mirovine koji radi do polovice punoga radnog vremena zadržava punu mirovinu. Novost od 1. siječnja 2026. odnosi se na dulji rad. Nakon navršenih 65 godina korisnik starosne mirovine može raditi i više od polovice punog radnog vremena uz isplatu polovice mirovine. [Zakon o mirovinskom osiguranju, NN 96/2025, članak 85. stavak 1. točke 2. i 3. te članak 100.](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2025_06_96_1305.html) Umirovljenik koji prijeđe s četiri na osam sati rada dnevno ostaje jedna zaposlena osoba, iako se broj sati udvostručio. Kad čitate da je zaposlenost porasla, pitajte je li se promijenilo gospodarstvo ili pravilo.
 
 **Koga ste stavili u nazivnik?** Od sto mladih dvadeset i četvero radi, šestero ih traži posao i raspoloživo je za rad, a ostali su neaktivni. U radnoj snazi je trideset osoba. Stopa nezaposlenosti iznosi 6 / 30 = 20 %, dok je udio nezaposlenih u cijeloj dobnoj skupini 6 %. U [21.3](21.qmd#tema-21-3) ponovite račun uz hrvatske podatke. Zamislite i da radnica pogona izgubi posao upravo kad dospijeva rata kredita. Kako će se pad dohotka preliti na vjerovnika [iz 8. poglavlja](08.qmd#tema-8-1)?
 
@@ -273,9 +277,9 @@ ggplot(sezona, aes(mjesec, stopa, linetype = niz)) +
 
 **Naknada koja ne smije biti previsoka.** Država nezaposlenima pomaže na dva načina. **Pasivne mjere** nadoknađuju dio izgubljenog dohotka. **Aktivne mjere** pomažu da se posao brže pronađe, primjerice posredovanjem, potporama za zapošljavanje i obrazovanjem. Vaučeri Hrvatskog zavoda za zapošljavanje plaćaju tečajeve za stjecanje vještina koje poslodavci traže i tako ciljaju upravo na strukturnu nezaposlenost. [gov.hr, Vaučeri za obrazovanje](https://www.gov.hr/hr/vaucer/2587)
 
-Najvažnija pasivna mjera je novčana naknada iz Zakona o tržištu rada. Pravo na nju ima osoba koja je u posljednja 24 mjeseca radila najmanje devet mjeseci (članak 46.). Osnovica je prosječna bruto plaća u tri mjeseca prije prestanka radnog odnosa (članak 51.). Naknada iznosi 60 % osnovice za prvih 90 dana, 35 % od 91. do 180. dana i 30 % za preostalo vrijeme (članak 52.). Najviši iznos ograničen je postotkom prosječne neto plaće, a najniži ne smije biti manji od 50 % minimalne plaće umanjene za doprinose (članak 53.). Naknada traje od 90 do 450 dana, ovisno o tome koliko je osoba radila (članak 54.), a prestaje i ako osoba odbije ponuđeno odgovarajuće zaposlenje (članak 58.). [Zakon o tržištu rada, pročišćeni tekst](https://www.zakon.hr/z/1751/Zakon-o-tr%C5%BEi%C5%A1tu-rada)
+Najvažnija pasivna mjera je novčana naknada iz Zakona o tržištu rada. Uvjet prethodnog rada u posljednja 24 mjeseca u pravilu iznosi najmanje devet mjeseci. Za osobu koja pri prestanku rada još nema 30 godina dovoljno je šest mjeseci (članak 46.). Za samo pravo važni su i način prestanka rada te pravodobna prijava i zahtjev. Osnovica je prosječna bruto plaća u tri mjeseca prije prestanka radnog odnosa (članak 51.). Naknada iznosi 60 % osnovice za prvih 90 dana, 35 % od 91. do 180. dana i 30 % za preostalo vrijeme (članak 52.). Najviši iznos ograničen je postotkom prosječne neto plaće, a najniži ne smije biti manji od 50 % minimalne plaće umanjene za doprinose (članak 53.). Naknada u pravilu traje od 90 do 450 dana, ovisno o tome koliko je osoba radila (članak 54.), a prestaje i ako osoba odbije ponuđeno odgovarajuće zaposlenje (članak 58.). [Zakon o tržištu rada, NN 118/2018](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2018_12_118_2333.html), [izmjene iz NN 152/2024](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2024_12_152_2516.html) i [HZZ, uvjeti i iznosi naknade](https://www.hzz.hr/korisnicki-centar/novcana-naknada-za-nezaposlene/)
 
-Izračunajte za radnicu pogona s bruto plaćom od 1.200 eura. Prvih 90 dana naknada iznosi $0{,}60 \cdot 1.200 = 720$ eura. Minimalna plaća za 2026. iznosi 1.050 eura bruto, odnosno 840 eura nakon doprinosa od 20 %. Svaki posao za minimalnu plaću donosi joj dakle 120 eura više od naknade. Nakon 90 dana naknada pada na $0{,}35 \cdot 1.200 = 420$ eura, što je upravo zakonski najniži iznos, $0{,}5 \cdot 840 = 420$ eura. Razlika prema poslu za minimalnu plaću tada raste na 420 eura.
+Uzmite radnicu pogona čija je prosječna mjesečna bruto plaća za puno radno vrijeme bila 1.200 eura. Pretpostavite da ima pravo na 180 dana naknade i da se primjenjuju iznosi iz 2026. Za prvih 90 dana mjesečna naknada iznosi $0{,}60 \cdot 1.200 = 720$ eura. Za sljedećih 90 dana sam postotak dao bi $0{,}35 \cdot 1.200 = 420$ eura. Tu izračun još nije gotov. [HZZ za 2026. navodi najniži iznos od 429,38 eura](https://www.hzz.hr/korisnicki-centar/novcana-naknada-za-nezaposlene/). Radnica dobiva tih 429,38 eura, pa naknada pada za 290,62 eura. Zašto ne možemo jednostavno odbiti 20 % od minimalne bruto plaće od 1.050 eura pa iznos prepoloviti? Pri nižim plaćama smanjuje se osnovica za doprinos za mirovinsko osiguranje na temelju generacijske solidarnosti. [Zakon o doprinosima, članak 21.a stavak 2., izmjene iz NN 114/2023](https://narodne-novine.nn.hr/clanci/sluzbeni/2023_10_114_1611.html)
 
 Zašto se naknada smanjuje s vremenom? Iz istog razloga zbog kojeg u relaciji određivanja plaća viša naknada podiže prirodnu stopu nezaposlenosti. Naknada poboljšava radnikovu mogućnost izlaska. To je njezina svrha, jer ne mora prihvatiti prvu ponudu koja ne odgovara njegovim vještinama. Ali ako bi naknada bila jednaka plaći i trajala neograničeno, rad se ne bi isplatio. Zakon to rješava stupnjevanjem, najnižim iznosom vezanim uz minimalnu plaću i obvezom aktivnog traženja posla. Gdje točno povući tu crtu, vrijednosni je izbor. Model može reći što se događa s nezaposlenošću kad se crta pomakne, ali ne i koliko zaštite društvo duguje onome tko je ostao bez posla.
 
@@ -283,14 +287,61 @@ Zašto se naknada smanjuje s vremenom? Iz istog razloga zbog kojeg u relaciji od
 
 **Zadatak.** Razvrstajte sljedeće osobe na zaposlene, nezaposlene i neaktivne prema anketnim mjerilima, a nezaposlene još i na frikcijski, strukturno ili ciklički nezaposlene. Za svaku napišite kojim ste se mjerilom poslužili. Studentica prava koja ne traži posao. Konobar čiji je sezonski ugovor istekao u listopadu i koji čeka iduću sezonu, a u međuvremenu ne traži posao. Inženjer koji je dao otkaz i dva tjedna šalje prijave. Radnica tvornice obuće zatvorene zbog jeftinijeg uvoza, koja na Zavodu traži prekvalifikaciju. Umirovljenik od 66 godina koji radi puno radno vrijeme. Kod koje biste osobe rekli da bi registrirana i anketna mjera mogle dati različit odgovor?
 
+## Provjera znanja {#provjera-12 .unnumbered}
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Tvornica vidi red kandidata. Sindikat pita tko od njih doista može početi u ponedjeljak. Pravnica traži rokove otkaza i dokumente potrebne za zaposlenje.
+:::
+
+**Ključni pojmovi i račun.** Radna snaga obuhvaća zaposlene i nezaposlene. Stopa nezaposlenosti jednaka je udjelu nezaposlenih u radnoj snazi. Monopson označuje tržište s jednim kupcem rada.
+
+::: {.callout-warning title="Česta pogreška"}
+Svaku osobu koja ne radi brojite kao nezaposlenu. Provjerite traženje posla i raspoloživost za rad.
+:::
+
+**Provjerite razumijevanje.** Kako autobusna linija može promijeniti pregovore i prije prve promjene poslodavca?
+
+**A · Polazište.** Među stotinu mladih 24 rade, a šest ih traži posao i raspoloživo je. Ostali su neaktivni. Kolika je stopa nezaposlenosti?
+
+**B · Promjena uvjeta.** Troje nezaposlenih odustane od traženja i postane neaktivno. Ponovite račun.
+
+**C · Primjena.** Među 1.000 mladih aktivno je 297, a stopa nezaposlenosti je 18,3 %. Procijenite broj zaposlenih i nezaposlenih.
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Ako otvori pristup drugim poslovima, sadašnji poslodavac mora računati s vjerodostojnijom mogućnošću odlaska.
+
+**A.** Šest od trideset aktivnih daje 20 %. Među svim mladima nezaposlenih je 6 %.
+
+**B.** Sada je nezaposlenih 3 od 27 aktivnih, odnosno 11,11 %. Broj zaposlenih ostaje 24.
+:::
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div data-racun="rad"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+
+:::
+
+**Ispitno pitanje.** Je li pad stope u drugom zadatku uspjeh politike zapošljavanja?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Nijedna nova osoba nije dobila posao. Stopa pada jer su iz brojnika i nazivnika istodobno otišla tri nezaposlena. Za procjenu politike tražio bih tijekove prema zaposlenju i usporedbu s osobama izvan programa.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Sindikalnim povjerenicima predlažem da prije sastanka prikupe ponude iz susjednog grada i stvarna vremena putovanja po smjenama. Oglas za jutarnju smjenu malo govori o mogućnostima radnika koji može raditi samo noću.
+:::
+
 ## Bilješka za spis {.unnumbered}
 
 **Za koga i do kada.** Pravnica sindikata s početka poglavlja mora do petka predati pregovaračkom odboru bilješku od najviše jedne stranice, prije nego što kolektivni ugovor istekne 31. prosinca.
 
 **Što bilješka mora sadržavati.** U prvom odlomku objasnite od čega ovisi pregovarački položaj radnika pogona i zašto je on drukčiji nego što bi bio u velikom gradu s mnogo poslodavaca. U drugom navedite propise koji oblikuju mogućnosti izlaska obiju strana, od naknade za nezaposlene do testa tržišta rada za strane radnike. U trećem odvojite ono što tvrdite na temelju modela od onoga što tvrdite na temelju propisa i od onoga za što vam nedostaje podatak, primjerice broj nezaposlenih s odgovarajućim vještinama u evidenciji Zavoda za vaš grad.
 
-**Odakle crpite pravo.** Članak 9. Zakona o radu o pravu najpovoljnijem za radnika, članci 122. i 126. o otkaznom roku i otpremnini, članci 46., 51. do 54. i 58. Zakona o tržištu rada o novčanoj naknadi, članak 6. Zakona o minimalnoj plaći i odredbe Zakona o strancima o testu tržišta rada, kojima pravni recenzent tek treba odrediti članke. Presuda *Albany* iz okvira u 12.1 objašnjava zašto se kolektivni ugovor ne smatra zabranjenim sporazumom o cijeni rada. Sve su odredbe upisane u [popis pravnih izvora](../dodaci/D.qmd#pravni-izvori), gdje piše i jesu li pravno provjerene. Prije nego što se na njih pozovete, otvorite važeći tekst.
+**Odakle crpite pravo.** Članak 9. Zakona o radu o pravu najpovoljnijem za radnika, članci 122. i 126. o otkaznom roku i otpremnini, članci 46., 51. do 54. i 58. Zakona o tržištu rada o novčanoj naknadi, članak 6. Zakona o minimalnoj plaći te članci 97. do 99. Zakona o strancima o dozvoli za boravak i rad, testu tržišta rada i mišljenju Zavoda. Presuda *Albany* iz okvira u 12.1 objašnjava zašto se kolektivni ugovor ne smatra zabranjenim sporazumom o cijeni rada. Sve su odredbe upisane u [popis pravnih izvora](../dodaci/D.qmd#pravni-izvori), gdje piše i jesu li pravno provjerene. Prije nego što se na njih pozovete, otvorite važeći tekst.
 
 **Što još ne znamo.** U cijelom poglavlju pretpostavljali smo da obje strane znaju kakve će biti cijene dok traje kolektivni ugovor. Ali ugovor se potpisuje danas, a plaća se isplaćuje sljedeće godine. Što ako cijene porastu više nego što su pregovarači očekivali? Tim pitanjem počinje 13. poglavlje, uz isti kolektivni ugovor i skuplju košaricu.
 
-**Izvori za ovo poglavlje.** Odsjek 12.1 slijedi Blanchard, Amighini i Giavazzi, poglavlje o tržištu rada, te CORE Econ, *The Economy 2.0*, jedinice o tržištu rada i nezaposlenosti. Model monopsona slijedi Pindyck i Rubinfeld, poglavlje 10. Brojevi o pogonu, monopsonu i relacijama WS i PS zamišljeni su radi računa. Podaci o aktivnosti stanovništva preuzeti su iz priopćenja DZS-a od 14. travnja 2026., a serije une_rt_a, une_rt_m, lfsi_emp_a i jvs_a_rate_r2 s Eurostatove baze 5. prosinca 2026. Pravni navodi provjereni su 5. prosinca 2026. i čekaju pravnu recenziju. Članak 9. Zakona o radu prepričan je prema pročišćenom tekstu, a odredbe o kolektivnom ugovoru i štrajku, članke Zakona o strancima o testu tržišta rada i članke novog Zakona o mirovinskom osiguranju o radu uz mirovinu pravni recenzent treba odrediti i potvrditi prema službenom tekstu.
+**Izvori za ovo poglavlje.** Odsjek 12.1 slijedi Blanchard, Amighini i Giavazzi, poglavlje o tržištu rada, te CORE Econ, *The Economy 2.0*, jedinice o tržištu rada i nezaposlenosti. Model monopsona slijedi Pindyck i Rubinfeld, poglavlje 10. Brojevi o pogonu, monopsonu i relacijama WS i PS zamišljeni su radi računa. Podaci o aktivnosti stanovništva preuzeti su iz priopćenja DZS-a od 14. travnja 2026., a serije une_rt_a, une_rt_m, lfsi_emp_a i jvs_a_rate_r2 s Eurostatove baze 5. prosinca 2026. Pregled izvora od 5. prosinca 2026. dopunjen je 14. prosinca za kolektivne ugovore, zapošljavanje državljana trećih zemalja, rad uz mirovinu i novčanu naknadu. Pravni navodi čekaju pravnu recenziju.

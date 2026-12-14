@@ -12,21 +12,45 @@ Može li od izdavatelja tražiti točno 10.000 eura čak i ako je godina bila lo
 source("../dizajn/slike.R")
 ```
 
+**Nakon poglavlja moći ćete** izračunati cijenu obećane isplate i procijeniti rizik prodaje prije dospijeća.
+
 ## Kako štednja stiže do poduzeća {#tema-8-1}
 
 Ako ulagačica uplati novac pri izdavanju obveznice, izdavatelj dobiva novac, a ona tražbinu prema njemu. Ako isti papir za šest mjeseci proda susjedi, susjeda plaća njoj. Otvorite izvadak izdavatelja za taj drugi dan. Tamo nema druge uplate. Upravo po primatelju novca možete razlikovati **primarno tržište** novog izdanja od **sekundarnog tržišta** na kojem se već izdani papir preprodaje.
 
 Na tržištu novca trguje se kratkoročnim instrumentima, primjerice trezorskim zapisima. Dionice i dugoročne obveznice pripadaju tržištu kapitala. Dospijeće za nekoliko mjeseci samo po sebi ne jamči da ćete danas naći kupca po cijeni koju očekujete. Razlikujte rok do isplate i likvidnost.
 
+**Čemu izdavatelju služi tuđa preprodaja?** Vratite se na dan prvog upisa. Obrtnica ne zna hoće li joj izvođač radova već u lipnju tražiti predujam. Za papir koji do prosinca mora čuvati u ladici ponudit će manje nego za isti papir za koji svakoga dana postoji kupac. Ako tako postupi dovoljno ljudi, poduzeće će već danas prikupiti više novca za isto obećanje buduće isplate. Likvidno sekundarno tržište može poduzeću sniziti trošak financiranja i kad od samih preprodaja ne prima ništa.
+
+Na zaslonu posrednika vidite dvije cijene. Kupac nudi 9.480 eura, a prodavatelj traži 9.520. Želite li papir kupiti odmah, prihvaćate ponudu prodavatelja. Morate li ga već minutu poslije prodati po još nepromijenjenim ponudama, primit ćete 9.480 eura. Razlika od 40 eura trošak je takve brze kupnje i prodaje, čak i bez posebne naknade posredniku. Za deset papira možda nema deset kupaca po istoj cijeni. Zato podatak o cijeni posljednje male transakcije ima ograničenu vrijednost onome tko hitno prodaje velik paket.
+
 **Što ako posreduje banka?** Ulagačica može ugovoriti depozit s bankom, a poduzeće kredit. Tada ima tražbinu prema banci. Banka od poduzeća traži otplatu kredita. Neka na 10.000 eura tijekom godine banka prima 6 % aktivne kamate na kredit i plaća 2 % pasivne kamate na jednak depozit. Razlika je 600 − 200 = 400 eura. Ako poslovanje stoji 150, a očekivani kreditni gubitak 300 eura, nakon tih stavki ostaje −50 eura. Pozitivna kamatna razlika može pratiti posao na kojem banka gubi.
+
+Otkud 300 eura? Pretpostavite da od svakih sto sličnih kredita banka očekuje pet neurednih otplata i da nakon svih naplata na svakoj gubi po 6.000 eura. Na sto kredita očekuje gubitak od 30.000 eura, odnosno 300 po kreditu. Za jedan konkretan ugovor pretpostavili smo samo dva ishoda. Banka gubi 6.000 eura ili sve naplati. Očekivanje joj olakšava određivanje cijene velikog broja poslova. I dalje mora moći podnijeti godinu u kojoj podbaci više od pet dužnika.
+
+Zašto bi štediša dio prinosa prepustio posredniku? Da sam pozajmljuje novac, morao bi čitati račune poduzeća, vrednovati ponuđeno osiguranje i pratiti otplatu. Banka iste stručnjake može zaposliti na mnogim poslovima. Pritom često štediši obećava raniji pristup novcu nego što dospijeva kredit. Ako mnogo štediša istoga dana zatraži novac, banci ni posve uredna otplata za godinu dana ne pomaže podmiriti današnje naloge. Kako izgleda samo odobrenje kredita u knjigama banke vidjet ćete [u 14. poglavlju](14.qmd#tema-14-2).
 
 **Kako poteškoća prelazi na druge?** Zamislite da obitelj izgubi dio dohotka i zakasni s otplatom stambenoga kredita. Prodajom nekretnine možda se neće prikupiti cijeli iznos duga, osobito ako se istodobno prodaje mnogo sličnih stanova. Banka očekuje manju naplatu. Onaj tko joj je dosad posuđivao na kratak rok sada može tražiti višu kamatu ili odbiti obnoviti zajam. Poduzeće kojem banka potom smanji kreditnu liniju odgađa ugradnju filtra. Prvi dužnik i izvođač radova ne moraju se ni poznavati.
 
 U krizi koja je pogodila američko stambeno tržište i financijski sustav 2007. i 2008. dio se rizika proširio preko vrijednosnih papira povezanih s hipotekarnim kreditima. Da biste razlikovali pad prodaje od pada cijena, na svakom grafu označite mjeri li broj prodanih kuća, indeks cijena ili kamatnu stopu. Broj prodaja može naglo pasti dok vlasnici još odbijaju spustiti cijenu. [Federal Reserve History, *The Great Recession and Its Aftermath*](https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath/)
 
+**Tri datuma iz jedne krize.** U američkom primjeru cijene kuća dosegnule su vrhunac 2006. Napetosti su se na financijskim tržištima proširile tijekom 2007. Američka recesija počela je u prosincu 2007., a pad se posebno produbio u jesen 2008. Ta razlika u datumima pomaže utvrditi kojim je putom pad vrijednosti zaloga mogao stići do radnih mjesta. Ako poduzeće otpusti montere tek nakon neuspjele obnove kredita, zatražite stari ugovor, datum isteka i novu ponudu banke. Zatim provjerite jesu li u međuvremenu pale i narudžbe za ugradnju filtara. Pad potražnje za radovima može objasniti dio istog ishoda.
+
 ## Što ulagač dobiva potpisom? {#tema-8-2}
 
 U našem primjeru obveznica daje pravo tražiti isplatu 10.000 eura na dan dospijeća. Kupona, odnosno posebne periodične isplate kamate, nema. Izdavatelj može imati poslovni gubitak i još uvijek dugovati cijeli ugovoreni iznos. Hoće li ga moći platiti drugo je pitanje. Ako umjesto toga kupi obične dionice, ulagačica stječe članska prava. Prije odluke o isplati dobiti ne može upisati 10.000 eura dividende u vlastiti plan sigurnih primitaka. Provjerite rod dionica, glasačka prava i odluku o uporabi dobiti.
+
+**Kad su obje vrste ulaganja u istom poduzeću.** Neka malo društvo nakon godine dana završi jedini projekt i unovči svu imovinu. Uzmimo da je preostala još samo jedna obveza od 10.000 eura prema imateljici obveznice. Sve što nakon podmirenja duga preostane dijele dvije dioničarke na jednake dijelove. Druge tražbine, troškove i poreze u ovom računu izostavljamo.
+
+| Raspoloživi novac (€) | Imateljica obveznice (€) | Obje dioničarke zajedno (€) | Jedna dioničarka (€) |
+|---:|---:|---:|---:|
+| 8.000 | 8.000 | 0 | 0 |
+| 12.000 | 10.000 | 2.000 | 1.000 |
+| 16.000 | 10.000 | 6.000 | 3.000 |
+
+Čitajte od srednjega retka. Donese li projekt još 4.000 eura, svaka dioničarka dobiva još 2.000 eura. Vjerovnica od tog uspjeha ne dobiva ništa povrh ugovorene isplate. Ako projekt donese 4.000 eura manje, dioničarke prve ostaju bez svojih 2.000 eura, a drugih 2.000 nedostaje vjerovnici. Sada je lakše razumjeti zašto vjerovnica prije potpisa pita koliko vlastitog novca ulažu vlasnice.
+
+Tu se otvara i prostor za spor oko izbora projekta. Zamislite da je 12.000 sigurno, ali vlasnice mogu prijeći na drugi projekt s jednakim izgledima za 8.000 ili 16.000 eura. Očekivani ukupni iznos ostaje 12.000. Vjerovnica u prosjeku dobiva 9.000, a vlasnice zajedno 3.000. Za vlasnice je promjena privlačna čak i ako ne stvara ni euro dodatne očekivane vrijednosti. Kad u nacrtu ugovora nađete odredbu koja za promjenu namjene novca traži suglasnost vjerovnice, pokušajte je obrazložiti upravo tim računom.
 
 **Državna obveznica.** Promijenite samo izdavatelja. Pri upisu novog izdanja država prima novac i preuzima obvezu. Kupcu je isti papir imovina. Ako kamate u međuvremenu porastu, vlasnik koji prodaje prije dospijeća može dobiti manje i kad država svaku obvezu podmiruje na vrijeme. U [16.2](16.qmd#tema-16-2) otvorit ćemo račun financiranja upravo na dan izdanja.
 
@@ -60,6 +84,12 @@ ggplot(d, aes(x, y, fill = vrsta)) +
 
 U drugom i trećem stupcu naplaćen je manji iznos od očekivanoga, ali tek u trećem gubitak dolazi do više skupine. Ti slojevi rizika nazivaju se **tranšama**. Članak 2. točka 1. Uredbe (EU) 2017/2402 za **sekuritizaciju** traži podjelu kreditnog rizika na tranše, ovisnost isplata o uspješnosti naplate i raspodjelu gubitaka prema podređenosti. Za pravnu kvalifikaciju provjerite i isključenje iz podtočke (c). Sama prodaja više tražbina nije dovoljan opis. [Uredba (EU) 2017/2402](https://eur-lex.europa.eu/eli/reg/2017/2402/oj/hrv)
 
+Izraz *subprime* iz američke rasprave o stambenim kreditima odnosi se na povećani rizik povezan s obilježjima zajmoprimca i kredita, primjerice s lošijom poviješću otplate. Izraz *niža tranša* govori tko od ulagača prvi snosi manjak naplate. Višu i nižu tranšu možete oblikovati i iz istog skupa rizičnijih kredita. Zato iz podataka o položaju tranše ne možete rekonstruirati dohotke obitelji koje otplaćuju kredite.
+
+**Koliko pomaže velik broj dužnika?** Stotinu obitelji živi u istom gradu i radi za istu tvornicu. Bolest jednog člana obitelji može privremeno otežati otplatu jednog kredita. Zatvaranje tvornice ugrožava velik dio naplate odjednom. Ujedno se upravo tada u gradu može pojaviti mnogo praznih stanova. Banka se zato može suočiti i s većim brojem neplaćenih obroka i sa slabijom naplatom iz zaloga po svakom kreditu. Za procjenu koristi od **diversifikacije**, raspodjele ulaganja na različite poslove, saznajte koliko često poslovi podbacuju zajedno.
+
+Pogledajte sada tko je u gradu provjeravao podatke o zaposlenju. Ako se naknada isplaćuje za svaki sklopljeni kredit, a trošak loše provjere uglavnom snosi netko drugi, posrednik može požuriti s odobrenjem. Podsjetite se na moralni hazard iz prethodnog poglavlja. Preslike potvrda o dohotku i način na koji se naknada mijenja ako otplata brzo prestane mogu otkriti više o poticajima posrednika nego broj stranica prospekta.
+
 **Provjerite.** U dokumentaciji je uz jednu tranšu visoka kreditna ocjena. Pronađite odnosi li se na tu tranšu ili na izdavatelja. Ako klijent tvrdi da mu je isplata zajamčena, zatražite ime jamca i obvezu koju je preuzeo. Ocjena je procjena rizika. Iz nje same ne nastaje dužnost treće osobe da plati razliku.
 
 **Drugi put do obveznice.** Ulagačica može kupiti i udjel u fondu. U [statistici HANFA-e](https://www.hanfa.hr/statistika/) odaberite izvještajno razdoblje i stavku ulaganja fondova u obveznice. Za prava iz udjela pročitajte pravila fonda, a za obećanu isplatu pojedine obveznice uvjete njezina izdanja. Uvoznik iz 18. poglavlja uz osnovni posao može ugovoriti i izvedeni instrument. Terminski ugovor zaključava tečaj za buduću kupnju, opcija kupcu daje pravo izbora uz premiju, a zamjena uređuje razmjenu novčanih tokova. Kako se rizik mijenja ako nestane račun za koji je uvoznik unaprijed ugovorio kupnju dolara?
@@ -71,6 +101,46 @@ Ulagačica može na drugom poslu istog roka i rizika dobiti 5 %. Kojeg se iznosa
 **Riješeni primjer.** Današnja vrijednost isplate iznosi 10.000 / 1,05 = 9.523,81 eura. Pri cijeni od 9.500 eura **neto sadašnja vrijednost** ulaganja iznosi 23,81 eura. Prinos do dospijeća uz punu isplatu jest 500 / 9.500, približno 5,26 %. Usporedite ga s kuponom od nula. Odakle razlika? Papir je kupljen ispod nominalne vrijednosti.
 
 Zadržite godinu do dospijeća, a usporedivi tržišni prinos povećajte na 8 %. Sada je vrijednost 9.259,26 eura. Isti se iznos na dospijeću kupuje jeftinije. Kupac koji bi morao prodati odmah mogao bi pretrpjeti gubitak. Za prodaju u lipnju račun treba ponoviti s preostalih pola godine i tadašnjim prinosom.
+
+**Koliko bi dobila u lipnju?** Neka se 4. lipnja 2026. doista pojavi izvođač i zatraži predujam od 9.600 eura. Radi jednostavnosti računajte da je do dospijeća preostalo točno pola godine. Ako je godišnji efektivni prinos 8 %, dva jednaka polugodišnja faktora rasta moraju dati 1,08. Jedan zato iznosi $\sqrt{1{,}08}$, približno 1,03923. Podijelite 10.000 tim faktorom. Dobit ćete 9.622,50 eura. Po toj bi cijeni novca bilo dovoljno, s preostalih 22,50 eura.
+
+Neka usporedivi prinos do lipnja poraste na 12 %. Po istom postupku dobivate 9.449,11 eura. Za predujam nedostaje 150,89 eura, premda je gubitak u odnosu na kupovnu cijenu samo 50,89. Za procjenu uspjeha ulaganja gledali ste početnu uplatu, a za odluku o početku radova današnji račun izvođača. Oba iznosa imaju smisla ako uz svaki stoji pitanje na koje odgovara.
+
+**Zašto je rok važan?** Postavite tri jednaka obećanja isplate od 10.000 eura na tri različita datuma. Za svaki dodatni puni godišnji razmak do isplate podijelite vrijednost još jednom godišnjim faktorom rasta. Pretpostavimo da se za sve rokove može postići jednak godišnji prinos. Na slici pratite promjenu cijene dok se taj prinos povećava.
+
+```{r}
+#| label: fig-rok-i-prinos
+#| echo: false
+#| dev: png
+#| dpi: 200
+#| fig-height: 3.2
+#| fig-width: 6
+#| fig-cap: "Sadašnja vrijednost jedne isplate od 10.000 eura osjetljivija je na rast prinosa kad do isplate treba čekati dulje."
+#| fig-alt: "Sve tri krivulje počinju na 10.000 eura pri nultom prinosu. Pri prinosu od 10 posto cijena iznosi 9.091 euro za jednu, 8.264 za dvije i 6.209 za pet godina čekanja."
+d <- expand.grid(prinos = seq(0, 10, .1), godina = c(1, 2, 5))
+d$rok <- factor(d$godina, labels = c("Jedna godina", "Dvije godine", "Pet godina"))
+d$cijena <- 10000 / (1 + d$prinos / 100)^d$godina
+ggplot(d, aes(prinos, cijena, colour = rok, linetype = rok)) +
+  geom_line(linewidth = .95) +
+  scale_colour_manual(values = c(boja_modra, boja_oker, boja_crvena)) +
+  scale_linetype_manual(values = c("solid", "dashed", "longdash")) +
+  scale_x_continuous(breaks = seq(0, 10, 2)) +
+  scale_y_continuous(breaks = 6:10 * 1000, labels = paste0(6:10, ".000")) +
+  labs(x = "Godišnji prinos (%)", y = "Cijena (euri)") +
+  tema_mjere("bottom")
+```
+
+Pri prinosu od nula sva tri papira vrijede 10.000 eura. Na desnom rubu slike za petogodišnji papir danas je dovoljno približno 6.209 eura. Provjerite račun u suprotnom smjeru. Svake godine dodajte 10 % iznosu iz prethodne godine, uključujući već pripisanu kamatu. To je **složeno ukamaćivanje**. Današnju vrijednost našli smo obrnutim postupkom, **diskontiranjem**.
+
+::: {.callout-note collapse="true" title="Korak dalje · Obveznica s kuponom"}
+Za dvije godine dospijeva glavnica od 10.000 eura. Na kraju svake godine stiže i po 500 eura kupona. Nacrtajte samo dvije strelice primitaka, 500 nakon prve godine i 10.500 nakon druge. Uz godišnji prinos $r$ sadašnja vrijednost obiju isplata iznosi
+
+$$
+P = \frac{500}{1+r}+\frac{10.500}{(1+r)^2}.
+$$
+
+Pri prinosu od 5 % cijena je 10.000 eura. Pri 8 % iznosi 462,96 + 9.002,06 = 9.465,02 eura. Godišnji kupon i dalje iznosi 500 eura. Novi kupac dobiva dio prinosa i zato što za glavnicu od 10.000 danas plaća manje. Kad biste obje isplate zbrojili i diskontirali na dvije godine, podcijenili biste prvi kupon, jer njime možete raspolagati cijelu godinu ranije.
+:::
 
 **Kada se vijest vidi u cijeni?** Hipoteza efikasnog tržišta u obliku koji se odnosi na javne informacije pita jesu li one već ugrađene u cijenu. Najava velike dobiti može biti popraćena padom cijene dionice ako su ulagači očekivali još više. U spisu zabilježite ranija očekivanja, točno vrijeme objave i prvu cijenu nakon objave. Iz samog pada cijene ne može se zaključiti tko je unaprijed znao sadržaj vijesti.
 
@@ -86,6 +156,57 @@ U predmetu *Geltl protiv Daimlera* ulagač je prodao dionice prije objave o prij
 Sud je prema tadašnjim direktivama potvrdio da može. U spisu zato nacrtajte vremensku crtu razgovora, sjednica i objave. Uz svaki događaj zapišite što se tada već moglo znati. Današnje uvjete iz članka 7. provjerite zasebno za svaki korak.
 
 *[Sud EU-a, C-19/11, 28. lipnja 2012., točke 31. do 40.](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62011CJ0019) Tekst pregledan 14. prosinca 2026.*
+:::
+
+**Što možete zaključiti iz tri vremenske oznake?** U zamišljenom spisu nalazite zapisnik sa sastanka u utorak u 15 sati, potvrdu prodaje u srijedu u 10 sati te priopćenje javnosti u četvrtak u 8 sati. Za početak pročitajte glagol u zapisniku. Piše li da je uprava razmotrila više mogućnosti ili da je direktor već priopćio odluku i predložio datum odlaska? S popisa nazočnih saznat ćete tko je mogao čuti razgovor. Iz potvrde prodaje saznat ćete kad je nalog izvršen. Još vam nedostaje vrijeme kada je zadan te je li poslije mijenjan.
+
+Pretpostavite da se u četvrtak istodobno pojavi i vijest o gubitku velikog kupca. I ona može objasniti dio pada cijene. Usporedite što su ulagači mogli razumno očekivati u srijedu s informacijama koje su imali u četvrtak. Kasniji pad možete točno izmjeriti i još uvijek nemati odgovor na pitanje što se od pojedine vijesti moglo očekivati prije objave.
+
+## Provjera znanja {#provjera-08 .unnumbered}
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Ulagačica pokazuje datum dospijeća. Pravnik neka uz njega stavi datum predujma izvođaču. Ekonomist sada zna za koji dan treba procijeniti moguću prodajnu cijenu.
+:::
+
+**Ključni pojmovi i račun.** Diskontiranje, prinos i likvidnost. Današnja vrijednost jednokratne isplate jednaka je isplati podijeljenoj s (1 + i) na potenciju broja godina. Stopu upisujte decimalno.
+
+::: {.callout-warning title="Česta pogreška"}
+Prinos do dospijeća obećavate ulagačici koja će morati prodati ranije. Prodajna cijena ovisi o uvjetima toga dana.
+:::
+
+**Provjerite razumijevanje.** Kako tržišna kamata utječe na već ugovorenu isplatu sigurne obveznice bez kupona?
+
+**A · Polazište.** Koliko danas vrijedi sigurnih 10.000 eura za godinu uz 5 %?
+
+**B · Promjena uvjeta.** Istu isplatu pomaknite na kraj druge godine.
+
+**C · Primjena.** Povećajte prinos na 6 %. Koji je rok donio veći pad današnje cijene?
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Isplata ostaje ista. Viši traženi prinos snižava današnju cijenu.
+
+**A.** Dijeljenjem s 1,05 dobivate 9.523,81 eura.
+
+**B.** Dijeljenjem s 1,1025 dobivate 9.070,29 eura.
+:::
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div data-racun="obveznica"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+
+:::
+
+**Ispitno pitanje.** Bi li pozitivan neto iznos od 23,81 eura opravdao ulaganje cijele pričuve za obnovu?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Taj iznos vrijedi pri kupnji za 9.500 i držanju do sigurne isplate uz traženih 5 %. Za raniji predujam trebao bih kupca obveznice. Usporedio bih moguću prodajnu cijenu s predujmom i ostavio dostupnim iznos manjka.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Poštovana, prije naloga zatražite uvjete otkupa i rok namire. Za lipanjski predujam osigurajte novac koji ćete moći povući i ako taj tjedan nitko ne ponudi prihvatljivu cijenu.
 :::
 
 ## Bilješka za spis {.unnumbered}

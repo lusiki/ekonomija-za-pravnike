@@ -12,13 +12,54 @@ Koji tečaj vrijedi prema ugovoru? I koliko mu može nedostajati iako dobavljač
 source("../dizajn/slike.R")
 ```
 
+**Nakon poglavlja moći ćete** preračunati dolarski račun i procijeniti preostali rizik nakon terminske kupnje.
+
 ## Kako tečaj mijenja račun uvoznika {#tema-18-1}
+
+**Tko zapravo kupuje dolare?** Zadržite uz sebe kupoprodajni ugovor i ponudu banke. Ako je dobavljač tražio uplatu na svoj račun u dolarima, njega zanima hoće li na dan dospijeća primiti svih 10.000 dolara. Možda se u ugovoru o kupnji robe uopće ne spominje tečaj. O njemu se uvoznik dogovara s bankom zato što mu škola plaća u eurima.
+
+Promijenite samo jednu odredbu. Dobavljač pristaje primiti eure u protuvrijednosti 10.000 dolara po dogovorenoj tečajnoj listi na dan izdavanja računa. Sada morate potražiti račun, listu za taj dan i odredbu koja određuje koji se tečaj čita. Ako je dogovoren dan plaćanja, provjerite još što se događa kad kupac zakasni. Zahtjev da na isti list papira stavite datum narudžbe, datum računa, dospijeće i stvarnu uplatu odjednom ima vrlo praktičan smisao.
 
 **Riješeni primjer.** Na dan dospijeća dolar stoji 0,99 eura. Za 10.000 dolara treba 9.900 eura. Razlika od 900 eura dijeli se na sto zaslona, po devet eura na svakome. Dolar je poskupio za 10 % mjereno u eurima. Koliki je pad vrijednosti eura izražen u dolarima? Prije se za euro dobivalo približno 1,1111 dolara, sada 1,0101. Pad je oko 9,09 %. Osnovica za drugi postotak drukčija je.
 
 Ako banka kotira dolare za euro, podijelite dolarski račun tim brojem. Ako kotira eure za dolar, množite. Na papiru prekrižite jedinice. Ostanu li dolari na kvadrat podijeljeni eurima, upotrijebili ste pogrešan račun. Za stvarno plaćanje tražite i primjenjivi kupovni ili prodajni tečaj, datum i naknadu.
 
+**Dvije cijene u istoj minuti.** Pretpostavimo da banka za dolar koji od vas kupuje daje 0,89 eura, a za dolar koji vam prodaje traži 0,91 euro. Na sredini između te dvije cijene nalazi se naših početnih 0,90 eura. Ako uvoznik kupi 10.000 dolara, morat će izdvojiti 9.100 eura. Kad bi ih odmah prodao istoj banci, dobio bi 8.900. Razlika od 200 eura postoji i kada se za vrijeme obaju poslova tržišni uvjeti uopće ne promijene. Obratite pozornost na to iz čijeg je kuta sastavljena lista. Uvoznik kaže da kupuje dolare. Službenica za taj isti posao otvara stupac u kojem piše koliko banka traži kad ih prodaje.
+
+Vratimo se sada računu s jednom cijenom, bez razlike između kupovnog i prodajnog tečaja i bez naknada. Za svaki cent za koji dolar poskupi račun uvoznika raste za sto eura. Koliko bi tada vrijedio pouzdan podatak da će baš na dan plaćanja za ranije obavljenu uslugu primiti 6.000 dolara? Tih šest tisuća može odmah proslijediti dobavljaču. Na tržištu kupuje još samo 4.000 dolara. Rast cijene dolara za devet centi povećava mu potrebni izdatak u eurima za 360 eura. Tako prihodi u stranoj valuti mogu pokriti dio izdataka u istoj valuti. Ako kupac usluge plaća mjesec dana kasnije, među datumima ostaje praznina koju treba financirati.
+
 **Tko snosi razliku?** Da je uvoznik unaprijed ugovorio kupnju baš 10.000 dolara po 0,92 eura, izdvojio bi 9.200 eura. Pri tržišnoj cijeni od 0,99 uštedio bi 700 eura. Pri cijeni od 0,85 platio bi 700 eura više. U oba je slučaja unaprijed znao koliko treba osigurati. Ako škola odustane od narudžbe, provjerite vrijedi li još obveza kupnje dolara.
+
+Dogovor o kupnji određenog iznosa po danas utvrđenom tečaju na budući dan zove se **terminska kupnja**. Zamislite da je dobavljač oslobodio uvoznika obveze plaćanja otkazane pošiljke, a da ugovor s bankom i dalje vrijedi. Uvoznik banci plaća ugovorenih 9.200 eura i preuzima dolare. Ako su na tržištu po 0,85 eura, odmah ih može prodati za 8.500 eura. Gubitak od 700 eura sada ostaje iako nijedan zaslon nije prešao granicu. Nacrtajte dva odvojena ugovora. Za svaki zabilježite drugu stranu, predmet, dan ispunjenja i način prestanka obveze.
+
+Kako bi izgledala ponuda u kojoj uvoznik smije odustati od kupnje dolara? Za tu će mogućnost u našem primjeru danas platiti 120 eura. Na dan dospijeća ima pravo kupiti 10.000 dolara po 0,92 eura. Takvo pravo zovemo **kupovnom opcijom**, a njegovu cijenu premijom. Pri tečaju 0,99 iskoristit će pravo. Zajedno s premijom izdatak je 9.320 eura. Pri tečaju 0,85 pustit će da pravo istekne i kupiti dolare za 8.500 eura. S premijom to iznosi 8.620. Za ovaj kratki rok zanemarili smo kamatu na premiju.
+
+```{r}
+#| label: fig-zastita-tecaj
+#| echo: false
+#| dev: png
+#| dpi: 200
+#| fig-width: 6
+#| fig-height: 3.4
+#| fig-cap: "Trošak nabave 10.000 dolara ovisi o ugovoru s bankom. U trošak opcije uključena je premija od 120 eura."
+#| fig-alt: "Tržišna kupnja poskupljuje za sto eura sa svakim centom rasta tečaja. Terminski trošak je stalnih 9.200 eura. Opcija postavlja gornju granicu od 9.320 eura."
+tecaj <- seq(0.82, 1.02, by = 0.001)
+trosak <- data.frame(
+  tecaj = rep(tecaj, 3),
+  iznos = c(10000 * tecaj, rep(9200, length(tecaj)), 120 + 10000 * pmin(tecaj, 0.92)),
+  ugovor = rep(c("Na tržištu", "Terminska kupnja", "Opcija"), each = length(tecaj))
+)
+ggplot(trosak, aes(tecaj, iznos, colour = ugovor, linetype = ugovor)) +
+  geom_line(linewidth = .95) +
+  scale_colour_manual(values = c(boja_modra, boja_oker, boja_crvena)) +
+  scale_linetype_manual(values = c("solid", "longdash", "dotted")) +
+  scale_x_continuous(breaks = seq(.82,1.02,.04), labels = function(x) formatC(x, format="f", digits=2, decimal.mark=",")) +
+  scale_y_continuous(labels = function(x) format(x, big.mark=".", trim=TRUE)) +
+  labs(x = "Eura za dolar na dan plaćanja", y = "Ukupni izdatak u eurima") +
+  tema_mjere("bottom")
+```
+
+Na slici prstom pratite trošak opcije slijeva nadesno. Sve do ugovorenog tečaja prati tržišnu cijenu na razmaku od 120 eura. Zatim se crta izravna. Po čemu biste izabrali između toga prava i unaprijed dogovorene obveze? Vratite se na školu i raspitajte se kolika je vjerojatnost da će smanjiti narudžbu. Isti direktor koji želi unaprijed znati najviši mogući izdatak možda uopće ne zna koliko će zaslona na kraju isporučiti.
 
 ::: {.callout-note title="Iz sudske prakse · Dvije tečajne liste u istom ugovoru"}
 U predmetu *Kásler i Káslerné Rábai* spor se odnosio na potrošački kredit kod kojeg su se za isplatu i otplatu koristili različiti tečajevi. Sud EU-a pri tumačenju zahtjeva transparentnosti iz članka 4. stavka 2. Direktive 93/13/EEZ traži da potrošač može razumjeti mehanizam preračunavanja i procijeniti njegove gospodarske posljedice. Sama čitljivost riječi ne daje taj odgovor.
@@ -30,7 +71,19 @@ Uz isti iznos strane valute napravite obračun po oba tečaja i označite tko bi
 
 **Od računa do trgovinske bilance.** Nominalni tečaj govori kako zamijeniti valute. Za realni tečaj preračunajte i cijenu strane košarice te je podijelite cijenom usporedive domaće košarice. Ako obje preračunate cijene porastu za 10 %, njihov omjer ostaje isti. Konkurentnost se ne može iščitati iz jedne tečajne liste.
 
+Usporediva košarica pribora u inozemstvu stoji 100 dolara, a kod kuće 90 eura. Početni je omjer $100 \times 0{,}90 / 90 = 1$. Pustite da dolar poskupi na 0,99 eura dok obje trgovine drže stare cijene na policama. Strana košarica stoji 99 eura i za desetinu je skuplja od domaće. Podigne li sada domaća trgovina cijenu na 99 eura, omjer se vraća na jedan. Usporedba pokazuje kako uz isti nominalni tečaj rast domaćih cijena može poništiti početnu cjenovnu prednost domaće robe. Prijevoz, jamstvo i rok isporuke još mogu utjecati na odluku škole.
+
+Koliko su takve promjene važne za cijelu zemlju? Jednu mjeru trgovinske otvorenosti dobivamo kad izvoz i uvoz zbrojimo i podijelimo BDP-om. Ako zemlja proizvede dodanu vrijednost od sto milijardi eura, izveze za 70 milijardi i uveze za 65, omjer je 135 %. U čemu je trik? Izvoz može sadržavati dijelove koje je proizvođač upravo uvezao. Vrijednost tih dijelova ulazi u oba toka preko granice. BDP mjeri dodanu vrijednost stvorenu u zemlji. Stoga nema razloga da takva mjera otvorenosti mora stati na sto posto. Trgovinska bilanca iz istih dviju stavki pokazuje višak od pet milijardi eura.
+
+Financijska otvorenost postavlja drugo pitanje. Može li domaća štediša kupiti stranu obveznicu, a strani ulagač dionicu domaće tvrtke? Poduzeće koje prodaje samo na domaćem tržištu svejedno može biti osjetljivo na događaje u drugoj zemlji ako se ondje zadužilo u stranoj valuti. Dok se prodajna cijena u eurima ne mijenja, za svaki dolar otplate možda će morati izdvojiti više novca. To je isti račun koji smo vodili za zaslone.
+
 Uz unaprijed ugovorene količine slabljenje domaće valute može odmah poskupiti uvoz, dok se prodaja domaće robe u inozemstvu povećava tek poslije. Početno pogoršanje i kasnije poboljšanje trgovinske bilance opisuje **J-krivulja**. Uz početno uravnoteženu trgovinu i potpuni prijenos tečaja na cijene, Marshall–Lernerov uvjet za poboljšanje bilance traži da zbroj apsolutnih cjenovnih elastičnosti izvozne i uvozne potražnje premaši jedan. Primijenite ga na par 0,4 i 0,8, zatim na 0,3 i 0,5. U kojem slučaju količine snažnije reagiraju?
+
+Pogledajte kako nastaje zavoj na J-krivulji. Mali otok svaki mjesec izveze sto noćenja po 90 eura i uveze sto sanduka voća po sto dolara. Turisti plaćaju u eurima, a voćari traže dolare. Kod tečaja od 0,90 eura za dolar otok prima i plaća po 9.000 eura. Sljedeći mjesec dolar stoji 0,99 eura. Svi su kreveti već rezervirani, a sanduci naručeni. Prihod ostaje 9.000, rashod raste na 9.900 i otok bilježi manjak od 900 eura.
+
+Sada dopustite nove rezervacije i narudžbe. Gostu koji dolazi s dolarima noćenje je pojeftinilo sa sto na približno 90,91 dolar. Hotel ima praznih soba pa proda 110 noćenja i primi 9.900 eura. Trgovci su dio stranog voća zamijenili domaćim pa naručuju 95 sanduka za 9.405 eura. Saldo je pozitivan i iznosi 495 eura. Da su sve sobe već bile zauzete, istom bi prilagodbom uvoza ostao manjak od 405 eura. Oblik slova J ovisi o mogućnosti prilagodbe količina.
+
+Brojevi s otoka prikazuju jedan mogući veći pomak. Uvjet s elastičnostima služi procjeni učinka male promjene oko početne ravnoteže. U prvom paru zbroj je 1,2. Povećana prodaja u inozemstvu i smanjena kupnja uvoza zajedno tada mogu više nego pokriti poskupljenje svake uvezene jedinice. U drugom je zbroj 0,8. U tom slučaju cjenovni učinak prevladava. U oba računa pretpostavljamo da izvoznici mogu po zadanim cijenama isporučiti koliko kupci naruče.
 
 ## Kada se isplati ulagati u drugoj valuti? {#tema-18-2}
 
@@ -40,13 +93,82 @@ Podijelite 927 s 1.050. Dobivate oko 0,8829 eura za dolar. Pri završnom tečaju
 
 **Nepokriveni kamatni paritet** uspoređuje očekivane prinose u istoj valuti bez unaprijed ugovorenog završnog tečaja. Kad zanemarimo razlike u riziku, porezima i troškovima, očekivani tečaj pri kojem su prinosi jednaki upravo je broj koji smo izračunali. Stvarni tečaj može odstupiti. Promjena američke kamatne stope mijenja jednu stranu usporedbe. Za smjer današnje promjene tečaja treba znati i što je tržište očekivalo.
 
+**Dva značenja istog broja.** Uzmite opet dolarski ulog od 1.000 dolara. Ako na početku godine možete ugovoriti i prodaju svih 1.050 dolara za godinu dana, isplata u eurima može se zaključiti već danas. U tom je slučaju riječ o pokrivenom kamatnom paritetu. Uz iste mogućnosti zaduživanja i ulaganja za sve sudionike te bez drugih troškova, terminski tečaj od $927 / 1.050$ izjednačio bi dva poznata iznosa.
+
+Što bi se dogodilo kad bi banka za godinu dana unaprijed nudila čak 0,90 eura za svaki dolar? Posudite u modelu 900 eura uz 3 %, odmah ih zamijenite za tisuću dolara i uložite po 5 %. Istodobno ugovorite buduću prodaju 1.050 dolara za 945 eura. Iz te svote na kraju godine vratite 927 eura vjerovniku. Preostaje 18 eura bez početnog ulaganja vlastitog novca. Takvu priliku za zaradu iz razlike cijena istovrsnih tokova nazivamo **arbitražom**. Prodaja budućih dolara pritiskala bi njihovu terminsku cijenu prema dolje. U stvarnoj ponudi najprije provjerite po kojoj stopi banka posuđuje klijentu i po kojoj prima njegov depozit.
+
+Vratite se sada na nepokriveno ulaganje. Pretpostavimo da je tržište očekivalo američku kamatu od 5 %, a objavljena je stopa od 4,75 %. Jučer je bila 4,5 %. Je li vijest da je kamata porasla ili da je porasla manje nego što se očekivalo? Ako je u današnjem tečaju već bila ugrađena stopa od 5 %, ulagač je upravo doznao da će na tisuću dolara dobiti 2,50 dolara manje nego što je računao. Kad se istodobno promijene i očekivanja o budućem tečaju ili sigurnosti ulaganja, treba ponovno usporediti cijele isplate. Sam smjer promjene objavljene stope daje premalo podataka za prognozu.
+
 ## Što se mijenja kad je tečaj fiksan? {#tema-18-3}
 
 Ako središnja banka želi spriječiti slabljenje domaće valute, može bankama prodati devize i u zamjenu povući domaći novac. Bilješku o deviznoj aukciji iz razdoblja kune čitajte tim redoslijedom. Koju valutu kupuje poslovna banka? Kako se mijenjaju devizne pričuve središnje banke? Zašto postupak ne može trajati bez ograničenja ako se pričuve iscrpljuju?
 
-**Dva režima u modelu.** Uzmite malo otvoreno gospodarstvo sa slobodnim kretanjem kapitala, zadanim svjetskim prinosom, kratkoročno krutim cijenama i stabilnim očekivanjima. U Mundell–Flemingovu modelu povećanje domaće potražnje stvara pritisak na rast kamate. Uz promjenjiv tečaj priljev kapitala jača domaću valutu, što slabi neto izvoz i potiskuje učinak javne narudžbe. Uz fiksni tečaj središnja banka kupuje devize radi sprečavanja jačanja domaće valute. Ako taj učinak na domaći novac ne poništi drugom operacijom, povećava likvidnost i podupire rast proizvodnje.
+**Aukcija iz stare mape.** Za račun zamislite poslovnu banku kojoj poduzeća žele kupiti deset milijuna eura. Središnja banka prodaje joj taj iznos po 7,50 kuna za euro. Devizne pričuve središnje banke smanjuju se za deset milijuna eura, a kunski saldo poslovne banke kod središnje banke za 75 milijuna kuna. U poslovnoj banci jedna je vrsta imovine zamijenjena drugom. Središnjoj banci smanjile su se i devizna imovina i obveza prema poslovnoj banci. Tečaj i iznosi služe samo za vježbu čitanja dviju bilanci.
+
+Sada na početku turističke sezone poslovne banke žele prodati višak eura. Kupi li središnja banka istih deset milijuna po istoj cijeni, pribraja 75 milijuna kuna njihovim računima. Prodajom drugih vrijednosnih papira za 75 milijuna kuna mogla bi zatim povući taj dodatni kunski novac. Postupak kojim poništava učinak devizne intervencije na domaću likvidnost zove se **sterilizacija**. Iz podatka da je središnja banka kupila devize zato još ne znamo koliko se na kraju dana promijenilo stanje novca na računima banaka.
+
+I sama činjenica da je provedena aukcija može vas zavesti. Središnja banka može povremeno ublažavati velike dnevne promjene i kad se nije obvezala održavati točno određen tečaj.
+
+Kako je to izgledalo u Hrvatskoj? U ožujku i travnju 2020., na početku pandemije, porasla je potražnja domaćih kupaca za devizama. Hrvatska narodna banka intervenirala je kako bi poduprla kunu, a pričuve su se privremeno smanjile. U sljedećem razdoblju koje je ESB ispitivao, od 26. svibnja 2020. do 25. svibnja 2022., zabilježene su četiri manje intervencije. Dvaput je HNB prodavao eure, a dvaput kune. Možete li iz broja prodaja zaključiti da se učinci na pričuve poništavaju? Za to vam trebaju iznosi. ESB za te dvije godine bilježi neto prodaju deviza. [ESB, Izvješće o konvergenciji iz lipnja 2022., odjeljak 5.3.3](https://www.ecb.europa.eu/press/other-publications/convergence/html/ecb.cr202206~e0fe4e1874.en.html)
+
+**Dva režima u modelu.** U modelu koji slijedi namjerno ćemo postaviti stroži zahtjev. Svaki sudionik očekuje da će uz fiksni tečaj moći zamijeniti domaću valutu za stranu po istom omjeru i ubuduće. Uzmite malo otvoreno gospodarstvo sa slobodnim kretanjem kapitala, zadanim svjetskim prinosom, kratkoročno krutim cijenama i stabilnim očekivanjima. U Mundell–Flemingovu modelu povećanje domaće potražnje stvara pritisak na rast kamate. Uz promjenjiv tečaj priljev kapitala jača domaću valutu, što slabi neto izvoz i potiskuje učinak javne narudžbe. Uz fiksni tečaj središnja banka kupuje devize radi sprečavanja jačanja domaće valute. Ako taj učinak na domaći novac ne poništi drugom operacijom, povećava likvidnost i podupire rast proizvodnje.
+
+Vratite u priču školu koja je upravo naručila dodatnu opremu od domaćeg proizvođača. Radnici imaju više posla, a njihove obitelji više troše. Za obavljanje većeg broja plaćanja ljudi žele držati više novca. Ako količina novca ostane jednaka, kamata ima tendenciju rasta. Čim se pojavi prilika za veći prinos, strani ulagači žele kupiti domaće vrijednosne papire. Za njih trebaju domaću valutu. Tu se razdvajaju dvije priče. Kod promjenjivog tečaja domaća valuta poskupljuje pa inozemnim kupcima poskupljuju i domaći proizvodi. Kod fiksnoga središnja banka mora ponuditi dodatnu domaću valutu po obećanoj cijeni.
+
+U oznaci **IS–LM–IP** prva dva dijela podsjećaju na uvjete ravnoteže na tržištu dobara i tržištu novca. Treći je uvjet kamatnog pariteta iz prethodnog odjeljka. Kada bi se uz pouzdan fiksni tečaj u inozemstvu moglo dobiti 5 %, a kod kuće samo 3 % na inače isto ulaganje, štediše bi željele premjestiti sredstva. Hoće li to doista učiniti ovisi i o mogućnosti prijenosa novca. Zato je sloboda kretanja kapitala među pretpostavkama modela.
 
 **Provjerite.** U istim uvjetima pokušajte zasebno sniziti domaću kamatu. Pri promjenjivom tečaju slabljenje valute može potaknuti neto izvoz. Pri fiksnom tečaju odljev kapitala traži prodaju deviza i povlačenje domaćeg novca. Što ostaje od početnog poticaja? Za stroži oblik vezivanja proučite [objašnjenje valutnog odbora Središnje banke BiH](https://cbbh.ba/press/readfaq/1). Usporedite pokriće domaće valute pričuvama s mogućnošću zasebne promjene kamate.
+
+Povežite sada tri želje vlade male zemlje. Želi nepromjenjiv tečaj, slobodan prijenos kapitala preko granice i pravo da kamatu trajno vodi prema vlastitim gospodarskim prilikama. Pokušaj s 3 % i 5 % otkriva zašto se u opisanom modelu sve tri želje ne mogu istodobno ostvariti. To se ograničenje zove **monetarna trilema**. Ako se inzistira na slobodnom prijenosu i neovisnoj kamati, tečaj mora imati prostora za prilagodbu. Ako se obeća tečaj i dopusti slobodan prijenos, smanjuje se prostor za samostalnu kamatu. Ograničenja prijenosa mogu oslabiti pritisak, ali otežavaju i poslove onima koji trebaju financirati stvarnu kupnju robe ili ulaganje.
+
+Kod valutnog odbora posebno proučite pravilo izdavanja domaćeg novca uz devizno pokriće. Usporedite ga s odlukom da se domaći novac potpuno zamijeni zajedničkom valutom. U prvom ćete slučaju u blagajni još naći dvije različite novčanice i tečaj po kojem se mogu zamijeniti. U drugome se pitanje seli na to tko sudjeluje u donošenju odluka o zajedničkom novcu. Na njega se vraćamo u [20. poglavlju](20.qmd#tema-20-1).
+
+## Provjera znanja {#provjera-18 .unnumbered}
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Ekonomist vidi izloženost dolaru. Pravnik traži dvije odredbe o otkazu, jednu u narudžbi robe, drugu u poslu s bankom. Prestaju li obje obveze istoga dana?
+:::
+
+**Ključni pojmovi i račun.** Tečaj, valutni rizik i terminska kupnja. Dolarski iznos množite eurima za dolar. Obrnete li kotaciju, morate promijeniti i račun.
+
+::: {.callout-warning title="Česta pogreška"}
+Porast broja eura potrebnih za dolar nazivate jačanjem eura. Za isti dolar sada se odričete više eura.
+:::
+
+**Provjerite razumijevanje.** Zašto prihod u dolarima može pomoći uvozniku?
+
+**A · Polazište.** Račun iznosi 10.000 dolara. Koliko treba eura pri tečaju 0,90 i pri 0,99 eura za dolar?
+
+**B · Promjena uvjeta.** Ugovorili ste 0,92 eura. Kolika je ušteda pri tržišnim tečajevima 0,99 i 0,85?
+
+**C · Primjena.** Na dan plaćanja sigurno primate 4.000 dolara. Koliko treba unaprijed kupiti da pokrijete samo razliku i po kojoj cijeni uz 0,92?
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Dolarima iz naplate može namiriti dio obveze u istoj valuti ako se rokovi poklope.
+
+**A.** Izdaci su 9.000 i 9.900 eura. Razlika je 900 eura.
+
+**B.** Ugovor stoji 9.200 eura. U prvom slučaju štedite 700, u drugom plaćate 700 više.
+:::
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div data-racun="dolar"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+
+:::
+
+**Ispitno pitanje.** Je li terminska kupnja bila pogrešna čim je dolar pojeftinio?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Iz današnjeg tečaja znam propuštenu uštedu. U trenutku odluke poduzeću je možda bilo važno zajamčiti da trošak neće prijeći ugovorenu prodajnu cijenu. Usporedio bih oba moguća ishoda s iznosom koji poduzeće može podnijeti.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Za iduću ponudu uskladite iznos i dan kupnje valute s preostalim računom dobavljača. Od banke zatražite trošak zatvaranja ugovora ako škola otkaže narudžbu.
+:::
 
 ## Bilješka za spis {.unnumbered}
 
@@ -58,4 +180,4 @@ Ako središnja banka želi spriječiti slabljenje domaće valute, može bankama 
 
 **Što još ne znamo.** U idućem poglavlju vratit ćemo tečaj na 0,90 eura za dolar i zadržati istu pošiljku. Trošak će se ovaj put promijeniti na carini.
 
-**Izvori za ovo poglavlje.** Blanchard, poglavlja 18 do 20. Sve tečajeve, iznose i stope za uvoznika odabrali smo za račun. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.
+**Izvori za ovo poglavlje.** Blanchard, poglavlja 18 do 20. Primjeri ugovora, tečajeva, ulaganja, otočne trgovine i aukcije zamišljeni su radi vježbe. Podaci o intervencijama HNB-a preuzeti su iz navedenog izvješća ESB-a 14. prosinca 2026. Pravni izvori pregledani su 14. prosinca 2026. i čekaju pravnu recenziju.

@@ -13,6 +13,8 @@ source("../dizajn/slike.R")
 tema_knjige <- function() tema_mjere("bottom")
 ```
 
+**Nakon poglavlja moći ćete** izračunati prosječni trošak dviju mreža i obrazložiti zašto treba provjeriti tarifnu odluku.
+
 ## Još jedan radnik na istom gradilištu {#tema-5-1}
 
 Gradski vodovod mijenja dotrajale cijevi u jednoj ulici. Izvođač na gradilištu ima dva bagera i ne može do kraja mjeseca nabaviti treći. Ima li smisla zaposliti još jednog radnika? Odgovor ovisi o tome koliko će dodatnih metara cijevi ekipa položiti kad dođe novi čovjek.
@@ -158,7 +160,7 @@ Ovdje je $w$ cijena rada, a $r$ cijena kapitala. Uvjet se može pročitati i ova
 
 **Kad rad poskupi.** Promijenimo jednu okolnost. Doprinosi ili minimalna plaća povećaju cijenu dana rada, a strojevi ne poskupe. Izotroškovni pravac postaje strmiji i točka dodira klizi uz izokvantu prema više strojeva i manje radnika. Tako nastaju samoposlužne blagajne i aparati za naručivanje u restoranima. Poduzeće zamjenjuje rad kapitalom jer se relativna cijena rada povećala, a tehnologija koja to omogućuje postoji.
 
-Pravo tu zamjenu prepoznaje. Zakon o radu u članku 115. stavku 1. točki 1. dopušta redoviti otkaz ako prestane potreba za obavljanjem određenog posla zbog gospodarskih, tehnoloških ili organizacijskih razloga, što se u praksi zove poslovno uvjetovani otkaz. Kad poslodavac u razdoblju od 90 dana predviđa prestanak potrebe za radom najmanje dvadeset radnika, članak 127. propisuje savjetovanje s radničkim vijećem i obavještavanje službe za zapošljavanje. [Zakon o radu, pročišćeni tekst](https://www.zakon.hr/z/307/Zakon-o-radu) Ekonomski model kaže zašto stroj zamjenjuje radnika. Pravo određuje kojim postupkom i uz koji trošak poslodavac smije to provesti. Otkazni rok i otpremnina dio su cijene rada koju poduzeće plaća kad mijenja kombinaciju inputa, i zato ulaze u njegov račun.
+Pravo tu zamjenu prepoznaje. Zakon o radu u članku 115. stavku 1. točki 1. dopušta redoviti otkaz ako prestane potreba za obavljanjem određenog posla zbog gospodarskih, tehnoloških ili organizacijskih razloga, što se u praksi zove poslovno uvjetovani otkaz. Za postupak iz članka 127. važna su dva broja. U 90 dana mogla bi prestati potreba za radom najmanje dvadeset radnika, a najmanje petorici od njih ugovor bi prestao poslovno uvjetovanim otkazom. Tada se poslodavac mora pravodobno savjetovati s radničkim vijećem i o savjetovanju obavijestiti nadležnu javnu službu zapošljavanja. [Zakon o radu, NN 93/2014, članak 127. stavci 1. do 5.](https://narodne-novine.nn.hr/clanci/sluzbeni/2014_07_93_1872.html) Ekonomski model kaže zašto stroj zamjenjuje radnika. Pravo određuje kojim postupkom i uz koji trošak poslodavac smije to provesti. Otkazni rok i otpremnina dio su cijene rada koju poduzeće plaća kad mijenja kombinaciju inputa, i zato ulaze u njegov račun.
 
 **Prinosi na opseg.** Do sada je jedan input rastao, a drugi stajao. Što ako udvostručimo sve? Neka 5 sati rada i 2 stroja daju 10 spojnica. Ako 10 sati rada i 4 stroja daju 20, a 15 sati i 6 strojeva 30, proizvodnja raste točno razmjerno inputima. To su **stalni prinosi na opseg**. Ako udvostručenje inputa daje više od dvostruke proizvodnje, primjerice 25 spojnica, govorimo o **rastućim prinosima na opseg**. Ako daje manje, primjerice 16, riječ je o **opadajućim prinosima na opseg**.
 
@@ -184,9 +186,9 @@ Odatle dvije dobiti. **Računovodstvena dobit** oduzima od prihoda samo eksplici
 
 $$TC = TFC + TVC$$
 
-**Zašto je trošak fiksan.** Ovdje pravnik ulazi u ekonomsku analizu. Najamnina nije fiksna zato što je tako odredila tehnologija. Fiksna je zato što ju je odvjetnica ugovorila. Ugovor o zakupu poslovnog prostora sklapa se u pisanom obliku, a ugovor sklopljen na određeno vrijeme prestaje istekom tog vremena. Do tada se ugovorena zakupnina mora plaćati, osim u iznimkama koje zakon izrijekom navodi, primjerice kad se prostor ne može rabiti zbog popravaka za koje odgovara zakupodavac. Ugovor sklopljen na neodređeno vrijeme prestaje otkazom, a ako ugovorom nije drukčije određeno, otkazni rok iznosi 30 dana. [Zakon o zakupu i kupoprodaji poslovnoga prostora, NN 125/2011, članci 4., 12., 16. i 22. do 25.](https://narodne-novine.nn.hr/clanci/sluzbeni/2011_11_125_2500.html) Kratki rok za ovaj trošak traje dakle onoliko koliko traje ugovor ili otkazni rok.
+**Zašto je trošak fiksan.** Ovdje pravnik ulazi u ekonomsku analizu. Najamnina nije fiksna zato što je tako odredila tehnologija. Fiksna je zato što ju je odvjetnica ugovorila. Na pitanja koja poseban zakon ne uređuje primjenjuju se opća pravila obveznog prava o zakupu (članak 1. stavak 5.). Ugovor o zakupu poslovnog prostora sklapa se u pisanom obliku, a ugovor sklopljen na određeno vrijeme prestaje istekom tog vremena. Do tada se ugovorena zakupnina mora plaćati, osim u iznimkama koje zakon izrijekom navodi, primjerice kad se prostor ne može rabiti zbog popravaka za koje odgovara zakupodavac. Ugovor sklopljen na neodređeno vrijeme prestaje otkazom, a ako ugovorom nije drukčije određeno, otkazni rok iznosi 30 dana. [Zakon o zakupu i kupoprodaji poslovnoga prostora, NN 125/2011, članci 4., 12., 16. i 22. do 25.](https://narodne-novine.nn.hr/clanci/sluzbeni/2011_11_125_2500.html) i [izmjene iz NN 123/2024](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2024_10_123_2051.html) Za račun troška važno je i kada zakup može prestati. Prema članku 23. stavku 2., ako stranke nisu ugovorile drukčije, ugovor na neodređeno vrijeme na temelju otkaza ne može prestati prije isteka godine dana od sklapanja.
 
-S plaćom je slično, a ishod ovisi o ugovoru. Ugovor o radu na određeno vrijeme smije se sklopiti samo iznimno i najdulje na tri godine, prema članku 12. Zakona o radu. Za administratoricu zaposlenu na šest mjeseci odvjetnica u tih šest mjeseci duguje plaću bez obzira na broj predmeta. Radnik zaposlen na neodređeno vrijeme može dobiti otkaz, ali uz otkazni rok iz članka 122., koji ovisi o tome koliko je dugo radio kod poslodavca, od dva tjedna do tri mjeseca. [Zakon o radu, pročišćeni tekst](https://www.zakon.hr/z/307/Zakon-o-radu) Plaća radnika na neodređeno zato je u kratkom roku gotovo fiksan trošak. Sezonski radnik zaposlen samo dok ima posla gotovo je čisti varijabilni trošak. Kad studenti plaće navedu kao fiksni trošak, a u modelu je rad varijabilni input, obje su tvrdnje točne, svaka za drugu vrstu ugovora.
+S plaćom je slično, a ishod ovisi o ugovoru. Prema članku 12. Zakona o radu ugovor na određeno vrijeme traži objektivan razlog zbog kojeg je potreba za radom privremena. U pravilu su dopuštena najviše tri uzastopna ugovora ukupnog trajanja do tri godine. Stavak 7. predviđa iznimke od vremenskog ograničenja, primjerice zbog zamjene privremeno odsutnog radnika. [Izmjene Zakona o radu, NN 151/2022](https://narodne-novine.nn.hr/clanci/sluzbeni/2022_12_151_2343.html) Za administratoricu zaposlenu na šest mjeseci odvjetnica u tih šest mjeseci duguje plaću bez obzira na broj predmeta. Kod redovitog otkaza radniku zaposlenom na neodređeno vrijeme članak 122. stavak 1. propisuje najkraće otkazne rokove od dva tjedna do tri mjeseca, ovisno o neprekidnom stažu kod poslodavca. Za pojedine slučajeve isti članak predviđa drukčije rokove. [Zakon o radu, pročišćeni tekst](https://www.zakon.hr/z/307/Zakon-o-radu) Plaća radnika na neodređeno zato je u kratkom roku gotovo fiksan trošak. Sezonski radnik zaposlen samo dok ima posla gotovo je čisti varijabilni trošak. Kad studenti plaće navedu kao fiksni trošak, a u modelu je rad varijabilni input, obje su tvrdnje točne, svaka za drugu vrstu ugovora.
 
 Uz plaću poslodavac plaća i doprinos za zdravstveno osiguranje, koji iznosi 16,5 % bruto plaće. Administratorica s bruto plaćom od 1.288 eura stoji ured oko 1.500 eura mjesečno. Zato je fiksni trošak ureda u našem primjeru 2.500 eura, 1.000 za zakup i 1.500 za administratoricu.
 
@@ -250,7 +252,7 @@ ggplot(troskovi, aes(Q, iznos, colour = krivulja, linetype = krivulja)) +
 
 **Gdje se krivulje sijeku.** Pravilo iz 5.1 vraća se u eurima. Dok je trošak sljedećeg predmeta niži od dosadašnjeg prosjeka, prosjek pada. Kad postane viši, prosjek raste. Šesti predmet stoji 600 eura, a prosjek pri pet predmeta bio je 940 eura, pa prosječni ukupni trošak pada na 883. Sedmi predmet stoji 1.000 eura, više od 883, pa prosjek raste na 900. Granična krivulja zato siječe prosječnu u njezinoj najnižoj točki. Isto vrijedi za prosječni varijabilni trošak, koji je najniži pri pet predmeta.
 
-Te dvije najniže točke nisu samo školski detalj. U 6. poglavlju vidjet ćete da poduzeće u konkurenciji zatvara kad cijena padne ispod najnižeg prosječnog varijabilnog troška, a da u dugom roku cijena pada na najniži prosječni ukupni trošak. Sud Europske unije u predmetu *AKZO* (C-62/86) upravo je prosječni varijabilni i prosječni ukupni trošak uzeo kao mjerila za ocjenu je li cijena poduzeća u vladajućem položaju predatorska. Stupci ove tablice tako postaju dokaz u postupku.
+Te dvije najniže točke nisu samo školski detalj. U 6. poglavlju vidjet ćete da poduzeće u konkurenciji zatvara kad cijena padne ispod najnižeg prosječnog varijabilnog troška, a da u dugom roku cijena pada na najniži prosječni ukupni trošak. Sud Europske unije u predmetu [*AKZO* (C-62/86), točke 71. i 72.](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61986CJ0062) upravo je prosječni varijabilni i prosječni ukupni trošak uzeo kao mjerila za ocjenu je li cijena poduzeća u vladajućem položaju predatorska. Stupci ove tablice tako postaju dokaz u postupku.
 
 | Trošak | Što pokazuje | Kako se računa |
 |---|---|---|
@@ -315,7 +317,7 @@ ggplot(krivulje, aes(Q, P, linetype = krivulja, colour = krivulja)) +
   tema_knjige()
 ```
 
-**Što pravo već kaže.** Prvo pitanje pročelnice ima odgovor u zakonu. Zakon o vodnim uslugama uređuje vodoopskrbu i odvodnju po uslužnim područjima, čije granice Vlada određuje uredbom. Članak 8. stavak 1. propisuje da se vodne usluge na uslužnom području pružaju putem jednog javnog isporučitelja vodnih usluga. [Zakon o vodnim uslugama, NN 66/2019 i kasnije izmjene](https://www.zakon.hr/z/2105/Zakon-o-vodnim-uslugama) Zakonodavac je dakle prirodni monopol pretvorio u zakonski. Privatno poduzeće s početka poglavlja ne može dobiti dopuštenje za drugu mrežu, a ekonomski račun pokazuje da gradu to i ne bi koristilo.
+**Što pravo već kaže.** Prvo pitanje pročelnice ima odgovor u zakonu. Zakon o vodnim uslugama uređuje vodoopskrbu i odvodnju po uslužnim područjima, čije granice Vlada prema članku 7. stavku 6. određuje uredbom. Članak 8. stavak 1. propisuje da se vodne usluge na uslužnom području pružaju putem jednog javnog isporučitelja vodnih usluga. [Zakon o vodnim uslugama, NN 66/2019](https://narodne-novine.nn.hr/clanci/sluzbeni/2019_07_66_1286.html) Zakonodavac je dakle prirodni monopol pretvorio u zakonski. Privatno poduzeće s početka poglavlja ne može dobiti dopuštenje za drugu mrežu, a ekonomski račun pokazuje da gradu to i ne bi koristilo.
 
 Ali odgovor otvara novo pitanje. Ako na mreži nema konkurenta, što sprječava jedinog isporučitelja da naplaćuje monopolsku cijenu iz 6. poglavlja? Tržište to neće učiniti. To mora učiniti pravo.
 
@@ -340,11 +342,58 @@ Sud je presudom od 24. srpnja 2003. odredio kada naknada za obavljanje javne usl
 *Sud Europske unije, presuda od 24. srpnja 2003., Altmark Trans i Regierungspräsidium Magdeburg, C-280/00, t. 19.–23. i 87.–95., [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62000CJ0280). Presuda nema službeni hrvatski tekst, pa je čitana na engleskom, a prijevod je naš. Pravni navod provjeren je 5. prosinca 2026. i čeka pravnu recenziju.*
 :::
 
-**Mreža i ono što kroz nju teče.** Kod električne energije pravo je otišlo korak dalje. Mreža je prirodni monopol. Proizvodnja i prodaja struje nisu. Zato se te djelatnosti razdvajaju. Operator distribucijskog sustava upravlja mrežom, a opskrbljivači se natječu za kupce i plaćaju mu naknadu za korištenje mreže. Pravo EU-a, Direktiva (EU) 2019/944, traži od država članica da trećim stranama osiguraju pristup mreži po objavljenim tarifama i da tarife ili metodologije za njihov izračun utvrđuje neovisni regulator. U Hrvatskoj je to Hrvatska energetska regulatorna agencija (HERA). [Direktiva (EU) 2019/944](https://eur-lex.europa.eu/eli/dir/2019/944/oj/hrv) Slično vrijedi za elektroničke komunikacije, gdje Hrvatska regulatorna agencija za mrežne djelatnosti (HAKOM) operatoru sa značajnom tržišnom snagom može propisati obveze pristupa mreži i nadzora cijena prema Zakonu o elektroničkim komunikacijama. [Zakon o elektroničkim komunikacijama, NN 76/2022](https://narodne-novine.nn.hr/clanci/sluzbeni/2022_07_76_1116.html) Konkurencija se tako vraća na tržište, ali ne na mrežu, nego na ono što kroz nju teče.
+**Mreža i ono što kroz nju teče.** Kod električne energije pravo je otišlo korak dalje. Mreža je prirodni monopol. Proizvodnja i prodaja struje nisu. Zato se te djelatnosti razdvajaju. Operator distribucijskog sustava upravlja mrežom, a opskrbljivači se natječu za kupce i plaćaju mu naknadu za korištenje mreže. Direktiva (EU) 2019/944 u članku 6. stavku 1. i članku 59. stavku 1. točki (a) traži od država članica da trećim stranama osiguraju pristup mreži po objavljenim tarifama i da tarife ili metodologije za njihov izračun utvrđuje ili odobrava neovisni regulator. U Hrvatskoj je to Hrvatska energetska regulatorna agencija (HERA). [Direktiva (EU) 2019/944](https://eur-lex.europa.eu/eli/dir/2019/944/oj/hrv) Slično vrijedi za elektroničke komunikacije, gdje Hrvatska regulatorna agencija za mrežne djelatnosti (HAKOM) operatoru sa značajnom tržišnom snagom može propisati obveze pristupa mreži i nadzora cijena prema člancima 106. i 107. Zakona o elektroničkim komunikacijama. [Zakon o elektroničkim komunikacijama, NN 76/2022](https://narodne-novine.nn.hr/clanci/sluzbeni/2022_07_76_1116.html) Operatori se tako mogu natjecati za korisnike i kad se služe istom mrežom.
 
-**Od vodovoda do električne mreže.** Kućanstvo ovaj mjesec potroši jedan kilovatsat manje. Koje izdatke operator mreže i dalje ima? HERA odlukom od 11. prosinca 2025. odredila je tarifne stavke za distribuciju električne energije koje se primjenjuju od 1. siječnja 2026. Za kućanstvo u tarifnom modelu Bijeli naknada za obračunsko mjerno mjesto iznosi 1,983 eura mjesečno, a stavka za distribuciju energije 0,044446 eura po kilovatsatu u višoj i 0,020514 eura po kilovatsatu u nižoj tarifi. [HERA, Odluka o iznosu tarifnih stavki za distribuciju električne energije, 11. prosinca 2025.](https://www.hera.hr/hr/docs/2025/Odluka_2025-12-11_01.pdf); [HERA, regulirane cijene električne energije](https://www.hera.hr/hr/html/cijene_eenergija.html) Koja je od tih stavki fiksni, a koja varijabilni dio dvodijelne tarife? Po kojoj se jedinici svaka obračunava? Objasnite zašto se trošak mreže uglavnom ne naplaćuje mjesečnom naknadom, nego kroz cijenu kilovatsata, i što to znači za kućanstvo koje troši vrlo malo struje. Pri novom izdanju knjige otvorite važeću odluku i zamijenite brojke.
+**Od vodovoda do električne mreže.** Kućanstvo ovaj mjesec potroši jedan kilovatsat manje. Koje izdatke operator mreže i dalje ima? HERA odlukom od 11. prosinca 2025. odredila je tarifne stavke za distribuciju električne energije koje se primjenjuju od 1. siječnja 2026. Za kućanstvo u tarifnom modelu Bijeli naknada za obračunsko mjerno mjesto iznosi 1,983 eura mjesečno, a stavka za distribuciju energije 0,044446 eura po kilovatsatu u višoj i 0,020514 eura po kilovatsatu u nižoj tarifi. [HERA, odluka od 11. prosinca 2025., NN 150/2025, točka I., redak 8.](https://narodne-novine.nn.hr/clanci/sluzbeni/2025_12_150_2241.html) i [HERA, regulirane cijene električne energije](https://www.hera.hr/hr/html/cijene_eenergija.html) Koja je od tih stavki fiksni, a koja varijabilni dio dvodijelne tarife? Po kojoj se jedinici svaka obračunava? Objasnite zašto se trošak mreže uglavnom ne naplaćuje mjesečnom naknadom, nego kroz cijenu kilovatsata, i što to znači za kućanstvo koje troši vrlo malo struje. Ako radite s vlastitim računom, provjerite koji su tarifni model i odluka vrijedili za obračunsko razdoblje.
 
 **Provjerite.** Grad iz primjera naraste na 90.000 kućanstava, a potrošnja na 6 milijuna kubika. Mreža se ne mora proširivati. Koliki je sada prosječni trošak po kubiku i koliki fiksni dio godišnje po kućanstvu? Zatim zamislite da novo poduzeće nudi da položi mrežu samo u novom naselju na rubu grada, gdje gradski vodovod još nema cijevi. Je li to i dalje isto pitanje kao na početku poglavlja? Što biste trebali znati o troškovima da odgovorite?
+
+## Provjera znanja {#provjera-05 .unnumbered}
+
+::: {.callout-note title="Ekonomist i pravnik"}
+Inženjer predlaže drugu cijev zbog sigurnosti opskrbe. Ekonomist računa cijenu pouzdanosti. Pravnica provjerava može li ulaganje ući u cijenu usluge i tko to nadzire.
+:::
+
+**Ključni pojmovi i račun.** Stalni trošak, granični trošak i prirodni monopol. Prosječni trošak čini stalni trošak podijeljen količinom, uvećan za promjenjivi trošak po jedinici.
+
+::: {.callout-warning title="Česta pogreška"}
+Iz pada prosječnog troška izvodite da svaki dodatni kubik stoji manje nego prethodni. Ovdje je dodatni kubik uvijek 0,50 eura.
+:::
+
+**Provjerite razumijevanje.** Zašto prepolovljavanje isporuke ne prepolovljuje sve izdatke?
+
+**A · Polazište.** Jedna mreža godišnje stoji šest milijuna eura, a dodatni kubik 0,50 eura. Koliko prosječno stoji svaki od četiri milijuna kubika?
+
+**B · Promjena uvjeta.** Dva jednaka sustava zajedno isporučuju istu količinu. Izračunajte novi prosjek.
+
+**C · Primjena.** Koliko kubika mora isporučiti jedna mreža da tarifa od 1,70 eura pokrije trošak?
+
+::: {.callout-note collapse="true" title="Provjerite postupak"}
+Cijela mreža ostaje potrebna i kada kroz nju prolazi upola manje vode.
+
+**A.** Ukupno osam milijuna podijelite s četiri milijuna kubika. Dobivate 2 eura po kubiku.
+
+**B.** Trošak raste na 12 + 2 = 14 milijuna. Prosjek je 3,50 eura po kubiku.
+:::
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div data-racun="mreza"></div>
+<script defer src="../dizajn/racuni.js"></script>
+```
+
+:::
+
+**Ispitno pitanje.** Hoće li naplata svakog dodatnog kubika po graničnom trošku financirati mrežu?
+
+::: {.callout-note collapse="true" title="Ogledni odgovor za odličan"}
+Pri četiri milijuna kubika isporučitelj prikupi dva milijuna eura. Točno toliko potroši na isporuku. Treba još šest milijuna za mrežu. Prije prijedloga stalne naknade provjerio bih koliko kućanstava dijeli taj trošak i koja pravila ograničavaju tarifu.
+:::
+
+::: {.callout-note title="Bilješka za klijenta"}
+Vijećnici, zatražite odvojene troškovnike cijevi i isporuke te broj sati prekida vode. Usporedite cijenu pričuvnog voda s iznosom štete koju bi spriječio.
+:::
 
 ## Bilješka za spis {.unnumbered}
 
@@ -356,4 +405,4 @@ Sud je presudom od 24. srpnja 2003. odredio kada naknada za obavljanje javne usl
 
 **Što još ne znamo.** U ovom poglavlju gledali smo poduzeće iznutra, njegove inpute i troškove. Nismo pitali koliko kupaca i suparnika ima. Vodovod nema nijednog suparnika, a pekara u velikom gradu ima desetke. Kako broj suparnika određuje cijenu koju poduzeće može naplatiti i kad pravo mora intervenirati, pitanje je 6. poglavlja, koje počinje dvjema benzinskim postajama s istom cijenom.
 
-**Izvori za ovo poglavlje.** Ekonomski dio slijedi Pindyck i Rubinfeld, poglavlja 6, 7 i 10, i Samuelson i Nordhaus, poglavlja 6 i 7. Brojevi o gradilištu, radionici, odvjetničkom uredu i vodovodu zamišljeni su radi računa, a funkcija iza izokvanti odabrana je tako da daje brojeve s predavanja. Pravni navodi provjereni su 5. prosinca 2026. i čekaju pravnu recenziju. Članci 115. i 127. Zakona o radu prepričani su prema pročišćenom tekstu i njihov doseg treba potvrditi. Za Direktivu (EU) 2019/944 i Zakon o elektroničkim komunikacijama pravni recenzent treba dodati članke koji uređuju pristup mreži i nadzor cijena.
+**Izvori za ovo poglavlje.** Ekonomski dio slijedi Pindyck i Rubinfeld, poglavlja 6, 7 i 10, i Samuelson i Nordhaus, poglavlja 6 i 7. Brojevi o gradilištu, radionici, odvjetničkom uredu i vodovodu zamišljeni su radi računa, a funkcija iza izokvanti odabrana je tako da daje brojeve s predavanja. Pregled izvora od 5. prosinca 2026. dopunjen je 14. prosinca za radne odnose, zakup poslovnog prostora i regulaciju mreža. Pravni navodi čekaju pravnu recenziju.

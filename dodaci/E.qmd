@@ -1,0 +1,83 @@
+# Literatura i izvori podataka {#literatura}
+
+Za objašnjenje modela potražite udžbenik. Ako vas zanima koliko se promijenila zaposlenost ili ponuda stanova, u izvornom radu provjerite tko je ušao u uzorak i s kime je uspoređen. Za ponavljanje računa iz knjige uz seriju podataka zabilježite zemlju, razdoblje, jedinicu i datum preuzimanja. Propisi i presude navedeni su zasebno u [popisu pravnih izvora](D.qmd#pravni-izvori).
+
+## Udžbenici i knjige {#knjige .unnumbered}
+
+**Samuelson, P. A. i Nordhaus, W. D. (2011).** [*Ekonomija*](https://www.mate.hr/proizvod/ekonomija-19-izdanje/). 19. izdanje. Zagreb, MATE. Uz [izbor i oportunitetni trošak](../poglavlja/01.qmd#tema-1-1) i [komparativne prednosti](../poglavlja/19.qmd#tema-19-1).
+
+**Pindyck, R. S. i Rubinfeld, D. L. (2018).** [*Microeconomics*](https://search.worldcat.org/title/1002640562). 9. izdanje, Global Edition. Harlow, Pearson. Za [elastičnost](../poglavlja/03.qmd#tema-3-1), [troškove proizvodnje](../poglavlja/05.qmd#tema-5-3) i [tržišnu moć](../poglavlja/06.qmd#tema-6-2).
+
+**Blanchard, O. (2005).** [*Makroekonomija*](https://www.knjiznica-krizevci.hr/mkatalog/default.php?predmetnica=RA&str=14). 3. izdanje. Zagreb, MATE. ISBN 953-246-001-2. Za [sastav BDP-a](../poglavlja/09.qmd#tema-9-1) i [tržište dobara](../poglavlja/10.qmd#tema-10-1).
+
+**Blanchard, O., Amighini, A. i Giavazzi, F. (2021).** [*Macroeconomics: A European Perspective*](https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/economics/Blanchard-Macroeconomics-A-European-Perspective-4e.html). 4. izdanje. Pearson. Usporedite kako se u modelima određuje [kamatna stopa](../poglavlja/11.qmd#tema-11-2) i kako [očekivanja utječu na inflaciju](../poglavlja/13.qmd#tema-13-1).
+
+**Cooter, R. i Ulen, T. (2012).** [*Law & Economics*](https://lawcat.berkeley.edu/record/360275). 6. izdanje. Boston, Pearson/Addison-Wesley. Uz [troškove pregovaranja](../poglavlja/01.qmd#tema-1-2) i [odgovornost za štetu](../poglavlja/07.qmd#tema-7-1).
+
+**De Grauwe, P. (2026).** [*Economics of Monetary Union*](https://learninglink.oup.com/access/degrauwe15e). 15. izdanje. Oxford University Press. Za usporedbu [tečajnih režima](../poglavlja/18.qmd#tema-18-3) i [troškova zajedničke valute](../poglavlja/20.qmd#tema-20-1).
+
+**The CORE Econ Team (2023).** [*The Economy 2.0: Microeconomics*](https://books.core-econ.org/the-economy/index.html). CORE Econ. Otvoreni udžbenik za dodatne primjere [formiranja cijena](../poglavlja/02.qmd#tema-2-1) i [pregovora o plaći](../poglavlja/12.qmd#tema-12-1).
+
+**The CORE Econ Team (2025).** [*The Economy 2.0: Macroeconomics*](https://books.core-econ.org/the-economy/index.html). CORE Econ. Otvoreni udžbenik za [nezaposlenost](../poglavlja/12.qmd#tema-12-2) i [učinke fiskalne politike](../poglavlja/16.qmd#tema-16-1).
+
+**Robbins, L. (1932).** [*An Essay on the Nature and Significance of Economic Science*](https://search.worldcat.org/title/10456945?tab=details). London, Macmillan. Usporedite definiciju ekonomije s [odlukom o gradskoj imovini](../poglavlja/01.qmd#tema-1-1).
+
+**Musgrave, R. A. (1959).** [*The Theory of Public Finance: A Study in Public Economy*](https://search.worldcat.org/fr/title/The-theory-of-public-finance-%3A-a-study-in-public-economy/oclc/243503). New York, McGraw-Hill. Polazište za [tri gospodarske funkcije države](../poglavlja/01.qmd#tema-1-2).
+
+## Istraživanja i povijesni izvori {#istrazivanja .unnumbered}
+
+**Coase, R. H. (1960).** [The Problem of Social Cost](https://doi.org/10.1086/466560). *The Journal of Law and Economics*, 3, 1–44. Uz [spor tvornice i susjeda](../poglavlja/07.qmd#tema-7-1) promijenite broj pregovarača i procijenite trošak dogovora.
+
+**Akerlof, G. A. (1970).** [The Market for “Lemons”: Quality Uncertainty and the Market Mechanism](https://doi.org/10.2307/1879431). *The Quarterly Journal of Economics*, 84(3), 488–500. U [primjeru s rabljenim automobilima](../poglavlja/07.qmd#tema-7-3) provjerite koji prodavatelji prvi odustaju.
+
+**Diamond, R., McQuade, T. i Qian, F. (2019).** [The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco](https://doi.org/10.1257/aer.20181289). *American Economic Review*, 109(9), 3365–3394. U [odsjeku 2.2](../poglavlja/02.qmd#tema-2-2) razlikujte položaj postojećih stanara i broj stanova koji se nude u najam.
+
+**Deeben, J. P. (2012).** [Family Experiences and New Deal Relief](https://www.archives.gov/publications/prologue/2012/fall/fera.html). *Prologue*, 44, jesenski broj. U.S. National Archives. Uz [javne radove](../poglavlja/16.qmd#tema-16-1) pogledajte što se o zaposlenju pojedinca može doznati iz arhivskog zapisa.
+
+### Kako mjeriti zaposlenost nakon povećanja minimalne plaće? {.unnumbered}
+
+Pročitajte sljedeća tri rada uz [odsjek 2.2](../poglavlja/02.qmd#tema-2-2) i [model monopsona](../poglavlja/12.qmd#tema-12-1). Za svaki rad zapišite koje restorane prati i kako mjeri rad. Ako broj zaposlenih ostane jednak, a broj plaćenih sati padne, bi li obje mjere dovele do istog zaključka?
+
+**Card, D. i Krueger, A. B. (1994).** Minimum Wages and Employment: A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania. *American Economic Review*, 84(4), 772–793. Dostupna je [ranija radna verzija, NBER 4509, iz 1993.](https://www.nber.org/papers/w4509).
+
+**Neumark, D. i Wascher, W. (2000).** [Minimum Wages and Employment: A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania: Comment](https://doi.org/10.1257/aer.90.5.1362). *American Economic Review*, 90(5), 1362–1396.
+
+**Card, D. i Krueger, A. B. (2000).** [Minimum Wages and Employment: A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania: Reply](https://doi.org/10.1257/aer.90.5.1397). *American Economic Review*, 90(5), 1397–1420.
+
+## Hrvatska statistika i financijska tržišta {#domaci-podaci .unnumbered}
+
+**Državni zavod za statistiku (2026).** [Godišnji BDP, NR-2026-2-2](https://podaci.dzs.hr/2026/hr/121035). Tablica 1 za [realni rast proizvodnje](../poglavlja/21.qmd#tema-21-1).
+
+**Državni zavod za statistiku (2026).** [Anketa o radnoj snazi, RAD-2026-3-2](https://podaci.dzs.hr/2026/hr/121383). U tablici 3 usporedite stope aktivnosti i nezaposlenosti mladih. Prije prepisivanja brojke pročitajte značenje oznake „p” u [odsjeku 21.3](../poglavlja/21.qmd#tema-21-3).
+
+**Državni zavod za statistiku (2026).** [Manjak i dug opće države, NR-2026-4-1/2](https://podaci.dzs.hr/2026/hr/121047). Listopadsko izdanje, tablica 1. U [odsjeku 16.2](../poglavlja/16.qmd#tema-16-2) razlikujte godišnji tok od stanja na kraju godine.
+
+**Državni zavod za statistiku.** [Indeksi potrošačkih cijena](https://podaci.dzs.hr/hr/podaci/cijene/indeksi-potrosackih-cijena/). Za [indeksaciju ugovora](../poglavlja/15.qmd#tema-15-3) zabilježite vrstu indeksa i usporedne mjesece.
+
+**Hrvatska narodna banka.** [Statistika kamatnih stopa i kredita](https://www.hnb.hr/statistika). Za [prijenos kamatnih stopa](../poglavlja/15.qmd#tema-15-1) usporedite nove poslove i stanje ranije ugovorenih kredita.
+
+**Hrvatska agencija za nadzor financijskih usluga.** [Statistika nadziranih tržišta](https://hanfa.hr/statistika/). Za [ulaganja fondova](../poglavlja/08.qmd#tema-8-4) provjerite sektor, naziv tablice, razdoblje i jedinicu.
+
+## Međunarodne serije i dokumenti {#medjunarodni-podaci .unnumbered}
+
+**Europska komisija.** [AMECO, godišnja makroekonomska baza](https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/ameco-database_en). U [usporedbi zemalja](../poglavlja/21.qmd#tema-21-4) serija `OVGD` daje realni BDP, `NETD` broj zaposlenih osoba, a `NWTD` užu skupinu zaposlenih za plaću. Za kamate pogledajte `ILN`, a za potrošačke cijene `ZCPIH` i `ZCPIN`. Uz broj upišite izdanje baze i označite eventualnu prognozu.
+
+**Eurostat.** [BDP i glavne sastavnice, `nama_10_gdp`](https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=en). Za [račun BDP-a](../poglavlja/09.qmd#tema-9-1) razlikujte tekuće cijene od ulančanih obujama. Za [bruto plaću](../poglavlja/21.qmd#tema-21-4) odaberite plaće u tekućim cijenama, stavku D.11.
+
+**Eurostat.** [Pariteti kupovne moći](https://ec.europa.eu/eurostat/en/web/purchasing-power-parities/information-data). Uz [usporedbu standarda](../poglavlja/09.qmd#tema-9-3) pazite uspoređujete li proizvodnju ili stvarnu individualnu potrošnju po stanovniku.
+
+**Eurostat (2023).** [Procjena učinka uvođenja eura na cijene u Hrvatskoj](https://ec.europa.eu/eurostat/documents/272892/7106809/euro-changeover-note-croatia-2023.pdf/77066723-5f47-c561-e10d-46b7422a2564?t=1698403841492). Tablica 1 za [odsjek 21.2](../poglavlja/21.qmd#tema-21-2). U izvješće prenesite objavljeni raspon procjene i navedite da se mjeri postotnim bodovima.
+
+**U.S. Bureau of Economic Analysis (2026).** [The 2026 Annual Update of the National Economic Accounts](https://apps.bea.gov/scb/issues/2026/09-september/0926-nea-annual-update.htm). *Survey of Current Business*, rujan, grafikon 2. Uz [godišnje stope rasta](../poglavlja/21.qmd#tema-21-1) usporedite prethodnu i revidiranu procjenu.
+
+**U.S. Bureau of Economic Analysis.** [National income: Compensation of employees: Wages and salaries](https://fred.stlouisfed.org/series/A034RC1A027NBEA). Serija `A034RC1A027NBEA` preko baze FRED. U [izračunu plaće](../poglavlja/21.qmd#tema-21-4) navedite razliku između nacionalnog obuhvata brojnika i domaćeg obuhvata nazivnika.
+
+**Eurostat.** [Godišnji indeks cijena stambenih nekretnina, `prc_hpi_a`](https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table?lang=en). Za [usporedbu s američkim indeksom](../poglavlja/21.qmd#tema-21-4) provjerite obuhvat novih i postojećih stanova.
+
+**Federal Housing Finance Agency.** [FHFA House Price Index, skupovi podataka](https://www.fhfa.gov/data/hpi/datasets). Za [američku seriju](../poglavlja/21.qmd#tema-21-4) odaberite *Purchase-Only* i izračunajte prosjek četiriju sezonski neprilagođenih tromjesečja.
+
+**Europska središnja banka.** [Transmission mechanism of monetary policy](https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html). Usporedite [odluku o kamati](../poglavlja/11.qmd#tema-11-2) s [troškom dužnika](../poglavlja/15.qmd#tema-15-1).
+
+**Svjetska trgovinska organizacija.** [Tarifni profil Europske unije](https://ttd.wto.org/en/profiles/european-union). Za [obračun carine](../poglavlja/19.qmd#tema-19-2) razlikujte primijenjenu i obvezujuću stopu.
+
+**Europska komisija (2025).** [Preliminarna ocjena hrvatskog zahtjeva za plaćanje, 29. srpnja](https://commission.europa.eu/document/download/b79ee3c9-eb22-4fec-ab64-6359ce91606d_en?filename=C_2025_5360_1_EN_annexe_acte_autonome_nlw_part1_v1.pdf). U [odsjeku 21.4](../poglavlja/21.qmd#tema-21-4) odvojite dokaz da je ispunjen dogovoreni pokazatelj od dokaza da se škola već koristi.

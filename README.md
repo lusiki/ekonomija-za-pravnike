@@ -2,9 +2,17 @@
 
 Knjigu čitajte u [mrežnom izdanju](https://lusiki.github.io/ekonomija-za-pravnike/). To je glavno izdanje i obnavlja se pri svakoj promjeni na grani main. Isti tekst možete preuzeti kao [PDF za tisak](https://lusiki.github.io/ekonomija-za-pravnike/ekonomija-za-pravnike.pdf), a gumb za preuzimanje nalazi se i uz naslov knjige na svakoj stranici mrežnog izdanja. Najnoviji PDF priložen je i [radnom izdanju na GitHubu](https://github.com/lusiki/ekonomija-za-pravnike/releases/tag/radno-izdanje).
 
-Radno izdanje obuhvaća osam dijelova, 21 poglavlje, 62 odsjeka i četiri dodatka. Svako poglavlje završava zadatkom za spis. [Karta po granama prava](https://lusiki.github.io/ekonomija-za-pravnike/pravo-i-ekonomija.html) vodi do konkretnih pitanja. Šest vježbi s promjenjivim pretpostavkama u mrežnom izdanju ima računske primjere i u tisku. U mapi [ucenje](ucenje) nalazi se osam vježbi i mentorska uputa. Stupanj stručne i pravne provjere prati se zasebno.
+Radno izdanje obuhvaća osam dijelova, 21 poglavlje, 62 odsjeka i šest dodataka. Svako poglavlje završava zadatkom za spis. [Karta po granama prava](https://lusiki.github.io/ekonomija-za-pravnike/pravo-i-ekonomija.html) vodi do konkretnih pitanja. U mrežnom izdanju možete mijenjati pretpostavke u 22 računa i pregledati deset godišnjih nizova za četiri gospodarstva. Svako poglavlje donosi tri stupnjevana računska zadatka, ogledni ispitni odgovor te bilješku za klijenta. U dodacima su rječnik, povezani pravni izvori, literatura i predmetno kazalo. U mapi [ucenje](ucenje) nalazi se osam vježbi i mentorska uputa. Stupanj stručne i pravne provjere prati se zasebno.
 
 Za prvo ili sljedeće predavanje otvorite [postupak obrade s primjerom za 2.2](urednistvo/obrada-predavanja.md), [tablicu pokrivenosti](urednistvo/pokrivenost.tsv), [registar izvora uz izvornu literaturu](urednistvo/izvori.md), [popis pravnih izvora](urednistvo/pravni-izvori.tsv) i [uputu za pisanje poglavlja](urednistvo/stil.md).
+
+## Godišnji nizovi uz 21. poglavlje
+
+[Usporedba](https://lusiki.github.io/ekonomija-za-pravnike/poglavlja/21.html#usporedba) prikazuje podatke za Hrvatsku, europodručje s 21 članicom, EU s 27 članica i SAD. Uz svaki podatak čitajte opis obuhvata u knjizi. Za tiskane zadatke koristite [presjek preuzet 14. prosinca 2026.](podaci/usporedba.csv). U njemu je razdoblje od 2015. do 2025.
+
+Pri objavi i tromjesečno u siječnju, travnju, srpnju i listopadu GitHub Actions pokušava osvježiti mrežni grafikon i CSV. Uzima zajedničke godine za sva četiri područja. Ako se promijeni oblik izvora ili preuzimanje ne uspije, u izdanju ostaje datirani presjek iz repozitorija, a u zapisniku upozorenje. Za provjeru novog izdanja pokrenite `python3 urednistvo/obnovi-podatke.py --out /tmp/usporedba-knjige`. Potrebni su Python 3 i curl. Prije promjene tiskanih tablica pregledajte revizije, definicije i nastavne primjere.
+
+[Urednički pregled izvora i pitanja za recenzente](urednistvo/provjera-izvora.md) razdvaja usporedbe s dostupnim aktima od budućih stručnih potvrda.
 
 ## Rad nakon predavanja
 
