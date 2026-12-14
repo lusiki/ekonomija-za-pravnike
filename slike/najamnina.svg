@@ -1,1 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="166" viewBox="0 0 520 166"><rect width="520" height="166" fill="white"/><g font-family="sans-serif" font-size="16" fill="#222"><text x="8" y="25">Granica 800 €</text><text x="8" y="102">Granica 400 €</text><text x="125" y="28">Ponuđeno</text><text x="125" y="58">Traženo</text><text x="125" y="105">Ponuđeno</text><text x="125" y="135">Traženo</text><path fill="#333" d="M215 11h180v20H215z M215 88h120v20H215z"/><path fill="#999" d="M215 41h180v20H215z M215 118h240v20H215z"/><text x="402" y="28">60</text><text x="402" y="58">60</text><text x="342" y="105">40</text><text x="462" y="135">80</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="166" viewBox="0 0 520 166" role="img" aria-labelledby="naslov opis">
+  <title id="naslov">Ponuda, potražnja i manjak stanova pri dvjema granicama najamnine</title>
+  <desc id="opis">Uz granicu od 800 eura pri ravnotežnoj se najamnini nudi i traži 60 stanova. Uz granicu od 400 eura nudi se 40, a traži 80 stanova. Manjak iznosi 40 stanova.</desc>
+  <path d="M5 8H515 M5 88H515" stroke="#bcc4c4"/>
+  <path d="M5 8H34 M5 88H34" stroke="#154a83" stroke-width="2.5"/>
+  <g font-family="Jost" font-size="16" fill="#172b3b">
+    <g font-size="13" fill="#4d5c69" letter-spacing="1.25">
+      <text x="5" y="35">GRANICA</text>
+      <text x="5" y="115">GRANICA</text>
+      <text x="513" y="35" text-anchor="end">MANJAK</text>
+      <text x="513" y="115" text-anchor="end" fill="#b8301c">MANJAK</text>
+    </g>
+    <g font-size="29">
+      <text x="4" y="66">800 €</text>
+      <text x="4" y="146">400 €</text>
+      <text x="513" y="66" text-anchor="end">0</text>
+      <text x="513" y="146" text-anchor="end" fill="#b8301c">40</text>
+    </g>
+    <text x="111" y="40">Ponuđeno</text>
+    <text x="111" y="66">Traženo</text>
+    <text x="111" y="120">Ponuđeno</text>
+    <text x="111" y="146">Traženo</text>
+  </g>
+  <!-- Ista ljestvica u oba retka. Jedan stan zauzima 2,7 jedinica širine. -->
+  <path d="M195 34H357 M195 114H303" stroke="#154a83" stroke-width="13"/>
+  <path d="M195 60H357 M195 140H411" stroke="#935807" stroke-width="13"/>
+  <g font-family="JetBrains Mono" font-size="15" fill="#172b3b">
+    <text x="365" y="39">60</text>
+    <text x="365" y="65">60</text>
+    <text x="311" y="119">40</text>
+    <text x="419" y="145">80</text>
+  </g>
+</svg>
